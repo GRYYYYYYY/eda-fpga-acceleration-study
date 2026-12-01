@@ -1,0 +1,6 @@
+Repository GRYYYYYYY/eda-fpga-acceleration-study
+Start dce4d5355e52902bcb24dc6b881c76973d1779ae
+Branch research/phase2-deep-validation
+Phase 1 annotated tag object 11645afb9d362ddc0a813ec6ff0bf24b7fe74339
+Phase 1 release id 465262328
+Phase 1 release manifest verified against 251 original files on this host, 2026-12-01.

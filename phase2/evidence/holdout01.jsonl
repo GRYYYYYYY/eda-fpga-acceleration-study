@@ -1,0 +1,4 @@
+{"bytes": 1523, "included": true, "path": "runs/holdout01/export.log", "sha256": "d4e7e2f87b23ac1f2bb3a3f07205b3d4ce6a67b4c5ba532d8e8e6b7236b84bdf"}
+{"bytes": 203, "included": true, "path": "runs/holdout01/failure.txt", "sha256": "511a5f31c863ec0883fecdc772540112d27986b6a07d0f687d8e2d4de366b24e"}
+{"bytes": 610, "included": true, "path": "runs/holdout01/implementation.sha256", "sha256": "225df8d96da9f29eeb49ae70c9895b271f7f31ecdbc5e9e8948942fd4e878ced"}
+{"bytes": 346276, "included": true, "path": "runs/holdout01/placements.txt", "sha256": "0e5f7ebfef8a2f3e726374117c707d97501f38af6b2e9ae25ced3bc98aa9e269"}

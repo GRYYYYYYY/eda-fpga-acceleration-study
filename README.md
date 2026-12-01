@@ -67,3 +67,7 @@ The preserved native01 and early layout runs failed before valid measurements. A
 ## Independent replay
 
 A fresh-directory run completed the native benchmarks, CPU prototypes, layout/STA oracles, private relink, host packing, HLS synthesis and both XSim runs. All 35 base-plus-cross-run checks passed. In particular, all three native normalized SPEFs and the hierarchy output counts were reproduced. No timing samples were discarded for contention other than the predeclared warm-ups. The small Ibex RC bitmap speedup from the first trial disappeared on replication. The median exact local-deletion time remained below 1 ms on both larger routing planes. Supplemental multicore sweeps, explicit RC stage probes, two-scene STA and OOC physical implementation have separate records. [Replication log and checks](logs/replication01.log) · [independent measurements](experiments/results/replication01/profiling/summary02/)
+
+## Phase 2 on the research branch
+
+The separate incremental-validation study includes independent DRC transaction oracles, native router edits, paired RC network reconciliation and structural two-scene STA. [Phase 2 decision and next experiment](phase2/PHASE2_RESEARCH_DECISION.md) · [Evidence and reproduction](phase2/README.md)

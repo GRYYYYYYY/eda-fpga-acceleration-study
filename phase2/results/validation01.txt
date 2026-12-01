@@ -1,0 +1,1 @@
+PASS 114 DRC files; 11622 epoch-arm comparisons; 36 native SPEF digests; 51 RC decisions; 15 STA trials

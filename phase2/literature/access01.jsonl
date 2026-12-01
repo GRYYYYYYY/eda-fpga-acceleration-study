@@ -1,0 +1,13 @@
+{"key": "acc-acm", "url": "https://dl.acm.org/doi/pdf/10.1145/3770743.3804092", "error": "HTTP Error 403: Forbidden"}
+{"key": "acc-acm-full", "url": "https://dl.acm.org/doi/full/10.1145/3770743.3804092", "error": "HTTP Error 403: Forbidden"}
+{"key": "acc-openalex", "url": "https://api.openalex.org/works/https://doi.org/10.1145/3770743.3804092", "size": 19782, "pdf": false, "sha256": "cd4a81554bcb94ef19fb9fdfa06d9c8fed5a2b944b087e9ddabccad4a6c470c7", "access": ["https://dl.acm.org/doi/pdf/10.1145/3770743.3804092?download=true"]}
+{"key": "dfm-crossref", "url": "https://api.crossref.org/works?query.title=DFMAcc&rows=2", "size": 186, "pdf": false, "sha256": "ff9538f7083758516ab84baeb0b47e1fb5a2b7ba3f61e10e99105c3c37236195", "matches": []}
+{"key": "dfm-author", "url": "https://ccds.fzu.edu.cn/info/1148/12088.htm", "size": 38945, "pdf": false, "sha256": "cd8662483f89470c50f1e9244492c8904894bbcbce1e37d7d3e094ff4130438d"}
+{"key": "e2e-slides", "url": "https://www.aspdac.com/aspdac2024/archive/pdf/4B-2.pdf", "size": 1428598, "pdf": true, "sha256": "992d942d750168f90e12951f469219ccc471a275e9c235c23b706936c2cf9ec3", "text_pages": 17}
+{"key": "e2e-paper", "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10473843", "error": "HTTP Error 418: Unknown Code"}
+{"key": "open", "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C172-DAC2023-OpenDRC.pdf", "size": 262660, "pdf": true, "sha256": "9c8fb336af3f513c16beb7777cb99f5d4df86d835b28ed40395b973d541a046d", "text_pages": 6}
+{"key": "xcheck", "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C149-ICCAD2022-GPU-DRC.pdf", "size": 692945, "pdf": true, "sha256": "252410226a9b2ce0877ffa282265b3a378c22a0c545640aa93bf472fea798932", "text_pages": 9}
+{"key": "magic", "url": "https://opencircuitdesign.com/~tim/programs/magic/archive/papers/Magics_Incremental_Design_Rule_Checker.pdf", "size": 740484, "pdf": true, "sha256": "6363c3a781cb463157357b1052fce5174f2281520e3c7c0355d5737e998f2da6", "text_pages": 26}
+{"key": "incre", "url": "https://yibolin.com/publications/papers/TIMING_ICCAD2025_Liu.pdf", "size": 700829, "pdf": true, "sha256": "5eaf161a2cdfb8930f1e0a9f4e2d6b98f7f192570ee68d7f75b90df0a384d097", "text_pages": 9}
+{"key": "hetero", "url": "https://arxiv.org/pdf/2511.11660", "size": 373692, "pdf": true, "sha256": "f657e2f8e1122f43676ae2808b5c77064ede9a817d69726477ff413845d091a7", "text_pages": 7}
+{"key": "exception", "url": "https://yibolin.com/publications/papers/TIMING_ICCAD2024_Guo.pdf", "size": 1388127, "pdf": true, "sha256": "914280224e93adc564b0f5008c7cb4f9f4b2fac3fb642b5d23d6524a7229d547", "text_pages": 9}

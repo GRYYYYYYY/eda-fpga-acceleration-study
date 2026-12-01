@@ -1,0 +1,6 @@
+{"bytes": 7863, "included": true, "path": "runs/sta02/fresh0/before.quick.exception", "sha256": "08c6a5c044208afecb74650efc43930c2570aa659ffbbd93bc061f7d5082a5d3"}
+{"bytes": 426, "included": true, "path": "runs/sta02/fresh0/stdout", "sha256": "9e3edd7e9a614c81df4524182eae4aeab2fc2f4b62df2584c65072ace2877ffc"}
+{"bytes": 702, "included": true, "path": "runs/sta02/masked.sdc", "sha256": "629dbeaf7d734d45a554dec0b777246b635b7ec86d3e1b01a8f4af92e31dce62"}
+{"bytes": 604, "included": true, "path": "runs/sta02/normal.sdc", "sha256": "952a1a0a6de30877f585ee924004ce66151ff8325ec77e274fd92d1fdbf36582"}
+{"bytes": 388309, "included": true, "path": "runs/sta02/post.spef", "sha256": "53c2ebd6a0c634ebfaad6928ef5f6b616be3ce44781271cec4a814f2f3a3e9f8"}
+{"bytes": 77870, "included": true, "path": "runs/sta02/post.v", "sha256": "0da3bd0ea1ffe9b9e434353f52029b04dce3b97a2e971f680763268b72bd6502"}

@@ -1,0 +1,7 @@
+Verified archived files: 3708
+PASS 114 DRC files; 11622 epoch-arm comparisons; 36 native SPEF digests; 51 RC decisions; 15 STA trials
+PASS shorts epochs 1704 matched CPU epochs 1448
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase2/src/verify_checkout.py", line 20, in <module>
+    assert filecmp.cmp(f,tmp/target/f.name,shallow=False),f
+AssertionError: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase2/results/supplement01/matched.csv

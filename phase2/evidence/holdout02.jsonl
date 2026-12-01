@@ -1,0 +1,17 @@
+{"bytes": 3038, "included": true, "path": "runs/holdout02/die-certified.jsonl", "sha256": "255cc7fd37cc4ccd32de84aa4550e8685247600d1616b9a07e89aea6973640fe"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/die-certified.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 3004, "included": true, "path": "runs/holdout02/die-delta.jsonl", "sha256": "d7105efedea3733e6874f697d2d3a94ff08de03d5706ee0fb8bb57aa6c857ace"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/die-delta.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 2378, "included": true, "path": "runs/holdout02/die-full.jsonl", "sha256": "988c384b176ca4859ab9d3de9d16a67f603d5be2b5a0f4c72566865e8a99cbfa"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/die-full.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 11515, "included": true, "path": "runs/holdout02/export.log", "sha256": "1dda94896f0ceba82e346d361b373d7c5cd1af878e57bc5cb710600e44b4e756"}
+{"bytes": 610, "included": true, "path": "runs/holdout02/implementation.sha256", "sha256": "225df8d96da9f29eeb49ae70c9895b271f7f31ecdbc5e9e8948942fd4e878ced"}
+{"bytes": 599174, "included": true, "path": "runs/holdout02/input/die.json", "sha256": "783d3eef9c67978133f55aa5b531255e243d2299138045e693e11fceebf7483f"}
+{"bytes": 32898, "included": true, "path": "runs/holdout02/input/window.json", "sha256": "4bfe8b64316baa8df1266d59b3efdb3063042bacfc5d711b09104f36a8fb43f9"}
+{"bytes": 417872, "included": true, "path": "runs/holdout02/placements.txt", "sha256": "cc425450fba1567e9f6b43fd9b001d484b62398ca7f6f85e1250d2312270ec5e"}
+{"bytes": 12499, "included": true, "path": "runs/holdout02/window-certified.jsonl", "sha256": "487bf9acee713f12919eb655974f114161b807aa46c7115c01162efffbe56878"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/window-certified.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 12461, "included": true, "path": "runs/holdout02/window-delta.jsonl", "sha256": "949e48a912c0db55cc20a351a19afc74153404293a40a444440bc5b2df8eb1b0"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/window-delta.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 9565, "included": true, "path": "runs/holdout02/window-full.jsonl", "sha256": "94f21e9317f8d4386804becf3890130fb0524942b30263030c6383b0aee0c9dd"}
+{"bytes": 0, "included": true, "path": "runs/holdout02/window-full.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}

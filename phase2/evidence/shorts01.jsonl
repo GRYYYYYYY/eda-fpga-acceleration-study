@@ -1,0 +1,8 @@
+{"bytes": 83390, "included": true, "path": "runs/shorts01/full.jsonl", "sha256": "d28f608d8712f7460d3a57c7c55b9a0a2e49ea8260074cb1782c427ddea1ee7b"}
+{"bytes": 0, "included": true, "path": "runs/shorts01/full.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 140025, "included": true, "path": "runs/shorts01/grid.jsonl", "sha256": "e225f4e76f4524fa3f65df69ae189e63d610b6427c6c6b54de2fcae84ce53d02"}
+{"bytes": 0, "included": true, "path": "runs/shorts01/grid.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 140229, "included": true, "path": "runs/shorts01/net.jsonl", "sha256": "fc0e3fb69fdc69eb1b2a88e2171e35f2fc7056594b6ff97be7c20c6be104cbad"}
+{"bytes": 0, "included": true, "path": "runs/shorts01/net.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"bytes": 140460, "included": true, "path": "runs/shorts01/rtree.jsonl", "sha256": "b0d597daf13e32cb4bb8dc8ff196844800d2aad430437111fef6c3cf7899cf4a"}
+{"bytes": 0, "included": true, "path": "runs/shorts01/rtree.log", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}

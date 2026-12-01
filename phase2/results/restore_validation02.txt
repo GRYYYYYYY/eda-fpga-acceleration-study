@@ -1,0 +1,4 @@
+Verified archived files: 3708
+PASS 114 DRC files; 11622 epoch-arm comparisons; 36 native SPEF digests; 51 RC decisions; 15 STA trials
+PASS shorts epochs 1704 matched CPU epochs 1448
+PASS independent restore, fixture hashes and regenerated CSVs

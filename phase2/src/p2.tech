@@ -1,0 +1,34 @@
+tech
+    format 28
+    p2
+end
+version
+    version 1
+    description "Integer Sky130 met1 rule subset"
+end
+planes
+    metal,m
+end
+types
+    metal met1
+end
+contact
+end
+styles
+    styletype mos
+    met1 20
+end
+compose
+end
+connect
+end
+cifoutput
+end
+cifinput
+end
+drc
+    width met1 140 "width140"
+    spacing met1 met1 140 touching_ok "space140"
+end
+extract
+end

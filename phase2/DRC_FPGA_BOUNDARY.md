@@ -1,0 +1,29 @@
+# FPGA boundary after persistent CPU repair
+
+The measured residual is a mixture of component discovery, merging, Boolean and distance evaluation. On the 36 µm AES/Ibex windows, the median profiled certified transaction spent 2.79/1.63 ms in spatial index queries, 1.78/0.98 ms in material merge, 2.42/1.05 ms in native distance checks, and 0.78/0.45 ms in the uncovered-material Boolean. Canonicalization took about 0.03 ms on each. The median queries per transaction were 168/83. Timers add overhead and per-stage medians need not sum. The native distance call includes KLayout's internal candidate search, filtering and geometric evaluation. An exclusive arithmetic count inside KLayout was unavailable. [Instrumented replay](src/profile_geom.py) · [Stage and byte distributions](results/tables01/hardware_bounds.csv)
+
+|Operation|Inputs and outputs|Residency, access and limit|
+|---|---|---|
+|Candidate retrieval and component closure|Changed old/new shape IDs and integer bounds to candidate IDs and a termination flag|Mutable spatial buckets, visited bits and work queue. Irregular reads, skewed fanout, serial frontier termination. Bank by tile, deduplicate IDs and spill without truncating.|
+|Merge, edge filtering and distances|Whole integer polygon rings and rule roles to partial directed edge pairs|Sequential edge streams after sorting. Candidate fanout, shielding, split/merge and long polygons create variable work. A comparator-only kernel still requires host materialization.|
+|Overlap and enclosure|Two material layers to uncovered contours and ordered edge pairs|Cross-layer context, holes and integer geometry must survive partitioning. An uncontained cut can require a polygon output.|
+|Identity, retirement and commit|Old/new keyed marker bags to two disjoint update sets and a new epoch|Persistent pair/contour IDs and rollback log. Random key writes and variable-length results. Measured median host commit was 0.005 ms on both windows.|
+|Index mutation|Old IDs, tombstones and new rings to both spatial indexes|Address reuse, write-bank conflicts and invalidations. Mutation plus dirty discovery medians were 1.12/0.72 ms on AES/Ibex. A resident device would need old and proposed epochs or a journal.|
+
+## Three contracts on identical edit streams
+
+The host encoder was executed. Each raw update has a 64-bit ID, an operation/layer byte and, for an insertion or replacement, counts and signed 32-bit ring coordinates. Returned marker records preserve rule, edge order and holes. Decoding reproduced the exact born and retired sets. For AES/Ibex the median resident update was 76 bytes, compared with 16,496/8,176 bytes when serializing whole local scopes. Median replies were 49/74 bytes. Initial raw payloads were 190,026/143,555 bytes before any device index or journaling. Median host scope packing cost 2.12/1.15 ms; the resident update took about 0.026 ms. [Serializer](src/pack_boundary.py)
+
+|p95 milliseconds on the same logical transactions|AES|Ibex|
+|---|---:|---:|
+|Fastest measured matched persistent CPU arm, three rule workers|20.72|13.59|
+|Certified single-process CPU|38.29|21.43|
+|Optimistic device for native distance/Boolean stages only|31.61|19.92|
+|Optimistic device for whole prepared scopes|17.15|11.59|
+|Optimistic fully resident device|0.300|0.299|
+
+The first two rows are measured. The other rows are sensitivity calculations under one aggregate 20 µs launch/completion allowance, 12 GB/s host link, 4 GB/s internal stream service, assumed 250 MHz and two lanes at 50% useful issue. Each transaction pays its own measured host conversion, reply decode, retained CPU work and commit. The resident case moves essentially the entire mutable geometric engine across the interface. Its optimistic work term counts queried tasks, reported markers and bytes; it omits the unknown number of rejected edge pairs, repeated bank misses and index maintenance cycles. It is a floor for an assumed architecture, not a runtime prediction. The tables also sweep 0/5/20/100 µs and 4/12 GB/s with zero device compute. The initial upload and tree construction must additionally be amortized for a new layout. If a resident device sends an uncertified epoch to the host, its latency includes the full fallback. On the separate RISC-V die workload that path was taken on four of six epochs and reached 1.855 s on CPU. The optimistic resident row prices only the three recorded transport streams. [Matched CPU and sensitivity rows](results/supplement01/matched.csv) · [Zero-compute sweep](results/tables01/hardware_bounds.csv)
+
+For the prepared-scope design even the optimistic comparison leaves only about 1.21× and 1.17× against the fastest measured CPU on these two streams. The generic distance splitter is slower than that CPU in both model cases. The resident design has a real architectural hypothesis: compact epoch updates, banked interval queues and exact host fallback on unbounded regions. Its on-chip needs include queue head/tail state, version tags, a marker-delta FIFO and a hot directory. Raw geometry, full reverse ownership and overflow queues must fit in external memory as capacity grows. Resource utilization, achievable clock, HBM bank efficiency, transfer latency on this host and the cost of merging duplicate IDs are unmeasured. A narrower signal-short engine would usually see zero or one candidate pair on the native replay, leaving little per-edit parallelism.
+
+XRT enumerated zero devices and no GPU interface was visible. The CPU-only model and host packing evidence support deferring RTL, HLS and board speedup claims. If a sufficient workload emerges, first time actual update/response sizes and mixed read–write frontier traces on a board, including initialization, saturation, fallback and commit. The existing padded tile and first-word kernels do not implement these contracts.

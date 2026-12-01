@@ -1,0 +1,10 @@
+{"bytes": 367033, "included": true, "path": "runs/rcgeom02/base.txt", "sha256": "347563833dcd03fd12ac1371baa874da9a7452e0703c4300c35467a248488107"}
+{"bytes": 1031, "included": true, "path": "runs/rcgeom02/base.txt.log", "sha256": "eef40d9151e94ee48b63d6d5f8c14e29ab89ca1c63284adf5258b916b000c89c"}
+{"bytes": 366992, "included": true, "path": "runs/rcgeom02/edit0.txt", "sha256": "da311877020d5e0453405926cb6db844c2650e0830f59ccb961f41eac9d516e1"}
+{"bytes": 1033, "included": true, "path": "runs/rcgeom02/edit0.txt.log", "sha256": "33e7056ee4aa3fdeb7cdeb02375b4db78bd46341d73ac7a7f37e665064860ceb"}
+{"bytes": 366815, "included": true, "path": "runs/rcgeom02/edit190.txt", "sha256": "dacc61121e9dd987226d1da81b69189f67dce37ab2b88d08ed7e16bf7070de09"}
+{"bytes": 1037, "included": true, "path": "runs/rcgeom02/edit190.txt.log", "sha256": "e6d1240ee852e98e2893a41567afd6ccd18d28f18e3f5646e5518ea4ae2e6672"}
+{"bytes": 366955, "included": true, "path": "runs/rcgeom02/edit95.txt", "sha256": "20acf5dc29cff41c11838dfb6cc699ae70115768422a90a88c2a552ea3981529"}
+{"bytes": 1035, "included": true, "path": "runs/rcgeom02/edit95.txt.log", "sha256": "e8601e633c9c76192de2d67b28202ea040725b12911f1f3c198d4900884426e5"}
+{"bytes": 1021, "included": true, "path": "runs/rcgeom02/export.cpp", "sha256": "d62646e216f25c533942a91797b4963b9cde7d9906b47ebde162682c445642dc"}
+{"bytes": 23384, "included": false, "path": "runs/rcgeom02/export.so", "sha256": "5f37b7c9ecc4afa1be3e0fadb6b74a2a4ba1b2c4fa4ead94dc63ae89330e0aa8"}

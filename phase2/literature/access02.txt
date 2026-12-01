@@ -1,0 +1,6 @@
+https://dl.acm.org/doi/pdf/10.1145/3770743.3804092?download=true HTTP Error 403: Forbidden
+https://api.crossref.org/works/10.1145/3770743.3804092 200 6581 application/json
+[{'URL': 'https://dl.acm.org/doi/pdf/10.1145/3770743.3804092', 'content-type': 'unspecified', 'content-version': 'vor', 'intended-application': 'similarity-checking'}]
+https://api.openalex.org/works/https://doi.org/10.1145/3770743.3804092 200 19782 application/json
+{'pdf': 'https://content.openalex.org/works/W7223205320.pdf', 'grobid_xml': 'https://content.openalex.org/works/W7223205320.grobid-xml'} {'pdf': True, 'grobid_xml': True} https://openalex.org/W7223205320
+https://doi.org/10.1145/3770743.3804092 HTTP Error 403: Forbidden

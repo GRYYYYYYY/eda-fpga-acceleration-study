@@ -1,0 +1,7 @@
+design,arm,n,p50_ms,p95_ms,p99_ms,xor_failures
+aes-36000,incremental,104,36.83,39.349,43.114,0
+aes-36000,fresh,104,73.821,84.798,85.443,0
+ibex-36000,incremental,104,31.637,36.225,37.906,0
+ibex-36000,fresh,104,66.041,78.126,78.831,0
+stress,incremental,112,0.531,1.461,1.6,0
+stress,fresh,112,1.005,1.183,1.284,0
