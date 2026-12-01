@@ -1,0 +1,330 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        2
+      ]
+    ],
+    "date-time": "2026-10-02T13:33:14Z",
+    "timestamp": 1790947994499,
+    "version": "4.1.0"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 19,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2008,
+            6,
+            8
+          ]
+        ],
+        "date-time": "2008-06-08T00:00:00Z",
+        "timestamp": 1212883200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2008,
+        6,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1145/1391469.1391669",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2008,
+        7,
+        30
+      ]
+    ],
+    "date-time": "2008-07-30T12:09:58Z",
+    "timestamp": 1217419798000
+  },
+  "page": "780-785",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 39,
+  "title": [
+    "A practical reconfigurable hardware accelerator for Boolean satisfiability solvers"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "John D.",
+      "family": "Davis",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Microsoft Research, Silicon Valley Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhangxi",
+      "family": "Tan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC Berkeley"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fang",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Microsoft Research, Silicon Valley Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lintao",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Microsoft Research, Silicon Valley Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2008,
+        6,
+        8
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "volume-title": "The Quest for Efficient Boolean Satisfiability Solvers,\" Proc. of CAV",
+      "author": "Zhang L.",
+      "year": "2002",
+      "unstructured": "L. Zhang and S. Malik , \" The Quest for Efficient Boolean Satisfiability Solvers,\" Proc. of CAV 2002 , July 2002]] L. Zhang and S. Malik, \"The Quest for Efficient Boolean Satisfiability Solvers,\" Proc. of CAV 2002, July 2002]]"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/92.920826"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.766733"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "first-page": "326",
+      "article-title": "Solving Boolean Satisfiability with Dynamic Hardware Configurations",
+      "volume": "1998",
+      "author": "Zhong P.",
+      "unstructured": "P. Zhong , M. Martonosi , P. Ashar , and S. Malik , \" Solving Boolean Satisfiability with Dynamic Hardware Configurations ,\" FPL 1998 : 326 -- 335 ]] P. Zhong, M. Martonosi, P. Ashar, and S. Malik, \"Solving Boolean Satisfiability with Dynamic Hardware Configurations,\" FPL 1998: 326--335]]",
+      "journal-title": "FPL"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/647927.739546"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "Workshop on Field-Programmable Logic and Applications",
+      "author": "Abramovici M.",
+      "unstructured": "M. Abramovici and D. Saab , \" Satisfiability On Reconfigurable Hardware,\" Proc. Intn'l . Workshop on Field-Programmable Logic and Applications , Sept. 1997]] M. Abramovici and D. Saab, \"Satisfiability On Reconfigurable Hardware,\" Proc. Intn'l. Workshop on Field-Programmable Logic and Applications, Sept. 1997]]"
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TVLSI.2004.825859"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.2004.102"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/500001.500059"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/378239.379017"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/368273.368557"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/11499107_5"
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "volume-title": "Boosting Combinatorial Search through Randomization,\" AAAI",
+      "author": "Gomes C. P.",
+      "year": "1998",
+      "unstructured": "C. P. Gomes , B. Selman , and H. Kautz , \" Boosting Combinatorial Search through Randomization,\" AAAI 1998 .]] C. P. Gomes, B. Selman, and H. Kautz, \"Boosting Combinatorial Search through Randomization,\" AAAI 1998.]]"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "unstructured": "J. Davis Z. Tan F. Yu and L. Zhang \"Designing an Efficient Hardware Implication Accelerator for SAT Solving \" SAT 2008]]   J. Davis Z. Tan F. Yu and L. Zhang \"Designing an Efficient Hardware Implication Accelerator for SAT Solving \" SAT 2008]]"
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2006.884574"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "unstructured": "\"PCI Express Base 2.0 Specification \"http://www.pcisig.com/members/downloads/specifications/pciexpress/PCI_Express_Base_Rev_2.0_20Dec06a.pdf]]  \"PCI Express Base 2.0 Specification \"http://www.pcisig.com/members/downloads/specifications/pciexpress/PCI_Express_Base_Rev_2.0_20Dec06a.pdf]]"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "unstructured": "Open FSB Initiative Intel IDF Spring 2007 Beijing]]  Open FSB Initiative Intel IDF Spring 2007 Beijing]]"
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "unstructured": "HyperTransport Technology I/O link AMD 2001]]  HyperTransport Technology I/O link AMD 2001]]"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.264.5163.1297"
+    }
+  ],
+  "event": {
+    "name": "DAC '08: The 45th Annual Design Automation Conference 2008",
+    "location": "Anaheim California",
+    "acronym": "DAC '08",
+    "sponsor": [
+      "The EDA Consortium",
+      "IEEE/CASS/CANDE/CEDA",
+      "SIGDA ACM Special Interest Group on Design Automation"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 45th annual Design Automation Conference"
+  ],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/1391469.1391669",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1391469.1391669",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T14:47:13Z",
+    "timestamp": 1750258033000
+  },
+  "score": 66.89907,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1391469.1391669"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2008,
+        6,
+        8
+      ]
+    ]
+  },
+  "references-count": 19,
+  "alternative-id": [
+    "10.1145/1391469.1391669",
+    "10.1145/1391469"
+  ],
+  "URL": "https://doi.org/10.1145/1391469.1391669",
+  "published": {
+    "date-parts": [
+      [
+        2008,
+        6,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2008-06-08",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ],
+  "match": 1.0
+}

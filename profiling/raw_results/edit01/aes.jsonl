@@ -1,0 +1,4 @@
+{"boxes": 73059, "reference": 66069, "prep_s": 0.4171879761852324, "check_key_s": 1.7309280349873006}
+{"edit": "median", "row": 66726, "box": [175850, 18245, 176950, 18385], "born": 2, "retired": 3, "outside_2R": 0, "prep_s": 0.4042936749756336, "check_key_s": 1.7576224990189075}
+{"edit": "longest", "row": 190, "box": [82730, 335705, 274870, 335845], "born": 0, "retired": 12, "outside_2R": 0, "prep_s": 0.4146256120875478, "check_key_s": 1.8015006738714874}
+{"rollback_match": true, "sha256": "36ccd5a746b7ecdd45b5cb25b5bb432d7a3ff1d05780ab412c6c882d1f585b1a"}

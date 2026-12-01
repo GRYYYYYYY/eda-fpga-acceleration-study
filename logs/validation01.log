@@ -1,0 +1,28 @@
+PASS 56 complete bibliographic rows with 14 fields
+PASS gcd 9 relinked SPEFs
+PASS GCD upstream RC golden
+PASS gcd merged tiled spacing
+PASS gcd flat rollback
+PASS gcd 10 independent local repairs x 4
+PASS gcd sweep/grid exact outputs
+PASS aes 9 relinked SPEFs
+PASS aes merged tiled spacing
+PASS aes flat rollback
+PASS aes 10 independent local repairs x 4
+PASS aes sweep/grid exact outputs
+PASS ibex 9 relinked SPEFs
+PASS ibex merged tiled spacing
+PASS ibex flat rollback
+PASS ibex 10 independent local repairs x 4
+PASS ibex sweep/grid exact outputs
+PASS gcd fresh/incremental STA
+PASS aes fresh/incremental STA
+PASS hierarchy03/aes hierarchy rollback
+PASS hierarchy03/ibex hierarchy rollback
+PASS hierarchy04/aes hierarchy rollback
+PASS hierarchy04/ibex hierarchy rollback
+PASS alu4 ABC equivalence
+PASS diffeq ABC equivalence
+PASS clma ABC equivalence
+PASS word_run Verilog cosim
+PASS tile_join Verilog cosim

@@ -1,0 +1,376 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        7
+      ]
+    ],
+    "date-time": "2026-11-07T03:44:44Z",
+    "timestamp": 1794023084379,
+    "version": "4.8.0"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 28,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2008,
+            4,
+            13
+          ]
+        ],
+        "date-time": "2008-04-13T00:00:00Z",
+        "timestamp": 1208044800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2008,
+        4,
+        13
+      ]
+    ]
+  },
+  "DOI": "10.1145/1353629.1353640",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2008,
+        4,
+        15
+      ]
+    ],
+    "date-time": "2008-04-15T08:52:15Z",
+    "timestamp": 1208249535000
+  },
+  "page": "47-53",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 166,
+  "title": [
+    "Abacus"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Peter",
+      "family": "Spindler",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Technische Universitaet Muenchen, Munich, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ulf",
+      "family": "Schlichtmann",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Technische Universitaet Muenchen, Munich, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Frank M.",
+      "family": "Johannes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Technische Universitaet Muenchen, Munich, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2008,
+        4,
+        13
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "volume-title": "Method and system for high speed detailed placement of cells within integrated circuit designs. U.S. Patent",
+      "author": "Hill Dwight",
+      "year": "2002",
+      "unstructured": "Dwight Hill . Method and system for high speed detailed placement of cells within integrated circuit designs. U.S. Patent 6370673, April 2002 . Dwight Hill. Method and system for high speed detailed placement of cells within integrated circuit designs. U.S. Patent 6370673, April 2002."
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055184"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2005.846366"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055177"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1233501.1233538"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1065579.1065733"
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1233501.1233537"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.317462"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2004.836733"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/996070.1009907"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/988952.989004"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "first-page": "165",
+      "volume-title": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
+      "author": "Hur Sung-Woo",
+      "year": "2000",
+      "unstructured": "Sung-Woo Hur and John Lillis . Mongrel : Hybrid techniques for standard cell placement . In IEEE/ACM International Conference on Computer-Aided Design (ICCAD) , pages 165 -- 170 , 2000 . Sung-Woo Hur and John Lillis. Mongrel: Hybrid techniques for standard cell placement. In IEEE/ACM International Conference on Computer-Aided Design (ICCAD), pages 165--170, 2000."
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1065579.1065712"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "first-page": "41",
+      "volume-title": "ACM/IEEE Design Automation Conference (DAC)",
+      "author": "Luo Tao",
+      "year": "2007",
+      "unstructured": "Tao Luo , Haoxing Ren , Charles J. Alpert , and David Z. Pan . Computational geometry based placement migration . In ACM/IEEE Design Automation Conference (DAC) , pages 41 -- 47 , 2007 . Tao Luo, Haoxing Ren, Charles J. Alpert, and David Z. Pan. Computational geometry based placement migration. In ACM/IEEE Design Automation Conference (DAC), pages 41--47, 2007."
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/266388.266545"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2006.884575"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/981066.981084"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1118299.1118353"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASPDAC.1999.760005"
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/343647.343716"
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.892854"
+    },
+    {
+      "key": "e_1_3_2_1_23_1",
+      "first-page": "48",
+      "volume-title": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
+      "author": "Pan Min",
+      "year": "2005",
+      "unstructured": "Min Pan , Natarajan Viswanathan , and Chris Chu . An efficient and effective detailed placement algorithm . In IEEE/ACM International Conference on Computer-Aided Design (ICCAD) , pages 48 -- 55 , 2005 . Min Pan, Natarajan Viswanathan, and Chris Chu. An efficient and effective detailed placement algorithm. In IEEE/ACM International Conference on Computer-Aided Design (ICCAD), pages 48--55, 2005."
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASPDAC.2007.357976"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/641876.641880"
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/505388.505400"
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055182"
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "volume-title": "March",
+      "author": "ISPD",
+      "year": "2006",
+      "unstructured": "ISPD 2006 placement contest. http://www.sigda.org/ispd2006/contest.html , March 2006 . ISPD 2006 placement contest. http://www.sigda.org/ispd2006/contest.html, March 2006."
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "first-page": "1226",
+      "volume-title": "Automation and Test in Europe (DATE)",
+      "author": "Spindler Peter",
+      "year": "2007",
+      "unstructured": "Peter Spindler and Frank M. Johannes . Fast and accurate routing demand estimation for efficient routability-driven placement. In Design , Automation and Test in Europe (DATE) , pages 1226 -- 1231 , 2007 . Peter Spindler and Frank M. Johannes. Fast and accurate routing demand estimation for efficient routability-driven placement. In Design, Automation and Test in Europe (DATE), pages 1226--1231, 2007."
+    }
+  ],
+  "event": {
+    "name": "ISPD '08: International Symposium on Physical Design",
+    "location": "Portland Oregon USA",
+    "acronym": "ISPD '08",
+    "sponsor": [
+      "ACM Association for Computing Machinery",
+      "SIGDA ACM Special Interest Group on Design Automation"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 2008 international symposium on Physical design"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/1353629.1353640",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1353629.1353640",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T09:56:28Z",
+    "timestamp": 1750240588000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1353629.1353640"
+    }
+  },
+  "subtitle": [
+    "fast legalization of standard cell circuits with minimal movement"
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2008,
+        4,
+        13
+      ]
+    ]
+  },
+  "references-count": 28,
+  "alternative-id": [
+    "10.1145/1353629.1353640",
+    "10.1145/1353629"
+  ],
+  "URL": "https://doi.org/10.1145/1353629.1353640",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2008,
+        4,
+        13
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2008-04-13",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  [
+    "libc.so.6",
+    20
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_ymin_compare<int> > >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_ymin_compare<int> >)",
+    18
+  ],
+  [
+    "db::EdgeProcessor::redo_or_process(std::vector<std::pair<db::EdgeSink*, db::EdgeEvaluatorBase*>, std::allocator<std::pair<db::EdgeSink*, db::EdgeEvaluatorBase*> > > const&, bool)",
+    18
+  ],
+  [
+    "db::BooleanOp2::compare_ns() const",
+    11
+  ],
+  [
+    "db::InteractionDetector::finish()",
+    8
+  ],
+  [
+    "db::OriginalLayerRegion::begin_merged() const",
+    7
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_xmin_compare<int> > >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_xmin_compare<int> >)",
+    5
+  ],
+  [
+    "db::edge<int>::intersect_point(db::edge<int> const&) const",
+    4
+  ],
+  [
+    "db::PolygonGenerator::join_contours(int)",
+    4
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2> >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2>)",
+    4
+  ],
+  [
+    "db::TrapezoidGenerator::put(db::edge<int> const&)",
+    3
+  ],
+  [
+    "void std::__merge_adaptive<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, db::WorkEdge*, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2> >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long, long, db::WorkEdge*, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2>)",
+    3
+  ],
+  [
+    "db::Shape::bbox() const",
+    3
+  ],
+  [
+    "db::EdgeProcessor::insert(db::edge<int> const&, unsigned long)",
+    2
+  ],
+  [
+    "db::MergeOp::edge(bool, bool, unsigned long)",
+    2
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    2
+  ],
+  [
+    "lib_edt.cpython-310-x86_64-linux-gnu.so",
+    1
+  ],
+  [
+    "db::RecursiveShapeIterator::validate(db::RecursiveShapeReceiver*) const",
+    1
+  ],
+  [
+    "void std::__move_median_to_first<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_ymin_compare<int> > >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_ymin_compare<int> >)",
+    1
+  ],
+  [
+    "db::WorkEdge::make_cutpoints(std::vector<db::CutPoints, std::allocator<db::CutPoints> >&)",
+    1
+  ],
+  [
+    "void std::vector<db::CutPoints, std::allocator<db::CutPoints> >::_M_realloc_append<db::CutPoints>(db::CutPoints&&)",
+    1
+  ],
+  [
+    "lib_db.cpython-310-x86_64-linux-gnu.so",
+    1
+  ],
+  [
+    "db::PolygonGenerator::skip_n(unsigned long)",
+    1
+  ],
+  [
+    "std::_Temporary_buffer<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, db::WorkEdge>::_Temporary_buffer(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, long)",
+    1
+  ],
+  [
+    "db::EdgeProcessor::insert(db::polygon<int> const&, unsigned long)",
+    1
+  ],
+  [
+    "void std::__move_median_to_first<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_xmin_compare<int> > >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::edge_xmin_compare<int> >)",
+    1
+  ],
+  [
+    "void std::__insertion_sort<__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2> >(__gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__normal_iterator<db::WorkEdge*, std::vector<db::WorkEdge, std::allocator<db::WorkEdge> > >, __gnu_cxx::__ops::_Iter_comp_iter<db::EdgeXAtYCompare2>)",
+    1
+  ],
+  [
+    "db::MergeOp::is_reset() const",
+    1
+  ]
+]

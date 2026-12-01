@@ -1,0 +1,198 @@
+[
+  [
+    "abc::sat_solver_propagate(abc::sat_solver_t*)",
+    141
+  ],
+  [
+    "abc::sat_solver_search(abc::sat_solver_t*, long)",
+    18
+  ],
+  [
+    "abc::Abc_AigAndLookup(abc::Abc_Aig_t_*, abc::Abc_Obj_t_*, abc::Abc_Obj_t_*)",
+    14
+  ],
+  [
+    "libc.so.6",
+    10
+  ],
+  [
+    "abc::sat_solver_canceluntil(abc::sat_solver_t*, int)",
+    6
+  ],
+  [
+    "abc::Ivy_NodeSimulate(abc::Ivy_FraigMan_t_*, abc::Ivy_Obj_t_*)",
+    5
+  ],
+  [
+    "abc::Ivy_NodeCompareSims(abc::Ivy_FraigMan_t_*, abc::Ivy_Obj_t_*, abc::Ivy_Obj_t_*)",
+    5
+  ],
+  [
+    "abc::Dar_ObjComputeCuts(abc::Dar_Man_t_*, abc::Aig_Obj_t_*, int)",
+    4
+  ],
+  [
+    "abc::Extra_TruthStretch(unsigned int*, unsigned int*, int, int, unsigned int)",
+    4
+  ],
+  [
+    "abc::Rwr_NodeRewrite(abc::Rwr_Man_t_*, abc::Cut_ManStruct_t_*, abc::Abc_Obj_t_*, int, int, int)",
+    4
+  ],
+  [
+    "abc::Ivy_FraigSimulateOne(abc::Ivy_FraigMan_t_*)",
+    4
+  ],
+  [
+    "abc::Dec_GraphToNetworkCount(abc::Abc_Obj_t_*, abc::Dec_Graph_t_*, int, int)",
+    3
+  ],
+  [
+    "abc::Kit_SopAnyLiteral(abc::Kit_Sop_t_*, int)",
+    3
+  ],
+  [
+    "abc::Dar_TruthPermute_int(int*, int, char*, int, int*)",
+    2
+  ],
+  [
+    "abc::Mem_FixedEntryFetch(abc::Mem_Fixed_t_*)",
+    2
+  ],
+  [
+    "abc::Cnf_ReadMsops(char**, char***)",
+    2
+  ],
+  [
+    "libm.so.6",
+    2
+  ],
+  [
+    "abc::Extra_TruthPermute_int(int*, int, char*, int, int*)",
+    2
+  ],
+  [
+    "[vdso]",
+    2
+  ],
+  [
+    "abc::Cut_TruthCompute(abc::Cut_ManStruct_t_*, abc::Cut_CutStruct_t_*, abc::Cut_CutStruct_t_*, abc::Cut_CutStruct_t_*, int, int)",
+    2
+  ],
+  [
+    "abc::Kit_TruthIsop_rec(unsigned int*, unsigned int*, int, abc::Kit_Sop_t_*, abc::Vec_Int_t_*)",
+    2
+  ],
+  [
+    "abc::Kit_TruthCofactor1(unsigned int*, int, int)",
+    2
+  ],
+  [
+    "abc::Ivy_TableFind(abc::Ivy_Man_t_*, abc::Ivy_Obj_t_*)",
+    2
+  ],
+  [
+    "abc::Dar_TruthPermute(unsigned int, char*, int, int)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "abc::Dar_LibSetup_rec(abc::Dar_Lib_t_*, abc::Dar_LibObj_t_*, int, int) [clone .localalias]",
+    1
+  ],
+  [
+    "abc::Nm_ManTableLookupId(abc::Nm_Man_t_*, int)",
+    1
+  ],
+  [
+    "abc::Abc_NtkDfs_rec(abc::Abc_Obj_t_*, abc::Vec_Ptr_t_*) [clone .localalias]",
+    1
+  ],
+  [
+    "abc::Aig_MmFixedEntryFetch(abc::Aig_MmFixed_t_*)",
+    1
+  ],
+  [
+    "abc::Cnf_CutAssignAreaFlow(abc::Cnf_Man_t_*, abc::Dar_Cut_t_*, int*)",
+    1
+  ],
+  [
+    "abc::Cnf_SopConvertToVector(char*, int, abc::Vec_Int_t_*)",
+    1
+  ],
+  [
+    "abc::sat_solver_addclause(abc::sat_solver_t*, int*, int*)",
+    1
+  ],
+  [
+    "abc::Abc_NodeCompareLevelsDecrease(abc::Abc_Obj_t_**, abc::Abc_Obj_t_**)",
+    1
+  ],
+  [
+    "abc::Extra_TruthPermute(unsigned int, char*, int, int)",
+    1
+  ],
+  [
+    "abc::Cut_CutProcessTwo(abc::Cut_ManStruct_t_*, abc::Cut_CutStruct_t_*, abc::Cut_CutStruct_t_*, abc::Cut_ListStruct_t_*)",
+    1
+  ],
+  [
+    "abc::Extra_TruthSwapAdjacentVars(unsigned int*, unsigned int*, int, int)",
+    1
+  ],
+  [
+    "abc::Mem_StepEntryFetch(abc::Mem_Step_t_*, int)",
+    1
+  ],
+  [
+    "abc::Abc_NodeBalance_rec(abc::Abc_Ntk_t_*, abc::Abc_Obj_t_*, abc::Vec_Vec_t_*, int, int, int, int)",
+    1
+  ],
+  [
+    "abc::Cut_CutAlloc(abc::Cut_ManStruct_t_*)",
+    1
+  ],
+  [
+    "abc::Abc_NtkRewrite(abc::Abc_Ntk_t_*, int, int, int, int, int)",
+    1
+  ],
+  [
+    "abc::Extra_MmFixedEntryFetch(abc::Extra_MmFixed_t_*)",
+    1
+  ],
+  [
+    "abc::Abc_NodeConeTruth(abc::Vec_Ptr_t_*, abc::Vec_Ptr_t_*, int, abc::Abc_Obj_t_*, abc::Vec_Ptr_t_*, abc::Vec_Ptr_t_*)",
+    1
+  ],
+  [
+    "abc::Kit_GraphAppendNode(abc::Kit_Graph_t_*)",
+    1
+  ],
+  [
+    "abc::Kit_TruthIsop5_rec(unsigned int, unsigned int, int, abc::Kit_Sop_t_*, abc::Vec_Int_t_*)",
+    1
+  ],
+  [
+    "abc::Kit_TruthVarInSupport(unsigned int*, int, int)",
+    1
+  ],
+  [
+    "abc::Kit_TruthIsop(unsigned int*, int, abc::Vec_Int_t_*, int)",
+    1
+  ],
+  [
+    "abc::Kit_SopDivideInternal(abc::Kit_Sop_t_*, abc::Kit_Sop_t_*, abc::Kit_Sop_t_*, abc::Kit_Sop_t_*, abc::Vec_Int_t_*)",
+    1
+  ],
+  [
+    "abc::Ivy_TableLookup(abc::Ivy_Man_t_*, abc::Ivy_Obj_t_*)",
+    1
+  ],
+  [
+    "abc::sat_solver_clause_new(abc::sat_solver_t*, int*, int*, int)",
+    1
+  ]
+]

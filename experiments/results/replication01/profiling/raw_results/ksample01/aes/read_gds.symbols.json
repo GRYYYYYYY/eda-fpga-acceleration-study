@@ -1,0 +1,14 @@
+[
+  [
+    "lib_gds2_dbpi.cpython-310-x86_64-linux-gnu.so",
+    2
+  ],
+  [
+    "db::layer_op<db::object_with_properties<db::user_object<int> >, db::unstable_layer_tag>::redo(db::Shapes*)",
+    2
+  ],
+  [
+    "libc.so.6",
+    1
+  ]
+]

@@ -1,0 +1,432 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        12
+      ]
+    ],
+    "date-time": "2026-11-12T22:37:27Z",
+    "timestamp": 1794523047580,
+    "version": "4.9.1"
+  },
+  "publisher-location": "Cham",
+  "reference-count": 26,
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+    {
+      "value": "9783319235196",
+      "type": "electronic"
+    }
+  ],
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2016,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2016-01-01T00:00:00Z",
+        "timestamp": 1451606400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2016
+      ]
+    ]
+  },
+  "DOI": "10.1007/978-3-319-23519-6_1151-2",
+  "type": "book-chapter",
+  "created": {
+    "date-parts": [
+      [
+        2016,
+        6,
+        21
+      ]
+    ],
+    "date-time": "2016-06-21T00:35:21Z",
+    "timestamp": 1466469321000
+  },
+  "page": "1-13",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+    "R-Trees: A Dynamic Index Structure for Spatial Searching"
+  ],
+  "prefix": "10.1007",
+  "author": [
+    {
+      "given": "Marios",
+      "family": "Hadjieleftheriou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yannis",
+      "family": "Manolopoulos",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yannis",
+      "family": "Theodoridis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vassilis J.",
+      "family": "Tsotras",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        11
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1151-2_CR1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ang C-H, Tan TC (1997) New linear node splitting algorithm for r-trees. In: Proceedings of symposium on advances in spatial databases (SSD), Berlin, 15–18 July 1997, pp 339–349",
+      "DOI": "10.1007/3-540-63238-7_38"
+    },
+    {
+      "key": "1151-2_CR2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Beckmann N, Kriegel H, Schneider R, Seeger B (1990) The R*-tree: an efficient and robust access method for points and rectangles. In: Proceedings of ACM management of data (SIGMOD), Atlantic City, 23–25 May 1990, pp 220–231",
+      "DOI": "10.1145/93597.98741"
+    },
+    {
+      "key": "1151-2_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Brakatsoulas S, Pfoser D, Theodoridis Y (2002) Revisiting r-tree construction principles. In: Proceedings of the East European conference on advances in databases and information systems, Bratislava, 8–11 Sept 2002, pp 149–162",
+      "DOI": "10.1007/3-540-45710-0_13"
+    },
+    {
+      "issue": "1",
+      "key": "1151-2_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "86",
+      "DOI": "10.1016/0022-0000(89)90034-2",
+      "volume": "38",
+      "author": "JR Driscoll",
+      "year": "1989",
+      "unstructured": "Driscoll JR, Sarnak N, Sleator DD, Tarjan RE (1989) Making data structures persistent. J Comput Syst Sci 38(1):86–124",
+      "journal-title": "J Comput Syst Sci"
+    },
+    {
+      "key": "1151-2_CR5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Faloutsos C, Kamel I (1994) Beyond uniformity and independence: analysis of r-trees using the concept of fractal dimension. In: Proceedings of ACM symposium on principles of database systems (PODS), Minneapolis, 24–26 May 1994, pp 4–13",
+      "DOI": "10.1145/182591.182593"
+    },
+    {
+      "issue": "3",
+      "key": "1151-2_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "426",
+      "DOI": "10.1145/38714.38758",
+      "volume": "16",
+      "author": "C Faloutsos",
+      "year": "1987",
+      "unstructured": "Faloutsos C, Sellis T, Roussopoulos N (1987) Analysis of object oriented spatial access methods. SIGMOD Rec 16(3):426–439",
+      "journal-title": "SIGMOD Rec"
+    },
+    {
+      "key": "1151-2_CR7",
+      "unstructured": "Garcia YJ, Lopez MA, Leutenegger ST (1998) On optimal node splitting for r-trees. In: Proceedings of very large data bases (VLDB), New York, 24–27 Aug 1998, pp 334–344"
+    },
+    {
+      "key": "1151-2_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Guttman A (1984) R-trees: a dynamic index structure for spatial searching. In: Proceedings of ACM management of data (SIGMOD), Boston, 18–21 June 1984, pp 47–57",
+      "DOI": "10.1145/971697.602266"
+    },
+    {
+      "key": "1151-2_CR9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hadjieleftheriou M, Hoel E, Tsotras VJ (2004) Sail: a library for efficient application integration of spatial indices. In: Proceedings of scientific and statistical database management (SSDBM), Santorini Island, 21–23 2004, pp 135–138",
+      "DOI": "10.1109/SSDM.2004.1311205"
+    },
+    {
+      "key": "1151-2_CR10",
+      "doi-asserted-by": "crossref",
+      "first-page": "251",
+      "DOI": "10.1007/3-540-45876-X_17",
+      "volume-title": "Advances in Database Technology — EDBT 2002",
+      "author": "Marios Hadjieleftheriou",
+      "year": "2002",
+      "unstructured": "Hadjieleftheriou M, Kollios G, Tsotras VJ, Gunopulos D (2002) Efficient indexing of spatiotemporal objects. In: Proceedings of extending database technology (EDBT), Prague, 24–28 Mar 2002, pp 251–268"
+    },
+    {
+      "issue": "3",
+      "key": "1151-2_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "291",
+      "DOI": "10.1016/S0164-1212(00)00078-9",
+      "volume": "55",
+      "author": "PW Huang",
+      "year": "2001",
+      "unstructured": "Huang PW, Lin PL, Lin HY (2001) Optimizing storage utilization in r-tree dynamic index structure for spatial databases. J Syst Softw 55(3):291–299",
+      "journal-title": "J Syst Softw"
+    },
+    {
+      "key": "1151-2_CR12",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kamel I, Faloutsos C (1993) On packing r-trees. In: Proceedings of conference on information and knowledge management (CIKM), Washington, DC, 1–5 Nov 1993, pp 490–499",
+      "DOI": "10.1145/170088.170403"
+    },
+    {
+      "key": "1151-2_CR13",
+      "unstructured": "Kamel I, Faloutsos C (1994) Hilbert r-tree: an improved r-tree using fractals. In: Proceedings of very large data bases (VLDB), Santiago de Chile, 12–15 Sept 1994, pp 500–509"
+    },
+    {
+      "issue": "5",
+      "key": "1151-2_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "758",
+      "DOI": "10.1109/69.956099",
+      "volume": "13",
+      "author": "G Kollios",
+      "year": "2001",
+      "unstructured": "Kollios G, Tsotras VJ, Gunopulos D, Delis A, Hadjieleftheriou M (2001) Indexing animated objects using spatiotemporal access methods. IEEE Trans Knowl Data Eng (TKDE) 13(5):758–777",
+      "journal-title": "IEEE Trans Knowl Data Eng (TKDE)"
+    },
+    {
+      "key": "1151-2_CR15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kolovson C, Stonebraker M (1991) Segment indexes: dynamic indexing techniques for multi-dimensional interval data. In: Proceedings of ACM management of data (SIGMOD), Denver, 29–31 May 1991, pp 138–147",
+      "DOI": "10.1145/119995.115807"
+    },
+    {
+      "issue": "1",
+      "key": "1151-2_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1109/69.667079",
+      "volume": "10",
+      "author": "A Kumar",
+      "year": "1998",
+      "unstructured": "Kumar A, Tsotras VJ, Faloutsos C (1998) Designing access methods for bitemporal databases. IEEE Trans Knowl Data Eng (TKDE) 10(1):1–20",
+      "journal-title": "IEEE Trans Knowl Data Eng (TKDE)"
+    },
+    {
+      "key": "1151-2_CR17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Leutenegger ST, Edgington JM, Lopez MA (1997) Str: a simple and efficient algorithm for r-tree packing. In: Proceedings of international conference on data engineering (ICDE), Birmingham, 7–11 Apr 1997, pp 497–506",
+      "DOI": "10.1109/ICDE.1997.582015"
+    },
+    {
+      "key": "1151-2_CR18",
+      "volume-title": "Rtrees: theory and applications",
+      "author": "Y Manolopoulos",
+      "year": "2005",
+      "unstructured": "Manolopoulos Y, Nanopoulos A, Papadopoulos AN, Theodoridis Y (2005) Rtrees: theory and applications. Springer"
+    },
+    {
+      "issue": "4",
+      "key": "1151-2_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "337",
+      "DOI": "10.1023/A:1025521422319",
+      "volume": "7",
+      "author": "A Nanopoulos",
+      "year": "2003",
+      "unstructured": "Nanopoulos A, Vassilakopoulos M, Manolopoulos Y (2003) Performance evaluation of lazy deletion methods in r-trees. GeoInformatica 7(4):337–354",
+      "journal-title": "GeoInformatica"
+    },
+    {
+      "issue": "4",
+      "key": "1151-2_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "17",
+      "DOI": "10.1145/971699.318900",
+      "volume": "14",
+      "author": "N Roussopoulos",
+      "year": "1985",
+      "unstructured": "Roussopoulos N, Leifker D (1985) Direct spatial search on pictorial databases using packed r-trees. SIGMOD Rec 14(4):17–31",
+      "journal-title": "SIGMOD Rec"
+    },
+    {
+      "issue": "2",
+      "key": "1151-2_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "331",
+      "DOI": "10.1145/335191.335427",
+      "volume": "29",
+      "author": "S Saltenis",
+      "year": "2000",
+      "unstructured": "Saltenis S, Jensen CS, Leutenegger ST, Lopez MA (2000) Indexing the positions of continuously moving objects. SIGMOD Rec 29(2):331–342",
+      "journal-title": "SIGMOD Rec"
+    },
+    {
+      "issue": "1",
+      "key": "1151-2_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "83",
+      "DOI": "10.1016/S0164-1212(00)00057-1",
+      "volume": "53",
+      "author": "T Schreck",
+      "year": "2000",
+      "unstructured": "Schreck T, Chen Z (2000) Branch grafting method for r-tree implementation. J Syst Softw 53(1):83–93",
+      "journal-title": "J Syst Softw"
+    },
+    {
+      "key": "1151-2_CR23",
+      "unstructured": "Sellis T, Roussopoulos N, Faloutsos C (1987) The r+-tree: a dynamic index for multi-dimensional objects. In: Proceedings of very large data bases (VLDB), Brighton, pp 507–518"
+    },
+    {
+      "key": "1151-2_CR24",
+      "unstructured": "Tao Y, Papadias D (2001) MV3R-Tree: a spatio-temporal access method for timestamp and interval queries. In: Proceedings of very large data bases (VLDB), Roma, pp 431–440"
+    },
+    {
+      "key": "1151-2_CR25",
+      "unstructured": "Theodoridis Y (2003) The R-tree-portal"
+    },
+    {
+      "key": "1151-2_CR26",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Theodoridis Y, Sellis T (1996) A model for the prediction of r-tree performance. In: Proceedings of ACM symposium on principles of database systems (PODS), Montreal, pp 161–171",
+      "DOI": "10.1145/237661.237705"
+    }
+  ],
+  "container-title": [
+    "Encyclopedia of GIS"
+  ],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/978-3-319-23519-6_1151-2",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        2,
+        21
+      ]
+    ],
+    "date-time": "2023-02-21T11:42:56Z",
+    "timestamp": 1676979776000
+  },
+  "score": 39.71493,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/10.1007/978-3-319-23519-6_1151-2"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2016
+      ]
+    ]
+  },
+  "ISBN": [
+    "9783319235196"
+  ],
+  "references-count": 26,
+  "URL": "https://doi.org/10.1007/978-3-319-23519-6_1151-2",
+  "relation": {
+    "is-part-of": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1007/978-3-319-23519-6",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2016
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "16 February 2016, 22:16:25",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    },
+    {
+      "value": "16 February 2016, 22:16:35",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    },
+    {
+      "value": "11 May 2016",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    }
+  ],
+  "match": 1.0
+}

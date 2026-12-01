@@ -1,0 +1,39 @@
+STAGE load 216781
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+STAGE config 399
+RC_CLOCK start order 3440032690877660
+RC_CLOCK end order 3440033060907780
+RC_CLOCK start rules 3440033060938780
+[INFO RCX-0435] Reading extraction model file /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hs/rcx_patterns.rules ...
+RC_CLOCK end rules 3440033064345659
+RC_CLOCK start segments 3440033064626038
+[INFO RCX-0436] RC segment generation ibex_core (max_merge_res 0.0) ...
+RC_CLOCK end segments 3440033207441844
+[INFO RCX-0040] Final 161699 rc segments
+[INFO RCX-0439] Coupling Cap extraction ibex_core ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+RC_CLOCK start coupling 3440033207530033
+RC_CLOCK start bitmap 3440033225697827
+RC_CLOCK end bitmap 3440033239294881
+RC_CLOCK start track_load 3440033239312779
+RC_CLOCK end track_load 3440033264595751
+RC_CLOCK start context_compute_commit 3440033264611633
+RC_CLOCK end context_compute_commit 3440034192721173
+[INFO RCX-0442] 52% of 129141 wires extracted
+RC_CLOCK start bitmap 3440034196105088
+RC_CLOCK end bitmap 3440034210875373
+RC_CLOCK start track_load 3440034210893738
+RC_CLOCK end track_load 3440034231599579
+RC_CLOCK start context_compute_commit 3440034231618634
+RC_CLOCK end context_compute_commit 3440035031338680
+[INFO RCX-0442] 100% of 129141 wires extracted
+RC_CLOCK end coupling 3440035034202656
+[INFO RCX-0045] Extract 14413 nets, 176056 rsegs, 176056 caps, 179555 ccs
+STAGE extract 2343801
+[INFO RCX-0443] 14413 nets finished
+STAGE spef 558554
+RC_CALLBACK computeResDist_call 296729 4717 2007990
+RC_CALLBACK measureDiagOU 324251 5123 10402943
+RC_CALLBACK computeAndStoreRC 338555 5303 13802546
+RC_CALLBACK measureRC 338555 5225 17305671

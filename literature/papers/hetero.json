@@ -1,0 +1,592 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        31
+      ]
+    ],
+    "date-time": "2026-10-31T21:10:53Z",
+    "timestamp": 1793481053036,
+    "version": "4.5.0"
+  },
+  "reference-count": 59,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            19
+          ]
+        ],
+        "date-time": "2026-01-19T00:00:00Z",
+        "timestamp": 1768780800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            19
+          ]
+        ],
+        "date-time": "2026-01-19T00:00:00Z",
+        "timestamp": 1768780800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        19
+      ]
+    ]
+  },
+  "DOI": "10.1109/asp-dac66049.2026.11420338",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        10
+      ]
+    ],
+    "date-time": "2026-03-10T19:51:15Z",
+    "timestamp": 1773172275000
+  },
+  "page": "1-7",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+    "HeteroSTA: A CPU-GPU Heterogeneous Static Timing Analysis Engine with Holistic Industrial Design Support"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Zizheng",
+      "family": "Guo",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Haichuan",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xizhe",
+      "family": "Shi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shenglu",
+      "family": "Hua",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zuodong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of EDA, Peking University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chunyuan",
+      "family": "Zhao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Runsheng",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yibo",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2011.6105404"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3545008.3545091"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676675"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/dac63849.2025.11132713"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3489517.3530462"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643521"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC56929.2023.10247961"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3655987"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/asp-dac58780.2024.10473941"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD66269.2025.11240954"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IPDPSW.2016.16"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3626184.3633319"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3656238"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3711925"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658617.3697551"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC63849.2025.11132904"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tcad.2020.3003843"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2020.2971531"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3489517.3530486"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3569052.3578923"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tcad.2023.3346291"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tcad.2023.3346291"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tcad.2024.3436521"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676670"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676803"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD66269.2025.11240839"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD66269.2025.11240914"
+    },
+    {
+      "issue": "2",
+      "key": "ref28",
+      "first-page": "583",
+      "article-title": "GAMER: GPUaccelerated maze routing",
+      "volume": "42",
+      "author": "Lin",
+      "year": "2022",
+      "journal-title": "IEEE TCAD"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549434"
+    },
+    {
+      "issue": "7",
+      "key": "ref30",
+      "first-page": "2317",
+      "article-title": "FastGR: Global routing on CPU-GPU with heterogeneous task graph scheduler",
+      "volume": "42",
+      "year": "2022",
+      "journal-title": "IEEE TCAD"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676787"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tcad.2025.3573685"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3656530"
+    },
+    {
+      "key": "ref34",
+      "first-page": "1",
+      "article-title": "HeLEMGR: Heterogeneous global routing with linearized exponential multiplier method",
+      "volume-title": "Proc. ICCAD",
+      "author": "Zhao"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3698364.3715706"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD66269.2025.11240694"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549383"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC56929.2023.10247734"
+    },
+    {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3400302.3415631"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE58400.2024.10546507"
+    },
+    {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3655983"
+    },
+    {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3286261"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC63849.2025.11132858"
+    },
+    {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD66269.2025.11240636"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676651"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643457"
+    },
+    {
+      "key": "ref47",
+      "article-title": "GPU-accelerated pathbased timing analysis",
+      "volume-title": "Proc. DAC.",
+      "author": "Guo"
+    },
+    {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3272274"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658617.3697741"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2020.3007319"
+    },
+    {
+      "key": "ref51",
+      "volume-title": "OpenSTA"
+    },
+    {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3240132"
+    },
+    {
+      "key": "ref53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE64628.2025.10993273"
+    },
+    {
+      "key": "ref54",
+      "volume-title": "Static Timing Analysis for Nanometer Designs: A Practical Approach",
+      "author": "Bhasker",
+      "year": "2009"
+    },
+    {
+      "key": "ref55",
+      "volume-title": "Synopsys PrimeTime"
+    },
+    {
+      "key": "ref56",
+      "volume-title": "Cadence Tempus"
+    },
+    {
+      "key": "ref57",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372664"
+    },
+    {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372671"
+    },
+    {
+      "key": "ref59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3698364.3715706"
+    }
+  ],
+  "event": {
+    "name": "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "location": "Lantau, Hong Kong",
+    "start": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          19
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          22
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11420221/11420229/11420338.pdf?arnumber=11420338",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        11
+      ]
+    ],
+    "date-time": "2026-03-11T05:17:21Z",
+    "timestamp": 1773206241000
+  },
+  "score": 82.33209,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11420338/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        19
+      ]
+    ]
+  },
+  "references-count": 59,
+  "URL": "https://doi.org/10.1109/asp-dac66049.2026.11420338",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        19
+      ]
+    ]
+  },
+  "match": 1.0
+}

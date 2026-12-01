@@ -1,0 +1,7 @@
+design,arm,extract_med_ms,extract_min,extract_max,process_med_s,process_min,process_max
+gcd,control,46.527,46.521,46.569,0.38,0.37,0.38
+gcd,fast,46.022,45.915,46.332,0.38,0.37,0.38
+aes,control,2551.393,2545.78,2574.439,3.54,3.53,3.93
+aes,fast,2516.725,2486.814,2525.476,3.45,3.45,3.46
+ibex,control,2365.706,2363.021,4768.987,3.25,3.25,6.56
+ibex,fast,2366.049,2296.313,3770.395,3.27,3.18,5.28

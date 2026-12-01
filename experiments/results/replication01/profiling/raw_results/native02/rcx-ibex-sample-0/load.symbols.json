@@ -1,0 +1,26 @@
+[
+  [
+    "libstdc++.so.6.0.30",
+    32
+  ],
+  [
+    "libc.so.6",
+    15
+  ],
+  [
+    "odb::dbIStream& odb::operator>><odb::_dbITerm, 1024u>(odb::dbIStream&, odb::dbTable<odb::_dbITerm, 1024u>&) [clone .isra.0]",
+    2
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    2
+  ],
+  [
+    "odb::operator>>(odb::dbIStream&, odb::_dbBox&)",
+    1
+  ],
+  [
+    "odb::_dbITerm::resolveMTerm()",
+    1
+  ]
+]

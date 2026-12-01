@@ -1,0 +1,14 @@
+[
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "LefParser::GetToken(char**, int*)",
+    1
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    1
+  ]
+]

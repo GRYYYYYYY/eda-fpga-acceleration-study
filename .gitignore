@@ -1,0 +1,44 @@
+# Read-only upstream checkouts and unpacked dependencies
+**/source_analysis/repos/
+# Local tool state, compiler intermediates and process memory
+.git/
+.Xil/
+.vivado-ai/
+.autopilot/
+__pycache__/
+*.pyc
+**/logs/failed/
+core
+core.[0-9]*
+*.so
+*.a
+*.o
+**/raw_results/instrumented01/
+**/raw_results/stagebuild*/
+**/solution/*
+!**/solution/syn/
+!**/solution/sim/
+**/solution/syn/*
+!**/solution/syn/report/
+!**/solution/syn/verilog/
+!**/solution/syn/vhdl/
+**/solution/sim/*
+!**/solution/sim/report/
+**/results/spatial01/spatial
+**/results/updates01/eco
+**/results/words01/words
+**/results/wordpack01/host_word
+**/results/pack01/host_tile
+**/raw_results/perf_check
+# Data and placed checkpoints in the matching GitHub Release
+*.spef
+*.gds
+*.net
+*.net.post_routing
+*.route
+*.bin
+em.rpt
+violations.txt
+instances.tsv
+boxes.tsv
+*.dcp

@@ -1,0 +1,696 @@
+Title	Landing page
+TSMC's A14 1.4nm-class node is ready for chip design	https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p
+TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise	https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise
+FPGA static timing analysis algorithm accelerated by high-efficiency heterogeneous parallelization strategy	https://www.sciengine.com/doi/10.20193/j.ices2097-4191.2025.0138
+SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis	https://doi.org/10.1109/TCAD.2026.3696812
+# An Edge-Endpoint-Based Configurable Hardware Architecture for VLSI CAD Layout Design Rule Checking	https://mrmgroup.cs.princeton.edu/papers/zhenluo_fccm.pdf#page=1
+Late Breaking Results | DAC 2026	https://dac.com/2026/late-breaking-results
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/f0/1f/f01fcb7fd9b1a5b898fc1c9daf8f9bd1db75b3f8ee936ce1e8c4907bce9420a9.pdf#page=1
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://arxiv.org/abs/2512.04527
+An edge-endpoint-based configurable hardware architecture for VLSI CAD layout design rule checking	https://collaborate.princeton.edu/en/publications/an-edge-endpoint-based-configurable-hardware-architecture-for-vls/
+A Survey of FPGA Placement Algorithms: From Monolithic Devices to Multi-Die Architectures	https://doi.org/10.1145/3801974
+Mixed-Cell-Height Legalization on CPU-GPU	https://www.cse.cuhk.edu.hk/~byu/papers/C136-DATE2022-LegalGPU.pdf#page=1
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://borowiecki.dev/pdf/2512.04527#page=2
+Analyzing Timing in Shorter Time: A Journey Through Heterogeneous Parallelism for Static Timing Analysis | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10831648
+Journal of Information Processing　Vol.34　535–547 (June 2026)	https://www.jstage.jst.go.jp/article/ipsjjip/34/0/34_535/_pdf#page=1
+Accelerating Static Timing Analysis Using CPU&#x2013;GPU Heterogeneous Parallelism	https://tsung-wei-huang.github.io/papers/tcad-23-sta.pdf#page=1
+LLM-Augmented FPGA Timing Closure: Toward Intelligent Static Timing Analysis Agents	https://www.researchgate.net/publication/403077942_LLM-Augmented_FPGA_Timing_Closure_Toward_Intelligent_Static_Timing_Analysis_Agents
+28nm Atom-Switch FPGA: Static Timing Analysis and Evaluation	https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2021FUS0005/_article/-char/en
+When timing is uncertain, infer: probabilistic early FPGA timing analysis for robust critical path optimization	https://spiral.imperial.ac.uk/entities/publication/49f96c7a-85e0-4f6c-a9b7-8cbe8edff3d9
+Warp-STAR: High-performance, Differentiable GPU-Accelerated Static Timing Analysis through Warp-oriented Parallel Orchestration	https://arxiv.org/abs/2603.28381
+On-Chip Measurement Circuit for Single-Event Transient Sensitivity and Propagation in 130 nm Flash-Based FPGAs	https://www.mdpi.com/2079-9292/15/17/3990
+DREAMPlaceFPGA/README.md at main · rachelselinar/DREAMPlaceFPGA · GitHub	https://github.com/rachelselinar/DREAMPlaceFPGA/blob/main/README.md
+DREAMPlaceFPGA-PL: An Open-Source GPU-Accelerated Packer-Legalizer for Heterogeneous FPGAs	https://ai.updf.com/paper-detail/dreamplacefpga-pl-an-open-source-gpu-accelerated-packer-legalizer-for-rajarathnam-jiang-9a4d536232c3b2705bd707912ed6eb0d9bc8608d
+GPU-Native EDA: Timing a 1.4M-Instance Design in 20 Seconds | DAC 63 - YouTube	https://www.youtube.com/watch?v=BV9bLj_E3r0
+Pipeline Stage Resolved Timing Characterization of FPGA and ASIC Implementations of a RISC V Processor	https://arxiv.org/abs/2512.13866
+In-Situ Timing Diagnosis of PDN and Configuration-Upset-Induced Routing Delay Degradation in SRAM-based FPGAs	https://arxiv.org/abs/2603.10222
+Tsung Wei Huang (Univ  of Utah)   GPU Accelerated Static Timing Analysis - YouTube	https://www.youtube.com/watch?v=ancLrT_xvbU
+Using FPGAs to compile FPGAs	https://www.reddit.com/r/FPGA/comments/1t9iuba/using_fpgas_to_compile_fpgas/
+Placement (electronic design automation)	https://en.wikipedia.org/wiki/Placement_%28electronic_design_automation%29
+Chinese university builds 3D chip design tool tailored to Huawei's 'LogicFolding' architecture - 3D design delivers increased performance and better thermal management	https://www.tomshardware.com/tech-industry/semiconductors/peking-university-builds-3d-chip-design-tool-tailored-to-huaweis-logicfolding-architecture
+AI agents design an entirely new CPU architecture from scratch, startup claims	https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests
+Glossary of reconfigurable computing	https://en.wikipedia.org/wiki/Glossary_of_reconfigurable_computing
+AMD takes the wraps off its Instinct MI455X AI accelerator - CDNA 5 and Helios rack-scale architecture combine to take the fight to Nvidia in the data center	https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center
+Field-programmable gate array	https://en.wikipedia.org/wiki/Field-programmable_gate_array
+Physical verification	https://en.wikipedia.org/wiki/Physical_verification
+Design Rule Check	https://de.wikipedia.org/wiki/Design_Rule_Check
+Here's how Nvidia and AMD hardware are being used in surprising ways to build Nvidia's fastest GPU ever	https://www.techradar.com/pro/heres-how-nvidia-and-amd-hardware-are-being-used-in-surprising-ways-to-build-nvidias-fastest-gpu-ever
+Efficient Design Rule Checking with GPU Acceleration | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10137135
+SwiftSpatial: Spatial Joins on Modern Hardware	https://arxiv.org/abs/2309.16520
+Efficient Design Rule Checking with GPU Acceleration	https://www.cse.cuhk.edu.hk/~byu/papers/C158-DATE2023-DRC-GPU.pdf#page=1
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://www.cse.cuhk.edu.hk/~byu/papers/C149-ICCAD2022-GPU-DRC.pdf#page=2
+GitHub - AcculuxSystems/gpu-drc: CUDA-accelerated DRC experiments for GDS layouts with KLayout integration · GitHub	https://github.com/AcculuxSystems/gpu-drc
+AiDRC: Accelerating Detailed Routing by AI-Driven Design Rule Violation Prediction and Checking	https://doi.org/10.1145/3769306
+FPGA static timing analysis algorithm accelerated by high-efficiency heterogeneous parallelization strategy	https://service.jices.cn/EN/10.20193/j.ices2097-4191.2025.0138
+OpenDRC: An Efficient Open-Source Design Rule Checking	https://zyh0911.github.io/assets/pdf/OpenDRC.pdf#page=1
+Extraction of Interconnect Parasitic Capacitance Matrix Based on Deep Neural Network	https://www.mdpi.com/2079-9292/12/6/1440
+GitHub - aesc-silicon/gdscheck: A fast, open-source DRC (Design Rule Check) engine for GDSII layouts. · GitHub	https://github.com/aesc-silicon/gdscheck
+<visual_element id="e1">	https://gtcad.gatech.edu/www/papers/Tsai-ICCAD25.pdf#page=2
+Check for Design Errors - DRC - GDSFactory+	https://www.gdsfactory.com/plus/v2/tutorial/verification/check-for-design-errors/
+RMLP-Cap: An End-to-End Parasitic Capacitance Extraction Flow Based on ResMLP	https://www.mdpi.com/2079-9292/15/1/36
+Wiring pattern-based parasitic capacitance extraction	https://patents.google.com/patent/US20250245411A1/en
+Method and apparatus for creating an extraction model	https://patents.google.com/patent/US7051293B1/en
+CNN-Cap: Effective Convolutional Neural Network Based Capacitance Models for Full-Chip Parasitic Extraction	https://arxiv.org/abs/2107.06511
+[FPGA 2021] ThunderGP: HLS-based Graph Processing Framework on FPGAs - YouTube	https://www.youtube.com/watch?v=TaCrweKncWU
+ICCAD 2022 DRC-GPU - YouTube	https://www.youtube.com/watch?v=a91rbScokPg
+Design rule checking	https://en.wikipedia.org/wiki/Design_rule_checking
+Design Rule Checking with a CNN Based Feature Extractor	https://arxiv.org/abs/2012.11510
+Static timing analysis	https://en.wikipedia.org/wiki/Static_timing_analysis
+Integrated circuit layout	https://en.wikipedia.org/wiki/Integrated_circuit_layout
+Physical design (electronics)	https://en.wikipedia.org/wiki/Physical_design_%28electronics%29
+List of free and open-source EDA software	https://en.wikipedia.org/wiki/List_of_free_and_open-source_EDA_software
+Nvidia says AI cuts 10-month, eight-engineer GPU design task to overnight job - company is still 'a long way' from AI designing chips without human input	https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-says-ai-cuts-10-month-eight-engineer-gpu-design-task-to-overnight-job-company-is-still-a-long-way-from-ai-designing-chips-without-human-input
+Not that we should be at all surprised, but Nvidia leans on AI pretty hard for speeding up how it plans and designs its next generation of GPUs	https://www.pcgamer.com/hardware/graphics-cards/not-that-we-should-be-at-all-surprised-but-nvidia-leans-on-ai-pretty-hard-for-speeding-up-how-it-plans-and-designs-its-next-generation-of-gpus/
+Synopsys validates a PCIe 6.0 PHY inside a face-to-face 3D stack at 64 GT/s - says it got there by pulling apart an existing 2D test chip	https://www.tomshardware.com/tech-industry/semiconductors/synopsys-validates-a-pcie-6-phy-inside-a-face-to-face-3d-stack
+Chinese vendor showcases first mass-produced Imagination DXD GPU with ray tracing - sports modern features like super resolution, too	https://www.tomshardware.com/tech-industry/semiconductors/chinese-vendor-showcases-first-mass-produced-imagination-dxd-gpu-with-ray-tracing
+GEM: GPU-Accelerated Emulator-Inspired RTL Simulation | Research	https://research.nvidia.com/publication/2025-06_gem-gpu-accelerated-emulator-inspired-rtl-simulation
+GATSPI: GPU Accelerated Gate-Level Simulation for Power Improvement | Research	https://research.nvidia.com/publication/2022-03_gatspi-gpu-accelerated-gate-level-simulation-power-improvement
+From RTL to CUDA: A GPU Acceleration Flow for RTL Simulation with Batch Stimulus | Research	https://research.nvidia.com/index.php/publication/2022-08_rtl-cuda-gpu-acceleration-flow-rtl-simulation-batch-stimulus
+FYalSAT: High-Throughput Stochastic Local Search K-SAT Solver on FPGA | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10521505
+Acceleration of Timing-Aware Gate-Level Logic Simulation Through One-Pass GPU Parallelism | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11003482
+GEM: GPU-Accelerated Emulator-Inspired RTL Simulation | NVIDIA Electronic Design Automation Research	https://research.nvidia.com/labs/electronic-design-automation/publication/yang2024gem/
+A practical reconfigurable hardware accelerator for boolean satisfiability solvers | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/4555925
+GitHub - milo168/FPGA25_SAT_Accel: FPGA 2025 SAT Accel: A modern SAT Solver on FPGA Repository · GitHub	https://github.com/milo168/FPGA25_SAT_Accel
+FPGAs (Can Get Some) SATisfaction	https://arxiv.org/abs/2312.11279
+GATSPI: GPU Accelerated Gate-Level Simulation for Power Improvement	https://arxiv.org/abs/2203.06117
+From RTL to CUDA: A GPU Acceleration Flow for RTL Simulation with Batch Stimulus	https://tsung-wei-huang.github.io/papers/icpp22-rtlflow.pdf#page=1
+PackSAT: An FPGA-accelerated Circuit SAT Solver	https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?clear=10&p10_accession_num=ucin1692282072060783&session=106347521873812
+Si	https://pure.royalholloway.ac.uk/files/66934222/Revision_Acceleration_of_Timing_Aware_Gate_Level_Logic_Simulation_Through_One_Pass_GPU_Parallelism_mR_1_.pdf#page=2
+Hardware accelerated SAT solvers—A survey	https://www.sciencedirect.com/science/article/pii/S0743731516301903
+Si	https://pure.royalholloway.ac.uk/files/66934222/Revision_Acceleration_of_Timing_Aware_Gate_Level_Logic_Simulation_Through_One_Pass_GPU_Parallelism_mR_1_.pdf#page=1
+GATSim: Abstract Timing Simulation of GPUs	https://slam.ece.utexas.edu/pubs/date17.GATSim.pdf#page=1
+partitioning, and (iv) iterative timing-driven bit placement.	https://d1qx31qr3h6wln.cloudfront.net/publications/GEM.pdf#page=2
+algorithm like the CDCL is implemented using an FPGA co-processor in this thesis.	https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ucin1668636428692387&disposition=inline#page=32
+GPU-Accelerated RTL Simulation via Synthesis-Driven Netlist Simplification	https://escholarship.org/uc/item/8f35q20h
+Acceleration for Timing-Aware Gate-Level Logic Simulation with One-Pass GPU Parallelism	https://arxiv.org/abs/2304.13398
+Accelerating Boolean Constraint Propagation for Efficient SAT-Solving on FPGAs	https://arxiv.org/abs/2401.07429
+RTL2GDS Demo Part 3.1: Gate-level Simulation and Power Estimation - YouTube	https://www.youtube.com/watch?v=Iz1pTSgo8HY
+RTL2GDS Demo Part 3.2: Gate-level Simulation - YouTube	https://www.youtube.com/watch?v=Su-YhDa_tdo
+SAT solver	https://en.wikipedia.org/wiki/SAT_solver
+Semulation	https://en.wikipedia.org/wiki/Semulation
+Boolean satisfiability problem	https://en.wikipedia.org/wiki/Boolean_satisfiability_problem
+AI agent designs a complete RISC-V CPU from a 219-word spec sheet in just 12 hours - comparably simple design required 'many tens of billions of tokens'	https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-designs-a-complete-risc-v-cpu-from-a-219-word-spec-in-just-12-hours
+OpenROAD Project	https://en.wikipedia.org/wiki/OpenROAD_Project
+Hardware description language	https://en.wikipedia.org/wiki/Hardware_description_language
+What is the most frustrating thing about FPGA development?	https://www.reddit.com/r/FPGA/comments/ledb22
+When FPGA Meets Dataflow Analysis: An Explorative Step	https://dl.acm.org/doi/pdf/10.1145/3839508?download=true#page=3
+Submitted To IEEE Transactions on Very Large Scale Integration (VLSI) Systems. Identification # TVLSI-01194-2025	https://arxiv.org/pdf/2512.13866#page=1
+Multi-Electrostatic FPGA Placement Considering	https://magic3007.github.io/data/publications/PLACE_TCAD2024_Mai/PLACE_TCAD2024_Mai.pdf#page=9
+TIMING AWARE PARTITIONING FOR MULTI-FPGA BASED LOGIC SIMULATION	https://oaktrust.library.tamu.edu/server/api/core/bitstreams/833660fa-7789-444b-bf02-34b89c0cf09e/content#page=3
+FPGA-based static timing analysis delay calculation acceleration system and method	https://patents.google.com/patent/CN113822003B/en
+Kaihui Tu · Xifan Tang · Cunxi Yu ·	https://dynamo.ethz.ch/wp-content/uploads/sites/22/2024/11/Springer24_FPGA_EDA.pdf#page=80
+The important point here is that T does not depend on the input data, provided that U_AT < Q_AT = θ^S + θ^F, thanks to the stage to stage synchronization. More precisely, in an STTL circuit, gate firing times are independent of the data processed, if the incertitude on arrival time values, introduced during the place and route steps, is lower than Q_AT = θ^S + θ^F. The Q_AT time window, which is proportional to θ^S, can be tuned by adequately sizing the delay Q_AT.	https://www.inf.pucrs.br/~calazans/publications/2008_SBCCI_Rafael.pdf#page=3
+From RTL to Fabrication: Survey of Open-Source EDA Tools and PDKs	https://www.mdpi.com/2079-9292/15/5/1048
+Timing Aware Partitioning for Multi-FPGA based Logic Simulation using Top-down Selective Flattening	https://oaktrust.library.tamu.edu/items/2619e56f-7ae0-4383-8bcd-d82d0ed59d62
+U.S. Patent for Timing annotation accuracy through the use of static timing analysis tools Patent (Patent # 7,451,417 issued November 11, 2008) - Justia Patents Search	https://patents.justia.com/patent/7451417
+US6219819B1: Method for verifying timing in a hard-wired IC device modeled from an FPGA	https://patents.searchlight.law/doc/US6219819
+Index Catalog // D-Scholarship@Pitt	https://d-scholarship.pitt.edu/catalog?locale=en&q=Field+Programmable+Gate+Array&search_field=keyword&sort=system_create_dtsi+asc
+Timing analysis of a mapped logic design using physical delays	https://patents.google.com/patent/US7886256B1/en
+Pipeline Stage Resolved Timing Characterization of FPGA and ASIC Implementations of a RISC V Processor	https://www.researchgate.net/publication/398766225_Pipeline_Stage_Resolved_Timing_Characterization_of_FPGA_and_ASIC_Implementations_of_a_RISC_V_Processor
+FPGA hardware acceleration method for CCS model back-substitution solution in static timing analysis	https://eureka.patsnap.com/patent/CN114818568B
+Fast STA prediction-based gate-level timing simulation	https://www.researchgate.net/publication/269311134_Fast_STA_prediction-based_gate-level_timing_simulation
+AMF-Placer 2.0: Open Source Timing-driven Analytical Mixed-size Placer for Large-scale Heterogeneous FPGA	https://arxiv.org/abs/2210.08682
+Power and Execution Time Measurement Methodology for SDF Applications on FPGA-based MPSoCs	https://arxiv.org/abs/1701.03709
+Static Timing Analysis (STA) Explained | Part 1 – Propagation Delay & Contamination Delay - YouTube	https://www.youtube.com/watch?v=fiBaZri3UqU
+How EDA Tools Check Millions of Timing Paths in Seconds — STA From First Principles - YouTube	https://www.youtube.com/watch?v=ZipqvZp7k7A
+Fully Asynchronous Logic on FPGA	https://www.reddit.com/r/FPGA/comments/13p38pr
+New server-focused SPEC CPU 2026 benchmarking suite has results for a Raspberry Pi 5 - updated tools feature more tests and can run a wide range of systems	https://www.tomshardware.com/pc-components/cpus/new-server-focused-spec-cpu-2026-benchmarking-suite-has-results-for-a-raspberry-pi-5-updated-tools-feature-more-tests-and-can-run-a-wide-range-of-systems
+AMD is adding tamper-resistant hardware to its chips to protect from physical attacks	https://www.techradar.com/pro/amd-is-adding-tamper-resistant-hardware-to-its-chips-to-protect-from-physical-attacks
+GraphPulse: An Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro20-graphpulse.pdf#page=4
+GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing	https://www.cs.ucr.edu/~gupta/research/Publications/Comp/graphpulse2020.pdf#page=1
+JetStream: Graph Analytics on Streaming Data with Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro21.pdf#page=1
+# IncreGPUSTA: GPU-Accelerated Incremental Static Timing Analysis for Iterative Design Flows	https://yibolin.com/publications/papers/TIMING_ICCAD2025_Liu.pdf#page=1
+GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing	https://www.cs.ucr.edu/~gupta/research/Publications/Comp/graphpulse2020.pdf#page=11
+<table id="e1">	https://yibolin.com/publications/papers/TIMING_ICCAD2025_Liu.pdf#page=2
+GitHub - robtaylor/jax-extract: JAX-accelerated post-layout parasitic extraction tool · GitHub	https://github.com/robtaylor/jax-extract
+IncreGPUSTA: GPU-Accelerated Incremental Static Timing Analysis for Iterative Design Flows | Zizheng Guo	https://guozz.cn/publication/incregpustaiccad-25/
+Event-Driven Asynchronous Graph Neural Network FPGA Accelerator for Real-Time Edge Vision | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11478501
+Hardware Acceleration of Irregular Applications Using Event-Driven Execution	https://escholarship.org/uc/item/3tj261gd
+HeteroSTA: A CPU-GPU Heterogeneous Static Timing Analysis Engine with Holistic Industrial Design Support	https://arxiv.org/abs/2511.11660
+An Efficient ReRAM-based Accelerator for Asynchronous Iterative Graph Processing	https://doi.org/10.1145/3689335
+GRASP	https://grasp.cs.ucr.edu/index.html
+GAMER: GPU Accelerated Maze Routing	https://research.cuhk.edu.hk/en/publications/gamer-gpu-accelerated-maze-routing-4/
+GitHub - NVlabs/INSTA · GitHub	https://github.com/NVlabs/INSTA
+Dynamic-ACTS - A Dynamic Graph Analytics Accelerator For HBM-Enabled FPGAs	https://doi.org/10.1145/3662002
+DynamiGraph: A Specialized, Runtime-Aware FPGA Overlay for Ultra Low-Latency GNN Inference on Edge Devices	https://pmc.ncbi.nlm.nih.gov/articles/PMC13413794/
+GRADPlace: Routing Gradients Cut ISPD 2015 DRVs to 1/3.37	https://www.vlsi.kr/en/gradplace-routable-placement-en/
+DG-RePlAce: A Dataflow-Driven GPU-Accelerated Analytical Global Placement Framework for Machine Learning Accelerators	https://arxiv.org/abs/2404.13049
+[LCTES'25] Graphitron: A Domain Specific Language for FPGA-Based Graph Processing Accelerator(…) - YouTube	https://www.youtube.com/watch?v=Sjhg5cKy5Ps
+Swift: A Multi-FPGA Framework for Scaling Up Accelerated Graph Analytics	https://arxiv.org/abs/2411.14554
+GraphScale: Scalable Bandwidth-Efficient Graph Processing on FPGAs	https://arxiv.org/abs/2206.08432
+AlphaChip	https://en.wikipedia.org/wiki/AlphaChip
+Parasitic extraction	https://en.wikipedia.org/wiki/Parasitic_extraction
+SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis	https://yi-huaaa.github.io/uploads/publications/2026-ssta-x.pdf#page=2
+WCET Estimation for CNN Inference on FPGA SoC With Multi-DPU Engines	https://scholars.cityu.edu.hk/en/publications/wcet-estimation-for-cnn-inference-on-fpga-soc-with-multi-dpu-engi/
+FPGA Insertion Guideline	https://nepp.nasa.gov/files/13656/07_101%20Sheldon%20JPL%20FPGA%20%28CL-08_1741%29.pdf#page=21
+Springer - Hardware Acceleration of EDA Algorithms (2010) (ATTiCA)	https://device.report/m/e4e6b1713157d4c92c0b889b4f79eb383954a3448e35626126bf1b49c57bce5f.pdf#page=120
+Conference Program - ASP-DAC 2026	https://www.aspdac.com/aspdac2026/archive/program/program-abstract.html
+# WCET Estimation for CNN Inference on FPGA SoC with Multi-DPU Engines	https://lcs.ios.ac.cn/~znj/papers/TPDS_WCET_revision.pdf#page=1
+Quartus® Prime Software for Agilex™ 5 FPGAs E-Series and Agilex 5 FPGAs D-Series	https://docs.altera.com/api/khub/documents/1w1ghjc1g5CUZAeCX9ZKfg/content#page=4
+System static time sequence analysis method based on multiple FPGAs	https://patents.google.com/patent/CN114742001A/en
+DAC 2024	https://61dac.conference-program.com/
+3.3.9. Static Timing Analysis - The Report Timing Summary in Vivado generates the Post-Place and Post-Route Static Timing Report. Similarly, the Altera FPGA Timing Analyzer analyzes and reports the performance of all logic in your design, allowing you to determine all the critical paths that limit your design’s performance. - 2026-01-08	https://docs.altera.com/r/docs/683562/24.1/an-307-altera-fpga-design-flow-for-amd-xilinx-users/static-timing-analysis?contentId=WhFpUHZyjUah65j2Ir8m6g
+Awesome AI for EDA	https://ai4eda.github.io/
+ASP-DAC 2025 Technical Program	https://www.aspdac.com/aspdac2025/archive/program/program_abst.html
+SIGDA, Super Compendium, DAC 2002, Abstracts	https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/2002/dac02/htmfiles/sun_sgi/frames/dacabs.htm
+Understanding Timing Analysis in FPGAs - YouTube	https://www.youtube.com/watch?v=6D-w8mOttnE
+Timing Analyzer: Introduction to Timing Analysis - YouTube	https://www.youtube.com/watch?v=HMAqjjCuDEI
+'This is how AI should be used' - OpenAI head of hardware breaks down the AI-assisted design of its Jalapeño ASIC	https://www.tomshardware.com/tech-industry/asics/this-is-how-ai-should-be-used-openai-head-of-hardware-breaks-down-the-ai-assisted-design-of-its-jalapeno-asic
+Accelerating FPGA Routing Through Algorithmic Enhancements and Connection-aware Parallelization	https://doi.org/10.1145/3406959
+ThunderGP: HLS-based Graph Processing Framework on FPGAs	https://www.comp.nus.edu.sg/~wongwf/papers/FPGA2021.pdf#page=1
+PathFinder: a negotiation-based performance-driven router for FPGAs	https://6d19f65a-441e-4e03-8a47-22aa161e7e3d.eurekamag.com/research/112/152/112152174.php
+PathFinder: A Negotiation-Based Performance-Driven Router for FPGAs	https://janders.eecg.utoronto.ca/1387_2015/readings/pathfinder.pdf#page=1
+Encoder-Decoder Networks for Analyzing Thermal and Power Delivery Networks	https://doi.org/10.1145/3526115
+D:\paginated-pdfs\TCAD\32tcad03-paginatedpdfs\tcad-yu-2224346\tcad-yu-2224346-proof.dvi	https://numbda.cs.tsinghua.edu.cn/papers/tcad13.pdf#page=1
+Efficient Techniques for the Capacitance Extr	https://numbda.cs.tsinghua.edu.cn/papers/aspdac14.pdf#page=1
+RWCap2: Advanced floating random walk solver for the capacitance extraction of VLSI interconnects	https://www.researchgate.net/publication/269307863_RWCap2_Advanced_floating_random_walk_solver_for_the_capacitance_extraction_of_VLSI_interconnects
+ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines	https://soldierchen.github.io/assets/pdf/regraph.pdf#page=1
+<table id="e1">	https://www.csl.cornell.edu/~zhiruz/pdfs/graphlily-iccad2021.pdf#page=8
+Power Distribution Network Generation for Optimizing IR-Drop Aware Timing | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/document/9256540/
+GitHub - Xtra-Computing/ThunderGP: HLS-based Graph Processing Framework on FPGAs · GitHub	https://github.com/Xtra-Computing/ThunderGP
+Accelerating SSSP for Power-Law Graphs	https://pmc.ncbi.nlm.nih.gov/articles/PMC8926441/
+Efficient transient analysis of power delivery network with clock/power gating by sparse approximation	https://research.ibm.com/publications/efficient-transient-analysis-of-power-delivery-network-with-clockpower-gating-by-sparse-approximation
+ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines	https://arxiv.org/abs/2203.02676
+Segmented Routing for Speed-Performance and Routability in Field-Programmable Gate Arrays	https://onlinelibrary.wiley.com/doi/10.1155/1996/45983
+DiffRouter: A Differentiable Routing Framework for UltraScale FPGAs	https://arxiv.org/abs/2610.33510
+DeepRWCap: Neural-Guided Random-Walk Capacitance Solver for IC Design	https://arxiv.org/abs/2511.06831
+ThunderGP: Fast Graph Processing for HLS-based FPGAs - YouTube	https://www.youtube.com/watch?v=zqxLevJiCpk
+Electromagnetic field solver	https://en.wikipedia.org/wiki/Electromagnetic_field_solver
+When Timing is Uncertain, Infer: Probabilistic Early FPGA Timing Analysis for Robust Critical Path Optimization | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11695640
+SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis	https://yi-huaaa.github.io/uploads/publications/2026-ssta-x.pdf#page=1
+# When Timing is Uncertain, Infer: Probabilistic Early FPGA Timing Analysis for Robust Critical Path Optimization	https://spiral.imperial.ac.uk/server/api/core/bitstreams/617bd2ef-0b2d-4721-8f1f-2f54a9848542/content#page=1
+Benchmark Details | Agentic FPGA Backend Optimization Competition	https://xilinx.github.io/fpl26_optimization_contest/benchmarks.html
+Submitted To IEEE Transactions on Very Large Scale Integration (VLSI) Systems. Identification # TVLSI-01194-2025	https://arxiv.org/pdf/2512.13866#page=2
+Variational Graph Autoencoder–Based Timing-Driven Initialization Placement	https://www.sciencedirect.com/org/science/article/pii/S1546221826006880
+When FPGA Meets Dataflow Analysis: An Explorative Step · OOPSLA 2026	https://pldb.kirancodes.me/p/doi/10.1145/3839508
+CAD Techniques for Robust FPGA	https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/OWTU/TC-OWTU-5468.pdf#page=47
+GitHub - zeroasiccorp/logikbench: Digital logic benchmark suite · GitHub	https://github.com/zeroasiccorp/logikbench
+Offloading Boundaries in a Heterogeneous Embedded SoC: Characterization on CPU-FPGA	https://www.mdpi.com/3042-9013/1/3/12
+System Static Timing Analysis Method Based on Hierarchization | IEEE Conference Publication | IEEE Xplore	https://xplorestaging.ieee.org/document/10218386
+AccDRC: FPGA Acceleration for VLSI DRC with Cell-Aware Layout Partitioning - 计算机体系结构论文	https://xuanway.github.io/paperhub/DAC/2026/fast-smart-and-agentic-accelerated-verification-with-fuzzing-rl-and-llms/accdrc-fpga-acceleration-for-vlsi-drc-with-cell-aware-layout-partitioning/
+Practical Python FPGA Acceleration with Fast Just-In-Time Compilation and Configuration	https://doi.org/10.1145/3797265
+LATCH: LLM-Assisted Timing Closure Harness for Post-Route FPGA Optimisation	https://arxiv.org/abs/2610.16625
+FLINT+: A runtime-configurable emulation-based stochastic timing analysis framework	https://www.sciencedirect.com/science/article/pii/S0167926017307794
+[POPL'26] A Modular Static Cost Analysis for GPU Warp-Level Parallelism - YouTube	https://www.youtube.com/watch?v=Gl2t_RekVAE
+Tatum: Parallel Timing Analysis for Faster Design Cycles and Improved Optimization	https://explore.openaire.eu/search/result?pid=10.1109%2Ffpt.2018.00026
+Timing Fragility Aware Selective Hardening of RISCV Soft Processors on SRAM Based FPGAs	https://arxiv.org/abs/2601.06308
+FPGA Static Timing analysis #0130 - YouTube	https://www.youtube.com/watch?v=0cj4Wej-sJw
+Bolt Graphics tapes out its first Zeus GPU test chip on TSMC 12nm - firm touts 17x lower cost of compute	https://www.tomshardware.com/tech-industry/semiconductors/bolt-graphics-tapes-out-its-first-zeus-gpu-test-chip-on-tsmc-12nm
+World's smallest GPU silicon passes real-world testing - 240,000-transistor TinyGPU v2.0 renders 3D graphics at up to 15 FPS while v3.0 prepares for 2026 release	https://www.tomshardware.com/pc-components/gpus/worlds-smallest-gpu-silicon-passes-real-world-testing-240-000-transistor-tinygpu-v2-0-renders-3d-graphics-at-up-to-15-fps-while-v3-0-prepares-for-2026-release
+AMD's Helios beats Nvidia on memory at rack level and on compute - only if you count it at the GPU level	https://www.techradar.com/pro/amds-helios-beats-nvidia-on-memory-at-rack-level-and-on-compute-only-if-you-count-it-at-the-gpu-level
+The world's 'tiniest GPU' heads to production - 200,000-transistor TinyGPU v2.0 can render gamepad-manipulated 3D images with up to 1K triangles in real-time	https://www.tomshardware.com/pc-components/gpus/the-worlds-tiniest-gpu-heads-to-production-200-000-200-000-transistor-tinygpu-v2-0-can-render-gamepad-manipulated-3d-images-with-up-to-1k-triangles-in-real-time
+Accelerating electromagnetic transient simulations using graphical processing units	https://www.sciencedirect.com/science/article/abs/pii/S0378779625009010
+Multigrid on GPU: Tackling Power Grid Analysis on	https://websrv.cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.1.pdf#page=1
+Parallel Acceleration Scheme for Monte Carlo Based SSTA Using Generalized STA Processing Element	https://globals.ieice.org/en_transactions/electronics/10.1587/transele.E96.C.473/_p
+GPU-Accelerated Effective Resistance Analysis for 3D IC Power Delivery Network	https://arxiv.org/abs/2607.05818
+Accelerating Monte Carlo based SSTA using FPGA	https://www.academia.edu/1522056/Accelerating_Monte_Carlo_based_SSTA_using_FPGA
+SwiftSpatial: Spatial Joins on Modern Hardware	https://bishtref.com/articles/10.1145/3725361
+Fully GPU-based electromagnetic transient simulation considering large-scale control systems for system-level studies	https://doi.org/10.1049/iet-gtd.2016.2078
+Efficient GPU-Based Electromagnetic Transient Simulation for Power Systems With Thread-Oriented Transformation and Automatic Code Generation	https://doi.org/10.1109/access.2018.2833506
+Multigrid on GPU: Tackling Power Grid Analysis on	https://cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.1.pdf#page=8
+NVIDIA cuDSS Library Removes Barriers to Optimizing the US Power Grid | NVIDIA Technical Blog	https://developer.nvidia.com/blog/nvidia-cudss-library-removes-barriers-to-optimizing-the-us-power-grid
+An isomorphic directed graph based power system batched simulation algorithm on GPU	https://ateee.iee.ac.cn/EN/10.12067/ATEEE1911012
+Springer - Hardware Acceleration of EDA Algorithms (2010) (ATTiCA)	https://device.report/m/e4e6b1713157d4c92c0b889b4f79eb383954a3448e35626126bf1b49c57bce5f.pdf#page=127
+IOSR Journal of VLSI and Signal Processing (IOSR-JVSP)	https://www.iosrjournals.org/iosr-jvlsi/papers/vol3-issue2/C0321116.pdf?id=3467#page=2
+Multigrid on GPU: Tackling Power Grid Analysis on Parallel SIMT Platforms	https://www.cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.1.pdf#page=2
+Gate--Level Statistical Timing Analysis: Exact Solutions, Approximations and Algorithms	https://arxiv.org/abs/2401.03588
+[FPGA 2023] FADO: Floorplan Aware Directive Optimization for High Level Synthesis Designs - YouTube	https://www.youtube.com/watch?v=BjsFYCQQSHA
+Powering the AI revolution: Inside the grid, thermal, and interconnect challenges limiting data center growth	https://www.techradar.com/pro/powering-the-ai-revolution-inside-the-grid-thermal-and-interconnect-challenges-limiting-data-center-growth
+Experts warn hackers could shut down entire power grids by hijacking cloud accounts	https://www.techradar.com/pro/security/experts-warn-hackers-could-shut-down-entire-power-grids-by-hijacking-cloud-accounts
+Frore claims its LiquidJet can drop Nvidia Rubin GPU temperatures by 10°C - can also boost performance by 15% as hyperscalers eye using delidded GPUs in production environments	https://www.tomshardware.com/pc-components/liquid-cooling/frore-claims-its-liquidjet-can-drop-nvidia-rubin-gpu-temperatures-by-10-c-can-also-boost-performance-by-15-percent-as-hyperscalers-eye-using-delidded-gpus-in-production-environments
+Behind the scenes at Nvidia's Engineering SuperLab - Vera Rubin NVL72 running OpenAI workloads, 800VDC demonstrated, and more	https://www.tomshardware.com/tech-industry/artificial-intelligence/behind-the-scenes-at-nvidias-engineering-superlab-vera-rubin-nvl72-running-openai-workloads-800vdc-demonstrated-and-more
+HeteroSTA: A CPU-GPU Heterogeneous Static Timing Analysis Engine with Holistic Industrial Design Support	https://doi.org/10.1109/ASP-DAC66049.2026.11420338
+HeteroSTA: A CPU-GPU Heterogeneous Static	https://guozz.cn/publication/heterostaaspdac-26/heterostaaspdac-26.pdf#page=1
+TABLE I: Placement runtime (PRT in seconds), routing runtime (RRT in minutes), and routed wirelength (×10⁴ RWL) comparison on ISPD 2016 benchmarks [24].	https://magic3007.github.io/data/publications/PLACE_ASICON2023_Mai/PLACE_ASICON2023_Mai.pdf#page=3
+Solvers, Engines, Tools and Flows:	https://ispd.cc/ispd2026/slides/2024/protected/6_5_slides_final.pdf#page=7
+InstantGR: Scalable GPU Parallelization for 3-D Global Routing | IEEE Journals & Magazine | IEEE Xplore	https://xplorestaging.ieee.org/document/11015529
+RUPlace: Optimizing Routability	https://magic3007.github.io/data/publications/PLACE_DAC2025_Chen/PLACE_DAC2025_Chen.slides.pdf#page=21
+DREAMPlace 3.0: Multi-Electrostatics Based Robust VLSI	https://jqgu.net/publications/papers/PD_ICCAD2020_Gu.pdf#page=7
+TABLE I Runtime comparisons for intra-polygon design rule checks.	https://www.cse.cuhk.edu.hk/~byu/papers/C172-DAC2023-OpenDRC.pdf#page=5
+Use DREAMPlaceFPGA to Place a Netlist via FPGA Interchange Format — RapidWright 2026.1.0-beta documentation	https://www.rapidwright.io/docs/Use_DREAMPlaceFPGA_via_FPGA_Interchange_Format.html
+GitHub - Alanhsiu/XPlace: for ispd24 contest · GitHub	https://github.com/Alanhsiu/XPlace
+A Field Programmable Gate Array Placement Methodology for Netlist-Level Circuits with GPU Acceleration	https://www.mdpi.com/2079-9292/13/1/37
+Chip placement, routing, and timing analysis tools · Good GitHub	https://goodgithub.com/reports/chip-placement-routing-and-timing-analysis-tools.html
+DREAMPlaceFPGA-MP: An Open-Source GPU-Accelerated Macro Placer for Modern FPGAs with Cascade Shapes and Region Constraints	https://arxiv.org/abs/2311.08582
+OpenPARF: An Open-Source Placement and Routing Framework for Large-Scale Heterogeneous FPGAs with Deep Learning Toolkit	https://arxiv.org/abs/2306.16665
+GPlace3.0: Routability-Driven FPGA Placement for Ultrascale FPGA devices. - YouTube	https://www.youtube.com/watch?v=bd57F-yG31Y
+Crossroads FPGA Seminar: FPGA Placement - Recent Progress and Road Ahead - YouTube	https://www.youtube.com/watch?v=1h5vxMjoB1c
+InferenceMax AI benchmark tests software stacks, efficiency, and TCO - vendor-neutral suite runs nightly and tracks performance changes over time	https://www.tomshardware.com/tech-industry/inferencemax-ai-benchmark-tests-software-stacks-efficiency-and-tco-vendor-neutral-suite-runs-nightly-and-tracks-performance-changes-over-time
+Solo dev enables running CUDA on AMD hardware in Windows, getting multiple CUDA libraries running on a gaming Radeon RX 9060 XT GPU in Windows -  CUDA-exclusive workloads on AMD hardware in Windows possible without virtualization or dual-booting	https://www.tomshardware.com/pc-components/gpu-drivers/solo-developer-wires-zluda-to-amds-hip-getting-multiple-cuda-libraries-running-on-a-radeon-rx-9060-xt-in-windows-cuda-exclusive-workloads-on-amd-hardware-in-windows-is-possible-without-virtualization-or-dual-booting
+China's open-weight AI models are now just 4 months behind frontier US offerings, Mozilla report claims - models still lag in some benchmarks but are drastically cheaper to use	https://www.tomshardware.com/tech-industry/artificial-intelligence/chinas-open-weight-ai-models-are-now-just-4-months-behind-frontier-us-offerings-mozilla-report-claims-models-still-lag-in-some-benchmarks-but-are-drastically-cheaper-to-use
+Nvidia RTX 20, 30, and 40-series GPUs hacked to remove a half-speed AI throttle	https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-20-30-and-40-series-gpus-hacked-to-remove-a-half-speed-ai-throttle-firmware-exploit-doubles-rtx-4090s-peak-tensor-rate-lifts-rtx-3090-ti-matrix-math-up-to-80-percent
+HetCCL makes clustered Nvidia and AMD AI accelerators play nice with each other via RDMA - vendor-agnostic collective communications library removes an obstacle to heterogeneous AI data centers	https://www.tomshardware.com/networking/hetccl-makes-clustered-nvidia-and-amd-ai-accelerators-play-nice-with-each-other-via-rdma-vendor-agnostic-collective-communications-library-removes-an-obstacle-to-heterogeneous-ai-data-centers
+AMD presents new method of handing indirect lighting off to an image generation model: 'frame-by-frame' solution could be part of AMD's answer to DLSS 5 someday	https://www.pcgamer.com/hardware/graphics-cards/amd-presents-new-method-of-handing-indirect-lighting-off-to-an-image-generation-model-frame-by-frame-solution-could-be-part-of-amds-answer-to-dlss-5-someday/
+SwiftSpatial: Spatial Joins on Modern Hardware	https://www.research-collection.ethz.ch/entities/publication/13f168c8-ef9f-4660-9135-75f0cff591d8
+Static timing analysis, properly · FPGA Guide	https://www.fpgaguide.com/learn/intermediate/01-static-timing-analysis/
+Pattern Matching for Feasible and Efficient Physical Design Verification of Cell Libraries	https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2024ECP5032/_article/-char/en
+Designing an Efficient Hardware Implication Accelerator for SAT Solving	https://www.microsoft.com/en-us/research/publication/designing-an-efficient-hardware-implication-accelerator-for-sat-solving/
+Pattern Matching in Design and Verification	https://semiengineering.com/pattern-matching-in-design-and-verification/
+Beyond geometry checks: Context-aware design verification	https://www.eetasia.com/wp-content/uploads/sites/2/downloads/Mentor_WP_EN_202003_02.pdf#page=3
+2.1. Initial FPGA Device Considerations - All Altera® FPGAs have a unique timing model that describes the delay information between all physical elements in the device, such as combinational adaptive logic modules, memory blocks, interconnects, and registers. - 2026-06-02	https://docs.altera.com/r/docs/683641/25.3.1/quartus-prime-pro-edition-user-guide/initial-fpga-device-considerations
+HW-BCP: A Custom Hardware Accelerator for SAT Suitable for Single Chip Implementation for Large Benchmarks	https://pure.seoultech.ac.kr/en/publications/hw-bcp-a-custom-hardware-accelerator-for-sat-suitable-for-single-/
+A Practical Reconfigurable Hardware Accelerator for Boolean Satisfiability Solvers	https://www.microsoft.com/en-us/research/publication/a-practical-reconfigurable-hardware-accelerator-for-boolean-satisfiability-solvers/
+Methodology for Analyzing and Quantifying Design Style Changes and Complexity Using Topological Patterns Conference Presentation	https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/tools/digital-design-signoff/amd-cdn-spie2016-cp.pdf#page=3
+# CALIBRE PATTERN MATCHING	https://static.sw.cdn.siemens.com/siemens-disw-assets/public/4voCYTCVQsvElaC3G0LdUv/en-US/Siemens-SW-Calibre-Pattern-Matching-FS-82862-C2.pdf#page=3
+124                                                                 M. Heins et al.	https://www.photonics.intec.ugent.be/download/pub_3728.pdf#page=26
+Pattern-Based Optical Proximity Correction | TREA	https://trea.com/information/pattern-based-optical-proximity-correction/patentapplication/08bf4aac-d7c9-4977-ae6f-da106753d9cd
+Accelerating boolean satisfiability through application specific processing	https://collaborate.princeton.edu/en/publications/accelerating-boolean-satisfiability-through-application-specific-/
+SatIn: Hardware for Boolean Satisfiability Inference	https://arxiv.org/abs/2303.02588
+SoC Physical Design: A Comprehensive Guide	https://studylib.net/doc/28440534/soc-physical-design--a-comprehensive-guide
+Automated FPGA Verification and Debugging - YouTube	https://www.youtube.com/watch?v=9pMuFYzRO4k
+Spatial Timing Analysis With Exact Propagation of Delay and Application to FPGA Performance - YouTube	https://www.youtube.com/watch?v=v7mBrtuvlKI
+Broadcom and OpenAI unveil custom-built Jalapeño inference processor - OpenAI's first chip is a massive reticle-sized ASIC built in an ultra-fast nine-month development cycle	https://www.tomshardware.com/tech-industry/artificial-intelligence/broadcom-and-openai-unveil-custom-built-jalapeno-inference-processor-openais-first-chip-is-a-massive-reticle-sized-asic-built-in-an-ultra-fast-nine-month-development-cycle
+Query Processing on Heterogeneous CPU/GPU Systems	https://doi.org/10.1145/3485126
+OpenDRC: An Efficient Open-Source Design Rule Checking	https://zyh0911.github.io/assets/pdf/OpenDRC.pdf#page=5
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10247734
+Datenbank Spektrum (2021) 21:133–143	https://link.springer.com/content/pdf/10.1007/s13222-021-00384-w.pdf#page=1
+# Implementation of a Performance Optimized Database Join Operation on FPGA-GPU Platforms Using OpenCL	https://iris.polito.it/bitstream/11583/2704818/1/article.pdf#page=2
+Query Processing	https://www.viktor-rosenfeld.com/assets/publications/Rosenfeld_2023_PhD-Thesis/Rosenfeld_2023_PhD-Thesis.pdf#page=29
+He..ro DB: A Concept for Parallel Data Processing on Heterogeneous Hardware	https://pmc.ncbi.nlm.nih.gov/articles/PMC7343419/
+Heterogeneous CPU-GPU Epsilon Grid Joins: Static and Dynamic Work Partitioning Strategies	https://link.springer.com/article/10.1007/s41019-020-00145-x
+Geno:基于代价的异构融合查询优化器	https://rjxb.alljournals.cn/jos/article/abstract/6441
+DiffCCD: Differentiable Concurrent Clock and Data Optimization	https://yuntaolu.github.io/files/Ji-2025-ICCAD-DiffCCD.pdf#page=1
+Query Processing on Heterogeneous Hardware	https://link.springer.com/chapter/10.1007/978-3-031-74097-8_2
+Accelerating Spatial Cross-Matching on CPU-GPU Hybrid Platform With CUDA and OpenACC	https://pmc.ncbi.nlm.nih.gov/articles/PMC7497850/
+Fast clock scheduling and an application to clock tree synthesis	https://www.sciencedirect.com/science/article/abs/pii/S0167926016300906
+Clock tree synthesis in modern VLSI: From foundational algorithms to AI-driven optimization	https://www.sciencedirect.com/science/article/pii/S0167926026000209
+A Method for Synthesizing Ultra-Large-Scale Clock Trees	https://www.mdpi.com/1999-4893/18/5/249
+Speeding up Spatial Database Query Execution using GPUs	https://www.academia.edu/130178004/Speeding_up_Spatial_Database_Query_Execution_using_GPUs
+GPU-Powered Spatial Database Engine for Commodity Hardware: Extended Version	https://arxiv.org/abs/2203.14362
+GraphMatch: Subgraph Query Processing on FPGAs	https://arxiv.org/abs/2402.17559
+FpgaHub: Fpga-centric Hyper-heterogeneous Computing Platform for Big Data Analytics	https://arxiv.org/abs/2503.09318
+[FPGA 2023] A Study of Early Aggregation in Database Query Processing on FPGAs - YouTube	https://www.youtube.com/watch?v=IhxmMfPmU2w
+USENIX ATC '22 - Serving Heterogeneous Machine Learning Models on Multi-GPU Servers... - YouTube	https://www.youtube.com/watch?v=BHfuDYXRJZA
+OpenAI's AI models boost AMD's upcoming flagship GPU design by up to 14% in PPA	https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus
+X-Check: GPU-accelerated design rule checking via parallel sweepline algorithms	https://research.cuhk.edu.hk/en/publications/x-check-gpu-accelerated-design-rule-checking-via-parallel-sweepli-2/
+Parallel and Heterogeneous Timing Analysis: Partition, Algorithm, and System	https://tsung-wei-huang.github.io/papers/ispd24.pdf#page=1
+Parallel and Heterogeneous Timing Analysis: Partition, Algorithm, and System	https://hgpu.org/?p=29006
+GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11420639
+COSMAT: An Efficient FPGA-Based Hardware Accelerator for Sparse Matrix-Vector Multiplication, 2026	https://journals.sagepub.com/doi/full/10.3233/FAIA251541
+2022 32nd International Conference on Field-Programmable Logic and Applications (FPL)	https://par.nsf.gov/servlets/purl/10354169#page=1
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://personal.hkust-gz.edu.cn/yuzhema/papers/C27-ICCAD2022-GPU-DRC.pdf#page=2
+Parallel and Heterogeneous Timing Analysis: Partition, Algorithm, and System	https://dian-lun-lin.github.io/publications/2024-ispd.pdf#page=6
+Presentation – 63dac.conference-program.com	https://63dac.conference-program.com/presentation/?id=WIP3184&sess=sess307
+GPU acceleration for PCA-based statistical static timing analysis	https://eurekamag.com/research/109/373/109373145.php
+Conference Program - ASP-DAC 2026	https://www.aspdac.com/aspdac2026/program/program-abstract.html
+GPU-Accelerated STA: ICCAD 2020	https://guozz.cn/publication/gputimericcad-20/slides-gputimer.pdf#page=5
+GPU-Accelerated Static Timing Analysis	https://www.researchgate.net/publication/347399153_GPU-Accelerated_Static_Timing_Analysis
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://personal.hkust-gz.edu.cn/yuzhema/papers/C27-ICCAD2022-GPU-DRC.pdf#page=4
+On Static Timing Analysis of GPU Kernels	https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.WCET.2014.43
+GraphLily: Accelerating Graph Linear Algebra on HBM-Equipped FPGAs	https://eurekamag.com/research/109/438/109438720.php
+A partitioning approach for GPU accelerated level-based on -chip variation static timing analysis	https://escholarship.org/uc/item/83q215vv
+ASP-DAC 2009 Technical Program	https://www.aspdac.com/aspdac2009/archive/program/program_abst.html
+AI engine	https://it.wikipedia.org/wiki/AI_engine
+Timing closure	https://en.wikipedia.org/wiki/Timing_closure
+FPL'20: High Bandwidth Memory on FPGAs: A Data Analytics Perspective - YouTube	https://www.youtube.com/watch?v=rdNdmwFPZsY
+Researchers turn HBM on its side to tackle AI memory's heat wall - Korean V-Die and Japanese MOSAIC designs promise higher bandwidth, denser stacks, and cooler future GPUs	https://www.tomshardware.com/tech-industry/semiconductors/researchers-turn-hbm-on-its-side-to-tackle-ai-memorys-heat-wall-korean-v-die-and-japanese-mosaic-designs-promise-higher-bandwidth-denser-stacks-and-cooler-future-gpus
+InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=1
+Integrating FPGA-based hardware acceleration with relational databases	https://www.sciencedirect.com/science/article/pii/S0167819124000024
+Accelerating relational database operations using both CPU and GPU co-processor	https://www.sciencedirect.com/science/article/abs/pii/S0045790616310631
+Scaling your Hybrid CPU-GPU DBMS to Multiple GPUs	https://www.vldb.org/pvldb/vol17/p4709-yogatama.pdf#page=1
+In-Depth Analysis of OLAP Query Performance on Heterogeneous Hardware	https://link.springer.com/article/10.1007/s13222-021-00384-w
+Centaur: A Framework for Hybrid CPU-FPGA Databases	https://15721.courses.cs.cmu.edu/spring2019/papers/XX-hardware/owaida-fccm2017.pdf#page=1
+InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=7
+MC-DQA: An Efficient Database Query Acceleration Architecture Based on FPGA	https://smurf.eurekamag.com/research/095/873/095873869.php
+InstantGR: Scalable GPU Parallelization for 3-D Global Routing	https://www.researchgate.net/publication/392116745_InstantGR_Scalable_GPU_Parallelization_for_3-D_Global_Routing
+Efficient co-processor utilization in database query processing	https://www.sciencedirect.com/science/article/abs/pii/S0306437913000732
+GitHub - cuhk-eda/InstantGR: GPU-Accelerated Global Router · GitHub	https://github.com/cuhk-eda/InstantGR
+SQL2FPGA: Automated Acceleration of SQL Query Processing on Modern CPU-FPGA Platforms	https://experts.umn.edu/en/publications/sql2fpga-automated-acceleration-of-sql-query-processing-on-modern/
+https://doi.org/10.1007/s13222-021-00384-w	https://d-nb.info/1244677108/34#page=1
+SQL2FPGA: Automatic Acceleration of SQL Query	https://www.sfu.ca/~fla30/papers/C9_FCCM_2023_SQL2FPGA.pdf#page=2
+ADAMANT: Hardware-Accelerated Query Processing Made Easy	https://doi.org/10.1007/978-3-031-74097-8_1
+Data Path Fusion in GPU for Analytical Query Processing	https://arxiv.org/abs/2605.10511
+TCUDB: Accelerating Database with Tensor Processors	https://arxiv.org/abs/2112.07552
+Query Processing on Tensor Computation Runtimes	https://arxiv.org/abs/2203.01877
+[OOPSLA24] HybridSA: GPU Acceleration of Multi-Pattern Regex Matching using Bit Parallelism - YouTube	https://www.youtube.com/watch?v=oXbN65KQxvY
+The Semantics of Shared Memory in Intel CPU/FPGA Systems - YouTube	https://www.youtube.com/watch?v=z8cDRv2owac
+Nvidia unveils details of new 88-core Vera CPUs positioned to compete with AMD and Intel - new Vera CPU rack features 256 liquid-cooled chips that deliver up to a 6X gain in CPU throughput	https://www.tomshardware.com/pc-components/gpus/nvidia-unveils-details-of-new-88-core-vera-cpus-positioned-to-compete-with-amd-and-intel-new-vera-cpu-rack-features-256-liquid-cooled-chips-that-deliver-up-to-a-6x-gain-in-cpu-throughput
+Clock signal	https://en.wikipedia.org/wiki/Clock_signal
+Intel Xeon 6 selected as host CPU for Nvidia DGX Rubin NVL8 systems - Intel wins a contract as Nvidia enters data center processor market with Vera CPUs	https://www.tomshardware.com/pc-components/cpus/intel-xeon-6-selected-as-host-cpu-for-nvidia-dgx-rubin-nvl8-systems
+Towards the inclusion of FPGAs on Commodity Heterogeneous Systems	https://webdiis.unizar.es/~rgran/papers/2018HPCS.pdf#page=1
+Simultaneous multiprocessing in a software-defined heterogeneous FPGA	https://link.springer.com/article/10.1007/s11227-018-2367-9
+Non-uniform Partitioning for Collaborative Execution on Heterogeneous Architectures	https://www-usr.inf.ufsm.br/~jvlima/assets/pdf/sbac2019.pdf#page=1
+IEEE TRANSACTIONS ON PARALLEL AND DISTRIBUTED SYSTEMS, VOL. 33, NO. 12, DECEMBER 2022	https://fred1031.github.io/files/TPDS-2022.pdf#page=1
+A comprehensive modeling approach for the task mapping problem in heterogeneous systems with dataflow processing units	https://onlinelibrary.wiley.com/doi/10.1002/cpe.7909
+Rodríguez, A., Navarro, A., Asenjo, R., Corbera, F., Gran, R., Suarez,	https://research-information.bris.ac.uk/files/199956795/Parallel_Multiprocessing_and_Scheduling_on_the_Heterogeneous_Xeon_FPGA_Platform.pdf#page=3
+A study of work distribution and contention in database primitives on heterogeneous CPU/GPU architectures	https://www.academia.edu/97890540/A_study_of_work_distribution_and_contention_in_database_primitives_on_heterogeneous_CPU_GPU_architectures
+# Workload Partitioning Strategy for Improved Parallelism on FPGA-CPU Heterogeneous Chips	https://pure.coventry.ac.uk/ws/files/23065446/Binder2.pdf#page=2
+In this paper, we focus on analyzing the performance of all three devices (CPU-GPU-FPGA). In order to draw fair conclusions, we run the same workload from TPC-H [42] on all of them using common primitive-based operator implementations. Our performance analysis include an end-to-end analysis to cover all overheads incurred by the underlying system. We not only compare performance figures, but also provide insights into portability and potential barriers and bottlenecks. These insights provide a better understanding of the scale-up strategy.	https://link.springer.com/content/pdf/10.1007/s13222-021-00384-w.pdf#page=2
+Cooperative CPU, GPU, and FPGA heterogeneous execution with EngineCL	https://www.researchgate.net/publication/330935990_Cooperative_CPU_GPU_and_FPGA_heterogeneous_execution_with_EngineCL
+Simultaneous multiprocessing in a software-defined heterogeneous FPGA	https://springerlink.fh-diploma.de/article/10.1007/s11227-018-2367-9
+In-memory database acceleration on FPGAs: a survey	https://link.springer.com/article/10.1007/s00778-019-00581-w
+In-Depth Analysis of OLAP Query Performance on Heterogeneous Hardware (pdf) | Paperity	https://paperity.org/p/269538486/in-depth-analysis-of-olap-query-performance-on-heterogeneous-hardware
+Accelerating Real Time Video Analytics on a Heterogenous CPU + FPGA Platform Bhoomika Sharma - YouTube	https://www.youtube.com/watch?v=IwJnGTYxAog
+Teams at Nvidia and Intel have been working in secret on jointly developed processors for a year - 'The Trump administration has no involvement in this partnership at all'	https://www.tomshardware.com/pc-components/cpus/teams-at-nvidia-and-intel-have-been-working-in-secret-on-jointly-developed-processors-for-a-year-the-trump-administration-has-no-involvement-in-this-partnership-at-all
+Intel and SambaNova team up on heterogenous AI inference platform - different hardware performs different workloads	https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-and-sambanova-team-up-on-heterogenous-ai-inference-platform-different-hardware-performs-different-workloads
+Nvidia's CUDA platform now supports RISC-V - support brings open source instruction set to AI platforms, joining x86 and Arm	https://www.tomshardware.com/pc-components/gpus/nvidias-cuda-platform-now-supports-risc-v-support-brings-open-source-instruction-set-to-ai-platforms-joining-x86-and-arm
+Further details of Nvidia's GB10 'superchip' shine light on the complex collaboration with MediaTek	https://www.pcgamer.com/hardware/processors/further-details-of-nvidias-gb10-superchip-shine-light-on-the-complex-collaboration-with-mediatek/
+'The CPU is the system's executive layer': Intel joins SambaNova as both face existential threat from Nvidia's Groq-powered inference	https://www.techradar.com/pro/the-cpu-is-the-systems-executive-layer-intel-joins-sambanova-as-both-face-existential-threat-from-nvidias-groq-powered-inference
+dblp: GATSPI: GPU accelerated gate-level simulation for power improvement.	https://dblp.org/rec/conf/dac/ZhangRSK22.html
+GATSPI: GPU accelerated gate-level simulation for power improvement	https://www.researchgate.net/publication/362882931_GATSPI_GPU_accelerated_gate-level_simulation_for_power_improvement
+GATSPI - Wikidata	https://www.wikidata.org/wiki/Q131120222
+GATSPI	https://oamonitor.ireland.openaire.eu/rpo/rcsi/search/publication?pid=10.1145%2F3489517.3530601
+Solid-State Circuits Magazine IEEE - Volume 18 - Issue 2 | PDF | Institute Of Electrical And Electronics Engineers | Artificial Intelligence	https://www.scribd.com/document/1070041929/Solid-State-Circuits-Magazine-IEEE-Volume-18-Issue-2
+Why are Graph Neural Networks Effective for EDA Problems? | Proceedings of the 41st IEEE/ACM International Conference on Computer-Aided Design	https://doi.org/10.1145/3508352.3561093
+Jiaxi Zhang, Wentai Zhang, Guojie Luo, Xuechao Wei, Yun Liang, and Jason Cong. 2019c. Frequency Improvement of Systolic Array-Based CNNs on FPGAs, In IEEE International Symposium on Circuits and Systems, ISCAS 2019, Sapporo, Japan, May 26-29, 2019. *International Symposium on Circuits and Systems*, 1–4. https://doi.org/10.1109/iscas.2019.8702071	https://www.cse.cuhk.edu.hk/~byu/papers/PHD-thesis-2023-Zhuolun-He.pdf#page=180
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://www.cse.cuhk.edu.hk/~byu/papers/C149-ICCAD2022-GPU-DRC.pdf#page=1
+Problem C: GPU accelerated logic re-simulation	https://www.researchgate.net/publication/347688709_Problem_C_GPU_accelerated_logic_re-simulation
+X-Check: CPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://www.researchgate.net/publication/366535156_X-Check_CPU-Accelerated_Design_Rule_Checking_via_Parallel_Sweepline_Algorithms
+Why are Graph Neural Networks Effective for EDA Problems?: (Invited Paper)	https://www.researchgate.net/publication/366543989_Why_are_Graph_Neural_Networks_Effective_for_EDA_Problems_Invited_Paper
+XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning	https://www.academia.edu/104194459/XT_PRAGGMA_Crosstalk_Pessimism_Reduction_Achieved_with_GPU_Gate_level_Simulations_and_Machine_Learning
+GauS: Differentiable Scheduling Optimization via Gaussian Reparameterization	https://coale.science/storage/pdfs/73875354-19c7-4a2b-9ac7-0124cd7854e8.pdf#page=10
+Adversarial Perturbation Attacks on ML-based CAD	https://doi.org/10.1145%2F3408288
+Volume 25, Issue 2 (Dec) (2019) — ACM Transactions on Design Automation of Electronic Systems (TODAES) | DeepDyve	https://www.deepdyve.com/browse/journals/1084-4309/2019/v25/i2?rows=10&start=0
+dblp: ACM Transactions on Design Automation of Electronic Systems, Volume 30	https://dblp.uni-trier.de/db/journals/todaes/todaes30.html
+dblp: ACM Transactions on Design Automation of Electronic Systems, Volume 30	https://dblp.dagstuhl.de/db/journals/todaes/todaes30.html
+Volume 30, Issue 4 (Jul) (2025) — ACM Transactions on Design Automation of Electronic Systems (TODAES) | DeepDyve	https://www.deepdyve.com/browse/journals/1084-4309/2025/v30/i4?rows=10&start=10
+dblp: ACM Transactions on Design Automation of Electronic Systems, Volume 27	https://dblp1.uni-trier.de/db/journals/todaes/todaes27.html
+dblp: ACM Transactions on Design Automation of Electronic Systems, Volume 31	https://dblp1.uni-trier.de/db/journals/todaes/todaes31.html
+dblp: ACM Transactions on Design Automation of Electronic Systems, Volume 27	https://dblp.uni-trier.de/db/journals/todaes/todaes27.html
+dblp: Lithography Hotspot Detection with FFT-based Feature Extraction and Imbalanced Learning Rate.	https://dblp.dagstuhl.de/rec/journals/todaes/HeDZLWG20.html
+Publications - Jingyu Pan	https://jpan.me/publications/
+Publications | Zhaori Bi (毕朝日)	https://bzr2915.github.io/bzr2915/publications/
+LithoExp: Explainable Two-stage CNN-based Lithographic Hotspot Detection with Layout Defect Localization	https://zhiyaoxie.com/files/TODAES25_LithoExp.pdf#page=24
+todaes.dvi	https://ftp.math.utah.edu/pub/tex/bib/todaes.pdf#page=167
+Attacking a CNN-based Layout Hotspot Detector Using Group Gradient Method	https://www.cse.cuhk.edu.hk/~byu/papers/C107-ASPDAC2021-HSD-SEC-slides.pdf#page=5
+2025 Design, Automation & Test in Europe Conference (DATE 2025)	https://personal.hkust-gz.edu.cn/yuzhema/papers/C45-DATE2025-PolyHSD.pdf#page=7
+An Optimal Alignment-Driven Iterative Closed-Loop Convergence Framework for High-Performance Ultra-Large Scale Layout Pattern Clustering	https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/04/3b/043be68e80c2b43fbcf5a9988458912dd755c1ee543b876e536f86cff59554e0.pdf#page=14
+Microsoft Word - DavidPan_CV_20180601.docx	https://utdirect.utexas.edu/apps/student/coursedocs/nlogon/download/8809287/#page=11
+CPU-GPU co-execution through the exploitation of hybrid technologies via SYCL	https://link.springer.com/article/10.1007/s11227-025-06963-y
+GLITCHES: GPU-FPGA LLM Inference Through a Collaborative Heterogeneous System | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10938498
+Concurrency and Computation: Practice and Experience	https://riuma.uma.es/xmlui/bitstream/handle/10630/39025/Concurrency%20and%20Computation%20-%202025%20-%20Campos%20-%20Leveraging%20SYCL%20for%20Heterogeneous%20cDTW%20Computation%20on%20CPU%20%20GPU%20%20and%20FPGA.pdf?sequence=1#page=1
+Leveraging SYCL for Heterogeneous cDTW Computation on CPU, GPU, and FPGA	https://onlinelibrary.wiley.com/doi/10.1002/cpe.70142?AllField=opencl&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default
+GLITCHES: GPU-FPGA LLM Inference Through a	https://ieee-hpec.org/wp-content/uploads/2024/09/112.pdf#page=1
+GLITCHES: GPU-FPGA LLM Inference Through a Collaborative Heterogeneous System | CoLab	https://colab.ws/articles/10.1109%2Fhpec62836.2024.10938498
+FPGA-based heterogeneous computing framework for environment-level parallel decision-making in autonomous driving and robotic control	https://www.sciencedirect.com/science/article/pii/S0957417426010456
+Arvon: A Heterogeneous System-in-Package Integrating FPGA and DSP Chiplets for Versatile Workload Acceleration	https://web.eecs.umich.edu/~zhengya/papers/tang_jssc24.pdf#page=1
+FLIA: Architecture of Collaborated Mobile GPU and FPGA Heterogeneous Computing	https://www.mdpi.com/2079-9292/11/22/3756
+GLITCHES: GPU-FPGA LLM Inference Through a Collaborative Heterogeneous System	https://help.eurekamag.com/research/095/929/095929067.php
+# GLITCHES: GPU-FPGA LLM Inference Through a Collaborative Heterogeneous System	https://nicsefc.ee.tsinghua.edu.cn/nics_file/pdf/f05fe322-6f06-47e9-b3c2-18aaa8cec4ae.pdf#page=1
+Acceleration of Graph Neural Networks with Heterogenous Accelerators Architecture | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10820589
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10153450
+28nm Atom-Switch FPGA: Static Timing Analysis and Evaluation	https://www.jstage.jst.go.jp/article/transele/E105.C/10/E105.C_2021FUS0005/_article
+When Timing is Uncertain, Infer: Probabilistic Early FPGA Timing Analysis for Robust Critical Path Optimization	https://digit-uat.eurekamag.com/research/111/496/111496681.php
+国家科技期刊平台	https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260401452319
+FPGA-based static timing analysis delay calculation acceleration system and method	https://patents.google.com/patent/CN113822003A/en
+OSDI '26 - μShell: A Microkernel-based FPGA Shell Architecture - YouTube	https://www.youtube.com/watch?v=CRy27xXDIHI
+# Magic’s Incremental Design-Rule Checker	https://www.cs.york.ac.uk/rts/docs/DAC-1964-2006/PAPERS/1984/DAC84_160.PDF#page=1
+Magic's Incremental Design-Rule Checker | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/1585790
+# Magic’s Incremental Design-Rule Checker	https://opencircuitdesign.com/~tim/programs/magic/archive/papers/Magics_Incremental_Design_Rule_Checker.pdf#page=1
+Magic Tutorial #6: Design-Rule Checking	https://www.ece.iit.edu/~eoruklu/courses/ece429/tutorial/tut6.pdf#page=1
+06 Design-Rule Checking | magic	https://analogicus.com/magic/tutorials/06_Design-Rule_Checking.html
+Magic’s Incremental Design-Rule Checker	https://opencircuitdesign.com/~tim/programs/magic/archive/papers/Magics_Incremental_Design_Rule_Checker.pdf#page=3
+# Magic’s Incremental Design-Rule Checker	https://opencircuitdesign.com/~tim/programs/magic/archive/papers/Magics_Incremental_Design_Rule_Checker.pdf#page=17
+Magic’s Incremental Design-Rule Checker	https://opencircuitdesign.com/~tim/programs/magic/archive/papers/Magics_Incremental_Design_Rule_Checker.pdf#page=12
+A Formal Approach to Design-Rule Checking | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/1270303
+Corner-Based Geometric Layout Rule Checking for VLSI Circuits | EECS at UC Berkeley	https://www2.eecs.berkeley.edu/Pubs/TechRpts/1986/6092.html
+Design rule checking · Algorithm	https://algorithm.tamnd.com/design-rule-checking/
+Incremental analysis of large VLSI Layouts	https://www.sciencedirect.com/science/article/pii/S0167926008000369
+A practical online design rule checking system | Proceedings of the 27th ACM/IEEE Design Automation Conference	https://doi.org/10.1145/123186.123267
+Incremental analysis of large VLSI Layouts	https://www.sciencedirect.com/science/article/abs/pii/S0167926008000369
+Method of context-sensitive, trans-reflexive incremental design rule checking and its applications	https://patents.google.com/patent/US20120180014A1/en
+Incremental Rule Checking - Concepedia	https://concepedia.online/concept/incremental%20rule%20checking
+The halo algorithm-an algorithm for hierarchical design of rule checking of VLSI circuits	https://research.chalmers.se/en/publication/247806
+A Hierarchical Design Rule Checker	https://authors.library.caltech.edu/records/8jz33-x1385
+Magic (software)	https://en.wikipedia.org/wiki/Magic_%28software%29
+StarRC User Guide and Command Reference	https://picture.iczhiku.com/resource/eetop/WHkEdhJhlWyDkbBX.pdf#page=168
+StarRC User Guide and Command Reference	https://picture.iczhiku.com/resource/eetop/WHkEdhJhlWyDkbBX.pdf#page=165
+A Capacitance Solver for Incremental	https://websrv.cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.3.pdf#page=1
+A Probability-Based Parasitic Extraction Algorithm for Global-Routed VLSI Designs	https://jeit.ac.cn/article/doi/10.11999/JEIT250458?pageType=en
+A Depth-First-Search Controlled Gridless Incremental Routing Algorithm for VLSI Circuits	https://iccd.et.tudelft.nl/Proceedings/2004/22310086.pdf#page=1
+Method for extracting information for a circuit design	https://patents.google.com/patent/US8645899B2/en
+A Parasitic Extraction Method of VLSI Interconnects for Pre-Route Timing Analysis*	https://numbda.cs.tsinghua.edu.cn/papers/icccas10.pdf#page=1
+StarRC User Guide and Command Reference	https://picture.iczhiku.com/resource/eetop/WHkEdhJhlWyDkbBX.pdf#page=177
+Incremental capacitance extraction and its application to iterative timing-driven detailed routing | Sciweavers	https://www.sciweavers.com/publications/incremental-capacitance-extraction-and-its-application-iterative-timing-driven-detailed
+Incremental parasitic extraction for coupled timing and power optimization	https://patents.google.com/patent/US20170177784A1/en
+Determining ECO aggressor nets during incremental extraction	https://patents.google.com/patent/US10534889B2/en
+U.S. Patent for Incremental parasitic extraction for coupled timing and power optimization Patent (Patent # 10,169,526 issued January 1, 2019) - Justia Patents Search	https://patents.justia.com/patent/10169526
+RC Parasitic-Aware Layout Analysis and Routing Optimization Methodology	https://www.academia.edu/91572527/RC_Parasitic_Aware_Layout_Analysis_and_Routing_Optimization_Methodology
+Method of automatically routing nets according to parasitic constraint rules	https://patents.google.com/patent/US7363607B2/en
+Timing closure in SoC by Engineering Change Order	https://www.researchgate.net/publication/392937293_Timing_closure_in_SoC_by_Engineering_Change_Order
+Incremental parasitic extraction for coupled timing and power optimization	https://patents.google.com/patent/US10169526B2/en
+U.S. Patent for Determining ECO aggressor nets during incremental extraction Patent (Patent # 10,534,889 issued January 14, 2020) - Justia Patents Search	https://patents.justia.com/patent/10534889
+RC Parasitic-Aware Layout Analysis and Routing Optimization Methodology	https://www.researchgate.net/publication/363168342_RC_Parasitic-Aware_Layout_Analysis_and_Routing_Optimization_Methodology
+Standard Parasitic Exchange Format	https://en.wikipedia.org/wiki/Standard_Parasitic_Exchange_Format
+Circuit extraction	https://en.wikipedia.org/wiki/Circuit_extraction
+Running I/O Port and Clock Logic Related DRCs - Running I/O Port and Clock Logic Related DRCs - 2026.2 English - UG899	https://docs.amd.com/r/en-US/ug899-vivado-io-clock-planning/Running-I/O-Port-and-Clock-Logic-Related-DRCs?contentId=UvZI~gkA3vJMe9baRN6P5g
+E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/10473843
+Efficient Design Rule Checking with GPU Acceleration	https://www.cse.cuhk.edu.hk/~byu/papers/C158-DATE2023-DRC-GPU-slides.pdf#page=6
+Step 5: Implementing the ECO Changes - Step 5: Implementing the ECO Changes - 2026.1 English - UG986	https://docs.amd.com/r/2026.1-English/ug986-vivado-tutorial-implementation/Step-5-Implementing-the-ECO-Changes?contentId=tHt~yjzwue33OT_RpPSKWQ
+Incremental Directives - Incremental Directives - 2026.1 English - UG904	https://docs.amd.com/r/2026.1-English/ug904-vivado-implementation/Incremental-Directives?contentId=ld0ulSdombAW0ZHCg0FLIA
+Efficient Design Rule Checking with GPU Acceleration | IEEE Conference Publication | IEEE Xplore	https://xplorestaging.ieee.org/document/10137135
+Efficient Design Rule Checking with GPU Acceleration	https://www.cse.cuhk.edu.hk/~byu/papers/C158-DATE2023-DRC-GPU.pdf#page=2
+TritonRoute-WXL: The Open Source Router with Integrated DRC Engine	https://vlsicad.ucsd.edu/Publications/Journals/j136.pdf#page=9
+Research - Topics | DAC 2026	https://dac.com/2026/research-topics
+Research Manuscript Submissions | DAC 2026	https://dac.com/2026/research-manuscript-submissions
+Critical Path Aware Timing-Driven Global Placement for Large-Scale Heterogeneous FPGAs	https://digit-uat.eurekamag.com/research/105/287/105287982.php
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=77
+dblp: DAC 2026	https://dblp.org/db/conf/dac/dac2026.html
+dblp: Yibo Lin	https://dblp.uni-trier.de/pid/98/8892.html
+SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis	https://yi-huaaa.github.io/uploads/publications/2026-ssta-x.pdf#page=4
+Critical Path Aware Timing-Driven Global Placement for Large-Scale Heterogeneous FPGAs	https://www.researchgate.net/publication/403229321_Critical_Path_Aware_Timing-Driven_Global_Placement_for_Large-Scale_Heterogeneous_FPGAs
+Timing-Aware Optimization of Die-Level Routing and TDM Assignment for Multi-FPGA Systems	https://numbda.cs.tsinghua.edu.cn/papers/aspdac262.pdf#page=1
+[PLDI'26] Improving Equality Saturation for EDA via Semantic E-Graphs - YouTube	https://www.youtube.com/watch?v=IGM7EyadygM
+Utilizing Macromodels in Floating Random Walk	https://numbda.cs.tsinghua.edu.cn/~yuwj/talks/MacroFRW2016.pdf#page=17
+A floating random-walk algorithm for extracting electrical capacitance	https://www.sciencedirect.com/science/article/pii/S0378475400002469
+A Capacitance Solver for Incremental Variation-aware Extraction	https://www.mit.edu/~dluca/publications/2008-iccad-ElMoselhy-VariationAwareFRW.pdf#page=1
+D:\paginated-pdfs\TCAD\32tcad10-paginated-pdfs\tcad-short-2278744\tcad-short-2278744-proof.dvi	https://numbda.cs.tsinghua.edu.cn/papers/tcad13_2.pdf#page=1
+IEEE TRANSACTIONS ON COMPUTER-AIDED DESIGN OF	https://numbda.cs.tsinghua.edu.cn/papers/tcad241.pdf#page=1
+ACES JOURNAL, Vol. 39, No. 11, November 2024	https://aces-society.org/includes/downloadpaper.php?nf=24-11-5&of=ACES_Journal_November_2024_Paper_5#page=1
+tcad-2789730-pp.pdf	https://web.ece.ucsb.edu/~zhengzhang/journals/tcad_2018_paolo_frw_cap.pdf#page=1
+Design of Complex Integrated Circuits	https://iic-jku.github.io/design-complex-ic/dcic.html
+Hardware accelerator for 3D method of moments based parasitic extraction	https://eurekamag.com/research/112/724/112724462.php
+An Efficient FPGA-based Floating Random Walk Solver for Capacitance Extraction using SDAccel	https://eurekamag.com/research/103/770/103770794.php
+TCAD structure synthesis and capacitance extraction of a voltage-controlled oscillator using automated layout-to-device synthesis methodology | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/6945998
+Hardware-assisted 3D TCAD for predictive capacitance extraction in 32nm SOI SRAMs	https://research.ibm.com/publications/hardware-assisted-3d-tcad-for-predictive-capacitance-extraction-in-32nm-soi-srams
+Efficient Space Management Techniques for Large-Scale Interconnect Capacitance Extraction With Floating Random Walks	https://www.researchgate.net/publication/260584960_Efficient_Space_Management_Techniques_for_Large-Scale_Interconnect_Capacitance_Extraction_With_Floating_Random_Walks
+dblp: An Efficient FPGA-based Floating Random Walk Solver for Capacitance Extraction using SDAccel.	https://dblp.uni-trier.de/rec/conf/date/WeiYZZ019.html
+Parasitic Capacitance Extraction with Hipex and Exact - Silvaco	https://silvaco.com/simulation-standard/parasitic-capacitance-extraction-with-hipex-and-exact/
+Accelerating method of moments based package-board 3D parasitic extraction using FPGA	https://www.researchgate.net/publication/297791496_Accelerating_method_of_moments_based_package-board_3D_parasitic_extraction_using_FPGA
+Quantus I-DSPF Output Demo Series | Episode 4 (P2P Analysis and Parasitic Visualization) - YouTube	https://www.youtube.com/watch?v=lJb_tp29R5E
+A New Parallel VLSI Architecture for Real-time Electrical Capacitance Tomography - YouTube	https://www.youtube.com/watch?v=mtXyPMi_LYs
+Introduction	https://ftpmirror.your.org/pub/misc/bitsavers/components/xilinx/foundation/Foundation_2.1i/timing.pdf#page=19
+Field Programmable Gate Array (FPGA) Single Even	https://nepp.nasa.gov/files/23779/FPGA_Radiation_Test_Guidelines_2012.pdf#page=11
+Field Programmable Gate Array (FPGA) Single Event Effect (SEE) Radiation Testing	https://nepp.nasa.gov/files/23779/fpga_radiation_test_guidelines_2012.pdf#page=11
+Tatum: Parallel Timing Analysis for Faster Design	https://www.eecg.utoronto.ca/~kmurray/tatum/fpt2018_tatum.pdf#page=1
+Summary of Tools in FPGA Static Timing Analysis | IEEE Conference Publication | IEEE Xplore	https://xplorestaging.ieee.org/document/9331074
+Static timing analysis — Edgepedia	https://www.edgepedia.org/static-timing-analysis
+Timing Analysis - an overview | ScienceDirect Topics	https://www.sciencedirect.com/topics/computer-science/timing-analysis
+Tatum: Parallel Timing Analysis for Faster Design Cycles and Improved Optimization	https://eurekamag.com/research/103/673/103673880.php
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism | CoLab	https://colab.ws/articles/10.1109%2Ftcad.2023.3286261
+Static temporal analysis with external paths | | UPV - YouTube	https://www.youtube.com/watch?v=biAIv35i7YA
+Practical Timing Closure in FPGA and ASIC Designs: Methods, Challenges, and Case Studies	https://arxiv.org/abs/2510.26985
+A General Layout Pattern Clustering Using Geometric Matching-based Clip Relocation and Lower-bound Aided Optimization	https://doi.org/10.1145/3610293
+An r-DFA-Based Layout Pattern Match Method Supporting Fuzzy Matching	https://doi.org/10.1109/tcad.2025.3556969
+62:2　　　　　　　　　　　　　　　　　　　　　　　　　Y. Jiang et al.	https://www.cse.cuhk.edu.hk/~byu/papers/J66-TODAES2022-NAS-HSD.pdf#page=2
+LithoExp: Explainable Two-stage CNN-based Lithographic Hotspot Detection with Layout Defect Localization	https://zhiyaoxie.com/files/TODAES25_LithoExp.pdf#page=2
+Efficient process-hotspot detection using range pattern matching | Proceedings of the 2006 IEEE/ACM international conference on Computer-aided design	https://doi.org/10.1145/1233501.1233630
+Efficient Layout Pattern Matching Based on Augmented Vertex Hashing	https://doi.org/10.3390/app16052240
+Lithography technology for advanced devices and introduction to integrated CAD analysis for hotspot detection	https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/iet-cds.2015.0325
+Efﬁcient Process-Hotspot Detection Using Range Pattern Matching	https://websrv.cecs.uci.edu/~papers/iccad06/papers/8C_1.pdf#page=1
+Efficient Layout Pattern Matching Based on Augmented Vertex Hashing	https://www.mdpi.com/2076-3417/16/5/2240
+Bridging the Gap between Layout Pattern Sampling and Hotspot Detection via Batch Active Learning	https://research.cuhk.edu.hk/en/publications/bridging-the-gap-between-layout-pattern-sampling-and-hotspot-dete-2/
+Rapid layout pattern classification | VLSI CAD LAB	https://vlsicad.ece.ucsb.edu/?q=node%2F21
+Lithography Hotspot Detection and Mitigation in Nanometer VLSI	https://www.cerc.utexas.edu/utda/publications/C148.pdf#page=1
+Lithography Hotspot Detection	https://pdxscholar.library.pdx.edu/open_access_etds/3781/
+Recent advances in computational lithography technology	https://link.springer.com/article/10.1007/s44275-025-00032-5
+Bridging the Gap Between Layout Pattern Sampling and Hotspot Detection via Batch Active Learning	https://www.cse.cuhk.edu.hk/~byu/papers/J54-TCAD2021-AL-HSD.pdf#page=1
+JM3-14102SSP 13..13 ++	https://www.cerc.utexas.edu/utda/publications/J51.pdf#page=2
+Creation and Fixing of Lithography Hotspots with Synopsys Tools	https://arxiv.org/abs/1808.05998
+Lithography Hotspot Detection and Mitigation in Nanometer VLSI	https://arxiv.org/abs/1402.3150
+Bridging the Gap Between Layout Pattern Sampling and Hotspot Detection via Batch Active Learning	https://arxiv.org/abs/1807.06446
+On Improving Hotspot Detection Through Synthetic Pattern-Based Database Enhancement	https://arxiv.org/abs/2007.05879
+dblp: GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing.	https://dblp.org/rec/conf/micro/RahmanAG20.html
+GraphPulse: An Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro20-graphpulse.pdf#page=1
+Graphpulse: An event-driven hardware accelerator for asynchronous graph processing	https://backend.eurekamag.com/research/100/852/100852096.php
+GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing	https://www.researchgate.net/publication/346854750_GraphPulse_An_Event-Driven_Hardware_Accelerator_for_Asynchronous_Graph_Processing
+GraphPulse: An Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro20-graphpulse.pdf#page=3
+Graphpulse: An event-driven hardware accelerator for asynchronous graph processing	https://eurekamag.com/research/100/852/100852096.php
+GraphPulse: An Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro20-graphpulse.pdf#page=2
+GraphPulse: An Event-Driven Hardware Accelerator	https://www.cs.ucr.edu/~nael/pubs/micro20-graphpulse.pdf#page=5
+GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing - researchr publication	https://researchr.org/publication/RahmanAG20
+An Event-Driven Approach to Crosstalk Noise Analysis	https://citeseerx.ist.psu.edu/document?doi=f04909d1161daab97ca537fd11bc8e58418ae3b5&repid=rep1&type=pdf#page=1
+Towards High-Performance Graph Processing: From a Hardware/Software Co-Design Perspective	https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-024-4150-0
+Aggressor alignment for worst-case crosstalk noise | VLSI CAD LAB	https://vlsicad.ece.ucsb.edu/?q=node%2F107
+GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing	https://scispace.com/papers/graphpulse-an-event-driven-hardware-accelerator-for-4wmys3d5p4
+Aggressor Alignment for Worst-Case Coupling Noise	https://www.researchgate.net/publication/2627027_Aggressor_Alignment_for_Worst-Case_Coupling_Noise
+SSTA-SI: Signal Integrity Effects Aware Statistical Static Timing Analysis	https://escholarship.org/uc/item/3wf002wp
+Determination of worst-case crosstalk noise for non-switching victims in GHz+ buses | Proceedings of the 8th ACM/IEEE international workshop on Timing issues in the specification and synthesis of digital systems	https://doi.org/10.1145/589411.589430
+dblp: Accelerating Static Timing Analysis Using CPU-GPU Heterogeneous Parallelism.	https://dblp.org/rec/journals/tcad/GuoHL23.html
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism	https://www.researchgate.net/publication/371589918_Accelerating_Static_Timing_Analysis_Using_CPU-GPU_Heterogeneous_Parallelism
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism	https://www.researchgate.net/publication/371589918_Accelerating_Static_Timing_Analysis_using_CPU-GPU_Heterogeneous_Parallelism
+Accelerating Static Timing Analysis using CPU-GPU Heterogeneous Parallelism	https://ir.pku.edu.cn/handle/20.500.11897/678294
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism	https://discover.openscholar.ai/papers/OS259479949/accelerating-static-timing-analysis-using-cpu-gpu-heterogeneous-parallelism
+TW's Research Group - Publications	https://tsung-wei-huang.github.io/publications/
+ORCID	https://orcid.org/0000-0002-0724-5356
+Accelerating Static Timing Analysis Using CPU&#x2013;GPU Heterogeneous Parallelism	https://tsung-wei-huang.github.io/papers/tcad-23-sta.pdf#page=12
+Top 705 IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems papers published in 2023	https://scispace.com/journals/ieee-transactions-on-computer-aided-design-of-integrated-3lng4yft/2023
+Accelerating Static Timing Analysis using CPU-GPU Heterogeneous Parallelism	https://scispace.com/papers/accelerating-static-timing-analysis-using-cpu-gpu-3gv9i2fw
+Accelerating Static Timing Analysis Using CPU–GPU Heterogeneous Parallelism - Wikidata	https://www.wikidata.org/wiki/Q130992015
+G-PathGen: An Efficient GPU-Parallel k-Critical Path Generation	https://tsung-wei-huang.github.io/papers/2026-ICS-G-PathGen.pdf#page=13
+PathGen: An Efficient Parallel Critical Path Generation Algorithm	https://randy1005.github.io/assets/pdf/2025-ASPDAC-PathGen.pdf#page=8
+Warp-STAR: High-performance, Differentiable GPU-Accelerated Static Timing Analysis through Warp-oriented Parallel Orchestration	https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fpdf%2F2603.28381%23CD3DgejCa2b3OIySVEszRQc%3D#page=7
+Accelerating Monte Carlo based SSTA using FPGA | Sciweavers	https://www.sciweavers.com/publications/accelerating-monte-carlo-based-ssta-using-fpga
+Publications | VAST lab	https://jc1.cs.ucla.edu/publications
+dblp: Accelerating Monte Carlo based SSTA using FPGA.	https://dblp1.uni-trier.de/rec/conf/fpga/CongGJLMYZ10.html
+Accelerating Monte Carlo based SSTA using FPGA - researchr publication bibtex	https://researchr.org/publication/CongGJLMYZ10/bibtex
+Publications | VAST lab	https://vast.cs.ucla.edu/publications
+dblp: FPGA 2010: Monterey, CA, USA	https://dblp.org/db/conf/fpga/fpga2010.html
+FPGA 2010: Program	https://www.isfpga.org/past/fpga2010/program.html
+dblp: FPGA 2010: Monterey, CA, USA	https://dblp.uni-trier.de/db/conf/fpga/fpga2010.html
+Accelerating Monte Carlo based SSTA using FPGA - researchr publication authors	https://researchr.org/publication/CongGJLMYZ10/authors
+dblp: FPGA 2010: Monterey, CA, USA	https://dblp1.uni-trier.de/db/conf/fpga/fpga2010.html
+Accelerating Monte Carlo based SSTA using FPGA - researchr publication bibliographies	https://researchr.org/publication/CongGJLMYZ10/bibliographies
+Bibliography	https://mediatum.ub.tum.de/doc/1100440/1100440.pdf#page=111
+Machines (FCCM 2009), Napa, California, pp. 231-234, April 2009.	https://escholarship.org/content/qt9335r2kv/qt9335r2kv_noSplash_172390789b284e0711dca0d60af9eb35.pdf#page=21
+BIBLIOGRAPHY 167	https://dspace.lib.ntua.gr/xmlui/bitstream/handle/123456789/54243/Noltsis_PHD_thesis.pdf?isAllowed=y&sequence=1#page=199
+Analyzing Timing in Shorter Time: A Journey	https://guozz.cn/publication/staicsict-24/staicsict-24.pdf#page=4
+A Fully Pipelined Power-Optimization Implementation Of Monte Carlo Based Ssta On Fpga	https://iosrjournals.org/iosr-jvlsi/papers/vol3-issue2/C0321116.pdf#page=6
+With these advancements in heterogeneous STA, there are a number of new challenges and opportunities.	https://yibolin.com/publications/papers/TIMING_ICSICT2024_Guo.pdf#page=4
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://personal.hkust-gz.edu.cn/yuzhema/papers/C27-ICCAD2022-GPU-DRC.pdf#page=7
+ASP-DAC 2024 Technical Program	https://tsys.jp/aspdac/2024/program/program_abst.html
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://www.cse.cuhk.edu.hk/~byu/papers/C149-ICCAD2022-GPU-DRC.pdf#page=8
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://personal.hkust-gz.edu.cn/yuzhema/papers/C27-ICCAD2022-GPU-DRC.pdf#page=8
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://www.cse.cuhk.edu.hk/~byu/papers/C149-ICCAD2022-GPU-DRC.pdf#page=7
+ASP-DAC 2024 Technical Program	https://www.aspdac.com/aspdac2024/archive/program/program_abst.html
+3F-2 (Time: 15:55 - 16:20)	https://www.aspdac.com/aspdac2024/technical_program/ASP-DAC%202024%20Program%20Book.pdf#page=41
+dblp: E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms.	https://dblp.uni-trier.de/rec/conf/aspdac/ZhouWW24.html
+E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms	https://www.researchgate.net/publication/379278061_E2E-Check_End_to_End_GPU-Accelerated_Design_Rule_Checking_with_Novel_Mask_Boolean_Algorithms
+E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms — Lacuna	https://lacuna.tiptreesystems.com/work/e2e-check-end-to-end-gpu-accelerated-design
+E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms	https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202402265373408120
+ASP-DAC 2024 Technical Program	https://tsys.jp/aspdac/2024/program/program.html
+ASP-DAC 2024 Technical Program	https://www.aspdac.com/aspdac2024/archive/program/program.html
+2022 IEEE/ACM International Conference on Computer-Aided Design (ICCAD) Table of Content – SIGDA	https://www.sigda.org/publications/iccad22-toc/
+dblp: ASP-DAC 2024	https://dblp.uni-trier.de/db/conf/aspdac/aspdac2024.html
+E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms - researchr publication authors	https://researchr.org/publication/ZhouWW24-2/authors
+AN 307: Intel® FPGA Design Flow for Xilinx* Users	https://cdrdv2-public.intel.com/715287/an307-683562-715287.pdf#page=45
+Debugging with Reveal Usage Guidelines and Tips	https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD2/FPGA-AN-02060-1-1-Debugging-with-Reveal-Usage-Guidelines-and-Tips.ashx?document_id=53770#page=7
+Microsoft Word - fccmfinal.doc	https://www.princeton.edu/~mrm/ee470/zhenluo_drc_fccm.pdf#page=1
+FPGA Physical Design Rule Check (DRC) Desk Reference (7.0)	https://www.latticesemi.com/-/media/LatticeSemi/Documents/UserManuals/EI/FPGAPhysicalDesignRuleCheckDRCDeskReference.ashx?document_id=5107#page=1
+UltraFast FPGA/SoC Design Methodology Guide | PDF | System On A Chip | Field Programmable Gate Array	https://www.scribd.com/document/949124324/Ug949-Vivado-Design-Methodology-en-Us-2025-1
+AN 307: Intel® FPGA Design Flow for AMD* Xilinx* Users	https://cdrdv2-public.intel.com/787808/an307-683562-787808.pdf#page=45
+Quartus Prime Pro Edition User Guide: Design Recommendations	https://www.intel.com/programmable/technical-pdfs/683082.pdf#page=118
+AN 307: Intel® FPGA Design Flow for AMD* Xilinx* Users PDF document	https://device.report/m/5eac1dd134e54ada5a0e1e712be5ded1a5390d847390b96add6f80352ea4a80c
+Edge-endpoint-based configurable hardware architecture for VLSI layout Design Rule Checking	https://collaborate.princeton.edu/en/publications/edge-endpoint-based-configurable-hardware-architecture-for-vlsi-l/
+UltraFast Design Methodology Guide for FPGAs and SoCs (UG949) - 2025.2 English - Describes the recommended design methodology to achieve efficient utilization of AMD FPGA and SoC device resources, and quicker design implementation and timing closure in the AMD Vivado™ Design Suite. Provides the reasons behind the recommended method to support and enable informed design decisions. - UG949	https://docs.amd.com/r/2025.2-English/ug949-vivado-design-methodology
+Optimizing FPGA Designs with Vivado Reports and Design Rule Checks - YouTube	https://www.youtube.com/watch?v=LdmpvWvwqHQ
+How to run Design Rule Checks (DRC) using IC Validator interactively | Synopsys - YouTube	https://www.youtube.com/watch?v=adUu0aInvtM
+Variable frequency crosstalk noise analysis | Proceedings of the 39th annual Design Automation Conference	https://doi.org/10.1145/513918.514087
+CROSSTALK NOISE ANALYSIS FOR	https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64663/gravkis_1.pdf?sequence=1#page=21
+CROSSTALK NOISE ANALYSIS FOR	https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64663/gravkis_1.pdf?sequence=1#page=22
+D:\IEEE_FINAL\15-1-2010\29TCAD02-Final\tcad-rgandiknota-2035484\tcad-rgandiknota-2035484-proof	https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2017/11/397.pdf#page=1
+CROSSTALK NOISE ANALYSIS FOR	https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64663/gravkis_1.pdf?sequence=1#page=86
+Switching window computation for static timing analysis in presence of crosstalk noise	https://eurekamag.com/research/109/472/109472018.php
+Improved Timing Windows Overlap Check Using Statistical Timing Analysis	https://doi.org/10.1109/VLSID.2011.21
+Variable Frequency Crosstalk Noise Analysis: A Methodology to Guarantee Functionality from dc to fmax	https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/2002/dac02/pdffiles/43_3.pdf#page=1
+Aggressor alignment for worst-case crosstalk noise	https://www.academia.edu/15166897/Aggressor_alignment_for_worst_case_crosstalk_noise
+Variable Frequency Crosstalk Noise Analysis:	https://picture.iczhiku.com/resource/ieee/wHIEaGSAuhGRAXMX.pdf#page=1
+Switching window computation for static timing analysis in presenceof crosstalk noise	https://www.researchgate.net/publication/3883007_Switching_window_computation_for_static_timing_analysis_in_presenceof_crosstalk_noise
+Multi-aggressor relative window method for timing analysis including crosstalk delay degradation	https://www.researchgate.net/publication/3852749_Multi-aggressor_relative_window_method_for_timing_analysis_including_crosstalk_delay_degradation
+Victim alignment in crosstalk aware timing analysis	https://eurekamag.com/research/109/467/109467982.php
+An efficient approach to crosstalk noise analysis at multiple operating modes	https://www.researchgate.net/publication/4053542_An_efficient_approach_to_crosstalk_noise_analysis_at_multiple_operating_modes
+Eliminating false positives in crosstalk noise analysis	https://www.academia.edu/15166891/Eliminating_false_positives_in_crosstalk_noise_analysis
+Accurate crosstalk noise modeling for early signal integrity analysis	https://www.researchgate.net/publication/3224971_Accurate_crosstalk_noise_modeling_for_early_signal_integrity_analysis
+A Crosstalk-Aware Timing Prediction Method in Routing	https://arxiv.org/abs/2403.04145
+Exact zero skew	https://research.ibm.com/publications/exact-zero-skew
+An exact zero-skew clock routing algorithm	https://explore.openaire.eu/search/result?pid=10.1109%2F43.205004
+UST/DME: A Clock Tree Router For General Skew Constraints	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/09a_1.pdf#page=1
+UST/DME: A Clock Tree Router For General Skew Constraints	https://cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/09a_1.pdf#page=1
+IEEE TRANSACTIONS ON COMPUTER-AIDED DESIGN OF I	https://vlsicad.ucsd.edu/Publications/Journals/j22.pdf#page=1
+Exact Zero Skew	https://www.researchgate.net/publication/3508058_Exact_Zero_Skew
+UST/DME: a clock tree router for general skew constraints	https://www.researchgate.net/publication/411781774_USTDME_a_clock_tree_router_for_general_skew_constraints
+UST/DME: A clock tree router for general skew constraints	https://eurekamag.com/research/109/472/109472010.php
+Planar-DME: Improved Planar Zero-Skew Clock Routing With Minimum Pathlength Delay	https://www.cecs.uci.edu/~papers/compendium94-03/papers/1994/eurdac94/pdffiles/d22_3.pdf#page=2
+camera12.dvi	https://vlsicad.ucsd.edu/Publications/Conferences/36/c36.pdf#page=1
+Minimizing Wirelength in Zero and Bounded Skew Clock Trees	https://epubs.siam.org/doi/10.1137/S0895480199352622
+Bounded-Skew Clock and Steiner Routing under Elmore Delay	https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1995/iccad95/pdffiles/01d_3.pdf#page=1
+Bounded-skew clock and Steiner routing	https://calendar.eurekamag.com/research/082/171/082171001.php
+Pattern-matching-based X-architecture zero-skew clock tree construction with X-Flip technique and via delay consideration	https://www.sciencedirect.com/science/article/pii/S0167926010000581
+An exact zero-skew clock routing algorithm	https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=4698845
+Planar-DME: a single-layer zero-skew clock tree router	https://www.academia.edu/53154336/Planar_DME_a_single_layer_zero_skew_clock_tree_router
+Process variation aware clock tree routing | Proceedings of the 2003 international symposium on Physical design	https://doi.org/10.1145/640000.640037
+Beyond No-Good Benders Cuts: Exact Realizability for Discretely Tunable Clock Trees	https://arxiv.org/abs/2610.07600
+Lecture 37: Clock Routing Algorithms – III - YouTube	https://www.youtube.com/watch?v=RqHRPdauoWM
+Exact Zero Skew Algorithm - YouTube	https://www.youtube.com/watch?v=HsD9OKNIcCA
+Clock skew	https://en.wikipedia.org/wiki/Clock_skew
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v18.pdf#page=67
+# ICCAD 2026 Block Schedule – Tuesday	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v17.pdf#page=28
+# Technical Program – Nov 9	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=36
+Publications - SLD	https://sld.cs.columbia.edu/pub_year.html
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v18.pdf#page=68
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v18.pdf#page=86
+Presentation – 63dac.conference-program.com	https://63dac.conference-program.com/presentation/?id=RESEARCH1080&sess=sess164
+ICCAD 2026: EDA Agents Started Rewriting the Tools	https://www.vlsi.kr/en/iccad-2026-agentic-eda-en/
+X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms	https://personal.hkust-gz.edu.cn/yuzhema/papers/C27-ICCAD2022-GPU-DRC.pdf#page=1
+ICCAD 2026 Program Analysis · AI Agents Have Started Rewriting Design Tools | SemiHub	https://semihub.io/en/blog/iccad-2026-guide.html
+Publications | Vidya A. Chhabria	https://faculty.engineering.asu.edu/vidyachhabria/publications
+ICCAD 2026 Paper Review: Design Automation Where LLM Output Is Checked by a Solver | SemiHub	https://semihub.io/en/blog/iccad-2026-recap.html
+Digital-on-top Physical Verification (Fullchip LVS/DRC) - Part 1 - YouTube	https://www.youtube.com/watch?v=Hq6QD8aX2Q0
+GPU-Friendly Floating Random Walk Algorithm for Capacitance Extraction of VLSI Interconnects	https://numbda.cs.tsinghua.edu.cn/papers/date13.pdf#page=1
+Accelerated floating random walk algorithm for the electrostatic computation with 3-D rectilinear-shaped conductors	https://numbda.cs.tsinghua.edu.cn/papers/smpt13.pdf#page=1
+the FRW based capacitance solver, a program set called	https://numbda.cs.tsinghua.edu.cn/papers/asicon13.pdf#page=1
+Accelerated floating random walk algorithm for the electrostatic computation with 3-D rectilinear-shaped conductors	https://cseweb.ucsd.edu/~hazhuang/papers/smpt13.pdf#page=17
+GPU-Friendly Floating Random Walk Algorithm for Capacitance Extraction of VLSI Interconnects	https://numbda.cs.tsinghua.edu.cn/papers/date13.pdf#page=5
+面向集成电路电容提取与热分析的GPU并行算法研究	https://numbda.cs.tsinghua.edu.cn/team/zhaiky_thesis.pdf#page=8
+Utilizing Macromodels in Floating Random Walk Based Capacitance Extraction for Nanometer Integrated Circuits	https://math.nist.gov/mcsd/Seminars/2016/2016-05-23-Yu.html
+GPU-Friendly Floating Random Walk Algorithm for Capacitance Extraction of VLSI Interconnects	https://www.researchgate.net/publication/261040249_GPU-Friendly_Floating_Random_Walk_Algorithm_for_Capacitance_Extraction_of_VLSI_Interconnects
+Efficient Techniques for Handling Large Nets in Capacitance Extraction Based on Floating Random Walk	https://www.jcad.cn/en/article/Y2022/I4/491
+GPU-friendly floating random walk algorithm for capacitance extraction of VLSI interconnects	https://scispace.com/papers/gpu-friendly-floating-random-walk-algorithm-for-capacitance-21wau117bm
+Accelerated floating random walk algorithm for the electrostatic computation with 3-D rectilinear-shaped conductors	https://www.sciencedirect.com/science/article/pii/S1569190X13000063
+Improved pre-characterization method for the random walk based capacitance extraction of multi-dielectric VLSI interconnects	https://onlinelibrary.wiley.com/doi/10.1002/jnm.2042
+dblp: GPU-friendly floating random walk algorithm for capacitance extraction of VLSI interconnects.	https://dblp1.uni-trier.de/rec/conf/date/ZhaiYZ13.html
+GPU-Friendly Floating Random Walk Algorithm for Capacitance Extraction of VLSI Interconnects	https://www.academia.edu/10690457/GPU_Friendly_Floating_Random_Walk_Algorithm_for_Capacitance_Extraction_of_VLSI_Interconnects
+Performance of random-walk capacitance extractors for IC interconnects: A numerical study	https://www.sciencedirect.com/science/article/abs/pii/S0038110197002839
+GPU-Friendly Floating Random Walk Algorithm for Capacitance ...	https://www.yumpu.com/en/document/view/52624793/gpu-friendly-floating-random-walk-algorithm-for-capacitance-
+RWCap: A Floating Random Walk Solver for 3-D Capacitance Extraction of Very-Large-Scale Integration Interconnects	https://www.researchgate.net/publication/251506450_RWCap_A_Floating_Random_Walk_Solver_for_3-D_Capacitance_Extraction_of_Very-Large-Scale_Integration_Interconnects
+Efficient FRW Transitions via Stochastic Finite Differences for Handling Non-Stratified Dielectrics	https://arxiv.org/abs/2507.09730
+Efficient Multi-Layer Pattern Matching for VLSI Layouts via Geometric Hashing	https://eurekamag.com/research/110/632/110632531.php
+ASP-DAC 2024 CFP	https://www.aspdac.com/aspdac2026/pdf/ASPDAC2026-CFP_CFD_v3.pdf#page=1
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=87
+ASP-DAC 2026 Full Program	https://www.aspdac.com/aspdac2026/program/agenda_overview.html
+DAC 2026 论文集 - 计算机体系结构论文	https://xuanway.github.io/paperhub/DAC/2026/
+# 31st Asia and South Pacific Design Automation Conference	https://www.aspdac.com/aspdac2026/pdf/ASP-DAC_2026_Full_Program.pdf#page=38
+When FPGA Meets Dataflow Analysis: An Explorative Step	https://dl.acm.org/doi/pdf/10.1145/3839508?download=true#page=4
+When FPGA Meets Dataflow Analysis: An Explorative Step	https://dl.acm.org/doi/pdf/10.1145/3839508?download=true#page=13
+ST-Flow: A Hardware Compiler for Automating Spatial-Temporal Dataflow Acceleration	https://pact2026.github.io/program/papers/pact26-final240.pdf#page=1
+3D-printed F-14 Tomcat uses an FPGA recreation of the 'world's first microprocessor' - CADC's MP944 chip controls the fighter's swing-wing system, among other things	https://www.tomshardware.com/pc-components/cpus/3d-printed-f-14-tomcat-uses-an-fpga-recreation-of-the-worlds-first-microprocessor-cadcs-mp944-chip-controls-the-fighters-swing-wing-system-among-other-things
+# Technical Program – Nov 10	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v17.pdf#page=68
+关于我院张泽旭赴美国旧金山参加ACM计算机辅助设计国际会议成果报告的公示-计算机与大数据学院/软件学院	https://ccds.fzu.edu.cn/info/1148/12088.htm
+realize about 50% reduction of the antenna size, but results in low impedance for the coaxial cable loaded monopole antenna.	https://piers.org/pierspublications/PIERS2009MoscowProceedings02.pdf#page=360
+Progress In Electromagnetics Research Symposium Proceedings, Moscow, Russia, August 18–21, 2009 863	https://piers.org/pierspublications/PIERS2009MoscowProceedings02.pdf#page=359
+PIERS Proceedings, Moscow, Russia, August 18–	https://piers.org/pierspublications/PIERS2009MoscowProceedings02.pdf#page=358
+Double-folded monopole antenna using parallel line or coaxial line	https://www.researchgate.net/publication/3356041_Double-folded_monopole_antenna_using_parallel_line_or_coaxial_line
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/f0/1f/f01fcb7fd9b1a5b898fc1c9daf8f9bd1db75b3f8ee936ce1e8c4907bce9420a9.pdf#page=8
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://borowiecki.dev/pdf/2512.04527#page=8
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://www.researchgate.net/publication/398356921_FLEX_Leveraging_FPGA-CPU_Synergy_for_Mixed-Cell-Height_Legalization_Acceleration
+FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://borowiecki.dev/pdf/2512.04527#page=10
+[Papierüberprüfung] FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://www.themoonlight.io/de/review/flex-leveraging-fpga-cpu-synergy-for-mixed-cell-height-legalization-acceleration
+2025 International Symposium on Physical Design (ISPD) Table of Content – SIGDA	https://www.sigda.org/publications/ispd-25-toc/
+[Literature Review] FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://www.themoonlight.io/en/review/flex-leveraging-fpga-cpu-synergy-for-mixed-cell-height-legalization-acceleration
+Programme | DATE 2022	https://date22.date-conference.com/programme
+[論文評述] FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://www.themoonlight.io/tw/review/flex-leveraging-fpga-cpu-synergy-for-mixed-cell-height-legalization-acceleration
+dblp: International Symposium on Physical Design 2025	https://dblp.dagstuhl.de/db/conf/ispd/ispd2025.html
+Cell-Flex Metrics for Designing Optimal Standard Cell Layout with Enhanced Cell Layout Flexibility | Proceedings of the 2025 International Symposium on Physical Design	https://doi.org/10.1145/3698364.3705344
+[Revue de papier] FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration	https://www.themoonlight.io/fr/review/flex-leveraging-fpga-cpu-synergy-for-mixed-cell-height-legalization-acceleration
+Cell-Flex Metrics for Designing Optimal	https://ispd.cc/ispd2026/slides/2025/protected/11_1_slides.pdf#page=1
+Bei Yu 0001 · Demo Data from VLDB 2026	https://taxoreview.com/v/1/lake/expert/dblp%3A28/4556-1
+dblp: International Symposium on Physical Design 2025	https://dblp.org/db/conf/ispd/ispd2025.html
+NextGen Implementation Plan, 2013	https://www.faa.gov/sites/faa.gov/files/2022-06/NextGen_Implementation_Plan_2013.pdf#page=94
+Learning Point Clouds in EDA	https://www.cse.cuhk.edu.hk/~byu/papers/C116-ISPD2021-PointCloud.pdf#page=8
+Publications | VAST lab	https://vast.cs.ucla.edu/node/18
+Publications | VAST lab	https://jc1.cs.ucla.edu/node/18
+OpenDRC: An Efficient Open-Source Design Rule Checking	https://personal.hkust-gz.edu.cn/yuzhema/papers/C29-DAC2023-OpenDRC.pdf#page=5
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration	https://research.cuhk.edu.hk/en/publications/opendrc-an-efficient-open-source-design-rule-checking-engine-with-2/
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration	https://researchportal.hkust.edu.hk/en/publications/opendrc-an-efficient-open-source-design-rule-checking-engine-with-2/
+Table 6.4: Runtime comparisons for inter-polygon design rule checks.	https://www.cse.cuhk.edu.hk/~byu/papers/PHD-thesis-2023-Zhuolun-He.pdf#page=140
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration	https://leozheng.tech/papers/C3-DAC%2723-OpenDRC.pdf#page=1
+GPU device memory. Depending on the complexity of each polygon or polygon pair, OpenDRC selects either a brute-force executor or a sweepline executor. For smaller tasks, parallel threads are launched for each polygon (or pair), in which edge pairs are enumerated and checked. For larger tasks, a parallel sweepline algorithm is performed, which is similar to the one described in X-Check [12]: firstly, a parallel scan determines the check range of each edge; then parallel threads are launched to perform the check between an edge and all other edges within its check range. Although these two steps can be combined theoretically, separating them into two kernel launches enables efficient kernel code optimization (viz. for loops versus while loops).	https://www.cse.cuhk.edu.hk/~byu/papers/C172-DAC2023-OpenDRC.pdf#page=4
+Publications - Yihang Zuo	https://zyh0911.github.io/publications
+dblp: OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration.	https://dblp.org/rec/conf/dac/HeZJZMY23.html
+Homepage - Yihang Zuo	https://zyh0911.github.io/
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine…	https://lacuna.tiptreesystems.com/work/opendrc-an-efficient-open-source-design-rule-checking
+dblp: OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration.	https://dblp.uni-trier.de/rec/conf/dac/HeZJZMY23.html
+Presentation – 60 DAC	https://60dac.conference-program.com/presentation/?id=RESEARCH1293&sess=sess139
+Publications | Zhuolun (Leon) He	https://eda.cs.tsinghua.edu.cn/~zlhe/publications/
+OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration	https://www.researchgate.net/publication/373970847_OpenDRC_An_Efficient_Open-Source_Design_Rule_Checking_Engine_with_Hierarchical_GPU_Acceleration
+GitHub - opendrc/opendrc: A Design Rule Checker with GPU Acceleration · GitHub	https://github.com/opendrc/opendrc

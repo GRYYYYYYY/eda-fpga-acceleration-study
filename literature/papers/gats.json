@@ -1,0 +1,389 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        13
+      ]
+    ],
+    "date-time": "2026-11-13T22:12:16Z",
+    "timestamp": 1794607936377,
+    "version": "4.9.1"
+  },
+  "publisher-location": "Singapore",
+  "reference-count": 18,
+  "publisher": "Springer Singapore",
+  "isbn-type": [
+    {
+      "value": "9789811397820",
+      "type": "print"
+    },
+    {
+      "value": "9789811397837",
+      "type": "electronic"
+    }
+  ],
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            8,
+            8
+          ]
+        ],
+        "date-time": "2019-08-08T00:00:00Z",
+        "timestamp": 1565222400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2020
+      ]
+    ]
+  },
+  "DOI": "10.1007/978-981-13-9783-7_55",
+  "type": "book-chapter",
+  "created": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        7
+      ]
+    ],
+    "date-time": "2019-08-07T22:05:19Z",
+    "timestamp": 1565215519000
+  },
+  "page": "673-684",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+    "GPU-Accelerated Batch Electromechanical Transient Simulation of Power System"
+  ],
+  "prefix": "10.1007",
+  "author": [
+    {
+      "given": "Yi",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Licheng",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ziheng",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yanjun",
+      "family": "Feng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        8
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "55_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "334",
+      "DOI": "10.17775/CSEEJPES.2017.00650",
+      "volume": "3",
+      "author": "Y Shu",
+      "year": "2017",
+      "unstructured": "Shu Y, Zhang W, Zhou X et al (2017) Analysis and recommendations for the adaptability of China’s power system security and stability relevant standards. CSEE J Power Energy Syst 3:334–339",
+      "journal-title": "CSEE J Power Energy Syst"
+    },
+    {
+      "key": "55_CR2",
+      "first-page": "47",
+      "volume": "34",
+      "author": "L Zhao",
+      "year": "2008",
+      "unstructured": "Zhao L, Guo Q, Qin Q et al (2008) Analysis of stability characteristics of UHV synchronous power grid. Proc CSEE 34:47–51",
+      "journal-title": "Proc CSEE"
+    },
+    {
+      "key": "55_CR3",
+      "unstructured": "Yu Y, Chen L (1988) Power system safety and stability, 1st edn. Science Press, Beijing (1988)"
+    },
+    {
+      "key": "55_CR4",
+      "volume-title": "Direct method analysis of power system stability analysis",
+      "author": "H Shao",
+      "year": "1991",
+      "unstructured": "Shao H (1991) Direct method analysis of power system stability analysis, 1st edn. Water Resources and Electric Power Press, Beijing",
+      "edition": "1"
+    },
+    {
+      "key": "55_CR5",
+      "first-page": "82",
+      "volume": "19",
+      "author": "Y Chen",
+      "year": "2017",
+      "unstructured": "Chen Y, Song Y, Huang S et al (2017) GPU-based techniques of parallel electromagnetic transient simulation for large-scale distribution network. Autom Electr Power Syst 19:82–88",
+      "journal-title": "Autom Electr Power Syst"
+    },
+    {
+      "key": "55_CR6",
+      "first-page": "82",
+      "volume": "10",
+      "author": "M Wang",
+      "year": "2018",
+      "unstructured": "Wang M, Chen Y, Huang S et al (2018) Power flow computation method for large-scale ill-conditioned systems applied to CPU and GPU coordination architecture. Autom Electr Power Syst 10:82–86",
+      "journal-title": "Autom Electr Power Syst"
+    },
+    {
+      "key": "55_CR7",
+      "first-page": "113",
+      "volume": "6",
+      "author": "J Zhao",
+      "year": "2018",
+      "unstructured": "Zhao J, Liu J, Li P et al (2018) GPU based parallel algorithm oriented to exponential integration method for electromagnetic transient simulation. Autom Electr Power Syst 6:113–119",
+      "journal-title": "Autom Electr Power Syst"
+    },
+    {
+      "key": "55_CR8",
+      "first-page": "177",
+      "volume": "2",
+      "author": "W Xue",
+      "year": "2002",
+      "unstructured": "Xue W, Wu S, Wang X et al (2002) Research progress on parallel algorithm for power system transient stability simulation. J Syst Simul 2:177–182",
+      "journal-title": "J Syst Simul"
+    },
+    {
+      "key": "55_CR9",
+      "first-page": "39",
+      "volume": "8",
+      "author": "W Xue",
+      "year": "2003",
+      "unstructured": "Xue W, Wu S, Wang X et al (2003) Parallel simulation of large scale power system transient process based on cluster machine. Proc CSEE 8:39–44",
+      "journal-title": "Proc CSEE"
+    },
+    {
+      "key": "55_CR10",
+      "unstructured": "Wu JQ, Bose A, Huang JA et al (1995) Parallel implementation of power system transient stability analysis. IEEE Trans Power Syst (3):1226–1233"
+    },
+    {
+      "key": "55_CR11",
+      "first-page": "615",
+      "volume": "6",
+      "author": "KW Chan",
+      "year": "2001",
+      "unstructured": "Chan KW (2001) Parallel algorithms for direct solution of large sparse power system matrix equations. IEE Proc C: Gener Transm Distrib 6:615–622",
+      "journal-title": "IEE Proc C: Gener Transm Distrib"
+    },
+    {
+      "key": "55_CR12",
+      "unstructured": "Su X, Mao C, Lu J (2002) Parallel power flow calculation for diagonal block plus edge model. Power Syst Technol (1):22–25"
+    },
+    {
+      "key": "55_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "1080",
+      "DOI": "10.1109/TPAS.1979.319271",
+      "volume": "3",
+      "author": "FL Alvarado",
+      "year": "1979",
+      "unstructured": "Alvarado FL (1979) Parallel solution of transient problems by trapezoidal integration. IEEE Trans Power Appar Syst 3:1080–1090",
+      "journal-title": "IEEE Trans Power Appar Syst"
+    },
+    {
+      "key": "55_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "637",
+      "DOI": "10.1109/59.317680",
+      "volume": "2",
+      "author": "GP Granelli",
+      "year": "1994",
+      "unstructured": "Granelli GP, Montagna M, La Scala M et al (1994) Relaxation-Newton methods for transient stability analysis on a vector/parallel computer. IEEE Trans Power Syst 2:637–643",
+      "journal-title": "IEEE Trans Power Syst"
+    },
+    {
+      "key": "55_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "1168",
+      "DOI": "10.1109/59.99367",
+      "volume": "4",
+      "author": "M Scala La",
+      "year": "1990",
+      "unstructured": "La Scala M, Brucoli M, Torelli F et al (1990) A Gauss-Jacobi-Block-Newton method for Parallel transient stability analysis (of power systems). IEEE Trans Power Syst 4:1168–1177",
+      "journal-title": "IEEE Trans Power Syst"
+    },
+    {
+      "key": "55_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "715",
+      "DOI": "10.1109/59.76717",
+      "volume": "2",
+      "author": "M Scala La",
+      "year": "1991",
+      "unstructured": "La Scala M, Sbrissai R, Torelli F (1991) A pipelined-in-time parallel algorithm for transient stability analysis. IEEE Trans Power Syst 2:715–722",
+      "journal-title": "IEEE Trans Power Syst"
+    },
+    {
+      "key": "55_CR17",
+      "first-page": "1",
+      "volume": "2",
+      "author": "Y Tang",
+      "year": "1997",
+      "unstructured": "Tang Y (1997) Power system stability calculation implicit integration. Power Syst Technol 2:1–3",
+      "journal-title": "Power Syst Technol"
+    },
+    {
+      "key": "55_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "12",
+      "DOI": "10.1109/TPWRS.2010.2051168",
+      "volume": "1",
+      "author": "RD Zimmerman",
+      "year": "2011",
+      "unstructured": "Zimmerman RD, Murillo-Sánchez CE, Thomas RJ (2011) MATPOWER: steady-state operations, planning, and analysis tools for power systems research and education. IEEE Trans Power Syst 1:12–19",
+      "journal-title": "IEEE Trans Power Syst"
+    }
+  ],
+  "container-title": [
+    "Lecture Notes in Electrical Engineering",
+    "Proceedings of PURPLE MOUNTAIN FORUM 2019-International Forum on Smart Grid Protection and Control"
+  ],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://link.springer.com/content/pdf/10.1007/978-981-13-9783-7_55",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        7
+      ]
+    ],
+    "date-time": "2019-08-07T22:16:54Z",
+    "timestamp": 1565216214000
+  },
+  "score": 29.30073,
+  "resource": {
+    "primary": {
+      "URL": "http://link.springer.com/10.1007/978-981-13-9783-7_55"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        8
+      ]
+    ]
+  },
+  "ISBN": [
+    "9789811397820",
+    "9789811397837"
+  ],
+  "references-count": 18,
+  "URL": "https://doi.org/10.1007/978-981-13-9783-7_55",
+  "relation": {
+    "is-part-of": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1007/978-981-13-9783-7",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1876-1100",
+    "1876-1119"
+  ],
+  "issn-type": [
+    {
+      "value": "1876-1100",
+      "type": "print"
+    },
+    {
+      "value": "1876-1119",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "8 August 2019",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    }
+  ],
+  "match": 0.6338028169014085
+}

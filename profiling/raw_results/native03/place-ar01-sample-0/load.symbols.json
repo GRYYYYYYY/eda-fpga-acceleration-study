@@ -1,0 +1,10 @@
+[
+  [
+    "libc.so.6",
+    4
+  ],
+  [
+    "odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",
+    1
+  ]
+]

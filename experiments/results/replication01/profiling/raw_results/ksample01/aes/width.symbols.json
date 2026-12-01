@@ -1,0 +1,62 @@
+[
+  [
+    "libc.so.6",
+    11
+  ],
+  [
+    "db::Edge2EdgeCheckBase::add(db::edge<int> const*, unsigned long, db::edge<int> const*, unsigned long)",
+    9
+  ],
+  [
+    "std::_Rb_tree<std::pair<db::edge<int>, unsigned long>, std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long>, std::_Select1st<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> >, std::less<std::pair<db::edge<int>, unsigned long> >, std::allocator<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> > >::find(std::pair<db::edge<int>, unsigned long> const&)",
+    5
+  ],
+  [
+    "db::euclidian_near_part_of_edge(db::zero_distance_mode, unsigned int, db::edge<int> const&, db::edge<int> const&, db::edge<int>*)",
+    5
+  ],
+  [
+    "lib_edt.cpython-310-x86_64-linux-gnu.so",
+    5
+  ],
+  [
+    "db::edge<int>::intersect_point(db::edge<int> const&) const",
+    5
+  ],
+  [
+    "db::Edge2EdgeCheckBase::finish(db::edge<int> const*, unsigned long)",
+    4
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "db::layer_op<db::object_with_properties<db::user_object<int> >, db::unstable_layer_tag>::redo(db::Shapes*)",
+    3
+  ],
+  [
+    "db::edge<int>::operator<(db::edge<int> const&) const",
+    2
+  ],
+  [
+    "void std::vector<db::edge_pair<int>, std::allocator<db::edge_pair<int> > >::_M_realloc_append<db::edge_pair<int> const&>(db::edge_pair<int> const&)",
+    1
+  ],
+  [
+    "db::EdgeRelationFilter::EdgeRelationFilter(db::edge_relation_type, unsigned int, db::EdgesCheckOptions const&)",
+    1
+  ],
+  [
+    "db::EdgeRelationFilter::check(db::edge<int> const&, db::edge<int> const&, db::edge_pair<int>*) const",
+    1
+  ],
+  [
+    "db::poly2poly_check<db::polygon<int> >::single(db::polygon<int> const&, unsigned long)",
+    1
+  ],
+  [
+    "lib_db.cpython-310-x86_64-linux-gnu.so",
+    1
+  ]
+]

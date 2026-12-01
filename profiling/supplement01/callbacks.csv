@@ -1,0 +1,13 @@
+design,site,calls,observed,estimate_median_ms,estimate_min_ms,estimate_max_ms
+gcd,computeResDist_call,4905,77,1.7492,1.7447,1021.6722
+gcd,measureDiagOU,4920,64,6.4907,6.4754,6.9227
+gcd,computeAndStoreRC,5007,63,8.9485,8.8237,8.9521
+gcd,measureRC,5007,82,12.2676,12.1914,12.4083
+aes,computeResDist_call,336113,5296,147.9013,147.7311,151.8502
+aes,measureDiagOU,363122,5749,637.2702,635.9522,644.557
+aes,computeAndStoreRC,371449,5857,921.5121,917.8927,926.4546
+aes,measureRC,371449,5774,1183.9921,1176.3872,1186.4594
+ibex,computeResDist_call,296729,4717,127.9847,127.6883,128.321
+ibex,measureDiagOU,324251,5123,659.2357,657.3822,668.4824
+ibex,computeAndStoreRC,338555,5303,883.2399,874.6131,890.1382
+ibex,measureRC,338555,5225,1125.0128,1108.2572,1127.0869

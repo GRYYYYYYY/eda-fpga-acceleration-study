@@ -1,0 +1,299 @@
+#Timing report of worst 8 path(s)
+# Unit scale: 1e-09 seconds
+# Output precision: 3
+
+#Path 1
+Startpoint: i_2_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_7_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_2_.inpad[0] (.input)                                           0.000     0.000
+n_n844.in[1] (.names)                                            0.496     0.496
+n_n844.out[0] (.names)                                           0.397     0.893
+[1630].in[0] (.names)                                            0.621     1.515
+[1630].out[0] (.names)                                           0.261     1.776
+[519].in[3] (.names)                                             0.620     2.396
+[519].out[0] (.names)                                            0.261     2.657
+n_n1256.in[1] (.names)                                           0.100     2.757
+n_n1256.out[0] (.names)                                          0.397     3.154
+[6704].in[1] (.names)                                            0.334     3.487
+[6704].out[0] (.names)                                           0.263     3.750
+n_n1221.in[3] (.names)                                           0.475     4.225
+n_n1221.out[0] (.names)                                          0.397     4.622
+o_7_.in[0] (.names)                                              0.475     5.096
+o_7_.out[0] (.names)                                             0.173     5.269
+out:o_7_.outpad[0] (.output)                                     0.473     5.742
+data arrival time                                                          5.742
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -5.742
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -5.742
+
+
+#Path 2
+Startpoint: i_10_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_4_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_10_.inpad[0] (.input)                                          0.000     0.000
+n_n773.in[0] (.names)                                            0.894     0.894
+n_n773.out[0] (.names)                                           0.397     1.291
+[725].in[1] (.names)                                             0.475     1.765
+[725].out[0] (.names)                                            0.261     2.026
+[7167].in[1] (.names)                                            0.334     2.360
+[7167].out[0] (.names)                                           0.398     2.758
+n_n962.in[2] (.names)                                            0.334     3.091
+n_n962.out[0] (.names)                                           0.398     3.489
+[7337].in[1] (.names)                                            0.625     4.114
+[7337].out[0] (.names)                                           0.261     4.375
+o_4_.in[1] (.names)                                              0.479     4.854
+o_4_.out[0] (.names)                                             0.263     5.117
+out:o_4_.outpad[0] (.output)                                     0.373     5.489
+data arrival time                                                          5.489
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -5.489
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -5.489
+
+
+#Path 3
+Startpoint: i_6_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_3_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_6_.inpad[0] (.input)                                           0.000     0.000
+n_n699.in[2] (.names)                                            0.755     0.755
+n_n699.out[0] (.names)                                           0.397     1.152
+[7030].in[2] (.names)                                            0.598     1.750
+[7030].out[0] (.names)                                           0.263     2.013
+[7032].in[2] (.names)                                            0.100     2.113
+[7032].out[0] (.names)                                           0.173     2.286
+[7040].in[3] (.names)                                            0.480     2.766
+[7040].out[0] (.names)                                           0.261     3.027
+[7065].in[2] (.names)                                            0.455     3.482
+[7065].out[0] (.names)                                           0.263     3.745
+o_3_.in[1] (.names)                                              0.477     4.222
+o_3_.out[0] (.names)                                             0.398     4.620
+out:o_3_.outpad[0] (.output)                                     0.669     5.289
+data arrival time                                                          5.289
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -5.289
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -5.289
+
+
+#Path 4
+Startpoint: i_10_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_5_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_10_.inpad[0] (.input)                                          0.000     0.000
+n_n651.in[0] (.names)                                            0.742     0.742
+n_n651.out[0] (.names)                                           0.398     1.140
+[6925].in[1] (.names)                                            0.705     1.844
+[6925].out[0] (.names)                                           0.261     2.105
+[1221].in[2] (.names)                                            0.100     2.205
+[1221].out[0] (.names)                                           0.261     2.466
+n_n1128.in[2] (.names)                                           0.604     3.070
+n_n1128.out[0] (.names)                                          0.397     3.467
+[6938].in[2] (.names)                                            0.100     3.567
+[6938].out[0] (.names)                                           0.398     3.965
+o_5_.in[1] (.names)                                              0.621     4.586
+o_5_.out[0] (.names)                                             0.263     4.849
+out:o_5_.outpad[0] (.output)                                     0.398     5.247
+data arrival time                                                          5.247
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -5.247
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -5.247
+
+
+#Path 5
+Startpoint: i_8_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_2_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_8_.inpad[0] (.input)                                           0.000     0.000
+n_n35.in[0] (.names)                                             0.929     0.929
+n_n35.out[0] (.names)                                            0.397     1.326
+[6512].in[1] (.names)                                            0.604     1.929
+[6512].out[0] (.names)                                           0.263     2.192
+n_n881.in[3] (.names)                                            0.450     2.642
+n_n881.out[0] (.names)                                           0.398     3.040
+n_n874.in[1] (.names)                                            0.475     3.514
+n_n874.out[0] (.names)                                           0.261     3.775
+o_2_.in[0] (.names)                                              0.334     4.109
+o_2_.out[0] (.names)                                             0.397     4.506
+out:o_2_.outpad[0] (.output)                                     0.542     5.048
+data arrival time                                                          5.048
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -5.048
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -5.048
+
+
+#Path 6
+Startpoint: i_10_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_6_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_10_.inpad[0] (.input)                                          0.000     0.000
+n_n592.in[0] (.names)                                            0.641     0.641
+n_n592.out[0] (.names)                                           0.398     1.039
+[1134].in[2] (.names)                                            0.477     1.516
+[1134].out[0] (.names)                                           0.397     1.913
+n_n1191.in[1] (.names)                                           0.620     2.533
+n_n1191.out[0] (.names)                                          0.398     2.931
+[6991].in[1] (.names)                                            0.100     3.031
+[6991].out[0] (.names)                                           0.082     3.113
+[7001].in[1] (.names)                                            0.334     3.446
+[7001].out[0] (.names)                                           0.398     3.844
+o_6_.in[2] (.names)                                              0.100     3.944
+o_6_.out[0] (.names)                                             0.082     4.026
+out:o_6_.outpad[0] (.output)                                     0.617     4.643
+data arrival time                                                          4.643
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -4.643
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -4.643
+
+
+#Path 7
+Startpoint: i_13_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_1_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_13_.inpad[0] (.input)                                          0.000     0.000
+[319].in[2] (.names)                                             0.721     0.721
+[319].out[0] (.names)                                            0.398     1.119
+[1867].in[2] (.names)                                            0.553     1.672
+[1867].out[0] (.names)                                           0.397     2.069
+n_n860.in[0] (.names)                                            0.337     2.406
+n_n860.out[0] (.names)                                           0.398     2.804
+o_1_.in[0] (.names)                                              0.595     3.398
+o_1_.out[0] (.names)                                             0.263     3.661
+out:o_1_.outpad[0] (.output)                                     0.349     4.010
+data arrival time                                                          4.010
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -4.010
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -4.010
+
+
+#Path 8
+Startpoint: i_7_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_0_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_7_.inpad[0] (.input)                                           0.000     0.000
+[386].in[1] (.names)                                             0.548     0.548
+[386].out[0] (.names)                                            0.397     0.945
+[6537].in[1] (.names)                                            0.289     1.234
+[6537].out[0] (.names)                                           0.398     1.632
+o_0_.in[1] (.names)                                              0.100     1.732
+o_0_.out[0] (.names)                                             0.397     2.129
+out:o_0_.outpad[0] (.output)                                     0.350     2.480
+data arrival time                                                          2.480
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -2.480
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -2.480
+
+
+#End of timing report

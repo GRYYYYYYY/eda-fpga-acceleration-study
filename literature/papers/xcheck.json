@@ -1,0 +1,314 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        23
+      ]
+    ],
+    "date-time": "2026-10-23T12:00:23Z",
+    "timestamp": 1792756823707,
+    "version": "4.5.0"
+  },
+  "reference-count": 20,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            22
+          ]
+        ],
+        "date-time": "2024-01-22T00:00:00Z",
+        "timestamp": 1705881600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            22
+          ]
+        ],
+        "date-time": "2024-01-22T00:00:00Z",
+        "timestamp": 1705881600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        1,
+        22
+      ]
+    ]
+  },
+  "DOI": "10.1109/asp-dac58780.2024.10473843",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        25
+      ]
+    ],
+    "date-time": "2024-03-25T19:06:53Z",
+    "timestamp": 1711393613000
+  },
+  "page": "380-385",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+    "E2E-Check: End to End GPU-Accelerated Design Rule Checking with Novel Mask Boolean Algorithms"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Yifei",
+      "family": "Zhou",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Southeast University,National ASIC System Engineering Center,Nanjing,China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zijian",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Southeast University,National ASIC System Engineering Center,Nanjing,China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chao",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Southeast University,National ASIC System Engineering Center,Nanjing,China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1980.1675628"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/274363.274364"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/129902.129906"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.1984.1270061"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/157485.164562"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.489102"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1981.1585410"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1979.1675432"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1985.1585956"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1988.14748"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1990.114863"
+    },
+    {
+      "key": "ref12",
+      "article-title": "A distributed object-oriented design rule checker",
+      "author": "Pais",
+      "year": "2001",
+      "journal-title": "Relatório Técnico NCE"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1006/jpdc.1996.0096"
+    },
+    {
+      "issue": "52",
+      "key": "ref14",
+      "first-page": "1",
+      "article-title": "X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms",
+      "volume-title": "Proceedings of the 41st IEEE/ACM International Conference on Computer-Aided Design (ICCAD ’22)",
+      "author": "He"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cad.2010.06.008"
+    },
+    {
+      "key": "ref16",
+      "volume-title": "Graphics Gems IV (IBM version)",
+      "author": "Weiler",
+      "year": "1994"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1137/1.9781611975499.13"
+    },
+    {
+      "key": "ref18",
+      "volume-title": "KLayout"
+    },
+    {
+      "key": "ref19",
+      "first-page": "1",
+      "article-title": "Toward an open-source digital flow: First learnings from the openroad project",
+      "volume-title": "Proceedings of the 56th Annual Design Automation Conference 2019 (DAC ’19)",
+      "author": "AJAYI"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSE.2007.44"
+    }
+  ],
+  "event": {
+    "name": "2024 29th Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "location": "Incheon, Korea, Republic of",
+    "start": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          22
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          25
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2024 29th Asia and South Pacific Design Automation Conference (ASP-DAC)"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx7/10473777/10473787/10473843.pdf?arnumber=10473843",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        26
+      ]
+    ],
+    "date-time": "2024-03-26T22:02:47Z",
+    "timestamp": 1711490567000
+  },
+  "score": 45.88075,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/10473843/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        1,
+        22
+      ]
+    ]
+  },
+  "references-count": 20,
+  "URL": "https://doi.org/10.1109/asp-dac58780.2024.10473843",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        1,
+        22
+      ]
+    ]
+  },
+  "match": 0.7294117647058823
+}

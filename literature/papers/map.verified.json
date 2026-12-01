@@ -1,0 +1,432 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        12
+      ]
+    ],
+    "date-time": "2026-05-12T15:35:10Z",
+    "timestamp": 1778600110208,
+    "version": "3.51.4"
+  },
+  "reference-count": 29,
+  "publisher": "Wiley",
+  "issue": "25",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            14
+          ]
+        ],
+        "date-time": "2023-09-14T00:00:00Z",
+        "timestamp": 1694649600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "onlinelibrary.wiley.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Concurrency and Computation"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        15
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Summary</jats:title><jats:p>We introduce a new model for the task mapping problem to aid in the systematic design of algorithms for heterogeneous systems including, but not limited to, CPUs, GPUs, and FPGAs. A special focus is set on the communication between the devices, its influence on parallel execution, as well as on device\u2010specific differences regarding parallelizability and streamability. We give a comprehensive description on how a given task mapping can be abstractly evaluated including mappings to dataflow\u2010based hardware accelerators. We show how this model can be utilized in different system design phases and present two novel mixed\u2010integer linear programs to demonstrate the usage of the model, showing significant improvements compared to pure CPU mapping for randomly generated task graphs. To the best of our knowledge, we present the first ILP for task mapping that considers pipelining effects when streaming tasks on an FPGA.</jats:p>",
+  "DOI": "10.1002/cpe.7909",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        15
+      ]
+    ],
+    "date-time": "2023-09-15T04:24:40Z",
+    "timestamp": 1694751880000
+  },
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+    "A comprehensive modeling approach for the task mapping problem in heterogeneous systems with dataflow processing units"
+  ],
+  "prefix": "10.1002",
+  "volume": "35",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-2713-2842",
+      "authenticated-orcid": false,
+      "given": "Martin",
+      "family": "Wilhelm",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Otto\u2010von\u2010Guericke University Magdeburg  Magdeburg Germany"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Hanna",
+      "family": "Geppert",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Otto\u2010von\u2010Guericke University Magdeburg  Magdeburg Germany"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Anna",
+      "family": "Drewes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Otto\u2010von\u2010Guericke University Magdeburg  Magdeburg Germany"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Thilo",
+      "family": "Pionteck",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Otto\u2010von\u2010Guericke University Magdeburg  Magdeburg Germany"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "311",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        14
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_2_10_2_1",
+      "first-page": "145",
+      "volume-title": "Euro\u2010Par 2022: Parallel Processing Workshops: Euro\u2010Par 2022 International Workshops",
+      "author": "Wilhelm M",
+      "year": "2023"
+    },
+    {
+      "key": "e_1_2_10_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2788396"
+    },
+    {
+      "key": "e_1_2_10_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MCSE.2010.69"
+    },
+    {
+      "key": "e_1_2_10_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/99.660313"
+    },
+    {
+      "key": "e_1_2_10_6_1",
+      "series-title": "Lecture Notes in Computer Science",
+      "first-page": "75",
+      "volume-title": "Accelerator Programming Using Directives\u20135th International Workshop, WACCPD 2018",
+      "author": "Gayatri R",
+      "year": "2018"
+    },
+    {
+      "key": "e_1_2_10_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IPDPSW50202.2020.00067"
+    },
+    {
+      "key": "e_1_2_10_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-28596-8_7"
+    },
+    {
+      "key": "e_1_2_10_9_1",
+      "volume-title": "WP505 (v1.1.1), Versal: The First Adaptive Compute Acceleration Platform (ACAP), Tech. Rep",
+      "author": "Xilinx",
+      "year": "2019"
+    },
+    {
+      "key": "e_1_2_10_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3387110"
+    },
+    {
+      "key": "e_1_2_10_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SEAA.2014.29"
+    },
+    {
+      "key": "e_1_2_10_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/HPEC43674.2020.9286211"
+    },
+    {
+      "key": "e_1_2_10_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/RTTAS.2004.1317301"
+    },
+    {
+      "key": "e_1_2_10_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/00207543.2010.538745"
+    },
+    {
+      "key": "e_1_2_10_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.11121/ijocta.01.2020.00796"
+    },
+    {
+      "key": "e_1_2_10_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CITS52676.2021.9618353"
+    },
+    {
+      "key": "e_1_2_10_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/344588.344618"
+    },
+    {
+      "key": "e_1_2_10_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/71.993206"
+    },
+    {
+      "key": "e_1_2_10_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3133219"
+    },
+    {
+      "key": "e_1_2_10_20_1",
+      "first-page": "1",
+      "volume-title": "30th IFIP/IEEE 30th International Conference on Very Large Scale Integration, VLSI\u2010SoC 2022",
+      "author": "Emeretlis A",
+      "year": "2022"
+    },
+    {
+      "key": "e_1_2_10_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SASP.2008.4570793"
+    },
+    {
+      "key": "e_1_2_10_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/HiPC53243.2021.00020"
+    },
+    {
+      "key": "e_1_2_10_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2656207"
+    },
+    {
+      "key": "e_1_2_10_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1049/iet\u2010cdt:20080003"
+    },
+    {
+      "key": "e_1_2_10_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICECS.2011.6122382"
+    },
+    {
+      "key": "e_1_2_10_26_1",
+      "first-page": "263",
+      "article-title": "A comprehensive survey on hardware/software partitioning process in co\u2010design",
+      "volume": "14",
+      "author": "Mhadhbi I",
+      "year": "2016",
+      "journal-title": "Int J Comput Sci Informat Secur"
+    },
+    {
+      "key": "e_1_2_10_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/A:1008832202436"
+    },
+    {
+      "key": "e_1_2_10_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE.2017.7927161"
+    },
+    {
+      "key": "e_1_2_10_29_1",
+      "first-page": "129",
+      "volume-title": "37th IEEE International Conference on Computer Design, ICCD 2019",
+      "author": "Zacharopoulos G",
+      "year": "2019"
+    },
+    {
+      "key": "e_1_2_10_30_1",
+      "unstructured": "Gurobi Optimization LLC.Gurobi optimizer reference manual.2023."
+    }
+  ],
+  "container-title": [
+    "Concurrency and Computation: Practice and Experience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cpe.7909",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        10,
+        18
+      ]
+    ],
+    "date-time": "2023-10-18T07:18:51Z",
+    "timestamp": 1697613531000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/cpe.7909"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        14
+      ]
+    ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+    "issue": "25",
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          15
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1002/cpe.7909"
+  ],
+  "URL": "https://doi.org/10.1002/cpe.7909",
+  "archive": [
+    "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+    "1532-0626",
+    "1532-0634"
+  ],
+  "issn-type": [
+    {
+      "value": "1532-0626",
+      "type": "print"
+    },
+    {
+      "value": "1532-0634",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        14
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2023-01-22",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-08-30",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-09-14",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ],
+  "article-number": "e7909"
+}

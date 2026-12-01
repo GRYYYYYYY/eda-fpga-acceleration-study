@@ -1,0 +1,498 @@
+[
+  [
+    "libc.so.6",
+    84
+  ],
+  [
+    "odb::dbWire::getProperty(int, int&)",
+    39
+  ],
+  [
+    "odb::tmg_conn_search::Impl::searchNext(int*)",
+    36
+  ],
+  [
+    "rcx::Track::getTrackWires(std::vector<rcx::Wire*, std::allocator<rcx::Wire*> >&)",
+    33
+  ],
+  [
+    "rcx::gs::getSeqRow(int, int, int, int&, int&) [clone .part.0]",
+    29
+  ],
+  [
+    "rcx::gs::getSeq(int*, int*, unsigned int, unsigned int, rcx::Array1D<rcx::SEQ*>*)",
+    24
+  ],
+  [
+    "rcx::Track::buildDgContext(rcx::Array1D<rcx::SEQ*>*, std::vector<rcx::Wire*, std::allocator<rcx::Wire*> >&)",
+    19
+  ],
+  [
+    "odb::dbRSeg::getNet()",
+    19
+  ],
+  [
+    "rcx::Track::findOverlap(rcx::Wire*, unsigned int, rcx::Array1D<rcx::Wire*>*, rcx::Array1D<rcx::Wire*>*, rcx::Grid*, rcx::Array1D<rcx::Wire*>*, unsigned int, void (*)(std::array<int, 21ul>&, void*), void*)",
+    17
+  ],
+  [
+    "rcx::extMeasure::computeDiagOU(rcx::SEQ*, unsigned int, unsigned int, unsigned int, rcx::Array1D<rcx::SEQ*>*)",
+    17
+  ],
+  [
+    "odb::dbNet::getWire()",
+    13
+  ],
+  [
+    "rcx::Wire::getNet()",
+    13
+  ],
+  [
+    "rcx::extMeasure::getDgOverlap_res(rcx::SEQ*, unsigned int, rcx::Array1D<rcx::SEQ*>*, rcx::Array1D<rcx::SEQ*>*, rcx::Array1D<rcx::SEQ*>*)",
+    11
+  ],
+  [
+    "rcx::extMeasure::computeResDist(rcx::SEQ*, unsigned int, unsigned int, unsigned int, rcx::Array1D<rcx::SEQ*>*)",
+    10
+  ],
+  [
+    "odb::dbHashTable<odb::_dbName, 128u>::find(char const*)",
+    10
+  ],
+  [
+    "rcx::Grid::gridContextOn(int, int, int, int)",
+    9
+  ],
+  [
+    "rcx::extMeasure::getDgOverlap(rcx::SEQ*, unsigned int, rcx::Array1D<rcx::SEQ*>*, rcx::Array1D<rcx::SEQ*>*, rcx::Array1D<rcx::SEQ*>*)",
+    9
+  ],
+  [
+    "odb::dbWireShapeItr::next(odb::dbShape&)",
+    7
+  ],
+  [
+    "rcx::Track::couplingCaps(rcx::Grid*, unsigned int, unsigned int, unsigned int, rcx::Array1D<unsigned int>*, unsigned int, void (*)(std::array<int, 21ul>&, void*), void*, bool) [clone .constprop.0]",
+    7
+  ],
+  [
+    "rcx::AthPool<rcx::SEQ>::alloc(int*, int*) [clone .constprop.0]",
+    7
+  ],
+  [
+    "odb::tmg_conn::removeWireLoops() [clone .part.0]",
+    6
+  ],
+  [
+    "rcx::extMeasure::calcRes(int, unsigned int, int, int, int)",
+    6
+  ],
+  [
+    "odb::tmg_conn::findConnections() [clone .part.0]",
+    5
+  ],
+  [
+    "rcx::Track::place(rcx::Wire*, int)",
+    5
+  ],
+  [
+    "rcx::extMeasure::underFlowStep(rcx::Array1D<rcx::SEQ*>*, rcx::Array1D<rcx::SEQ*>*)",
+    5
+  ],
+  [
+    "_init",
+    5
+  ],
+  [
+    "rcx::extMeasure::computeUnderRC(unsigned int)",
+    5
+  ],
+  [
+    "odb::tmg_conn_graph::getNextEdge(bool) [clone .constprop.0]",
+    4
+  ],
+  [
+    "odb::dbWireDecoder::next()",
+    4
+  ],
+  [
+    "odb::_dbBox::getTechLayer() const",
+    4
+  ],
+  [
+    "odb::dbWireDecoder::peek() const",
+    4
+  ],
+  [
+    "rcx::extDistRCTable::getComputeRC_res(unsigned int, unsigned int)",
+    4
+  ],
+  [
+    "rcx::extMeasure::computeDiag(rcx::SEQ*, unsigned int, unsigned int, unsigned int, unsigned int, rcx::Array1D<rcx::SEQ*>*)",
+    4
+  ],
+  [
+    "rcx::extDistRCTable::getComputeRC(unsigned int)",
+    4
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<rcx::Wire**, std::vector<rcx::Wire*, std::allocator<rcx::Wire*> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<rcx::compareAthWire, std::identity>(rcx::compareAthWire&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(__gnu_cxx::__normal_iterator<rcx::Wire**, std::vector<rcx::Wire*, std::allocator<rcx::Wire*> > >, __gnu_cxx::__normal_iterator<rcx::Wire**, std::vector<rcx::Wire*, std::allocator<rcx::Wire*> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<rcx::compareAthWire, std::identity>(rcx::compareAthWire&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>)",
+    4
+  ],
+  [
+    "rcx::extMeasure::computeRes(rcx::SEQ*, unsigned int, unsigned int, unsigned int, unsigned int, rcx::Array1D<rcx::SEQ*>*)",
+    4
+  ],
+  [
+    "rcx::extMeasure::ouFlowStep(rcx::Array1D<rcx::SEQ*>*)",
+    4
+  ],
+  [
+    "rcx::GridTable::renewDgContext(unsigned int, unsigned int)",
+    4
+  ],
+  [
+    "rcx::extDistWidthRCTable::getFringeRC(unsigned int, unsigned int, int) [clone .constprop.0]",
+    4
+  ],
+  [
+    "odb::tmg_conn_search::Impl::addShape(int, odb::Rect const&, int, int)",
+    3
+  ],
+  [
+    "odb::tmg_conn::removeShortLoops()",
+    3
+  ],
+  [
+    "odb::dbBoxItr<128u>::next(unsigned int, ...) const",
+    3
+  ],
+  [
+    "odb::tmg_conn_graph::relocateShorts(odb::tmg_conn*)",
+    3
+  ],
+  [
+    "odb::dbTechVia::getBottomLayer()",
+    3
+  ],
+  [
+    "odb::_dbObject::getLogger() const",
+    3
+  ],
+  [
+    "rcx::extMeasure::measureRC(std::array<int, 21ul>&)",
+    3
+  ],
+  [
+    "odb::dbTechLayerItr::getObject(unsigned int, ...)",
+    3
+  ],
+  [
+    "rcx::extMeasure::measureDiagFullOU()",
+    3
+  ],
+  [
+    "rcx::extMeasure::createCap(int, unsigned int, double*)",
+    3
+  ],
+  [
+    "odb::dbProperty::find(odb::dbObject*, char const*, odb::dbProperty::Type)",
+    3
+  ],
+  [
+    "rcx::Array1D<rcx::SEQ*>::add(rcx::SEQ*) [clone .isra.0]",
+    3
+  ],
+  [
+    "rcx::extMeasure::isVia(unsigned int)",
+    3
+  ],
+  [
+    "rcx::Grid::buildDgContext(int, int)",
+    3
+  ],
+  [
+    "void std::vector<rcx::Wire*, std::allocator<rcx::Wire*> >::_M_realloc_insert<rcx::Wire* const&>(__gnu_cxx::__normal_iterator<rcx::Wire**, std::vector<rcx::Wire*, std::allocator<rcx::Wire*> > >, rcx::Wire* const&)",
+    3
+  ],
+  [
+    "odb::tmg_conn::splitBySj(int, int, int, int, int, int)",
+    2
+  ],
+  [
+    "odb::tmg_conn_graph::getFirstEdge(int)",
+    2
+  ],
+  [
+    "odb::tmg_conn_graph::newEdge(odb::tmg_conn const*, int, int)",
+    2
+  ],
+  [
+    "odb::tmg_conn::connectShapes(int, int)",
+    2
+  ],
+  [
+    "odb::dbTechVia::getBBox()",
+    2
+  ],
+  [
+    "odb::tmg_conn::loadWire(odb::dbWire*)",
+    2
+  ],
+  [
+    "odb::dbShape::getViaBoxes(odb::dbShape const&, std::vector<odb::dbShape, std::allocator<odb::dbShape> >&)",
+    2
+  ],
+  [
+    "rcx::extMain::getViaCapacitance(odb::dbShape, odb::dbNet*)",
+    2
+  ],
+  [
+    "rcx::extMain::resetMapping(odb::dbBTerm*, odb::dbITerm*, unsigned int)",
+    2
+  ],
+  [
+    "void odb::getPrevPoint<odb::dbVector<unsigned char>, odb::dbVector<int> >(odb::dbTech*, odb::dbBlock*, odb::dbVector<unsigned char>&, odb::dbVector<int>&, int, bool, odb::WirePoint&) [clone .constprop.0]",
+    2
+  ],
+  [
+    "odb::dbHashTable<odb::_dbName, 128u>::growTable()",
+    2
+  ],
+  [
+    "odb::dbRSeg::create(odb::dbNet*, int, int, unsigned int, bool)",
+    2
+  ],
+  [
+    "odb::dbTechVia::getTopLayer()",
+    2
+  ],
+  [
+    "rcx::gs::box(int, int, int, int, int)",
+    2
+  ],
+  [
+    "odb::dbCCSeg::create(odb::dbCapNode*, odb::dbCapNode*, bool)",
+    2
+  ],
+  [
+    "rcx::extMeasure::release(rcx::Array1D<rcx::SEQ*>*, rcx::gs*) [clone .constprop.0]",
+    2
+  ],
+  [
+    "rcx::extMeasure::OverSubRC_dist(odb::dbRSeg*, odb::dbRSeg*, int, int, int)",
+    2
+  ],
+  [
+    "rcx::extMeasure::getOverlapSeq(unsigned int, int*, int*, rcx::Array1D<rcx::SEQ*>*)",
+    2
+  ],
+  [
+    "rcx::extMeasure::addSeq(int const*, int const*)",
+    2
+  ],
+  [
+    "odb::dbRSeg::getGroundCapacitance(int)",
+    2
+  ],
+  [
+    "rcx::Track::initTargetTracks(unsigned int, unsigned int, bool)",
+    2
+  ],
+  [
+    "rcx::Grid::dealloc(int)",
+    2
+  ],
+  [
+    "odb::dbCCSeg::addCapacitance(double, int)",
+    2
+  ],
+  [
+    "rcx::extMeasure::computeOverUnderRC(unsigned int)",
+    2
+  ],
+  [
+    "odb::tmg_conn_graph::getFirstNonShortEdge(int&)",
+    1
+  ],
+  [
+    "odb::tmg_conn_graph::getNextEdge(bool) [clone .constprop.1]",
+    1
+  ],
+  [
+    "odb::dbTransform::apply(odb::Rect&) const",
+    1
+  ],
+  [
+    "odb::tmg_conn::ptDist(int, int) const",
+    1
+  ],
+  [
+    "odb::dbWirePathItr::getNextPath(odb::dbWirePath&) [clone .part.0]",
+    1
+  ],
+  [
+    "odb::dbUnfoldedChipRegionInstItr::end(odb::dbObject*) const",
+    1
+  ],
+  [
+    "odb::tcg_edge& std::deque<odb::tcg_edge, std::allocator<odb::tcg_edge> >::emplace_back<>()",
+    1
+  ],
+  [
+    "std::vector<int, std::allocator<int> >::push_back(int const&)",
+    1
+  ],
+  [
+    "odb::dbWireDecoder::nextOp(int&)",
+    1
+  ],
+  [
+    "odb::tmg_conn::analyzeNet(odb::dbNet*)",
+    1
+  ],
+  [
+    "odb::tmg_conn_graph::dfsNext(int*, int*, int*, bool*, bool*)",
+    1
+  ],
+  [
+    "odb::tmg_conn::checkConnected() [clone .part.0]",
+    1
+  ],
+  [
+    "odb::dbBox::xMax() const",
+    1
+  ],
+  [
+    "odb::tmg_conn::getExtension(int, odb::tmg_rc const*)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbNet, 128u>::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "odb::dbCapNode::create(odb::dbNet*, unsigned int, bool)",
+    1
+  ],
+  [
+    "odb::dbCapNode::incrChildrenCnt()",
+    1
+  ],
+  [
+    "odb::dbWire::getCoord(int)",
+    1
+  ],
+  [
+    "odb::dbITerm::getAvgXY(int*, int*) const",
+    1
+  ],
+  [
+    "rcx::extMetRCTable::getViaModel(char*)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbCapNode, 4096u>::create()",
+    1
+  ],
+  [
+    "odb::dbBox::getBox() const",
+    1
+  ],
+  [
+    "void std::vector<odb::dbShape, std::allocator<odb::dbShape> >::_M_realloc_insert<odb::dbShape const&>(__gnu_cxx::__normal_iterator<odb::dbShape*, std::vector<odb::dbShape, std::allocator<odb::dbShape> > >, odb::dbShape const&)",
+    1
+  ],
+  [
+    "odb::dbWirePathItr::getNextShape(odb::dbWirePathShape&)",
+    1
+  ],
+  [
+    "rcx::Track::linkWire(rcx::Wire*&, rcx::Wire*&)",
+    1
+  ],
+  [
+    "rcx::Grid::getTrackPtr(unsigned int, unsigned int, int)",
+    1
+  ],
+  [
+    "rcx::Grid::makeWire(unsigned int, int*, int*, unsigned int, unsigned int, unsigned int)",
+    1
+  ],
+  [
+    "rcx::extMeasure::computeAndStoreRC(odb::dbRSeg*, odb::dbRSeg*, int)",
+    1
+  ],
+  [
+    "rcx::extMeasure::calcRes0(double*, unsigned int, unsigned int, int, int)",
+    1
+  ],
+  [
+    "rcx::Wire::makeWire(rcx::AthPool<rcx::Wire>*, int, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbCapNode::getNet()",
+    1
+  ],
+  [
+    "rcx::extMain::updateTotalCap(odb::dbRSeg*, double, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbBox::getBoxOwner() const",
+    1
+  ],
+  [
+    "rcx::Track::nextSubTrackInRange(rcx::Track*&, unsigned int&, unsigned int, unsigned int, bool)",
+    1
+  ],
+  [
+    "rcx::extMeasure::calcDiagRC(int, unsigned int, unsigned int, unsigned int, unsigned int)",
+    1
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    1
+  ],
+  [
+    "odb::findParallelCCSeg(odb::_dbBlock*, odb::_dbCapNode*, odb::_dbCapNode*, bool) [clone .lto_priv.0]",
+    1
+  ],
+  [
+    "rcx::extMain::addNetShapesOnSearch(odb::dbNet*, unsigned int, int*, int*, unsigned int, _IO_FILE*, rcx::dbCreateNetUtil*)",
+    1
+  ],
+  [
+    "rcx::Grid::placeWire(rcx::SearchBox*)",
+    1
+  ],
+  [
+    "rcx::extCompute1(std::array<int, 21ul>&, void*)",
+    1
+  ],
+  [
+    "rcx::Grid::contextsOn(int, int, int, int)",
+    1
+  ],
+  [
+    "odb::dbPagedVector<float, 4096u, 12u>::getIdx(unsigned int, float const&) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "rcx::extDistWidthRCTable::getRC(unsigned int, unsigned int, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbTech::findRoutingLayer(int)",
+    1
+  ],
+  [
+    "rcx::extMeasure::copySeqUsingPool(rcx::SEQ*, rcx::Array1D<rcx::SEQ*>*)",
+    1
+  ],
+  [
+    "rcx::extMeasure::computeOverOrUnderSeq(rcx::Array1D<rcx::SEQ*>*, unsigned int, rcx::Array1D<rcx::SEQ*>*, bool) [clone .constprop.0]",
+    1
+  ]
+]

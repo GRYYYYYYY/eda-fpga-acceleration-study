@@ -1,0 +1,579 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2025,
+        8,
+        22
+      ]
+    ],
+    "date-time": "2025-08-22T04:54:03Z",
+    "timestamp": 1755838443187
+  },
+  "reference-count": 41,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "4",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            7,
+            1
+          ]
+        ],
+        "date-time": "2015-07-01T00:00:00Z",
+        "timestamp": 1435708800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "J. Comput. Sci. Technol."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2015,
+        7
+      ]
+    ]
+  },
+  "DOI": "10.1007/s11390-015-1553-y",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        8
+      ]
+    ],
+    "date-time": "2015-07-08T04:51:22Z",
+    "timestamp": 1436331082000
+  },
+  "page": "657-678",
+  "update-policy": "http://dx.doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "title": [
+    "Hetero-DB: Next Generation High-Performance Database Systems by Best Utilizing Heterogeneous Computing and Storage Resources"
+  ],
+  "prefix": "10.1007",
+  "volume": "30",
+  "author": [
+    {
+      "given": "Kai",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Feng",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Xiaoning",
+      "family": "Ding",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yin",
+      "family": "Huai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Rubao",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Tian",
+      "family": "Luo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Kaibo",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yuan",
+      "family": "Yuan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Xiaodong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        8
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1553_CR1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bandi N, Sun C, Agrawal D, Abbadi A E. Hardware acceleration in commercial databases: A case study of spatial operations. In Proc. the 30th International Conference on Very Large Data Bases (VLDB), Aug. 31-Sept. 3, 2004, pp.1021-1032.",
+      "DOI": "10.1016/B978-012088469-8.50089-9"
+    },
+    {
+      "key": "1553_CR2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Govindaraju N K, Lloyd B, Wang W, Lin M, Manocha D. Fast computation of database operations using graphics processors. In Proc. the 2004 ACM SIGMOD International Conference on Management of Data, June 2004, pp.215-226.",
+      "DOI": "10.1145/1007568.1007594"
+    },
+    {
+      "key": "1553_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "He B, Yang K, Fang R, Liu M, Govindaraju N, Luo Q, Sander P. Relational joins on graphics processors. In Proc. the 2008 ACM SIGMOD International Conference on Management of Data, June 2008, pp.511-524.",
+      "DOI": "10.1145/1376616.1376670"
+    },
+    {
+      "key": "1553_CR4",
+      "unstructured": "Pirk H, Manegold S, Kersten M. Accelerating foreign-key joins using asymmetric memory channels. In Proc. ADMS, September 2011, pp.27-35."
+    },
+    {
+      "key": "1553_CR5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Govindaraju N, Gray J, Kumar R, Manocha D. Gputerasort: High performance graphics co-processor sorting for large database management. In Proc. ACM SIGMOD, June 2006, pp.325-336.",
+      "DOI": "10.1145/1142473.1142511"
+    },
+    {
+      "key": "1553_CR6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Satish N, Kim C, Chhugani J, Nguyen A D, Lee V W, Kim D, Dubey P. Fast sort on CPUs and GPUs: A case for bandwidth oblivious SIMD sort. In Proc. the 2010 ACM SIGMOD International Conference on Management of Data, June 2010, pp.351-362.",
+      "DOI": "10.1145/1807167.1807207"
+    },
+    {
+      "issue": "1/2",
+      "key": "1553_CR7",
+      "doi-asserted-by": "crossref",
+      "first-page": "670",
+      "DOI": "10.14778/1920841.1920927",
+      "volume": "3",
+      "author": "W Fang",
+      "year": "2010",
+      "unstructured": "Fang W, He B, Luo Q. Database compression on graphics processors. Proc. VLDB Endow., 2010, 3(1/2): 670-680.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sitaridi E A, Ross K A. Ameliorating memory contention of OLAP operators on GPU processors. In Proc. the 8th International Workshop on Data Management on New Hardware (DaMoN), May 2012, pp.39-47.",
+      "DOI": "10.1145/2236584.2236590"
+    },
+    {
+      "issue": "5",
+      "key": "1553_CR9",
+      "doi-asserted-by": "crossref",
+      "first-page": "314",
+      "DOI": "10.14778/1952376.1952381",
+      "volume": "4",
+      "author": "B He",
+      "year": "2011",
+      "unstructured": "He B, Yu J X. High-throughput transaction executions on graphics processors. Proc. VLDB Endow., 2011, 4(5): 314-325.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "He B, Liu M, Yang K, Fang R, Govindaraju N, Luo Q, Sander P. Relational query coprocessing on graphics processors. ACM Transactions on Database Systems, 2009, 34(4): 21:1–21:39.",
+      "DOI": "10.1145/1620585.1620588"
+    },
+    {
+      "key": "1553_CR11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kaldewey T, Lohman G, M¨uller R, Volk P. GPU join processing revisited. In Proc. the 8th International Workshop on Data Management on New Hardware (DaMoN), May 2012, pp.55-62.",
+      "DOI": "10.1145/2236584.2236592"
+    },
+    {
+      "issue": "8",
+      "key": "1553_CR12",
+      "first-page": "470",
+      "volume": "4",
+      "author": "N Ao",
+      "year": "2011",
+      "unstructured": "Ao N, Zhang F, Wu D, Stones D S, Wang G, Liu X, Liu J, Lin S. Efficient parallel lists intersection and index compression algorithms using graphics processing units. PVLDB, 2011, 4(8): 470-481.",
+      "journal-title": "PVLDB"
+    },
+    {
+      "key": "1553_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Wu H, Diamos G, Cadambi S, Yalamanchili S. Kernel weaver: Automatically fusing database primitives for efficient GPU computation. In Proc. the 45th Annual IEEE/ACM International Symposium on Microarchitecture (MICRO), December 2012, pp.107-118.",
+      "DOI": "10.1109/MICRO.2012.19"
+    },
+    {
+      "key": "1553_CR14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lieberman M D, Sankaranarayanan J, Samet H. A fast similarity join algorithm using graphics processing units. In Proc. the 24th ICDE, April 2008, pp.1111-1120.",
+      "DOI": "10.1109/ICDE.2008.4497520"
+    },
+    {
+      "issue": "11",
+      "key": "1553_CR15",
+      "doi-asserted-by": "crossref",
+      "first-page": "1543",
+      "DOI": "10.14778/2350229.2350268",
+      "volume": "5",
+      "author": "K Wang",
+      "year": "2012",
+      "unstructured": "Wang K, Huai Y, Lee R, Wang F, Zhang X, Saltz J H. Accelerating pathology image data cross-comparison on CPUGPU hybrid systems. Proc. VLDB Endow., 2012, 5(11):1543-1554.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR16",
+      "unstructured": "Handy J. Flash memory vs. hard disk drives — Which will win? http://www.storagesearch.com/semicoart1.html , May 2015."
+    },
+    {
+      "key": "1553_CR17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lee S W, Moon B, Park C, Kim J M, Kim S W. A case for flash memory SSD in enterprise database applications. In Proc. the 2008 ACM SIGMOD International Conference on Management of Data, June 2008, pp.1075-1086.",
+      "DOI": "10.1145/1376616.1376723"
+    },
+    {
+      "issue": "1",
+      "key": "1553_CR18",
+      "doi-asserted-by": "crossref",
+      "first-page": "45",
+      "DOI": "10.1145/1945023.1945030",
+      "volume": "45",
+      "author": "MP Mesnier",
+      "year": "2011",
+      "unstructured": "Mesnier M P, Akers J B. Differentiated storage services. SIGOPS Oper. Syst. Rev., 2011, 45(1): 45-53.",
+      "journal-title": "SIGOPS Oper. Syst. Rev."
+    },
+    {
+      "issue": "1",
+      "key": "1553_CR19",
+      "doi-asserted-by": "crossref",
+      "first-page": "533",
+      "DOI": "10.1145/2637364.2592002",
+      "volume": "42",
+      "author": "K Wang",
+      "year": "2014",
+      "unstructured": "Wang K, Ding X, Lee R, Kato S, Zhang X. GDM: Device memory management for GPGPU computing. SIGMETRICS Perform. Eval. Rev., 2014, 42(1): 533-545.",
+      "journal-title": "SIGMETRICS Perform. Eval. Rev."
+    },
+    {
+      "issue": "2",
+      "key": "1553_CR20",
+      "doi-asserted-by": "crossref",
+      "first-page": "1318",
+      "DOI": "10.14778/1687553.1687557",
+      "volume": "2",
+      "author": "M Canim",
+      "year": "2009",
+      "unstructured": "Canim M, Mihaila G A, Bhattacharjee B, Ross K A, Lang C A. An object placement advisor for DB2 using solid state storage. Proc. VLDB Endow., 2009, 2(2): 1318-1329.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR21",
+      "unstructured": "Hassidim A. Cache replacement policies for multicore processors. In Proc. Innovations in Computer Science (ICS), January 2010, pp.501-509."
+    },
+    {
+      "key": "1553_CR22",
+      "unstructured": "Sivathanu M, Bairavasundaram L N, Arpaci-Dusseau A C, Arpaci-Dusseau R H. Life or death at block-level. In Proc. the 6th Symposium on Operating Systems Design and Implementation (OSDI), December 2004, pp.379-394."
+    },
+    {
+      "key": "1553_CR23",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lee R, Luo T, Huai Y, Wang F, He Y, Zhang X. YSmart: Yet another SQL-to-MapReduce translator. In Proc. the 31st International Conference on Distributed Computing Systems (ICDCS), June 2011, pp.25-36.",
+      "DOI": "10.1109/ICDCS.2011.26"
+    },
+    {
+      "issue": "1/2",
+      "key": "1553_CR24",
+      "doi-asserted-by": "crossref",
+      "first-page": "1435",
+      "DOI": "10.14778/1920841.1921017",
+      "volume": "3",
+      "author": "M Canim",
+      "year": "2010",
+      "unstructured": "Canim M, Mihaila G A, Bhattacharjee B, Ross K A, Lang C A. SSD bufferpool extensions for database systems. Proc. VLDB Endow., 2010, 3(1/2): 1435-1446.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Do J, Zhang D, Patel J M, DeWitt D J, Naughton J F, Halverson A. Turbocharging DBMs buffer pool using SSDs. In Proc. the 2011 ACM SIGMOD International Conference on Management of Data, June 2011, pp.1113-1124.",
+      "DOI": "10.1145/1989323.1989442"
+    },
+    {
+      "issue": "1",
+      "key": "1553_CR26",
+      "doi-asserted-by": "crossref",
+      "first-page": "31",
+      "DOI": "10.1145/511399.511340",
+      "volume": "30",
+      "author": "S Jiang",
+      "year": "2002",
+      "unstructured": "Jiang S, Zhang X. LIRS: An efficient low inter-reference recency set replacement policy to improve buffer cache performance. SIGMETRICS Perform. Eval. Rev., 2002, 30(1):31-42.",
+      "journal-title": "SIGMETRICS Perform. Eval. Rev."
+    },
+    {
+      "key": "1553_CR27",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Balkesen C, Teubner J, Alonso G, ¨Ozsu M T. Main-memory hash joins on multi-core CPUs: Tuning to the underlying hardware. In Proc. the 29th ICDE, April 2013, pp.362-373.",
+      "DOI": "10.1109/ICDE.2013.6544839"
+    },
+    {
+      "key": "1553_CR28",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Blanas S, Li Y, Patel J. Design and evaluation of main memory hash join algorithms for multi-core CPUs. In Proc. ACM SIGMOD, June 2011, pp.37-48.",
+      "DOI": "10.1145/1989323.1989328"
+    },
+    {
+      "key": "1553_CR29",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Alcantara D A, Sharf A, Abbasinejad F, Sengupta S, Mitzenmacher M, Owens J D, Amenta N. Real-time parallel hashing on the GPU. ACM Trans. Graph., 2009, 28(5):154:1-154:9.",
+      "DOI": "10.1145/1618452.1618500"
+    },
+    {
+      "key": "1553_CR30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Motwani R, Raghavan P. Randomized Algorithms. Cambridge University Press, 1995.",
+      "DOI": "10.1017/CBO9780511814075"
+    },
+    {
+      "issue": "10",
+      "key": "1553_CR31",
+      "doi-asserted-by": "crossref",
+      "first-page": "817",
+      "DOI": "10.14778/2536206.2536210",
+      "volume": "6",
+      "author": "Y Yuan",
+      "year": "2013",
+      "unstructured": "Yuan Y, Lee R, Zhang X. The Yin and Yang of processing data warehousing queries on GPU devices. Proc. VLDB Endow., 2013, 6(10): 817-828.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR32",
+      "unstructured": "Heimel M, Markl V. A first step towards GPU-assisted query optimization. In Proc. ADMS, August 2012, pp.33-44."
+    },
+    {
+      "key": "1553_CR33",
+      "unstructured": "Yalamanchili S. Scaling data warehousing applications using GPUs. In Proc. the 2nd International Workshop on Performance Analysis of Workload Optimized Systems (FastPath), April 2013."
+    },
+    {
+      "key": "1553_CR34",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Pirk H, Manegold S, Kersten M L. Waste not… efficient coprocessing of relational data. In Proc. the 30th IEEE International Conference on Data Engineering (ICDE), March 31-April 4, 2014, pp.508-519.",
+      "DOI": "10.1109/ICDE.2014.6816677"
+    },
+    {
+      "issue": "9",
+      "key": "1553_CR35",
+      "doi-asserted-by": "crossref",
+      "first-page": "709",
+      "DOI": "10.14778/2536360.2536370",
+      "volume": "6",
+      "author": "M Heimel",
+      "year": "2013",
+      "unstructured": "Heimel M, Saecker M, Pirk H, Manegold S, Markl V. Hardware-oblivious parallelism for in-memory columnstores. Proc. VLDB Endow., 2013, 6(9): 709-720.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "issue": "12",
+      "key": "1553_CR36",
+      "doi-asserted-by": "crossref",
+      "first-page": "1398",
+      "DOI": "10.14778/2536274.2536325",
+      "volume": "6",
+      "author": "S Breß",
+      "year": "2013",
+      "unstructured": "Breß S, Saake G. Why it is time for a HyPE: A hybrid query processing engine for efficient GPU coprocessing in DBMs. Proc. VLDB Endow., 2013, 6(12): 1398-1403.",
+      "journal-title": "Proc. VLDB Endow."
+    },
+    {
+      "key": "1553_CR37",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rossbach C J, Currey J, Silberstein M, Ray B, Witchel E. PTask: Operating system abstractions to manage GPUs as compute devices. In Proc. the 23rd ACM Symposium on Operating Systems Principles (SOSP), October 2011, pp.233-248.",
+      "DOI": "10.1145/2043556.2043579"
+    },
+    {
+      "key": "1553_CR38",
+      "unstructured": "Kato S, Lakshmanan K, RaJjkumar R, Ishikawa Y. Time-Graph: GPU scheduling for real-time multi-tasking environments. In Proc. the 2011 USENIX Conference on USENIX Annual Technical Conference (USENIX ATC), June 2011, Article No. 2."
+    },
+    {
+      "key": "1553_CR39",
+      "unstructured": "Kato S, McThrow M, Maltzahn C, Brandt C. Gdev: Firstclass GPU resource management in the operating system. In Proc. the 2012 USENIX Conference on Annual Technical Conference (USENIX ATC), June 2012, Article No. 37."
+    },
+    {
+      "key": "1553_CR40",
+      "unstructured": "Megiddo N, Modha D S. ARC: A self-tuning, low overhead replacement cache. In Proc. the 2nd USENIX Conference on File and Storage Technologies (FAST), March 31-April 2, 2003, pp.115-130."
+    },
+    {
+      "key": "1553_CR41",
+      "unstructured": "Liu X, Aboulnaga A, Salem K, Li X. CLIC: Client-informed caching for storage servers. In Proc. the 7th Conference on File and Storage Technologies (FAST), February 2009, pp.297-310."
+    }
+  ],
+  "container-title": [
+    "Journal of Computer Science and Technology"
+  ],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s11390-015-1553-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/article/10.1007/s11390-015-1553-y/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s11390-015-1553-y",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2019,
+        8,
+        27
+      ]
+    ],
+    "date-time": "2019-08-27T22:41:45Z",
+    "timestamp": 1566945705000
+  },
+  "score": 72.815956,
+  "resource": {
+    "primary": {
+      "URL": "http://link.springer.com/10.1007/s11390-015-1553-y"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2015,
+        7
+      ]
+    ]
+  },
+  "references-count": 41,
+  "journal-issue": {
+    "issue": "4",
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          7
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "1553"
+  ],
+  "URL": "https://doi.org/10.1007/s11390-015-1553-y",
+  "ISSN": [
+    "1000-9000",
+    "1860-4749"
+  ],
+  "issn-type": [
+    {
+      "value": "1000-9000",
+      "type": "print"
+    },
+    {
+      "value": "1860-4749",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2015,
+        7
+      ]
+    ]
+  },
+  "match": 0.9487179487179487
+}

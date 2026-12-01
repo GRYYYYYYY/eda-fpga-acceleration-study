@@ -1,0 +1,6 @@
+======== ABC command line "read_aiger start.aig; sim -m -F 512 -W 64 -v"
+Warning: 33 registers in this network have don't-care init values.
+The don't-care are assumed to be 0. The result may not verify.
+Use command "print_latch" to see the init values of registers.
+Use command "zero" to convert or "init" to change the values.
+Simulation of 512 frames with 64 words did not assert the outputs.    Time =     1.64 sec

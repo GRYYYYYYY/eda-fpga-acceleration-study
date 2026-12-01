@@ -1,0 +1,241 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        23
+      ]
+    ],
+    "date-time": "2026-08-23T15:57:58Z",
+    "timestamp": 1787500678795,
+    "version": "build-2736575974"
+  },
+  "reference-count": 13,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "2",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            1993,
+            1,
+            1
+          ]
+        ],
+        "date-time": "1993-01-01T00:00:00Z",
+        "timestamp": 725846400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        1993
+      ]
+    ]
+  },
+  "DOI": "10.1109/43.205004",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2002,
+        8,
+        24
+      ]
+    ],
+    "date-time": "2002-08-24T13:57:42Z",
+    "timestamp": 1030197462000
+  },
+  "page": "242-249",
+  "source": "Crossref",
+  "is-referenced-by-count": 169,
+  "title": [
+    "An exact zero-skew clock routing algorithm"
+  ],
+  "prefix": "10.1109",
+  "volume": "12",
+  "author": [
+    {
+      "given": "R.-S.",
+      "family": "Tsay",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1117/12.933696"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-95432-0_7"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "crossref",
+      "first-page": "555",
+      "DOI": "10.1145/127601.127732",
+      "article-title": "RICE: rapid interconnect circuit evaluator",
+      "author": "ratzlaff",
+      "year": "1991",
+      "journal-title": "28th ACM/IEEE Design Automation Conference DAC"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "crossref",
+      "first-page": "202",
+      "DOI": "10.1109/TCAD.1983.1270037",
+      "article-title": "Signal delay in rc tree networks",
+      "volume": "cad 2",
+      "author": "rubinstein",
+      "year": "1983",
+      "journal-title": "IEEE Trans Computer-Aided Design"
+    },
+    {
+      "key": "ref4",
+      "first-page": "778",
+      "article-title": "Reduction of clock delays in VLSI structures",
+      "author": "dhar",
+      "year": "0",
+      "journal-title": "Proc IEEE Int Conf Computer Design VLSI in Computers"
+    },
+    {
+      "key": "ref3",
+      "author": "cormen",
+      "year": "1990",
+      "journal-title": "Introduction to Algorithms"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/12.55696"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.1697872"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1990.114920"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "crossref",
+      "first-page": "44",
+      "DOI": "10.1117/12.933695",
+      "article-title": "Synchronous large systolic arrays",
+      "author": "fisher",
+      "year": "1982",
+      "journal-title": "Proc SPIE"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.57781"
+    },
+    {
+      "key": "ref1",
+      "first-page": "118",
+      "article-title": "A symmetric clock-distribution tree and optimized high speed interconnections for reduced clock skew in ULSI and WSI circuits",
+      "author": "bakoglu",
+      "year": "1986",
+      "journal-title": "Int Conf Computer Design VLSI in Computers"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "crossref",
+      "first-page": "322",
+      "DOI": "10.1145/127601.127688",
+      "article-title": "High-performance clock routing based on recursive geometric matching",
+      "author": "kahng",
+      "year": "1991",
+      "journal-title": "28th ACM/IEEE Design Automation Conference DAC"
+    }
+  ],
+  "container-title": [
+    "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx1/43/5256/00205004.pdf?arnumber=205004",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2021,
+        11,
+        29
+      ]
+    ],
+    "date-time": "2021-11-29T15:11:04Z",
+    "timestamp": 1638198664000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/205004/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        1993
+      ]
+    ]
+  },
+  "references-count": 13,
+  "journal-issue": {
+    "issue": "2"
+  },
+  "URL": "https://doi.org/10.1109/43.205004",
+  "relation": {},
+  "ISSN": [
+    "0278-0070"
+  ],
+  "issn-type": [
+    {
+      "value": "0278-0070",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        1993
+      ]
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{"boxes": 1060, "reference": 1310, "prep_s": 0.007335782051086426, "check_key_s": 0.03510541981086135}
+{"edit": "median", "row": 1047, "box": [124000, 113470, 124140, 115290], "born": 0, "retired": 3, "outside_2R": 0, "prep_s": 0.007214161101728678, "check_key_s": 0.03453970979899168}
+{"edit": "longest", "row": 46, "box": [78400, 119070, 78540, 201460], "born": 2, "retired": 6, "outside_2R": 0, "prep_s": 0.006564056035131216, "check_key_s": 0.03392441105097532}
+{"rollback_match": true, "sha256": "3940fcc06186c8b86f250ab0737296763b1a5037b9d5f00ca8ed0d9928fd3606"}

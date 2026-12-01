@@ -1,0 +1,34 @@
+[
+  [
+    "libstdc++.so.6.0.30",
+    29
+  ],
+  [
+    "libc.so.6",
+    12
+  ],
+  [
+    "_init",
+    3
+  ],
+  [
+    "odb::operator>>(odb::dbIStream&, odb::_dbBox&)",
+    2
+  ],
+  [
+    "odb::operator>>(odb::dbIStream&, odb::_dbMaster&)",
+    1
+  ],
+  [
+    "odb::dbIStream& odb::operator>><odb::_dbITerm, 1024u>(odb::dbIStream&, odb::dbTable<odb::_dbITerm, 1024u>&) [clone .isra.0]",
+    1
+  ],
+  [
+    "odb::operator>>(odb::dbIStream&, odb::_dbGuide&)",
+    1
+  ],
+  [
+    "odb::_dbITerm::resolveMTerm()",
+    1
+  ]
+]

@@ -1,0 +1,47 @@
+56177eb2c000-56177eb4c000 r--p 00000000 00:13e 87926362738               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/build_tileplace_vpr/vpr/vpr
+56177eb4c000-56177f062000 r-xp 00020000 00:13e 87926362738               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/build_tileplace_vpr/vpr/vpr
+56177f062000-56177f175000 r--p 00536000 00:13e 87926362738               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/build_tileplace_vpr/vpr/vpr
+56177f175000-56177f180000 r--p 00648000 00:13e 87926362738               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/build_tileplace_vpr/vpr/vpr
+56177f180000-56177f181000 rw-p 00653000 00:13e 87926362738               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/build_tileplace_vpr/vpr/vpr
+56177f181000-56177f18e000 rw-p 00000000 00:00 0 
+56177fee5000-5617819c2000 rw-p 00000000 00:00 0                          [heap]
+7f1e978b7000-7f1e978ba000 rw-p 00000000 00:00 0 
+7f1e978ba000-7f1e978e2000 r--p 00000000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e978e2000-7f1e97a77000 r-xp 00028000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e97a77000-7f1e97acf000 r--p 001bd000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e97acf000-7f1e97ad0000 ---p 00215000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e97ad0000-7f1e97ad4000 r--p 00215000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e97ad4000-7f1e97ad6000 rw-p 00219000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f1e97ad6000-7f1e97ae5000 rw-p 00000000 00:00 0 
+7f1e97ae5000-7f1e97ae8000 r--p 00000000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f1e97ae8000-7f1e97aff000 r-xp 00003000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f1e97aff000-7f1e97b03000 r--p 0001a000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f1e97b03000-7f1e97b04000 r--p 0001d000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f1e97b04000-7f1e97b05000 rw-p 0001e000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f1e97b05000-7f1e97b13000 r--p 00000000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f1e97b13000-7f1e97b8f000 r-xp 0000e000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f1e97b8f000-7f1e97bea000 r--p 0008a000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f1e97bea000-7f1e97beb000 r--p 000e4000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f1e97beb000-7f1e97bec000 rw-p 000e5000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f1e97bec000-7f1e97c86000 r--p 00000000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97c86000-7f1e97d97000 r-xp 0009a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97d97000-7f1e97e06000 r--p 001ab000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97e06000-7f1e97e07000 ---p 0021a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97e07000-7f1e97e12000 r--p 0021a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97e12000-7f1e97e15000 rw-p 00225000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f1e97e15000-7f1e97e18000 rw-p 00000000 00:00 0 
+7f1e97e22000-7f1e97e24000 r--p 00000000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f1e97e24000-7f1e97e26000 r-xp 00002000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f1e97e26000-7f1e97e27000 r--p 00004000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f1e97e27000-7f1e97e28000 r--p 00004000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f1e97e28000-7f1e97e29000 rw-p 00005000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f1e97e29000-7f1e97fb1000 rw-p 00000000 00:00 0 
+7f1e97fb1000-7f1e97fb3000 r--p 00000000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f1e97fb3000-7f1e97fdd000 r-xp 00002000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f1e97fdd000-7f1e97fe8000 r--p 0002c000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f1e97fe9000-7f1e97feb000 r--p 00037000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f1e97feb000-7f1e97fed000 rw-p 00039000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fff75a05000-7fff75a28000 rw-p 00000000 00:00 0                          [stack]
+7fff75b48000-7fff75b4c000 r--p 00000000 00:00 0                          [vvar]
+7fff75b4c000-7fff75b4e000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

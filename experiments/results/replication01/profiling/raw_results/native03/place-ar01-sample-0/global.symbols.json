@@ -1,0 +1,30 @@
+[
+  [
+    "gpl::NesterovBaseCommon::getWireLengthGradientPinWA(gpl::GPin const*, float, float) const",
+    2
+  ],
+  [
+    "gpl::NesterovBase::getDensityGradient(gpl::GCell const*) const",
+    2
+  ],
+  [
+    "gpl::NesterovBaseCommon::updateWireLengthForceWA_native(float, float) [clone ._omp_fn.1]",
+    1
+  ],
+  [
+    "gpl::(anonymous namespace)::CpuHpwlBackend::computeHpwl(std::vector<gpl::GNet, std::allocator<gpl::GNet> >&) [clone ._omp_fn.0]",
+    1
+  ],
+  [
+    "gpl::BinGrid::updateBinsGCellDensityArea(std::vector<gpl::GCellHandle, std::allocator<gpl::GCellHandle> > const&, int)",
+    1
+  ],
+  [
+    "gpl::NesterovBaseCommon::updateWireLengthForceWA_native(float, float) [clone ._omp_fn.0]",
+    1
+  ],
+  [
+    "gpl::NesterovBaseCommon::getGCell(unsigned long)",
+    1
+  ]
+]

@@ -1,0 +1,40 @@
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+STAGE load 401479
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+STAGE config 359
+RC_CLOCK start order 3440022122845532
+RC_CLOCK end order 3440022558934212
+RC_CLOCK start rules 3440022558966376
+[INFO RCX-0435] Reading extraction model file /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hs/rcx_patterns.rules ...
+RC_CLOCK end rules 3440022562297448
+RC_CLOCK start segments 3440022562564105
+[INFO RCX-0436] RC segment generation aes_cipher_top (max_merge_res 0.0) ...
+RC_CLOCK end segments 3440022718012380
+[INFO RCX-0040] Final 177381 rc segments
+[INFO RCX-0439] Coupling Cap extraction aes_cipher_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+RC_CLOCK start coupling 3440022718084746
+RC_CLOCK start bitmap 3440022737738408
+RC_CLOCK end bitmap 3440022750703710
+RC_CLOCK start track_load 3440022750720399
+RC_CLOCK end track_load 3440022778715006
+RC_CLOCK start context_compute_commit 3440022778732050
+RC_CLOCK end context_compute_commit 3440023726967211
+[INFO RCX-0442] 51% of 139903 wires extracted
+RC_CLOCK start bitmap 3440023731019289
+RC_CLOCK end bitmap 3440023744916651
+RC_CLOCK start track_load 3440023744934772
+RC_CLOCK end track_load 3440023771009636
+RC_CLOCK start context_compute_commit 3440023771028012
+RC_CLOCK end context_compute_commit 3440024738020957
+[INFO RCX-0442] 100% of 139903 wires extracted
+RC_CLOCK end coupling 3440024741974950
+[INFO RCX-0045] Extract 15355 nets, 192736 rsegs, 192736 caps, 211375 ccs
+STAGE extract 2619665
+[INFO RCX-0443] 15355 nets finished
+STAGE spef 634879
+RC_CALLBACK computeResDist_call 336113 5296 2392643
+RC_CALLBACK measureDiagOU 363122 5749 10204720
+RC_CALLBACK computeAndStoreRC 371449 5857 14608316
+RC_CALLBACK measureRC 371449 5774 18404600

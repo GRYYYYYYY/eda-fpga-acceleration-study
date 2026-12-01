@@ -1,0 +1,98 @@
+[
+  [
+    "libc.so.6",
+    83
+  ],
+  [
+    "rcx::compareCC::operator()(odb::dbCCSeg*, odb::dbCCSeg*) [clone .constprop.0]",
+    8
+  ],
+  [
+    "odb::dbNet::getTotalCouplingCap(unsigned int)",
+    7
+  ],
+  [
+    "odb::dbCapNode::getNet()",
+    7
+  ],
+  [
+    "rcx::extSpef::writeCouplingCaps(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> > const&, unsigned int)",
+    5
+  ],
+  [
+    "odb::dbNet::getTgtCCSegs(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> >&)",
+    5
+  ],
+  [
+    "odb::dbRSeg::getResistance(int)",
+    3
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    2
+  ],
+  [
+    "odb::dbNet::getSrcCCSegs(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> >&)",
+    2
+  ],
+  [
+    "odb::dbCCSegItr::next(unsigned int, ...) const",
+    2
+  ],
+  [
+    "odb::dbCapNodeItr::next(unsigned int, ...) const",
+    2
+  ],
+  [
+    "odb::dbMTerm::getName(odb::dbInst*, char*)",
+    2
+  ],
+  [
+    "bool rcx::(anonymous namespace)::compareDbObjectsByNameAndId<odb::dbInst>(odb::dbInst*, odb::dbInst*)",
+    1
+  ],
+  [
+    "rcx::extSpef::addEscChar(char const*, bool)",
+    1
+  ],
+  [
+    "bool rcx::(anonymous namespace)::compareDbObjectsByNameAndId<odb::dbNet>(odb::dbNet*, odb::dbNet*)",
+    1
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    1
+  ],
+  [
+    "rcx::extSpef::writeITerms(odb::dbNet*)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeCapNode(odb::dbCapNode*, unsigned int)",
+    1
+  ],
+  [
+    "rcx::extSpef::computeCaps(odb::dbSet<odb::dbRSeg>&, double*)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeRes(unsigned int, odb::dbSet<odb::dbRSeg>&)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "odb::dbCapNodeItr::begin(odb::dbObject*) const",
+    1
+  ],
+  [
+    "odb::dbCCSegItr::begin(odb::dbObject*) const",
+    1
+  ],
+  [
+    "odb::dbCCSeg::getSourceCapNode()",
+    1
+  ]
+]

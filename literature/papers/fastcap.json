@@ -1,0 +1,258 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        22
+      ]
+    ],
+    "date-time": "2026-11-22T20:33:20Z",
+    "timestamp": 1795379600115,
+    "version": "4.10.3"
+  },
+  "reference-count": 17,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "11",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            1991,
+            1,
+            1
+          ]
+        ],
+        "date-time": "1991-01-01T00:00:00Z",
+        "timestamp": 662688000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        1991
+      ]
+    ]
+  },
+  "DOI": "10.1109/43.97624",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2002,
+        8,
+        24
+      ]
+    ],
+    "date-time": "2002-08-24T17:57:42Z",
+    "timestamp": 1030211862000
+  },
+  "page": "1447-1459",
+  "source": "Crossref",
+  "is-referenced-by-count": 707,
+  "title": [
+    "FastCap: a multipole accelerated 3-D capacitance extraction program"
+  ],
+  "prefix": "10.1109",
+  "volume": "10",
+  "author": [
+    {
+      "given": "K.",
+      "family": "Nabors",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J.",
+      "family": "White",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref10",
+      "first-page": "54",
+      "author": "magnus",
+      "year": "1949",
+      "journal-title": "Special Functions of Mathematical Physics"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.16800"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TMTT.1984.1132869"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0021-9991(85)90002-6"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TMTT.1973.1127927"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1137/0907058"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.44512"
+    },
+    {
+      "key": "ref17",
+      "author": "zhao",
+      "year": "1987",
+      "journal-title": "AnO(N) algorithm for three-dimensional N-body simulations"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.9183"
+    },
+    {
+      "key": "ref3",
+      "author": "greengard",
+      "year": "1988",
+      "journal-title": "On the efficient implementation of the fast multipole algorithm"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/0376-0421(67)90003-6",
+      "article-title": "Calculation of potential How about arbitrary bodies",
+      "volume": "8",
+      "author": "hess",
+      "year": "1966",
+      "journal-title": "Progress in Aerospace Sci"
+    },
+    {
+      "key": "ref5",
+      "author": "harrington",
+      "year": "1968",
+      "journal-title": "Field Computation by Moment Methods"
+    },
+    {
+      "key": "ref8",
+      "author": "jackson",
+      "year": "1975",
+      "journal-title": "Classical Electrodynamics"
+    },
+    {
+      "key": "ref7",
+      "author": "hobson",
+      "year": "1955",
+      "journal-title": "The Theory of Spherical and Ellipsoidal Harmonics"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.7551/mitpress/5750.001.0001",
+      "author": "greengard",
+      "year": "1988",
+      "journal-title": "The Rapid Evaluation of Potential Fields in Particle Systems"
+    },
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4613-1555-1"
+    },
+    {
+      "key": "ref9",
+      "author": "katzenelson",
+      "year": "1988",
+      "journal-title": "Computational Structure of the N-body Problem"
+    }
+  ],
+  "container-title": [
+    "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx1/43/3099/00097624.pdf?arnumber=97624",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2021,
+        11,
+        29
+      ]
+    ],
+    "date-time": "2021-11-29T20:07:39Z",
+    "timestamp": 1638216459000
+  },
+  "score": 57.177296,
+  "resource": {
+    "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/97624/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        1991
+      ]
+    ]
+  },
+  "references-count": 17,
+  "journal-issue": {
+    "issue": "11"
+  },
+  "URL": "https://doi.org/10.1109/43.97624",
+  "ISSN": [
+    "0278-0070"
+  ],
+  "issn-type": [
+    {
+      "value": "0278-0070",
+      "type": "print"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        1991
+      ]
+    ]
+  },
+  "match": 1.0
+}

@@ -1,0 +1,321 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        21
+      ]
+    ],
+    "date-time": "2026-10-21T16:37:57Z",
+    "timestamp": 1792600677055,
+    "version": "4.5.0"
+  },
+  "reference-count": 20,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2025-10-26T00:00:00Z",
+        "timestamp": 1761436800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2025-10-26T00:00:00Z",
+        "timestamp": 1761436800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100004358",
+      "name": "Samsung",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100004358",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "DOI": "10.1109/iccad66269.2025.11240935",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        20
+      ]
+    ],
+    "date-time": "2025-11-20T18:39:34Z",
+    "timestamp": 1763663974000
+  },
+  "page": "1-9",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "Capacitance Extraction via Machine Learning with Application to Interconnect Geometry Exploration"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Cheng-Yu",
+      "family": "Tsai",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Georgia Institute of Technology,Atlanta,Georgia,USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Suwan",
+      "family": "Kim",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Samsung Electronics,Suwon,South Korea"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sung-Kyu",
+      "family": "Lim",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Georgia Institute of Technology,Atlanta,Georgia,USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IITC.2014.6831843"
+    },
+    {
+      "key": "ref2",
+      "article-title": "StarRC Parasitic Extraction",
+      "year": "2025"
+    },
+    {
+      "key": "ref3",
+      "article-title": "Quantus QRC Extraction Solution",
+      "year": "2025"
+    },
+    {
+      "key": "ref4",
+      "article-title": "xACT Parasitic Extraction",
+      "year": "2025"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISQED48828.2020.9136970"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1997.597221"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCET.2019.8726919"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643461"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ACCESS.2022.3142330"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2022.3161199"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658617.3697737"
+    },
+    {
+      "key": "ref12",
+      "article-title": "Raphael FX: 2D and 3D Resistance, Capacitance, and Inductance Extraction Tool",
+      "year": "2025"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/3294996.3295070"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3292500.3330701"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ESSERC62670.2024.10719536"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2015.2446934"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372631"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/WESCON.1995.485263"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/55.144942"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/43.486272"
+    }
+  ],
+  "event": {
+    "name": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+    "location": "Munich, Germany",
+    "start": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          26
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          30
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11240608/11240621/11240935.pdf?arnumber=11240935",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        21
+      ]
+    ],
+    "date-time": "2025-11-21T05:46:30Z",
+    "timestamp": 1763703990000
+  },
+  "score": 58.514774,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11240935/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "references-count": 20,
+  "URL": "https://doi.org/10.1109/iccad66269.2025.11240935",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "match": 1.0
+}

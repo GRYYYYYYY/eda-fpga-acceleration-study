@@ -1,0 +1,419 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        31
+      ]
+    ],
+    "date-time": "2026-10-31T21:10:53Z",
+    "timestamp": 1793481053721,
+    "version": "4.5.0"
+  },
+  "reference-count": 35,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2025-10-26T00:00:00Z",
+        "timestamp": 1761436800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2025-10-26T00:00:00Z",
+        "timestamp": 1761436800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "DOI": "10.1109/iccad66269.2025.11240636",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        20
+      ]
+    ],
+    "date-time": "2025-11-20T18:39:34Z",
+    "timestamp": 1763663974000
+  },
+  "page": "1-9",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "IncreGPUSTA: GPU-Accelerated Incremental Static Timing Analysis for Iterative Design Flows"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Haichuan",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zizheng",
+      "family": "Guo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Runsheng",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yibo",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Peking University,School of Integrated Circuits"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "volume-title": "Static timing analysis for nanometer designs: A practical approach",
+      "author": "Bhasker",
+      "year": "2009"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372664"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372667"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372665"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372666"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2020.3007319"
+    },
+    {
+      "key": "ref7",
+      "first-page": "151",
+      "article-title": "Distributed static timing analysis",
+      "volume-title": "uS Patent",
+      "volume": "557",
+      "author": "Donath",
+      "year": "2003"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IPDPS.2019.00105"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TPDS.2021.3104255"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2897937.2897959"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/FPT.2018.00026"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18074.2021.9586085"
+    },
+    {
+      "key": "ref13",
+      "article-title": "OpenSTA"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPP.2014.28"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE58400.2024.10546507"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3655983"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1145/3400302.3415631",
+      "article-title": "Gpu-accelerated static timing analysis",
+      "volume-title": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
+      "author": "Guo"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3286261"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643457"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18074.2021.9586316"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643504"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3272274"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASPDAC.2009.4796490"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCD.2015.7357180"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3676536.3676651"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISCAS.1990.112223"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/4.494206"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.1697872"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/217474.217556"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2014.7001414"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.1983.1270037"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/B978-0-12-385963-1.00026-5"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2015.7372671"
+    },
+    {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1735023.1735048"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2017.2652221"
+    }
+  ],
+  "event": {
+    "name": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+    "location": "Munich, Germany",
+    "start": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          26
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          30
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11240608/11240621/11240636.pdf?arnumber=11240636",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        21
+      ]
+    ],
+    "date-time": "2025-11-21T05:42:17Z",
+    "timestamp": 1763703737000
+  },
+  "score": 77.6008,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11240636/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "references-count": 35,
+  "URL": "https://doi.org/10.1109/iccad66269.2025.11240636",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        26
+      ]
+    ]
+  },
+  "match": 1.0
+}

@@ -1,0 +1,58 @@
+[
+  [
+    "libc.so.6",
+    18
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "sta::ConcreteNetwork::id(sta::Pin const*) const",
+    3
+  ],
+  [
+    "std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, sta::PinIdLess, std::allocator<sta::Pin const*> >::_M_get_insert_unique_pos(sta::Pin const* const&)",
+    2
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    2
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "odb::dbInst::create(odb::dbBlock*, odb::dbMaster*, char const*, odb::dbRegion*, bool, odb::dbModule*)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "sta::Network::pathNameCmp(sta::Instance const*, sta::Instance const*) const",
+    1
+  ],
+  [
+    "odb::dbInst::getITerm(odb::dbMTerm*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::growTable()",
+    1
+  ],
+  [
+    "sta::ConnectedPinIterator1::hasNext()",
+    1
+  ],
+  [
+    "sta::FindConnectedPins::operator()(sta::Pin const*)",
+    1
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    1
+  ]
+]

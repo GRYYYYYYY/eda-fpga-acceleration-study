@@ -1,0 +1,4 @@
+STAGE lib 189321
+STAGE verilog 1576
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010

@@ -1,0 +1,137 @@
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+STAGE tech 9367
+STAGE lib 189335
+STAGE verilog 1581
+STAGE link 3186
+Startpoint: _697_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _706_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _697_/CK (DFF_X1)
+   0.10    0.10 ^ _697_/Q (DFF_X1)
+   0.04    0.14 ^ _373_/ZN (XNOR2_X2)
+   0.02    0.17 v _374_/ZN (NAND2_X1)
+   0.04    0.20 ^ _375_/ZN (NOR2_X1)
+   0.02    0.22 v _376_/ZN (NAND2_X2)
+   0.02    0.24 ^ _393_/ZN (NAND2_X4)
+   0.02    0.26 v _404_/ZN (NAND2_X2)
+   0.02    0.28 ^ _415_/ZN (NAND2_X4)
+   0.01    0.29 v _421_/ZN (NAND2_X2)
+   0.02    0.30 ^ _427_/ZN (NAND2_X2)
+   0.01    0.32 v _431_/ZN (NAND2_X2)
+   0.01    0.33 ^ _433_/ZN (NAND2_X1)
+   0.01    0.34 v _437_/ZN (NAND2_X1)
+   0.02    0.36 ^ _665_/ZN (NAND3_X1)
+   0.01    0.37 v _667_/ZN (NAND2_X1)
+   0.01    0.39 ^ _668_/ZN (NAND2_X1)
+   0.01    0.40 v _671_/ZN (NAND2_X1)
+   0.00    0.40 v _706_/D (DFF_X1)
+           0.40   data arrival time
+
+   2.00    2.00   clock clk (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _706_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+           1.56   slack (MET)
+
+
+STAGE cold 9424
+Startpoint: _697_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _706_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _697_/CK (DFF_X1)
+   0.10    0.10 ^ _697_/Q (DFF_X1)
+   0.04    0.14 ^ _373_/ZN (XNOR2_X2)
+   0.02    0.17 v _374_/ZN (NAND2_X1)
+   0.04    0.20 ^ _375_/ZN (NOR2_X1)
+   0.02    0.22 v _376_/ZN (NAND2_X2)
+   0.02    0.24 ^ _393_/ZN (NAND2_X4)
+   0.02    0.26 v _404_/ZN (NAND2_X2)
+   0.02    0.28 ^ _415_/ZN (NAND2_X4)
+   0.01    0.29 v _421_/ZN (NAND2_X2)
+   0.02    0.30 ^ _427_/ZN (NAND2_X2)
+   0.01    0.32 v _431_/ZN (NAND2_X2)
+   0.01    0.33 ^ _433_/ZN (NAND2_X1)
+   0.01    0.34 v _437_/ZN (NAND2_X1)
+   0.02    0.36 ^ _665_/ZN (NAND3_X1)
+   0.01    0.37 v _667_/ZN (NAND2_X1)
+   0.01    0.39 ^ _668_/ZN (NAND2_X1)
+   0.01    0.40 v _671_/ZN (NAND2_X1)
+   0.00    0.40 v _706_/D (DFF_X1)
+           0.40   data arrival time
+
+   2.00    2.00   clock clk (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _706_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+           1.56   slack (MET)
+
+
+STAGE warm 410
+Startpoint: _697_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _706_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _697_/CK (DFF_X1)
+   0.10    0.10 ^ _697_/Q (DFF_X1)
+   0.04    0.14 ^ _373_/ZN (XNOR2_X2)
+   0.02    0.17 v _374_/ZN (NAND2_X1)
+   0.04    0.20 ^ _375_/ZN (NOR2_X1)
+   0.02    0.22 v _376_/ZN (NAND2_X2)
+   0.02    0.24 ^ _393_/ZN (NAND2_X4)
+   0.02    0.26 v _404_/ZN (NAND2_X2)
+   0.02    0.28 ^ _415_/ZN (NAND2_X4)
+   0.01    0.29 v _421_/ZN (NAND2_X2)
+   0.02    0.30 ^ _427_/ZN (NAND2_X2)
+   0.01    0.32 v _431_/ZN (NAND2_X2)
+   0.01    0.33 ^ _433_/ZN (NAND2_X1)
+   0.01    0.34 v _437_/ZN (NAND2_X1)
+   0.02    0.36 ^ _665_/ZN (NAND3_X1)
+   0.01    0.37 v _667_/ZN (NAND2_X1)
+   0.01    0.39 ^ _668_/ZN (NAND2_X1)
+   0.01    0.40 v _671_/ZN (NAND2_X1)
+   0.00    0.40 v _706_/D (DFF_X1)
+           0.40   data arrival time
+
+   2.00    2.00   clock clk (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _706_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+           1.56   slack (MET)
+
+
+STAGE eco 3464

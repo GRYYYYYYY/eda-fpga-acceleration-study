@@ -1,0 +1,83 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/tps/lnx64/gcc-8.3.0/bin/g++"
+   Compiling apatb_word_run.cpp
+   Compiling check.cpp_pre.cpp.tb.cpp
+   Compiling kernels.cpp_pre.cpp.tb.cpp
+   Compiling apatb_word_run_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
+INFO: [COSIM-316] Starting C post checking ...
+all outputs match
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vivado/2022.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_word_run_top glbl -Oenable_linking_all_libraries -prj word_run.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_15 --lib ieee_proposed=./ieee_proposed -s word_run 
+Multi-threading is on. Using 126 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/AESL_automem_words.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_words
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/AESL_automem_offsets.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_offsets
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/AESL_automem_lengths.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_lengths
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/word_run.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module word_run
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/word_run_flow_control_loop_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module word_run_flow_control_loop_pipe
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/word_run.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_word_run_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.word_run_flow_control_loop_pipe
+Compiling module xil_defaultlib.word_run
+Compiling module xil_defaultlib.AESL_automem_words
+Compiling module xil_defaultlib.AESL_automem_offsets
+Compiling module xil_defaultlib.AESL_automem_lengths
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_word_run_top
+Compiling module work.glbl
+Built simulation snapshot word_run
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/word_run/xsim_script.tcl
+# xsim {word_run} -autoloadwcfg -tclbatch {word_run.tcl}
+Time resolution is 1 ps
+source word_run.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 3 [0.00%] @ "113000"
+// RTL Simulation : 1 / 3 [100.00%] @ "1408000"
+// RTL Simulation : 2 / 3 [100.00%] @ "2703000"
+// RTL Simulation : 3 / 3 [100.00%] @ "3998000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 4027500 ps : File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/word_run-run/word_run/solution/sim/verilog/word_run.autotb.v" Line 316
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 17:24:54 2026...
+all outputs match
+INFO: [COSIM-1000] *** C/RTL co-simulation finished: PASS ***

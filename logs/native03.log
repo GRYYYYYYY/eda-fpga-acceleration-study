@@ -1,0 +1,24 @@
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp: In function ‘void hit(int, siginfo_t*, void*)’:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp:15:11: warning: ‘++’ expression of ‘volatile’-qualified type is deprecated [-Wvolatile]
+   15 |         ++count;
+      |           ^~~~~
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native03/sta-tinyRocket-bench-0 failed
+STAGE verilog 121076
+[WARNING STA-0198] /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/tinyRocket_nangate45.v line 164943, module fakeram45_64x32 not found. Creating black box for \dcache.data.data_arrays_0.data_arrays_0_ext.mem .
+[ERROR ORD-2013] instance dcache.data.data_arrays_0.data_arrays_0_ext.mem LEF master fakeram45_64x32 not found.
+Error: native.tcl, 68 ORD-2013
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native03/sta-tinyRocket-bench-1 failed
+STAGE verilog 102590
+[WARNING STA-0198] /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/tinyRocket_nangate45.v line 164943, module fakeram45_64x32 not found. Creating black box for \dcache.data.data_arrays_0.data_arrays_0_ext.mem .
+[ERROR ORD-2013] instance dcache.data.data_arrays_0.data_arrays_0_ext.mem LEF master fakeram45_64x32 not found.
+Error: native.tcl, 68 ORD-2013
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native03/sta-tinyRocket-bench-2 failed
+STAGE verilog 110246
+[WARNING STA-0198] /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/tinyRocket_nangate45.v line 164943, module fakeram45_64x32 not found. Creating black box for \dcache.data.data_arrays_0.data_arrays_0_ext.mem .
+[ERROR ORD-2013] instance dcache.data.data_arrays_0.data_arrays_0_ext.mem LEF master fakeram45_64x32 not found.
+Error: native.tcl, 68 ORD-2013
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native03/sta-tinyRocket-bench-3 failed
+STAGE verilog 103428
+[WARNING STA-0198] /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/tinyRocket_nangate45.v line 164943, module fakeram45_64x32 not found. Creating black box for \dcache.data.data_arrays_0.data_arrays_0_ext.mem .
+[ERROR ORD-2013] instance dcache.data.data_arrays_0.data_arrays_0_ext.mem LEF master fakeram45_64x32 not found.
+Error: native.tcl, 68 ORD-2013

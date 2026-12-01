@@ -1,0 +1,178 @@
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+STAGE tech 9624
+STAGE lib 192819
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/Nangate45/fakeram45_64x32.lef, created 1 library cells
+STAGE ram 1964
+STAGE verilog 103391
+STAGE link 241316
+Startpoint: _45247_ (rising edge-triggered flip-flop clocked by clock)
+Endpoint: _48397_ (rising edge-triggered flip-flop clocked by clock)
+Path Group: clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _45247_/CK (DFF_X1)
+   0.08    0.08 ^ _45247_/Q (DFF_X1)
+   0.04    0.12 ^ _28059_/Z (BUF_X1)
+   0.06    0.18 ^ _43051_/Z (BUF_X1)
+   0.02    0.21 v _43177_/ZN (NAND2_X1)
+   0.12    0.33 ^ _43887_/S (FA_X1)
+   0.01    0.34 v _43295_/ZN (INV_X1)
+   0.10    0.44 v _43888_/S (FA_X1)
+   0.11    0.55 ^ _43892_/S (FA_X1)
+   0.01    0.56 v _43443_/ZN (INV_X1)
+   0.11    0.67 ^ _43896_/S (FA_X1)
+   0.09    0.77 v _43900_/S (FA_X1)
+   0.06    0.83 v _43996_/S (HA_X1)
+   0.03    0.86 v _28308_/ZN (AND2_X1)
+   0.10    0.96 ^ _28309_/ZN (AOI221_X1)
+   0.01    0.98 v _28312_/ZN (NOR3_X1)
+   0.04    1.02 ^ _28319_/ZN (OAI21_X1)
+   0.03    1.04 v _28344_/ZN (OAI21_X1)
+   0.09    1.13 v _28345_/ZN (OR3_X1)
+   0.08    1.21 ^ _28350_/ZN (AOI221_X1)
+   0.02    1.24 v _28352_/ZN (OAI21_X1)
+   0.04    1.28 ^ _28353_/ZN (AOI21_X1)
+   0.02    1.29 v _28354_/ZN (INV_X1)
+   0.03    1.33 v _28355_/ZN (AND2_X1)
+   0.05    1.38 v _28356_/ZN (OR2_X1)
+   0.04    1.42 ^ _28358_/ZN (AOI21_X1)
+   0.03    1.45 v _43456_/ZN (OAI21_X1)
+   0.12    1.56 ^ _43934_/S (FA_X1)
+   0.01    1.57 v _41783_/ZN (NOR2_X1)
+   0.07    1.64 ^ _41785_/ZN (AOI221_X1)
+   0.01    1.66 v _41786_/ZN (NOR2_X1)
+   0.00    1.66 v _48397_/D (DFF_X1)
+           1.66   data arrival time
+
+   2.00    2.00   clock clock (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _48397_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -1.66   data arrival time
+---------------------------------------------------------
+           0.30   slack (MET)
+
+
+STAGE cold 806472
+Startpoint: _45247_ (rising edge-triggered flip-flop clocked by clock)
+Endpoint: _48397_ (rising edge-triggered flip-flop clocked by clock)
+Path Group: clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _45247_/CK (DFF_X1)
+   0.08    0.08 ^ _45247_/Q (DFF_X1)
+   0.04    0.12 ^ _28059_/Z (BUF_X1)
+   0.06    0.18 ^ _43051_/Z (BUF_X1)
+   0.02    0.21 v _43177_/ZN (NAND2_X1)
+   0.12    0.33 ^ _43887_/S (FA_X1)
+   0.01    0.34 v _43295_/ZN (INV_X1)
+   0.10    0.44 v _43888_/S (FA_X1)
+   0.11    0.55 ^ _43892_/S (FA_X1)
+   0.01    0.56 v _43443_/ZN (INV_X1)
+   0.11    0.67 ^ _43896_/S (FA_X1)
+   0.09    0.77 v _43900_/S (FA_X1)
+   0.06    0.83 v _43996_/S (HA_X1)
+   0.03    0.86 v _28308_/ZN (AND2_X1)
+   0.10    0.96 ^ _28309_/ZN (AOI221_X1)
+   0.01    0.98 v _28312_/ZN (NOR3_X1)
+   0.04    1.02 ^ _28319_/ZN (OAI21_X1)
+   0.03    1.04 v _28344_/ZN (OAI21_X1)
+   0.09    1.13 v _28345_/ZN (OR3_X1)
+   0.08    1.21 ^ _28350_/ZN (AOI221_X1)
+   0.02    1.24 v _28352_/ZN (OAI21_X1)
+   0.04    1.28 ^ _28353_/ZN (AOI21_X1)
+   0.02    1.29 v _28354_/ZN (INV_X1)
+   0.03    1.33 v _28355_/ZN (AND2_X1)
+   0.05    1.38 v _28356_/ZN (OR2_X1)
+   0.04    1.42 ^ _28358_/ZN (AOI21_X1)
+   0.03    1.45 v _43456_/ZN (OAI21_X1)
+   0.12    1.56 ^ _43934_/S (FA_X1)
+   0.01    1.57 v _41783_/ZN (NOR2_X1)
+   0.07    1.64 ^ _41785_/ZN (AOI221_X1)
+   0.01    1.66 v _41786_/ZN (NOR2_X1)
+   0.00    1.66 v _48397_/D (DFF_X1)
+           1.66   data arrival time
+
+   2.00    2.00   clock clock (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _48397_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -1.66   data arrival time
+---------------------------------------------------------
+           0.30   slack (MET)
+
+
+STAGE warm 10891
+Startpoint: _45247_ (rising edge-triggered flip-flop clocked by clock)
+Endpoint: _48397_ (rising edge-triggered flip-flop clocked by clock)
+Path Group: clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _45247_/CK (DFF_X1)
+   0.08    0.08 ^ _45247_/Q (DFF_X1)
+   0.04    0.12 ^ _28059_/Z (BUF_X1)
+   0.06    0.18 ^ _43051_/Z (BUF_X1)
+   0.02    0.21 v _43177_/ZN (NAND2_X1)
+   0.12    0.33 ^ _43887_/S (FA_X1)
+   0.01    0.34 v _43295_/ZN (INV_X1)
+   0.10    0.44 v _43888_/S (FA_X1)
+   0.11    0.55 ^ _43892_/S (FA_X1)
+   0.01    0.56 v _43443_/ZN (INV_X1)
+   0.11    0.67 ^ _43896_/S (FA_X1)
+   0.09    0.77 v _43900_/S (FA_X1)
+   0.06    0.83 v _43996_/S (HA_X1)
+   0.03    0.86 v _28308_/ZN (AND2_X1)
+   0.10    0.96 ^ _28309_/ZN (AOI221_X1)
+   0.01    0.98 v _28312_/ZN (NOR3_X1)
+   0.04    1.02 ^ _28319_/ZN (OAI21_X1)
+   0.03    1.04 v _28344_/ZN (OAI21_X1)
+   0.09    1.13 v _28345_/ZN (OR3_X1)
+   0.08    1.21 ^ _28350_/ZN (AOI221_X1)
+   0.02    1.24 v _28352_/ZN (OAI21_X1)
+   0.04    1.28 ^ _28353_/ZN (AOI21_X1)
+   0.02    1.29 v _28354_/ZN (INV_X1)
+   0.03    1.33 v _28355_/ZN (AND2_X1)
+   0.05    1.38 v _28356_/ZN (OR2_X1)
+   0.04    1.42 ^ _28358_/ZN (AOI21_X1)
+   0.03    1.45 v _43456_/ZN (OAI21_X1)
+   0.12    1.56 ^ _43934_/S (FA_X1)
+   0.01    1.57 v _41783_/ZN (NOR2_X1)
+   0.07    1.64 ^ _41785_/ZN (AOI221_X1)
+   0.01    1.66 v _41786_/ZN (NOR2_X1)
+   0.00    1.66 v _48397_/D (DFF_X1)
+           1.66   data arrival time
+
+   2.00    2.00   clock clock (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _48397_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
+---------------------------------------------------------
+           1.96   data required time
+          -1.66   data arrival time
+---------------------------------------------------------
+           0.30   slack (MET)
+
+
+STAGE eco 12408

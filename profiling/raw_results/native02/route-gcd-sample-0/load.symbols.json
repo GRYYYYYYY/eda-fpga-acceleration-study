@@ -1,0 +1,18 @@
+[
+  [
+    "LefParser::lefyyparse()",
+    1
+  ],
+  [
+    "LefParser::lefGetc()",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::growTable()",
+    1
+  ],
+  [
+    "odb::dbNetITermItr::reverse(odb::dbObject*)",
+    1
+  ]
+]

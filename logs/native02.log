@@ -1,0 +1,49 @@
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp: In function ‘void hit(int, siginfo_t*, void*)’:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp:15:11: warning: ‘++’ expression of ‘volatile’-qualified type is deprecated [-Wvolatile]
+   15 |         ++count;
+      |           ^~~~~
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-gcd-bench-0 failed
+STAGE lib 190148
+STAGE verilog 22436
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-gcd-bench-1 failed
+STAGE lib 189321
+STAGE verilog 1576
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-gcd-bench-2 failed
+STAGE lib 195146
+STAGE verilog 1559
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-gcd-bench-3 failed
+STAGE lib 192112
+STAGE verilog 1614
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-aes-bench-0 failed
+STAGE lib 190456
+STAGE verilog 168289
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-aes-bench-1 failed
+STAGE lib 192842
+STAGE verilog 68398
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-aes-bench-2 failed
+STAGE lib 193731
+STAGE verilog 68459
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-aes-bench-3 failed
+STAGE lib 191151
+STAGE verilog 66837
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/native02/sta-aes-sample-0 failed
+STAGE lib 189565
+STAGE verilog 67148
+[ERROR ORD-2010] no technology has been read.
+Error: native.tcl, 52 ORD-2010

@@ -1,0 +1,34 @@
+[
+  [
+    "sta::VerilogScanner::lex(sta::VerilogParse::value_type*, sta::location*)",
+    6
+  ],
+  [
+    "sta::VerilogParse::stack_symbol_type::stack_symbol_type(sta::VerilogParse::stack_symbol_type&&)",
+    2
+  ],
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "sta::VerilogParse::parse()",
+    2
+  ],
+  [
+    "ord::dbVerilogNetwork::findAnyCell(std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "std::vector<sta::VerilogParse::stack_symbol_type, std::allocator<sta::VerilogParse::stack_symbol_type> >::operator[](unsigned long)",
+    1
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    1
+  ],
+  [
+    "sta::ConcretePort::setDirection(sta::PortDirection*)",
+    1
+  ]
+]

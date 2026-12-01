@@ -1,0 +1,90 @@
+[
+  [
+    "libc.so.6",
+    93
+  ],
+  [
+    "odb::dbNet::getTotalCouplingCap(unsigned int)",
+    7
+  ],
+  [
+    "rcx::compareCC::operator()(odb::dbCCSeg*, odb::dbCCSeg*) [clone .constprop.0]",
+    7
+  ],
+  [
+    "odb::dbCapNode::getNet()",
+    5
+  ],
+  [
+    "rcx::extSpef::writeCouplingCaps(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> > const&, unsigned int)",
+    4
+  ],
+  [
+    "odb::dbNet::getSrcCCSegs(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> >&)",
+    4
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    3
+  ],
+  [
+    "odb::dbRSeg::getResistance(int)",
+    3
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    2
+  ],
+  [
+    "odb::dbCapNodeItr::getObject(unsigned int, ...)",
+    2
+  ],
+  [
+    "odb::dbCCSeg::getSourceCapNode()",
+    2
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<odb::dbInst**, std::vector<odb::dbInst*, std::allocator<odb::dbInst*> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<bool (*)(odb::dbInst*, odb::dbInst*), std::identity>(bool (*&)(odb::dbInst*, odb::dbInst*), std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(__gnu_cxx::__normal_iterator<odb::dbInst**, std::vector<odb::dbInst*, std::allocator<odb::dbInst*> > >, __gnu_cxx::__normal_iterator<odb::dbInst**, std::vector<odb::dbInst*, std::allocator<odb::dbInst*> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<bool (*)(odb::dbInst*, odb::dbInst*), std::identity>(bool (*&)(odb::dbInst*, odb::dbInst*), std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeCapNode(odb::dbCapNode*, unsigned int)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeCapITerm(unsigned int, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbNet::getTgtCCSegs(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> >&)",
+    1
+  ],
+  [
+    "odb::dbCCSeg::getTargetCapNode()",
+    1
+  ],
+  [
+    "odb::dbMTerm::getName(odb::dbInst*, char*)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeRes(unsigned int, odb::dbSet<odb::dbRSeg>&)",
+    1
+  ],
+  [
+    "odb::dbCCSegItr::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "rcx::extSpef::writeTgtCouplingCaps(odb::dbNet*, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbCapNodeItr::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "rcx::extSpef::addEscChar(char const*, bool) [clone .constprop.0]",
+    1
+  ]
+]

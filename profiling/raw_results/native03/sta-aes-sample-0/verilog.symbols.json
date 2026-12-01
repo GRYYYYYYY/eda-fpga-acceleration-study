@@ -1,0 +1,38 @@
+[
+  [
+    "sta::VerilogScanner::lex(sta::VerilogParse::value_type*, sta::location*)",
+    6
+  ],
+  [
+    "libc.so.6",
+    3
+  ],
+  [
+    "sta::VerilogParse::basic_symbol<sta::VerilogParse::by_state>::clear()",
+    1
+  ],
+  [
+    "ord::dbVerilogNetwork::findAnyCell(std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "sta::VerilogParse::parse()",
+    1
+  ],
+  [
+    "sta::VerilogParse::stack_symbol_type::stack_symbol_type(sta::VerilogParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::findAnyCell(std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) [clone .constprop.0]",
+    1
+  ]
+]

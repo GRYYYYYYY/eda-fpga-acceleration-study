@@ -1,0 +1,7 @@
+{"flat_s": 1.9228450721129775, "reference": 53937, "reference_area": 29791441920}
+{"cached": false, "clip": false, "halo": 2, "seconds": 0.8641257700510323, "emitted": 99570, "missing": 128, "extra": 30740, "duplicates": 15021, "xor_dbu2": 2898930, "flat_only_dbu2": 93, "tile_only_dbu2": 2898837}
+{"cached": false, "clip": true, "halo": 2, "seconds": 0.8635375932790339, "emitted": 90475, "missing": 128, "extra": 30435, "duplicates": 6231, "xor_dbu2": 1498779, "flat_only_dbu2": 93, "tile_only_dbu2": 1498686}
+{"cached": false, "clip": true, "halo": 8, "seconds": 1.1979766869917512, "emitted": 90700, "missing": 105, "extra": 30132, "duplicates": 6736, "xor_dbu2": 669500, "flat_only_dbu2": 93, "tile_only_dbu2": 669407}
+{"cached": true, "clip": true, "halo": 2, "seconds": 0.9141373657621443, "emitted": 59493, "missing": 0, "extra": 0, "duplicates": 5556, "xor_dbu2": 0, "flat_only_dbu2": 0, "tile_only_dbu2": 0}
+{"cached": true, "clip": false, "halo": 2, "seconds": 0.940060974098742, "emitted": 69984, "missing": 0, "extra": 0, "duplicates": 16047, "xor_dbu2": 0, "flat_only_dbu2": 0, "tile_only_dbu2": 0}
+{"cached": true, "clip": true, "halo": 8, "seconds": 1.2564738718792796, "emitted": 59493, "missing": 0, "extra": 0, "duplicates": 5556, "xor_dbu2": 0, "flat_only_dbu2": 0, "tile_only_dbu2": 0}

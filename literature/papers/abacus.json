@@ -1,0 +1,245 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        23
+      ]
+    ],
+    "date-time": "2024-10-23T08:20:36Z",
+    "timestamp": 1729671636697,
+    "version": "3.28.0"
+  },
+  "reference-count": 17,
+  "publisher": "IEEE",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2010,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1109/iccda.2010.5541327",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2010,
+        8,
+        10
+      ]
+    ],
+    "date-time": "2010-08-10T13:57:16Z",
+    "timestamp": 1281448636000
+  },
+  "page": "V3-477-V3-480",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+    "An efficient approach to placement legalization within standard cell circuits"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "family": "Yanwu Gu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "family": "Yanmin Zhao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2004.836733"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "crossref",
+      "first-page": "2158",
+      "DOI": "10.1109/TCAD.2007.907005",
+      "article-title": "Diffusion-Based Placement Migration with Application on Legalization",
+      "volume": "26",
+      "author": "ren",
+      "year": "2007",
+      "journal-title": "IEEE Trans Comput -Aided Des Integr Circuits Syst"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/988952.989004"
+    },
+    {
+      "key": "ref13",
+      "first-page": "346",
+      "article-title": "DPlace2.0: A Stable and Efficient Analytical Placement Based on Diffusion",
+      "author": "luo",
+      "year": "2008",
+      "journal-title": "Proc Asia South Pac Des Autom Conf (ASP-DAC 08) IEEE Comput Soc Press"
+    },
+    {
+      "article-title": "Method and System for High Speed Detailed Placement of Cells within Integrated Circuit Designs",
+      "year": "2002",
+      "author": "hill",
+      "key": "ref14"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055191"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055186"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055184"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1055137.1055190"
+    },
+    {
+      "key": "ref3",
+      "first-page": "179",
+      "article-title": "Fast and Robust Quadratic Placement Combined with an Exact Linear Net Model",
+      "author": "spindler",
+      "year": "2006",
+      "journal-title": "Proc IEEE/ACM Int Conf Comput -Aided Des (ICCAD 06) ACM Press"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/981066.981072"
+    },
+    {
+      "year": "2004",
+      "author": "viswanathan",
+      "key": "ref5"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1366110.1366152"
+    },
+    {
+      "key": "ref7",
+      "first-page": "135",
+      "article-title": "FastPlace3.0: A Fast Multilevel Quadratic Placement Algorithm with Placement Congestion Control",
+      "author": "viswanathan",
+      "year": "2007",
+      "journal-title": "Proc Asia South Pac Des Autom Conf (ASP-DAC 07) IEEE Comput Soc Press"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1353629.1353640"
+    },
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2197/ipsjtsldm.2.145"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2008.927674"
+    }
+  ],
+  "event": {
+    "name": "2010 International Conference on Computer Design and Applications (ICCDA 2010)",
+    "start": {
+      "date-parts": [
+        [
+          2010,
+          6,
+          25
+        ]
+      ]
+    },
+    "location": "Qinhuangdao, China",
+    "end": {
+      "date-parts": [
+        [
+          2010,
+          6,
+          27
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2010 International Conference On Computer Design and Applications"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx5/5520349/5540679/05541327.pdf?arnumber=5541327",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2017,
+        6,
+        19
+      ]
+    ],
+    "date-time": "2017-06-19T08:23:00Z",
+    "timestamp": 1497860580000
+  },
+  "score": 30.655422,
+  "resource": {
+    "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/5541327/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2010,
+        6
+      ]
+    ]
+  },
+  "references-count": 17,
+  "URL": "https://doi.org/10.1109/iccda.2010.5541327",
+  "published": {
+    "date-parts": [
+      [
+        2010,
+        6
+      ]
+    ]
+  },
+  "match": 0.5771812080536913
+}

@@ -1,0 +1,14 @@
+[
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "LefParser::lefiGeometries::addToList(double, double)",
+    1
+  ],
+  [
+    "odb::decompose_polygon(std::vector<odb::Point, std::allocator<odb::Point> > const&, std::vector<odb::Rect, std::allocator<odb::Rect> >&)",
+    1
+  ]
+]

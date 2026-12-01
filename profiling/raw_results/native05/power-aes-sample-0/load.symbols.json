@@ -1,0 +1,126 @@
+[
+  [
+    "libc.so.6",
+    42
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    10
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    10
+  ],
+  [
+    "_init",
+    4
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    4
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    4
+  ],
+  [
+    "DefParser::defrData::sublex(DefParser::YYSTYPE*)",
+    2
+  ],
+  [
+    "odb::dbITerm::connect(odb::dbNet*)",
+    2
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    2
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    2
+  ],
+  [
+    "std::_Rb_tree<char const*, std::pair<char const* const, int>, std::_Select1st<std::pair<char const* const, int> >, DefParser::defCompareCStrings, std::allocator<std::pair<char const* const, int> > >::find(char const* const&) const",
+    1
+  ],
+  [
+    "DefParser::defrData::defyylex(DefParser::YYSTYPE*)",
+    1
+  ],
+  [
+    "non-virtual thunk to odb::dbTable<odb::_dbITerm, 1024u>::end(odb::dbObject*) const",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbSBox, 128u>::create()",
+    1
+  ],
+  [
+    "odb::dbNetITermItr::reverse(odb::dbObject*)",
+    1
+  ],
+  [
+    "DefParser::defrData::GETC()",
+    1
+  ],
+  [
+    "odb::definSNet::connect_all(odb::dbNet*, char const*)",
+    1
+  ],
+  [
+    "odb::dbUnfoldedChipRegionInstItr::end(odb::dbObject*) const",
+    1
+  ],
+  [
+    "odb::dbInst::getITerm(odb::dbMTerm*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::insert(odb::_dbNet*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::growTable()",
+    1
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "void boost::polygon::line_intersection<int>::validate_scan<__gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > > >(std::vector<std::set<boost::polygon::point_data<int>, std::less<boost::polygon::point_data<int> >, std::allocator<boost::polygon::point_data<int> > >, std::allocator<std::set<boost::polygon::point_data<int>, std::less<boost::polygon::point_data<int> >, std::allocator<boost::polygon::point_data<int> > > > >&, __gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > >, __gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > >, int)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::clear()",
+    1
+  ],
+  [
+    "sta::LibertyReader::readTableModel(sta::LibertyGroup const*, sta::RiseFall const*, sta::TableTemplateType, float, sta::ScaleFactorType, std::function<bool (sta::TableModel*)> const&)",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(signed char, sta::LibertyParse::symbol_type&&)",
+    1
+  ],
+  [
+    "fmt::v11::vformat[abi:cxx11](fmt::v11::basic_string_view<char>, fmt::v11::basic_format_args<fmt::v11::context>)",
+    1
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    1
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    1
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    1
+  ]
+]

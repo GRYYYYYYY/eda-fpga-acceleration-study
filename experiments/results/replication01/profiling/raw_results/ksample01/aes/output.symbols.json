@@ -1,0 +1,62 @@
+[
+  [
+    "libstdc++.so.6.0.30",
+    108
+  ],
+  [
+    "python3.10",
+    55
+  ],
+  [
+    "libc.so.6",
+    22
+  ],
+  [
+    "lib_pya.cpython-310-x86_64-linux-gnu.so",
+    8
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > tl::to_string<int>(int const&)",
+    7
+  ],
+  [
+    "db::point<int>::to_string[abi:cxx11](double) const",
+    4
+  ],
+  [
+    "db::edge_pair<int>::bbox() const",
+    3
+  ],
+  [
+    "lib_gsi.cpython-310-x86_64-linux-gnu.so",
+    3
+  ],
+  [
+    "db::edge<int>::to_string[abi:cxx11](double) const",
+    2
+  ],
+  [
+    "lib_tl.cpython-310-x86_64-linux-gnu.so",
+    1
+  ],
+  [
+    "bool db::ShapeIterator::advance_shape<db::edge_pair<int>, db::unstable_layer_tag, db::ShapeIterator::NoRegionTag>(int&)",
+    1
+  ],
+  [
+    "db::layer_class<db::object_with_properties<db::edge_pair<int> >, db::stable_layer_tag>::update_bbox()",
+    1
+  ],
+  [
+    "tl::Heap::~Heap()",
+    1
+  ],
+  [
+    "lib_db.cpython-310-x86_64-linux-gnu.so",
+    1
+  ],
+  [
+    "db::layer_class<db::edge_pair<int>, db::unstable_layer_tag>::update_bbox()",
+    1
+  ]
+]

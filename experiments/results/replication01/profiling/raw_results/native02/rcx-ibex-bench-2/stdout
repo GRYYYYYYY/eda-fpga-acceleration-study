@@ -1,0 +1,15 @@
+STAGE load 218124
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+STAGE config 388
+[INFO RCX-0435] Reading extraction model file /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hs/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation ibex_core (max_merge_res 0.0) ...
+[INFO RCX-0040] Final 161699 rc segments
+[INFO RCX-0439] Coupling Cap extraction ibex_core ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 129141 wires extracted
+[INFO RCX-0442] 100% of 129141 wires extracted
+[INFO RCX-0045] Extract 14413 nets, 176056 rsegs, 176056 caps, 179555 ccs
+STAGE extract 2340739
+[INFO RCX-0443] 14413 nets finished
+STAGE spef 568232

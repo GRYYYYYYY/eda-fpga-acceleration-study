@@ -1,0 +1,107 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/tps/lnx64/gcc-8.3.0/bin/g++"
+   Compiling apatb_tile_join.cpp
+   Compiling check.cpp_pre.cpp.tb.cpp
+   Compiling kernels.cpp_pre.cpp.tb.cpp
+   Compiling apatb_tile_join_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
+INFO: [COSIM-316] Starting C post checking ...
+all outputs match
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vivado/2022.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_tile_join_top glbl -Oenable_linking_all_libraries -prj tile_join.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_15 --lib ieee_proposed=./ieee_proposed -s tile_join 
+Multi-threading is on. Using 126 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_a.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_a
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_out_r.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_out_r
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_tile_join_Pipeline_load_right.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_tile_join_Pipeline_load_right
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_b
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_tile_join_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_tile_join_Pipeline_left_right_scan.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_tile_join_Pipeline_left_right_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_right_x_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_right_x_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.tile_join_right_x_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.tile_join_flow_control_loop_pipe...
+Compiling module xil_defaultlib.tile_join_tile_join_Pipeline_loa...
+Compiling module xil_defaultlib.tile_join_tile_join_Pipeline_lef...
+Compiling module xil_defaultlib.tile_join
+Compiling module xil_defaultlib.AESL_automem_a
+Compiling module xil_defaultlib.AESL_automem_b
+Compiling module xil_defaultlib.AESL_automem_out_r
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_tile_join_top
+Compiling module work.glbl
+Built simulation snapshot tile_join
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tile_join/xsim_script.tcl
+# xsim {tile_join} -autoloadwcfg -tclbatch {tile_join.tcl}
+Time resolution is 1 ps
+source tile_join.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 18 [0.00%] @ "113000"
+// RTL Simulation : 1 / 18 [100.00%] @ "5423000"
+// RTL Simulation : 2 / 18 [100.00%] @ "10728000"
+// RTL Simulation : 3 / 18 [100.00%] @ "16033000"
+// RTL Simulation : 4 / 18 [100.00%] @ "21338000"
+// RTL Simulation : 5 / 18 [100.00%] @ "26643000"
+// RTL Simulation : 6 / 18 [100.00%] @ "31948000"
+// RTL Simulation : 7 / 18 [100.00%] @ "37253000"
+// RTL Simulation : 8 / 18 [100.00%] @ "42558000"
+// RTL Simulation : 9 / 18 [100.00%] @ "47863000"
+// RTL Simulation : 10 / 18 [100.00%] @ "53168000"
+// RTL Simulation : 11 / 18 [100.00%] @ "58473000"
+// RTL Simulation : 12 / 18 [100.00%] @ "63778000"
+// RTL Simulation : 13 / 18 [100.00%] @ "69083000"
+// RTL Simulation : 14 / 18 [100.00%] @ "74388000"
+// RTL Simulation : 15 / 18 [100.00%] @ "79693000"
+// RTL Simulation : 16 / 18 [100.00%] @ "84998000"
+// RTL Simulation : 17 / 18 [100.00%] @ "90303000"
+// RTL Simulation : 18 / 18 [100.00%] @ "95608000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 95637500 ps : File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.autotb.v" Line 679
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 17:25:32 2026...
+all outputs match
+INFO: [COSIM-1000] *** C/RTL co-simulation finished: PASS ***

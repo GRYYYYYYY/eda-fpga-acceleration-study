@@ -1,0 +1,318 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        25
+      ]
+    ],
+    "date-time": "2026-05-25T20:06:58Z",
+    "timestamp": 1779739618694,
+    "version": "3.53.1"
+  },
+  "reference-count": 0,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2026-01-01T00:00:00Z",
+        "timestamp": 1767225600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2026-01-01T00:00:00Z",
+        "timestamp": 1767225600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2026-01-01T00:00:00Z",
+        "timestamp": 1767225600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2349141"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2349141"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2349143"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2349143"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2349144"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2349144"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2349582"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2349582"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "DOI": "10.1109/tcad.2026.3696812",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        25
+      ]
+    ],
+    "date-time": "2026-05-25T19:54:22Z",
+    "timestamp": 1779738862000
+  },
+  "page": "1-1",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+    "SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Chih-Chun",
+      "family": "Chang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0008-1064-2513",
+      "authenticated-orcid": false,
+      "given": "Yi-Hua",
+      "family": "Chung",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0007-2156-2765",
+      "authenticated-orcid": false,
+      "given": "Wan Luan",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Boyang",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9768-3378",
+      "authenticated-orcid": false,
+      "given": "Tsung-Wei",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "container-title": [
+    "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/43/6917053/11534953.pdf?arnumber=11534953",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        25
+      ]
+    ],
+    "date-time": "2026-05-25T19:54:24Z",
+    "timestamp": 1779738864000
+  },
+  "score": 73.73538,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11534953/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.1109/tcad.2026.3696812",
+  "ISSN": [
+    "0278-0070",
+    "1937-4151"
+  ],
+  "issn-type": [
+    {
+      "value": "0278-0070",
+      "type": "print"
+    },
+    {
+      "value": "1937-4151",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "match": 1.0
+}

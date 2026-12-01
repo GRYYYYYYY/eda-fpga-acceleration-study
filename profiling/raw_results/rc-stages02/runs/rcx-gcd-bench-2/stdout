@@ -1,0 +1,47 @@
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/rcx/test/Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+[INFO ODB-0127] Reading DEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/rcx/test/45_gcd.def
+[INFO ODB-0128] Design: gcd
+[INFO ODB-0130]     Created 54 pins.
+[INFO ODB-0131]     Created 1820 components and 4618 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 3640 connections.
+[INFO ODB-0133]     Created 350 nets and 978 connections.
+[INFO ODB-0134] Finished DEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/rcx/test/45_gcd.def
+STAGE load 438849
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+STAGE config 162
+RC_CLOCK start order 3440013700208364
+RC_CLOCK end order 3440013705499427
+RC_CLOCK start rules 3440013705514529
+[INFO RCX-0435] Reading extraction model file /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/rcx/test/45_patterns.rules ...
+RC_CLOCK end rules 3440013737287210
+RC_CLOCK start segments 3440013737617948
+[INFO RCX-0436] RC segment generation gcd (max_merge_res 0.0) ...
+RC_CLOCK end segments 3440013740085577
+[INFO RCX-0040] Final 2656 rc segments
+[INFO RCX-0439] Coupling Cap extraction gcd ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+RC_CLOCK start coupling 3440013740143848
+RC_CLOCK start bitmap 3440013740739848
+RC_CLOCK end bitmap 3440013741188445
+RC_CLOCK start track_load 3440013741195147
+RC_CLOCK end track_load 3440013741508092
+RC_CLOCK start context_compute_commit 3440013741513436
+RC_CLOCK end context_compute_commit 3440013767571761
+[INFO RCX-0442] 48% of 1954 wires extracted
+RC_CLOCK start bitmap 3440013767680070
+RC_CLOCK end bitmap 3440013768161042
+RC_CLOCK start track_load 3440013768168193
+RC_CLOCK end track_load 3440013768382456
+RC_CLOCK start context_compute_commit 3440013768387955
+RC_CLOCK end context_compute_commit 3440013794339040
+[INFO RCX-0442] 100% of 1954 wires extracted
+RC_CLOCK end coupling 3440013794403921
+[INFO RCX-0045] Extract 350 nets, 2972 rsegs, 2972 caps, 2876 ccs
+STAGE extract 94552
+[INFO RCX-0443] 350 nets finished
+STAGE spef 25661
+RC_CALLBACK computeResDist_call 4905 77 16038483
+RC_CALLBACK measureDiagOU 4920 64 84432
+RC_CALLBACK computeAndStoreRC 5007 63 112593
+RC_CALLBACK measureRC 5007 82 199659

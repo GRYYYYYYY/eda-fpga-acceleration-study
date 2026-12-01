@@ -1,0 +1,7 @@
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+STAGE tech 11627
+STAGE lib 192329
+STAGE verilog 110246
+[WARNING STA-0198] /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/test/tinyRocket_nangate45.v line 164943, module fakeram45_64x32 not found. Creating black box for \dcache.data.data_arrays_0.data_arrays_0_ext.mem .
+[ERROR ORD-2013] instance dcache.data.data_arrays_0.data_arrays_0_ext.mem LEF master fakeram45_64x32 not found.
+Error: native.tcl, 68 ORD-2013

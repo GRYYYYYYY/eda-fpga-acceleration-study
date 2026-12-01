@@ -1,0 +1,5 @@
+In file included from /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/software_prototypes/source/eco.cpp:2:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/software_prototypes/source/spatial.cpp: In function ‘int spatial_batch_main(int, char**)’:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/software_prototypes/source/spatial.cpp:89:1: warning: control reaches end of non-void function [-Wreturn-type]
+   89 | }
+      | ^

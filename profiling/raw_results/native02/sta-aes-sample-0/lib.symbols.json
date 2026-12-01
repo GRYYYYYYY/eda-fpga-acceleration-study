@@ -1,0 +1,54 @@
+[
+  [
+    "libc.so.6",
+    18
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    11
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    5
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    4
+  ],
+  [
+    "sta::LibertyParser::groupBegin(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&, std::vector<sta::LibertyAttrValue*, std::allocator<sta::LibertyAttrValue*> >*, int)",
+    1
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findSimpleAttr(std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findAttrFloat(std::basic_string_view<char, std::char_traits<char> >, float&, bool&) const",
+    1
+  ],
+  [
+    "sta::LibertyReader::end(sta::LibertyGroup const*, sta::LibertyGroup*)",
+    1
+  ],
+  [
+    "void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) [clone .constprop.0]",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyParser::makeAttrValueString(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    1
+  ]
+]

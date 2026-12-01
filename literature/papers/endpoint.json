@@ -1,0 +1,195 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2024,
+        9,
+        4
+      ]
+    ],
+    "date-time": "2024-09-04T20:28:47Z",
+    "timestamp": 1725481727626
+  },
+  "reference-count": 13,
+  "publisher": "IEEE Comput. Soc",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "DOI": "10.1109/fpga.1999.803677",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2003,
+        1,
+        20
+      ]
+    ],
+    "date-time": "2003-01-20T20:21:27Z",
+    "timestamp": 1043094087000
+  },
+  "page": "158-167",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+    "An edge-endpoint-based configurable hardware architecture for VLSI CAD layout design rule checking"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "family": "Zhen Luo",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "Martonosi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "P.",
+      "family": "Ashar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "journal-title": "Mosis scalable cmos (scmos) design rules",
+      "year": "0",
+      "key": "ref10"
+    },
+    {
+      "journal-title": "A Configurable Hardware Design Rule Checker",
+      "year": "0",
+      "author": "luo",
+      "key": "ref11"
+    },
+    {
+      "journal-title": "PCI Pamette Generic PCI Board",
+      "year": "0",
+      "author": "shand",
+      "key": "ref12"
+    },
+    {
+      "journal-title": "PCI Pamette user-area interface for firmware v1 9",
+      "year": "0",
+      "author": "shand",
+      "key": "ref13"
+    },
+    {
+      "journal-title": "Computer Aids for VLSI Design",
+      "year": "1994",
+      "author": "rubin",
+      "key": "ref4"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/800263.809212"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1983.1585739"
+    },
+    {
+      "key": "ref5",
+      "first-page": "243",
+      "article-title": "A Systolic Design Rule Checker",
+      "author": "kane",
+      "year": "1983",
+      "journal-title": "Proc 21 Design Automation Conf"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC.1981.1585410"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/317825.317874"
+    },
+    {
+      "journal-title": "Artwork Analysis Tools for Integrated Circuits",
+      "year": "1980",
+      "author": "baker",
+      "key": "ref2"
+    },
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.1987.1270321"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/800146.804829"
+    }
+  ],
+  "event": {
+    "name": "Seventh Annual IEEE Symposium on Field-Programmable Custom Computing Machines",
+    "acronym": "FPGA-99",
+    "location": "Napa Valley, CA, USA"
+  },
+  "container-title": [
+    "Seventh Annual IEEE Symposium on Field-Programmable Custom Computing Machines (Cat. No.PR00375)"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx5/6529/17422/00803677.pdf?arnumber=803677",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2017,
+        3,
+        11
+      ]
+    ],
+    "date-time": "2017-03-11T01:25:01Z",
+    "timestamp": 1489195501000
+  },
+  "score": 82.73192,
+  "resource": {
+    "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/803677/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        null
+      ]
+    ]
+  },
+  "references-count": 13,
+  "URL": "https://doi.org/10.1109/fpga.1999.803677",
+  "match": 1.0
+}

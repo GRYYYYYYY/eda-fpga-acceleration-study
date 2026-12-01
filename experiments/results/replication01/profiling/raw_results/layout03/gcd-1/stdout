@@ -1,0 +1,8 @@
+STAGE read_gds 790
+STAGE index_input 90
+OBJECTS 1766
+STAGE merge 6455
+STAGE width 3699
+STAGE space 41810
+STAGE output 15871
+PAIRS 2091 2103

@@ -1,0 +1,782 @@
+[
+  [
+    "libc.so.6",
+    721
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    118
+  ],
+  [
+    "boost::polygon::polygon_formation::ScanLineToPolygonItrs<false, int, boost::polygon::polygon_90_with_holes_concept>::processEdges(__gnu_cxx::__normal_iterator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>*, std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > > >&, __gnu_cxx::__normal_iterator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>*, std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > > >&, int, std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > >&, std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > >&, unsigned long) [clone .constprop.0]",
+    62
+  ],
+  [
+    "drt::FlexGridGraph::search(std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, drt::drPin*, std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, drt::FlexMazeIdx&, drt::FlexMazeIdx&, odb::Point const&, std::map<drt::FlexMazeIdx, drt::frBox3D*, std::less<drt::FlexMazeIdx>, std::allocator<std::pair<drt::FlexMazeIdx const, drt::frBox3D*> > >&, bool)",
+    60
+  ],
+  [
+    "_init",
+    49
+  ],
+  [
+    "drt::FlexGridGraph::expand(drt::FlexWavefrontGrid&, drt::frDirEnum const&, drt::FlexMazeIdx const&, drt::FlexMazeIdx const&, odb::Point const&, bool)",
+    45
+  ],
+  [
+    "drt::FlexGridGraph::initEdges(drt::frDesign const*, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, odb::dbTechLayerDir, std::less<int>, void> const&, odb::Rect const&, bool)",
+    36
+  ],
+  [
+    "drt::FlexGridGraph::getCosts(int, int, int, drt::frDirEnum, drt::frLayer*, bool, bool) const",
+    33
+  ],
+  [
+    "drt::FlexGridGraph::getPrevAstarNodeDir(drt::FlexMazeIdx const&) const [clone .isra.0]",
+    31
+  ],
+  [
+    "drt::FlexDRConnectivityChecker::check(int)",
+    29
+  ],
+  [
+    "drt::FlexGridGraph::isEdgeInBox(int, int, int, drt::frDirEnum, odb::Rect const&, bool) const [clone .constprop.0]",
+    28
+  ],
+  [
+    "drt::FlexGridGraph::isExpandable(drt::FlexWavefrontGrid const&, drt::frDirEnum) const",
+    28
+  ],
+  [
+    "unsigned int boost::polygon::get_polygons<std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::polygon_90_with_holes_concept>(std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > >&, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::orientation_2d, bool, boost::polygon::polygon_90_with_holes_concept, unsigned long) [clone .constprop.0] [clone .isra.0]",
+    26
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_polygonCorners_helper(drt::gcNet*, drt::gcPin*)",
+    25
+  ],
+  [
+    "boost::polygon::polygon_formation::ActiveTail<int>::pushCoordinate(int)",
+    22
+  ],
+  [
+    "void boost::polygon::boolean_op::default_arg_workaround<int>::applyBooleanOr<int>(std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >&)",
+    19
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::gtl_and<boost::polygon::is_mutable_polygon_90_with_holes_type<boost::polygon::polygon_90_with_holes_data<int> >::type, boost::polygon::is_polygon_90_with_holes_type<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> >::type>::type, boost::polygon::polygon_90_with_holes_data<int> >::type& boost::polygon::assign<boost::polygon::polygon_90_with_holes_data<int>, boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> >(boost::polygon::polygon_90_with_holes_data<int>&, boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> const&) [clone .isra.0]",
+    18
+  ],
+  [
+    "boost::polygon::polygon_90_set_data<int>::sort() const [clone .part.0] [clone .lto_priv.7] [clone .lto_priv.0]",
+    17
+  ],
+  [
+    "void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)",
+    17
+  ],
+  [
+    "std::pair<boost::polygon::polygon_formation::ActiveTail<int>*, boost::polygon::polygon_formation::ActiveTail<int>*> boost::polygon::polygon_formation::createActiveTailsAsPair<int>(int, int, bool, boost::polygon::polygon_formation::ActiveTail<int>*, bool)",
+    17
+  ],
+  [
+    "drt::FlexGCWorkerRegionQuery::Impl::init(int)",
+    16
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_polygonEdges_getFixedPolygonEdges(drt::gcNet*, std::vector<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >, std::allocator<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > > > >&)",
+    14
+  ],
+  [
+    "std::_Rb_tree<std::pair<odb::Point, odb::Point>, std::pair<odb::Point, odb::Point>, std::_Identity<std::pair<odb::Point, odb::Point> >, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >::find(std::pair<odb::Point, odb::Point> const&) const",
+    13
+  ],
+  [
+    "std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >& boost::polygon::rectangle_formation::processEdge_<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >, std::set<boost::polygon::rectangle_data<int>, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >, boost::polygon::rectangle_data<int>, boost::polygon::interval_data<int>, int>(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, std::set<boost::polygon::rectangle_data<int>, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >&, boost::polygon::interval_data<int> const&, bool&, boost::polygon::rectangle_data<int>&, int, boost::polygon::orientation_2d) [clone .isra.0]",
+    13
+  ],
+  [
+    "odb::dbTransform::apply(odb::Point&) const",
+    13
+  ],
+  [
+    "drt::frLayer::getMinSpacingValue(int, int, int, bool)",
+    12
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query<boost::geometry::index::rtree<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::gcRect*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::gcRect*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> > >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<boost::geometry::model::box<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::predicates::intersects_tag, false>, std::back_insert_iterator<std::vector<std::pair<odb::Rect, drt::gcRect*>, std::allocator<std::pair<odb::Rect, drt::gcRect*> > > > >::apply(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*, unsigned long) [clone .isra.0]",
+    11
+  ],
+  [
+    "drt::FlexGridGraph::getEdgeLength(int, int, int, drt::frDirEnum) const",
+    11
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_polygonEdges_helper_outer(drt::gcNet*, drt::gcPin*, drt::gcPolygon*, int, std::vector<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >, std::allocator<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > > > > const&)",
+    10
+  ],
+  [
+    "drt::FlexGridGraph::getFixedShapeCostAdj(int, int, int, drt::frDirEnum, bool) const",
+    10
+  ],
+  [
+    "drt::FlexGridGraph::outOfDieVia(int, int, int, odb::Rect const&)",
+    10
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::gtl_and_3<boost::polygon::y_i_g_intersect, boost::polygon::is_mutable_interval_concept<boost::polygon::geometry_concept<boost::polygon::interval_data<int> >::type>::type, boost::polygon::is_interval_concept<boost::polygon::geometry_concept<boost::polygon::interval_data<int> >::type>::type>::type, boost::polygon::interval_data<int> >::type& boost::polygon::generalized_intersect<boost::polygon::interval_data<int>, boost::polygon::interval_data<int> >(boost::polygon::interval_data<int>&, boost::polygon::interval_data<int> const&) [clone .isra.0]",
+    9
+  ],
+  [
+    "void boost::polygon::polygon_90_set_data<int>::insert<drt::gcPolygon>(drt::gcPolygon const&, bool, boost::polygon::orientation_2d) [clone .constprop.0]",
+    9
+  ],
+  [
+    "drt::FlexGridGraph::getIdx(int, int, int) const",
+    9
+  ],
+  [
+    "drt::FlexGridGraph::getEstCost(drt::FlexMazeIdx const&, drt::FlexMazeIdx const&, drt::FlexMazeIdx const&, drt::frDirEnum const&) const",
+    9
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<int const, boost::polygon::polygon_formation::ActiveTail<int>*> > std::_Rb_tree<int, std::pair<int const, boost::polygon::polygon_formation::ActiveTail<int>*>, std::_Select1st<std::pair<int const, boost::polygon::polygon_formation::ActiveTail<int>*> >, std::less<int>, std::allocator<std::pair<int const, boost::polygon::polygon_formation::ActiveTail<int>*> > >::_M_emplace_hint_unique<std::pair<int, boost::polygon::polygon_formation::ActiveTail<int>*> >(std::_Rb_tree_const_iterator<std::pair<int const, boost::polygon::polygon_formation::ActiveTail<int>*> >, std::pair<int, boost::polygon::polygon_formation::ActiveTail<int>*>&&)",
+    8
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_polygon(drt::gcNet*)",
+    8
+  ],
+  [
+    "void boost::polygon::form_rectangles<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::rectangle_concept>(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::orientation_2d, boost::polygon::rectangle_concept) [clone .constprop.0]",
+    8
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, long, __gnu_cxx::__ops::_Iter_less_iter) [clone .constprop.0]",
+    8
+  ],
+  [
+    "drt::FlexGridGraph::reverse(int&, int&, int&, drt::frDirEnum&) const [clone .constprop.0]",
+    8
+  ],
+  [
+    "drt::FlexGridGraph::getIdxBox(drt::FlexMazeIdx&, drt::FlexMazeIdx&, odb::Rect const&, drt::FlexGridGraph::getIdxBox_EnclosureType) const [clone .constprop.0]",
+    8
+  ],
+  [
+    "std::vector<std::vector<std::map<int, std::vector<int, std::allocator<int> >, std::less<int>, std::allocator<std::pair<int const, std::vector<int, std::allocator<int> > > > >, std::allocator<std::map<int, std::vector<int, std::allocator<int> >, std::less<int>, std::allocator<std::pair<int const, std::vector<int, std::allocator<int> > > > > > >, std::allocator<std::vector<std::map<int, std::vector<int, std::allocator<int> >, std::less<int>, std::allocator<std::pair<int const, std::vector<int, std::allocator<int> > > > >, std::allocator<std::map<int, std::vector<int, std::allocator<int> >, std::less<int>, std::allocator<std::pair<int const, std::vector<int, std::allocator<int> > > > > > > > >::~vector()",
+    8
+  ],
+  [
+    "void boost::polygon::MaxCover<int>::getMaxCover<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > > >(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > > const&, boost::polygon::orientation_2d)",
+    7
+  ],
+  [
+    "void std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > >::_M_realloc_insert<boost::polygon::polygon_90_with_holes_data<int> const&>(__gnu_cxx::__normal_iterator<boost::polygon::polygon_90_with_holes_data<int>*, std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > > >, boost::polygon::polygon_90_with_holes_data<int> const&)",
+    7
+  ],
+  [
+    "boost::polygon::iterator_geometry_to_set<boost::polygon::polygon_90_concept, boost::polygon::polygon_90_data<int> >::iterator_geometry_to_set()",
+    7
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    7
+  ],
+  [
+    "std::vector<drt::FlexGridGraph::Node, std::allocator<drt::FlexGridGraph::Node> >::operator[](unsigned long) [clone .isra.0]",
+    7
+  ],
+  [
+    "drt::FlexDRWorker::initMazeCost_guide_helper(drt::drNet*, bool)",
+    7
+  ],
+  [
+    "drt::FlexGridGraph::hasGridCost(int, int, int, drt::frDirEnum) const",
+    7
+  ],
+  [
+    "std::unique_ptr<drt::gcSegment, std::default_delete<drt::gcSegment> >& std::vector<std::unique_ptr<drt::gcSegment, std::default_delete<drt::gcSegment> >, std::allocator<std::unique_ptr<drt::gcSegment, std::default_delete<drt::gcSegment> > > >::emplace_back<std::unique_ptr<drt::gcSegment, std::default_delete<drt::gcSegment> > >(std::unique_ptr<drt::gcSegment, std::default_delete<drt::gcSegment> >&&) [clone .isra.0]",
+    6
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::per_level_packets<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::varray<boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>, 17ul>&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy>&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    6
+  ],
+  [
+    "void std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >::_M_range_insert<__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > > >(__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, std::forward_iterator_tag) [clone .constprop.0]",
+    6
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_maxRectangles_getFixedMaxRectangles(drt::gcNet*, std::vector<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >, std::allocator<std::set<std::pair<odb::Point, odb::Point>, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > > > >&)",
+    6
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    6
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostPlanarHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, bool, bool, bool, bool, bool)",
+    6
+  ],
+  [
+    "std::vector<std::vector<std::vector<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> >, std::allocator<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> > > >, std::allocator<std::vector<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> >, std::allocator<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> > > > > >, std::allocator<std::vector<std::vector<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> >, std::allocator<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> > > >, std::allocator<std::vector<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> >, std::allocator<std::vector<drt::FlexDRConnectivityChecker::Span, std::allocator<drt::FlexDRConnectivityChecker::Span> > > > > > > >::~vector()",
+    6
+  ],
+  [
+    "std::vector<std::vector<std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >, std::allocator<std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > > >, std::allocator<std::vector<std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >, std::allocator<std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > > > > >::~vector()",
+    6
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalSpacing()",
+    5
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_polygonEdges(drt::gcNet*)",
+    5
+  ],
+  [
+    "void std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > >::_M_realloc_insert<boost::polygon::interval_data<int> const&>(__gnu_cxx::__normal_iterator<boost::polygon::interval_data<int>*, std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > > >, boost::polygon::interval_data<int> const&)",
+    5
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initNet_pins_maxRectangles(drt::gcNet*)",
+    5
+  ],
+  [
+    "std::vector<std::pair<boost::polygon::interval_data<int>, int>, std::allocator<std::pair<boost::polygon::interval_data<int>, int> > >::_M_insert_rval(__gnu_cxx::__normal_iterator<std::pair<boost::polygon::interval_data<int>, int> const*, std::vector<std::pair<boost::polygon::interval_data<int>, int>, std::allocator<std::pair<boost::polygon::interval_data<int>, int> > > >, std::pair<boost::polygon::interval_data<int>, int>&&)",
+    5
+  ],
+  [
+    "boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>::result_type boost::detail::variant::visitation_impl_invoke<boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>, void*, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_>(int, boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>&, void*, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>*, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_, int) [clone .constprop.0] [clone .isra.0]",
+    5
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostPlanarHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, bool, bool, bool, bool, bool) [clone .constprop.0]",
+    5
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostViaHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, drt::frViaDef const*, drt::drEolSpacingConstraint, bool, bool, bool, bool) [clone .constprop.2]",
+    5
+  ],
+  [
+    "drt::FlexGridGraph::isValid(int, int, int) const",
+    5
+  ],
+  [
+    "drt::FlexGridGraph::getNextPathCost(drt::FlexWavefrontGrid const&, drt::frDirEnum const&, bool) const",
+    5
+  ],
+  [
+    "boost::polygon::polygon_90_with_holes_data<int>::polygon_90_with_holes_data(boost::polygon::polygon_90_with_holes_data<int> const&)",
+    4
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initDesign(drt::frDesign const*, bool)",
+    4
+  ],
+  [
+    "std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > >::insert(__gnu_cxx::__normal_iterator<boost::polygon::polygon_90_with_holes_data<int> const*, std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > > >, boost::polygon::polygon_90_with_holes_data<int> const&)",
+    4
+  ],
+  [
+    "std::_Rb_tree<std::pair<odb::Point, odb::Point>, std::pair<odb::Point, odb::Point>, std::_Identity<std::pair<odb::Point, odb::Point> >, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >::_M_get_insert_unique_pos(std::pair<odb::Point, odb::Point> const&)",
+    4
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalSpacing_main(drt::gcRect*, drt::gcRect*, bool, bool)",
+    4
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostViaHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, drt::frViaDef const*, drt::drEolSpacingConstraint, bool, bool, bool, bool) [clone .constprop.0]",
+    4
+  ],
+  [
+    "drt::FlexGridGraph::initGrids(boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void> const&, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void> const&, boost::container::flat_map<int, odb::dbTechLayerDir, std::less<int>, void> const&, bool)",
+    4
+  ],
+  [
+    "drt::FlexGridGraph::getTailIdx(drt::FlexMazeIdx const&, drt::FlexWavefrontGrid const&) const",
+    4
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostViaHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, drt::frViaDef const*, drt::drEolSpacingConstraint, bool, bool, bool, bool)",
+    4
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostPlanarHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, bool, bool, bool, bool, bool) [clone .constprop.2]",
+    4
+  ],
+  [
+    "drt::box2boxDistSquareNew(odb::Rect const&, odb::Rect const&, int&, int&) [clone .lto_priv.0]",
+    4
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalWidthViaTable()",
+    3
+  ],
+  [
+    "void boost::polygon::boolean_op::applyBooleanBinaryOp<boost::polygon::boolean_op::BinaryCount<boost::polygon::boolean_op::BinaryAnd>, int, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > > >(std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >&, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::boolean_op::BinaryCount<boost::polygon::boolean_op::BinaryAnd>)",
+    3
+  ],
+  [
+    "boost::polygon::rectangle_formation::ScanLineToRects<boost::polygon::rectangle_data<int> >::ScanLineToRects(boost::polygon::orientation_2d, boost::polygon::rectangle_data<int>)",
+    3
+  ],
+  [
+    "std::_Rb_tree<unsigned long, std::pair<unsigned long const, psm::Node*>, std::_Select1st<std::pair<unsigned long const, psm::Node*> >, std::less<unsigned long>, std::allocator<std::pair<unsigned long const, psm::Node*> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned long const, psm::Node*> >*)",
+    3
+  ],
+  [
+    "std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >::reserve(unsigned long)",
+    3
+  ],
+  [
+    "void boost::polygon::polygon_90_set_mutable_traits<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > > >::set<__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > > >(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> > const*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::orientation_2d)",
+    3
+  ],
+  [
+    "void std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >::_M_realloc_insert<std::pair<int, std::pair<int, int> > const&>(__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, std::pair<int, std::pair<int, int> > const&)",
+    3
+  ],
+  [
+    "drt::FlexGCWorkerRegionQuery::queryMaxRectangle(boost::geometry::model::box<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> > const&, int, std::vector<std::pair<odb::Rect, drt::gcRect*>, std::allocator<std::pair<odb::Rect, drt::gcRect*> > >&) const",
+    3
+  ],
+  [
+    "drt::gcNet::~gcNet()",
+    3
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0] [clone .cold]",
+    3
+  ],
+  [
+    "drt::FlexDRWorker::initMazeCost_fixedObj(drt::frDesign const*)",
+    3
+  ],
+  [
+    "boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::drConnFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::drConnFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>::result_type boost::detail::variant::visitation_impl_invoke<boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::drConnFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::drConnFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>, void*, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_>(int, boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::drConnFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::drConnFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>&, void*, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>*, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_, int) [clone .constprop.0] [clone .isra.0]",
+    3
+  ],
+  [
+    "boost::polygon::iterator_geometry_to_set<boost::polygon::polygon_90_concept, drt::gcPolygon>::iterator_geometry_to_set(drt::gcPolygon const&, boost::polygon::direction_1d, boost::polygon::orientation_2d, bool, bool, boost::polygon::direction_1d) [clone .constprop.0]",
+    2
+  ],
+  [
+    "void boost::polygon::MaxCover<int>::computeDag<__gnu_cxx::__normal_iterator<boost::polygon::MaxCover<int>::Node*, std::vector<boost::polygon::MaxCover<int>::Node, std::allocator<boost::polygon::MaxCover<int>::Node> > > >(__gnu_cxx::__normal_iterator<boost::polygon::MaxCover<int>::Node*, std::vector<boost::polygon::MaxCover<int>::Node, std::allocator<boost::polygon::MaxCover<int>::Node> > >, __gnu_cxx::__normal_iterator<boost::polygon::MaxCover<int>::Node*, std::vector<boost::polygon::MaxCover<int>::Node, std::allocator<boost::polygon::MaxCover<int>::Node> > >, boost::polygon::orientation_2d, unsigned long)",
+    2
+  ],
+  [
+    "void boost::polygon::polygon_90_set_data<int>::get_rectangles<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > > >(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, boost::polygon::orientation_2d) const [clone .isra.0]",
+    2
+  ],
+  [
+    "std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >::reserve(unsigned long)",
+    2
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<int const, int> > std::_Rb_tree<int, std::pair<int const, int>, std::_Select1st<std::pair<int const, int> >, std::less<int>, std::allocator<std::pair<int const, int> > >::_M_emplace_hint_unique<std::pair<int, int> >(std::_Rb_tree_const_iterator<std::pair<int const, int> >, std::pair<int, int>&&)",
+    2
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkCutSpacing()",
+    2
+  ],
+  [
+    "std::vector<std::vector<odb::Rect, std::allocator<odb::Rect> >, std::allocator<std::vector<odb::Rect, std::allocator<odb::Rect> > > >::vector(unsigned long, std::allocator<std::vector<odb::Rect, std::allocator<odb::Rect> > > const&) [clone .constprop.0]",
+    2
+  ],
+  [
+    "std::_Rb_tree<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int>, std::_Identity<boost::polygon::rectangle_data<int> >, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >::_M_get_insert_unique_pos(boost::polygon::rectangle_data<int> const&)",
+    2
+  ],
+  [
+    "std::_Rb_tree_iterator<boost::polygon::rectangle_data<int> > std::_Rb_tree<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int>, std::_Identity<boost::polygon::rectangle_data<int> >, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >::_M_insert_unique_<boost::polygon::rectangle_data<int> const&, std::_Rb_tree<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int>, std::_Identity<boost::polygon::rectangle_data<int> >, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >::_Alloc_node>(std::_Rb_tree_const_iterator<boost::polygon::rectangle_data<int> >, boost::polygon::rectangle_data<int> const&, std::_Rb_tree<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int>, std::_Identity<boost::polygon::rectangle_data<int> >, boost::polygon::less_rectangle_concept<boost::polygon::rectangle_data<int>, boost::polygon::rectangle_data<int> >, std::allocator<boost::polygon::rectangle_data<int> > >::_Alloc_node&) [clone .isra.0]",
+    2
+  ],
+  [
+    "void std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::_M_realloc_insert<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >&, drt::gcSegment*&>(__gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > >, boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >&, drt::gcSegment*&)",
+    2
+  ],
+  [
+    "boost::polygon::MaxCover<int>::Node& std::vector<boost::polygon::MaxCover<int>::Node, std::allocator<boost::polygon::MaxCover<int>::Node> >::emplace_back<boost::polygon::MaxCover<int>::Node>(boost::polygon::MaxCover<int>::Node&&) [clone .isra.0]",
+    2
+  ],
+  [
+    "boost::polygon::polygon_90_with_holes_data<int>::~polygon_90_with_holes_data()",
+    2
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalEndOfLine_main(drt::gcPin*)",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query<boost::geometry::index::rtree<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::frBlockObject*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::frBlockObject*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> > >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<boost::geometry::model::box<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::predicates::intersects_tag, false>, std::back_insert_iterator<std::vector<std::pair<odb::Rect, drt::frBlockObject*>, std::allocator<std::pair<odb::Rect, drt::frBlockObject*> > > > >::apply(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*, unsigned long) [clone .isra.0]",
+    2
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::gtl_and_3<boost::polygon::y_r_g_intersect, boost::polygon::is_mutable_rectangle_concept<boost::polygon::geometry_concept<boost::polygon::rectangle_data<int> >::type>::type, boost::polygon::is_rectangle_concept<boost::polygon::geometry_concept<drt::gcRect>::type>::type>::type, boost::polygon::rectangle_data<int> >::type& boost::polygon::generalized_intersect<boost::polygon::rectangle_data<int>, drt::gcRect>(boost::polygon::rectangle_data<int>&, drt::gcRect const&) [clone .isra.0]",
+    2
+  ],
+  [
+    "void std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >::_M_realloc_insert<boost::polygon::rectangle_data<int> const&>(__gnu_cxx::__normal_iterator<boost::polygon::rectangle_data<int>*, std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > > >, boost::polygon::rectangle_data<int> const&)",
+    2
+  ],
+  [
+    "std::_Rb_tree<int, std::pair<int const, int>, std::_Select1st<std::pair<int const, int> >, std::less<int>, std::allocator<std::pair<int const, int> > >::_M_get_insert_hint_unique_pos(std::_Rb_tree_const_iterator<std::pair<int const, int> >, int const&)",
+    2
+  ],
+  [
+    "odb::dbTransform::apply(odb::Rect&) const",
+    2
+  ],
+  [
+    "void boost::geometry::detail::expand::expand_indexed<0ul, 2ul>::apply<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > >(boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&)",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query<boost::geometry::index::rtree<std::pair<odb::Rect, drt::frGuide*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::frGuide*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::frGuide*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::frGuide*> > >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, std::back_insert_iterator<std::vector<std::pair<odb::Rect, drt::frGuide*>, std::allocator<std::pair<odb::Rect, drt::frGuide*> > > > >::apply(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::frGuide*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frGuide*> >, std::pair<odb::Rect, drt::frGuide*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frGuide*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frGuide*> >, std::pair<odb::Rect, drt::frGuide*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*, unsigned long) [clone .isra.0]",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query<boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, std::back_insert_iterator<std::vector<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, std::allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > > > >::apply(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*, unsigned long) [clone .isra.0]",
+    2
+  ],
+  [
+    "drt::FlexGridGraph::addEdge(int, int, int, drt::frDirEnum, odb::Rect const&, bool) [clone .constprop.4] [clone .isra.0]",
+    2
+  ],
+  [
+    "drt::frLayer::isUnidirectional() const",
+    2
+  ],
+  [
+    "drt::FlexDRWorker::routeNet_postAstarWritePath(drt::drNet*, std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, std::set<drt::FlexMazeIdx, std::less<drt::FlexMazeIdx>, std::allocator<drt::FlexMazeIdx> > const&, std::map<drt::FlexMazeIdx, drt::frBox3D*, std::less<drt::FlexMazeIdx>, std::allocator<std::pair<drt::FlexMazeIdx const, drt::frBox3D*> > >&, std::set<drt::FlexMazeIdx, std::less<drt::FlexMazeIdx>, std::allocator<drt::FlexMazeIdx> > const&)",
+    2
+  ],
+  [
+    "drt::FlexDRWorker::routeNet_postAstarUpdate(std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, std::set<drt::drPin*, drt::internal::frBlockObjectComp, std::allocator<drt::drPin*> >&, std::map<drt::FlexMazeIdx, std::set<drt::drPin*, drt::internal::frBlockObjectComp, std::allocator<drt::drPin*> >, std::less<drt::FlexMazeIdx>, std::allocator<std::pair<drt::FlexMazeIdx const, std::set<drt::drPin*, drt::internal::frBlockObjectComp, std::allocator<drt::drPin*> > > > >&, bool)",
+    2
+  ],
+  [
+    "std::vector<int, std::allocator<int> >::operator[](unsigned long)",
+    2
+  ],
+  [
+    "drt::frTechObject::isVia2ViaForbiddenLen(int, bool, bool, bool, int, drt::frNonDefaultRule*)",
+    2
+  ],
+  [
+    "drt::FlexDRWorker::initMazeIdx_ap(drt::drAccessPattern*)",
+    2
+  ],
+  [
+    "drt::FlexGridGraph::addEdge(int, int, int, drt::frDirEnum, odb::Rect const&, bool) [clone .constprop.2] [clone .isra.0]",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::insert<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>::operator()(boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    2
+  ],
+  [
+    "drt::FlexGridGraph::getMazeIdx(drt::FlexMazeIdx&, odb::Point const&, int) const [clone .constprop.0] [clone .isra.0]",
+    2
+  ],
+  [
+    "drt::FlexGridGraph::getRouteShapeCostAdj(int, int, int, drt::frDirEnum, bool) const",
+    2
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalSpacing_prl_getReqSpcVal(drt::gcRect*, drt::gcRect*, int, bool&)",
+    2
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<drt::FlexMazeIdx>, bool> std::_Rb_tree<drt::FlexMazeIdx, drt::FlexMazeIdx, std::_Identity<drt::FlexMazeIdx>, std::less<drt::FlexMazeIdx>, std::allocator<drt::FlexMazeIdx> >::_M_insert_unique<drt::FlexMazeIdx>(drt::FlexMazeIdx&&)",
+    2
+  ],
+  [
+    "drt::FlexDRWorker::initNets_boundaryArea()",
+    2
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostViaHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, drt::frViaDef const*, drt::drEolSpacingConstraint, bool, bool, bool, bool) [clone .constprop.1]",
+    2
+  ],
+  [
+    "drt::FlexGCWorkerRegionQuery::removeFromRegionQuery(drt::gcNet*)",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query<boost::geometry::index::rtree<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::frBlockObject*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::frBlockObject*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> > >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, std::back_insert_iterator<std::vector<std::pair<odb::Rect, drt::frBlockObject*>, std::allocator<std::pair<odb::Rect, drt::frBlockObject*> > > > >::apply(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*, unsigned long) [clone .isra.0]",
+    2
+  ],
+  [
+    "drt::io::Parser::addNet(odb::dbNet*)",
+    1
+  ],
+  [
+    "drt::UniqueInsts::addInst(drt::frInst*)",
+    1
+  ],
+  [
+    "drt::FlexPA::genAPsFromLayerShapes(std::map<int, std::vector<std::pair<boost::polygon::rectangle_data<int>, std::pair<std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > >, std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > > > >, std::allocator<std::pair<boost::polygon::rectangle_data<int>, std::pair<std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > >, std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > > > > > >, std::less<int>, std::allocator<std::pair<int const, std::vector<std::pair<boost::polygon::rectangle_data<int>, std::pair<std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > >, std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > > > >, std::allocator<std::pair<boost::polygon::rectangle_data<int>, std::pair<std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > >, std::map<int, drt::frAccessPointEnum, std::less<int>, std::allocator<std::pair<int const, drt::frAccessPointEnum> > > > > > > > > >&, drt::frInstTerm*, boost::polygon::polygon_90_set_data<int> const&, int, drt::frAccessPointEnum, drt::frAccessPointEnum)",
+    1
+  ],
+  [
+    "std::vector<boost::polygon::polygon_90_with_holes_data<int>, std::allocator<boost::polygon::polygon_90_with_holes_data<int> > >::~vector()",
+    1
+  ],
+  [
+    "void boost::polygon::polygon_90_set_data<int>::insert<boost::polygon::rectangle_data<int> >(boost::polygon::rectangle_data<int> const&, bool, boost::polygon::orientation_2d) [clone .constprop.0]",
+    1
+  ],
+  [
+    "void std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > >::_M_realloc_insert<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> >(__gnu_cxx::__normal_iterator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>*, std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > > >, boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>&&)",
+    1
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::gtl_and_3<boost::polygon::y_s_orientation1, boost::polygon::is_segment_concept<boost::polygon::geometry_concept<drt::gcSegment>::type>::type, boost::polygon::is_segment_concept<boost::polygon::geometry_concept<drt::gcSegment>::type>::type>::type, int>::type boost::polygon::orientation<drt::gcSegment, drt::gcSegment>(drt::gcSegment const&, drt::gcSegment const&)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalShape_minStep(drt::gcPin*)",
+    1
+  ],
+  [
+    "std::__cxx11::_List_base<boost::polygon::polygon_90_data<int>, std::allocator<boost::polygon::polygon_90_data<int> > >::_M_clear()",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalSpacing_short_skipFixed(drt::gcRect*, drt::gcRect*, boost::polygon::rectangle_data<int> const&)",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<std::pair<odb::Point, odb::Point> >, bool> std::_Rb_tree<std::pair<odb::Point, odb::Point>, std::pair<odb::Point, odb::Point>, std::_Identity<std::pair<odb::Point, odb::Point> >, std::less<std::pair<odb::Point, odb::Point> >, std::allocator<std::pair<odb::Point, odb::Point> > >::_M_insert_unique<std::pair<odb::Point, odb::Point> >(std::pair<odb::Point, odb::Point>&&)",
+    1
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::is_polygon_with_holes_type<drt::gcPolygon>::type, boost::polygon::direction_1d>::type boost::polygon::winding<drt::gcPolygon>(drt::gcPolygon const&)",
+    1
+  ],
+  [
+    "drt::frPathSeg::~frPathSeg()",
+    1
+  ],
+  [
+    "boost::add_reference<boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::type boost::relaxed_get<boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::frBlockObject*> >, std::pair<odb::Rect, drt::frBlockObject*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >&)",
+    1
+  ],
+  [
+    "std::_Rb_tree<boost::polygon::interval_data<int>, boost::polygon::interval_data<int>, std::_Identity<boost::polygon::interval_data<int> >, std::less<boost::polygon::interval_data<int> >, std::allocator<boost::polygon::interval_data<int> > >::_M_get_insert_unique_pos(boost::polygon::interval_data<int> const&)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalSpacingTableInfluence()",
+    1
+  ],
+  [
+    "drt::FlexPA::revertAccessPoints(drt::frInst*)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalShape_main(drt::gcPin*, bool)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalEndOfLine()",
+    1
+  ],
+  [
+    "drt::FlexPA::genPatternsCommit(drt::frInst*, std::vector<std::vector<std::unique_ptr<drt::FlexDPNode, std::default_delete<drt::FlexDPNode> >, std::allocator<std::unique_ptr<drt::FlexDPNode, std::default_delete<drt::FlexDPNode> > > >, std::allocator<std::vector<std::unique_ptr<drt::FlexDPNode, std::default_delete<drt::FlexDPNode> >, std::allocator<std::unique_ptr<drt::FlexDPNode, std::default_delete<drt::FlexDPNode> > > > > > const&, std::vector<std::pair<drt::frMPin*, drt::frInstTerm*>, std::allocator<std::pair<drt::frMPin*, drt::frInstTerm*> > > const&, bool&, std::set<std::vector<int, std::allocator<int> >, std::less<std::vector<int, std::allocator<int> > >, std::allocator<std::vector<int, std::allocator<int> > > >&, std::set<std::pair<int, int>, std::less<std::pair<int, int> >, std::allocator<std::pair<int, int> > >&, std::set<std::pair<int, int>, std::less<std::pair<int, int> >, std::allocator<std::pair<int, int> > >&, int)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalShape_minWidth(boost::polygon::rectangle_data<int> const&, int, drt::gcNet*, bool)",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::gcRect*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::gcRect*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> > >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<odb::Rect, drt::gcRect*> const*, std::vector<std::pair<odb::Rect, drt::gcRect*>, std::allocator<std::pair<odb::Rect, drt::gcRect*> > > > >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<odb::Rect, drt::gcRect*> const*, std::vector<std::pair<odb::Rect, drt::gcRect*>, std::allocator<std::pair<odb::Rect, drt::gcRect*> > > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<odb::Rect, drt::gcRect*> const*, std::vector<std::pair<odb::Rect, drt::gcRect*>, std::allocator<std::pair<odb::Rect, drt::gcRect*> > > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::gcRect*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::gcRect*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> > >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<odb::Rect, drt::gcRect*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::gcRect*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::addNet(drt::frBlockObject*)",
+    1
+  ],
+  [
+    "std::_Rb_tree_iterator<boost::polygon::interval_data<int> > std::_Rb_tree<boost::polygon::interval_data<int>, boost::polygon::interval_data<int>, std::_Identity<boost::polygon::interval_data<int> >, std::less<boost::polygon::interval_data<int> >, std::allocator<boost::polygon::interval_data<int> > >::_M_insert_unique_<boost::polygon::interval_data<int> const&, std::_Rb_tree<boost::polygon::interval_data<int>, boost::polygon::interval_data<int>, std::_Identity<boost::polygon::interval_data<int> >, std::less<boost::polygon::interval_data<int> >, std::allocator<boost::polygon::interval_data<int> > >::_Alloc_node>(std::_Rb_tree_const_iterator<boost::polygon::interval_data<int> >, boost::polygon::interval_data<int> const&, std::_Rb_tree<boost::polygon::interval_data<int>, boost::polygon::interval_data<int>, std::_Identity<boost::polygon::interval_data<int> >, std::less<boost::polygon::interval_data<int> >, std::allocator<boost::polygon::interval_data<int> > >::_Alloc_node&) [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::checkMetalShape_rectOnly(drt::gcPin*)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initDesign_skipObj(drt::frBlockObject*) [clone .part.0]",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::initPA1()",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> const*, std::vector<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, std::allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::io::GuidePathFinder::traverseGraph()",
+    1
+  ],
+  [
+    "drt::FlexTAWorker::initFixedObjs_helper(odb::Rect const&, int, int, drt::frNet*, bool) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::FlexTAWorker::getTrackIdx(int, int, int, int&, int&) const",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::taPinFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::taPinFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>::operator()(boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> >, std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::FlexTAWorker::modCutSpacingCost(odb::Rect const&, int, drt::taPinFig*, bool, std::set<drt::taPin*, drt::internal::frBlockObjectComp, std::allocator<drt::taPin*> >*)",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::geometry::index::equal_to<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > > >::members_holder>::operator()(boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> > >, std::pair<odb::Rect, std::pair<drt::frBlockObject*, drt::frConstraint*> >, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::taPinFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::taPinFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> > >::members_holder>::result_type boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> >, std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> >, std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::apply_visitor<boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::taPinFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::taPinFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> > >::members_holder> >(boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<odb::Rect, drt::taPinFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::taPinFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::taPinFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::taPinFig*> > >::members_holder>&) &",
+    1
+  ],
+  [
+    "drt::FlexTAWorker::saveToGuides()",
+    1
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::result_type boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::apply_visitor<boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder> >(boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>&) &",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::drConnFig*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::drConnFig*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>::operator()(boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::drConnFig*> >, std::pair<odb::Rect, drt::drConnFig*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::initMazeCost_ap()",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::insert<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>::operator()(boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "drt::initCoords(boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void> const&, std::vector<int, std::allocator<int> >&)",
+    1
+  ],
+  [
+    "std::_Rb_tree<drt::frNet*, drt::frNet*, std::_Identity<drt::frNet*>, drt::internal::frBlockObjectComp, std::allocator<drt::frNet*> >::find(drt::frNet* const&)",
+    1
+  ],
+  [
+    "std::unique_ptr<drt::drAccessPattern, std::default_delete<drt::drAccessPattern> >& std::vector<std::unique_ptr<drt::drAccessPattern, std::default_delete<drt::drAccessPattern> >, std::allocator<std::unique_ptr<drt::drAccessPattern, std::default_delete<drt::drAccessPattern> > > >::emplace_back<std::unique_ptr<drt::drAccessPattern, std::default_delete<drt::drAccessPattern> > >(std::unique_ptr<drt::drAccessPattern, std::default_delete<drt::drAccessPattern> >&&) [clone .isra.0]",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::modBlockedPlanar(odb::Rect const&, int, bool) [clone .constprop.0]",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostPlanarHelper(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, int, int, bool, bool, bool, bool, bool) [clone .constprop.1]",
+    1
+  ],
+  [
+    "drt::frSpacingTablePrlConstraint::typeId() const",
+    1
+  ],
+  [
+    "drt::FlexDRConnectivityChecker::astar(drt::frNet const*, std::vector<char, std::allocator<char> >&, std::vector<int, std::allocator<int> >&, std::map<std::pair<odb::Point, int>, std::set<int, std::less<int>, std::allocator<int> >, std::less<std::pair<odb::Point, int> >, std::allocator<std::pair<std::pair<odb::Point, int> const, std::set<int, std::less<int>, std::allocator<int> > > > > const&, std::vector<drt::frConnFig*, std::allocator<drt::frConnFig*> > const&, int, int)",
+    1
+  ],
+  [
+    "drt::FlexDRConnectivityChecker::finish(drt::frNet*, std::vector<drt::frConnFig*, std::allocator<drt::frConnFig*> >&, std::vector<drt::frBlockObject*, std::allocator<drt::frBlockObject*> > const&, std::vector<char, std::allocator<char> > const&, int, int, std::map<std::pair<odb::Point, int>, std::set<int, std::less<int>, std::allocator<int> >, std::less<std::pair<odb::Point, int> >, std::allocator<std::pair<std::pair<odb::Point, int> const, std::set<int, std::less<int>, std::allocator<int> > > > >&)",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::initNets_searchRepair_nodeMap_routeObjSplit(std::vector<std::unique_ptr<drt::drConnFig, std::default_delete<drt::drConnFig> >, std::allocator<std::unique_ptr<drt::drConnFig, std::default_delete<drt::drConnFig> > > > const&, std::map<std::pair<odb::Point, int>, std::set<int, std::less<int>, std::allocator<int> >, std::less<std::pair<odb::Point, int> >, std::allocator<std::pair<std::pair<odb::Point, int> const, std::set<int, std::less<int>, std::allocator<int> > > > >&)",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::modMinSpacingCostPlanar(odb::Rect const&, int, drt::FlexDRWorker::ModCostType, bool, drt::frNonDefaultRule*, bool, bool, bool) [clone .constprop.1]",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::remove<boost::geometry::index::rtree<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::geometry::index::equal_to<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> > >::members_holder>::operator()(boost::geometry::index::detail::rtree::variant_leaf<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*> >, std::pair<boost::geometry::model::segment<boost::geometry::model::d2::point_xy<int, boost::geometry::cs::cartesian> >, drt::gcSegment*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "drt::FlexGridGraph::initTracks(drt::frDesign const*, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, odb::dbTechLayerDir, std::less<int>, void>&, odb::Rect const&)",
+    1
+  ],
+  [
+    "drt::FlexGCWorker::Impl::getNet(drt::frBlockObject*)",
+    1
+  ],
+  [
+    "drt::FlexGridGraph::useNDRCosts(drt::FlexWavefrontGrid const&) const",
+    1
+  ],
+  [
+    "drt::FlexGCWorkerRegionQuery::addToRegionQuery(drt::gcNet*)",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::processPathSeg(int, int, int, int, int, std::set<drt::FlexMazeIdx, std::less<drt::FlexMazeIdx>, std::allocator<drt::FlexMazeIdx> > const&, drt::drNet*, bool, bool, int, std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, std::set<drt::FlexMazeIdx, std::less<drt::FlexMazeIdx>, std::allocator<drt::FlexMazeIdx> > const&)",
+    1
+  ],
+  [
+    "drt::gcPin::~gcPin()",
+    1
+  ],
+  [
+    "drt::FlexDRWorker::initNets_searchRepair_connComp(drt::frNet*, std::map<std::pair<odb::Point, int>, std::set<int, std::less<int>, std::allocator<int> >, std::less<std::pair<odb::Point, int> >, std::allocator<std::pair<std::pair<odb::Point, int> const, std::set<int, std::less<int>, std::allocator<int> > > > >&, std::vector<int, std::allocator<int> >&)",
+    1
+  ],
+  [
+    "std::vector<std::unique_ptr<drt::frLayer, std::default_delete<drt::frLayer> >, std::allocator<std::unique_ptr<drt::frLayer, std::default_delete<drt::frLayer> > > >::at(unsigned long) const",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::insert<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::rtree<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::index::indexable<std::pair<odb::Rect, drt::gcRect*> >, boost::geometry::index::equal_to<std::pair<odb::Rect, drt::gcRect*> >, boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> > >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>::operator()(boost::geometry::index::detail::rtree::variant_leaf<std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::pair<odb::Rect, drt::gcRect*> >, std::pair<odb::Rect, drt::gcRect*>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&)",
+    1
+  ],
+  [
+    "void boost::polygon::form_rectangles<std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::rectangle_concept>(std::vector<boost::polygon::rectangle_data<int>, std::allocator<boost::polygon::rectangle_data<int> > >&, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, boost::polygon::orientation_2d, boost::polygon::rectangle_concept) [clone .constprop.0]",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<drt::drPin*>, bool> std::_Rb_tree<drt::drPin*, drt::drPin*, std::_Identity<drt::drPin*>, drt::internal::frBlockObjectComp, std::allocator<drt::drPin*> >::_M_insert_unique<drt::drPin*>(drt::drPin*&&)",
+    1
+  ],
+  [
+    "boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > boost::geometry::index::detail::rtree::elements_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>*, boost::geometry::index::detail::translator<pdn::Via::ViaIndexableGetter, boost::geometry::index::equal_to<std::shared_ptr<pdn::Via> > >, boost::geometry::default_strategy>(boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>*, boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<std::shared_ptr<pdn::Via> >, std::shared_ptr<pdn::Via>, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>*, boost::geometry::index::detail::translator<pdn::Via::ViaIndexableGetter, boost::geometry::index::equal_to<std::shared_ptr<pdn::Via> > > const&, boost::geometry::default_strategy const&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "drt::gcSegment::~gcSegment()",
+    1
+  ],
+  [
+    "drt::frRegionQuery::query(odb::Rect const&, int, std::vector<std::pair<odb::Rect, drt::frBlockObject*>, std::allocator<std::pair<odb::Rect, drt::frBlockObject*> > >&) const",
+    1
+  ]
+]

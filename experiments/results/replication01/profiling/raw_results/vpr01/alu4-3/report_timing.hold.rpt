@@ -1,0 +1,261 @@
+#Timing report of worst 8 path(s)
+# Unit scale: 1e-09 seconds
+# Output precision: 3
+
+#Path 1
+Startpoint: i_3_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_0_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_3_.inpad[0] (.input)                                           0.000     0.000
+[1781].in[2] (.names)                                            0.452     0.452
+[1781].out[0] (.names)                                           0.082     0.534
+[6538].in[3] (.names)                                            0.000     0.534
+[6538].out[0] (.names)                                           0.263     0.797
+o_0_.in[2] (.names)                                              0.000     0.797
+o_0_.out[0] (.names)                                             0.082     0.879
+out:o_0_.outpad[0] (.output)                                     0.311     1.190
+data arrival time                                                          1.190
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.190
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.190
+
+
+#Path 2
+Startpoint: i_1_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_5_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_1_.inpad[0] (.input)                                           0.000     0.000
+n_n369.in[2] (.names)                                            0.359     0.359
+n_n369.out[0] (.names)                                           0.173     0.532
+[6937].in[0] (.names)                                            0.000     0.532
+[6937].out[0] (.names)                                           0.397     0.929
+o_5_.in[0] (.names)                                              0.000     0.929
+o_5_.out[0] (.names)                                             0.082     1.011
+out:o_5_.outpad[0] (.output)                                     0.359     1.370
+data arrival time                                                          1.370
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.370
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.370
+
+
+#Path 3
+Startpoint: i_9_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_1_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_9_.inpad[0] (.input)                                           0.000     0.000
+[1857].in[0] (.names)                                            0.214     0.214
+[1857].out[0] (.names)                                           0.263     0.477
+[1852].in[3] (.names)                                            0.000     0.477
+[1852].out[0] (.names)                                           0.261     0.738
+o_1_.in[2] (.names)                                              0.477     1.215
+o_1_.out[0] (.names)                                             0.173     1.388
+out:o_1_.outpad[0] (.output)                                     0.310     1.697
+data arrival time                                                          1.697
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.697
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.697
+
+
+#Path 4
+Startpoint: i_5_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_2_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_5_.inpad[0] (.input)                                           0.000     0.000
+[1789].in[0] (.names)                                            0.507     0.507
+[1789].out[0] (.names)                                           0.173     0.680
+o_2_.in[1] (.names)                                              0.359     1.039
+o_2_.out[0] (.names)                                             0.261     1.300
+out:o_2_.outpad[0] (.output)                                     0.503     1.803
+data arrival time                                                          1.803
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.803
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.803
+
+
+#Path 5
+Startpoint: i_12_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_3_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_12_.inpad[0] (.input)                                          0.000     0.000
+n_n906.in[0] (.names)                                            0.714     0.714
+n_n906.out[0] (.names)                                           0.082     0.796
+o_3_.in[0] (.names)                                              0.000     0.796
+o_3_.out[0] (.names)                                             0.397     1.193
+out:o_3_.outpad[0] (.output)                                     0.630     1.823
+data arrival time                                                          1.823
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.823
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.823
+
+
+#Path 6
+Startpoint: i_3_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_6_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_3_.inpad[0] (.input)                                           0.000     0.000
+[1121].in[0] (.names)                                            0.763     0.763
+[1121].out[0] (.names)                                           0.263     1.026
+[6992].in[2] (.names)                                            0.000     1.026
+[6992].out[0] (.names)                                           0.082     1.108
+[7001].in[2] (.names)                                            0.000     1.108
+[7001].out[0] (.names)                                           0.173     1.281
+o_6_.in[2] (.names)                                              0.000     1.281
+o_6_.out[0] (.names)                                             0.082     1.363
+out:o_6_.outpad[0] (.output)                                     0.578     1.940
+data arrival time                                                          1.940
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          1.940
+--------------------------------------------------------------------------------
+slack (MET)                                                                1.940
+
+
+#Path 7
+Startpoint: i_10_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_7_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_10_.inpad[0] (.input)                                          0.000     0.000
+[1412].in[0] (.names)                                            0.506     0.506
+[1412].out[0] (.names)                                           0.263     0.769
+[6825].in[1] (.names)                                            0.000     0.769
+[6825].out[0] (.names)                                           0.082     0.851
+[6828].in[3] (.names)                                            0.000     0.851
+[6828].out[0] (.names)                                           0.398     1.249
+o_7_.in[3] (.names)                                              0.000     1.249
+o_7_.out[0] (.names)                                             0.398     1.647
+out:o_7_.outpad[0] (.output)                                     0.434     2.080
+data arrival time                                                          2.080
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          2.080
+--------------------------------------------------------------------------------
+slack (MET)                                                                2.080
+
+
+#Path 8
+Startpoint: i_0_.inpad[0] (.input clocked by virtual_io_clock)
+Endpoint  : out:o_4_.outpad[0] (.output clocked by virtual_io_clock)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+i_0_.inpad[0] (.input)                                           0.000     0.000
+n_n972.in[0] (.names)                                            0.650     0.650
+n_n972.out[0] (.names)                                           0.082     0.732
+[7337].in[0] (.names)                                            0.000     0.732
+[7337].out[0] (.names)                                           0.398     1.130
+o_4_.in[1] (.names)                                              0.359     1.489
+o_4_.out[0] (.names)                                             0.263     1.752
+out:o_4_.outpad[0] (.output)                                     0.334     2.086
+data arrival time                                                          2.086
+
+clock virtual_io_clock (rise edge)                               0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          2.086
+--------------------------------------------------------------------------------
+slack (MET)                                                                2.086
+
+
+#End of timing report

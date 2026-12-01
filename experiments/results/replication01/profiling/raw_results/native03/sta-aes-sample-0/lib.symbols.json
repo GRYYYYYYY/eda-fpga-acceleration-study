@@ -1,0 +1,62 @@
+[
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    17
+  ],
+  [
+    "libc.so.6",
+    10
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    4
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    2
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    2
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(signed char, sta::LibertyParse::symbol_type&&)",
+    2
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",
+    1
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    1
+  ],
+  [
+    "void fmt::v11::detail::buffer<char>::append<char>(char const*, char const*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::parseFloatList(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, float, int)",
+    1
+  ],
+  [
+    "fmt::v11::vformat[abi:cxx11](fmt::v11::basic_string_view<char>, fmt::v11::basic_format_args<fmt::v11::context>)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findSubgroups(std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "std::vector<float, std::allocator<float> >& std::vector<std::vector<float, std::allocator<float> >, std::allocator<std::vector<float, std::allocator<float> > > >::emplace_back<std::vector<float, std::allocator<float> > >(std::vector<float, std::allocator<float> >&&) [clone .isra.0]",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ]
+]

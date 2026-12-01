@@ -1,0 +1,167 @@
+
+
+================================================================
+== Vitis HLS Report for 'tile_join_Pipeline_load_right'
+================================================================
+* Date:           Tue Dec  1 17:25:14 2026
+
+* Version:        2022.2 (Build 3670227 on Oct 13 2022)
+* Project:        tile_join
+* Solution:       solution (Vivado IP Flow Target)
+* Product family: virtexuplus
+* Target device:  xcu280-fsvh2892-2L-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  1.445 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       34|       34|  0.170 us|  0.170 us|   34|   34|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |              |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |   Loop Name  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- load_right  |       32|       32|         2|          1|          1|    32|       yes|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|       25|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |        -|     -|        -|        -|    -|
+|Memory               |        -|     -|        -|        -|    -|
+|Multiplexer          |        -|     -|        -|       36|    -|
+|Register             |        -|     -|       15|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |        0|     0|       15|       61|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1344|  3008|   869120|   434560|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4032|  9024|  2607360|  1303680|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln10_fu_175_p2   |         +|   0|  0|  13|           6|           1|
+    |icmp_ln10_fu_169_p2  |      icmp|   0|  0|  10|           6|           7|
+    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  25|          13|          10|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_j_1     |   9|          2|    6|         12|
+    |j_fu_66                  |   9|          2|    6|         12|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   14|         28|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_done_reg              |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |j_fu_66                  |  6|   0|    6|          0|
+    |zext_ln10_reg_261        |  6|   0|   64|         58|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    | 15|   0|   73|         58|
+    +-------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------+-----+-----+------------+-------------------------------+--------------+
+|      RTL Ports     | Dir | Bits|  Protocol  |         Source Object         |    C Type    |
++--------------------+-----+-----+------------+-------------------------------+--------------+
+|ap_clk              |   in|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|ap_rst              |   in|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|ap_start            |   in|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|ap_done             |  out|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|ap_idle             |  out|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|ap_ready            |  out|    1|  ap_ctrl_hs|  tile_join_Pipeline_load_right|  return value|
+|right_x_address0    |  out|    5|   ap_memory|                        right_x|         array|
+|right_x_ce0         |  out|    1|   ap_memory|                        right_x|         array|
+|right_x_we0         |  out|    1|   ap_memory|                        right_x|         array|
+|right_x_d0          |  out|   32|   ap_memory|                        right_x|         array|
+|right_y_address0    |  out|    5|   ap_memory|                        right_y|         array|
+|right_y_ce0         |  out|    1|   ap_memory|                        right_y|         array|
+|right_y_we0         |  out|    1|   ap_memory|                        right_y|         array|
+|right_y_d0          |  out|   32|   ap_memory|                        right_y|         array|
+|right_u_address0    |  out|    5|   ap_memory|                        right_u|         array|
+|right_u_ce0         |  out|    1|   ap_memory|                        right_u|         array|
+|right_u_we0         |  out|    1|   ap_memory|                        right_u|         array|
+|right_u_d0          |  out|   32|   ap_memory|                        right_u|         array|
+|right_v_address0    |  out|    5|   ap_memory|                        right_v|         array|
+|right_v_ce0         |  out|    1|   ap_memory|                        right_v|         array|
+|right_v_we0         |  out|    1|   ap_memory|                        right_v|         array|
+|right_v_d0          |  out|   32|   ap_memory|                        right_v|         array|
+|right_net_address0  |  out|    5|   ap_memory|                      right_net|         array|
+|right_net_ce0       |  out|    1|   ap_memory|                      right_net|         array|
+|right_net_we0       |  out|    1|   ap_memory|                      right_net|         array|
+|right_net_d0        |  out|   32|   ap_memory|                      right_net|         array|
+|right_id_address0   |  out|    5|   ap_memory|                       right_id|         array|
+|right_id_ce0        |  out|    1|   ap_memory|                       right_id|         array|
+|right_id_we0        |  out|    1|   ap_memory|                       right_id|         array|
+|right_id_d0         |  out|   32|   ap_memory|                       right_id|         array|
+|b_address0          |  out|    5|   ap_memory|                              b|         array|
+|b_ce0               |  out|    1|   ap_memory|                              b|         array|
+|b_q0                |   in|  192|   ap_memory|                              b|         array|
++--------------------+-----+-----+------------+-------------------------------+--------------+
+

@@ -1,0 +1,59 @@
+5570f135e000-5570f139a000 r--p 00000000 00:13e 40132633039               /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/yosys-abc
+5570f139a000-5570f2591000 r-xp 0003c000 00:13e 40132633039               /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/yosys-abc
+5570f2591000-5570f294f000 r--p 01233000 00:13e 40132633039               /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/yosys-abc
+5570f2950000-5570f2961000 r--p 015f1000 00:13e 40132633039               /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/yosys-abc
+5570f2961000-5570f2a02000 rw-p 01602000 00:13e 40132633039               /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/yosys-abc
+5570f2a02000-5570f2d0a000 rw-p 00000000 00:00 0 
+5570f4107000-5570f428c000 rw-p 00000000 00:00 0                          [heap]
+7f2701d5b000-7f2701d5f000 rw-p 00000000 00:00 0 
+7f2701d5f000-7f2701d6d000 r--p 00000000 00:108 2714838616                /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+7f2701d6d000-7f2701d7e000 r-xp 0000e000 00:108 2714838616                /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+7f2701d7e000-7f2701d8c000 r--p 0001f000 00:108 2714838616                /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+7f2701d8c000-7f2701d90000 r--p 0002c000 00:108 2714838616                /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+7f2701d90000-7f2701d91000 rw-p 00030000 00:108 2714838616                /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+7f2701d91000-7f2701db9000 r--p 00000000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701db9000-7f2701f4e000 r-xp 00028000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701f4e000-7f2701fa6000 r--p 001bd000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701fa6000-7f2701fa7000 ---p 00215000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701fa7000-7f2701fab000 r--p 00215000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701fab000-7f2701fad000 rw-p 00219000 00:108 8060345382                /usr/lib/x86_64-linux-gnu/libc.so.6
+7f2701fad000-7f2701fbc000 rw-p 00000000 00:00 0 
+7f2701fbc000-7f2701fbf000 r--p 00000000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f2701fbf000-7f2701fd6000 r-xp 00003000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f2701fd6000-7f2701fda000 r--p 0001a000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f2701fda000-7f2701fdb000 r--p 0001d000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f2701fdb000-7f2701fdc000 rw-p 0001e000 00:108 8060345108                /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f2701fdc000-7f2701fea000 r--p 00000000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f2701fea000-7f2702066000 r-xp 0000e000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f2702066000-7f27020c1000 r--p 0008a000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f27020c1000-7f27020c2000 r--p 000e4000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f27020c2000-7f27020c3000 rw-p 000e5000 00:108 8060345142                /usr/lib/x86_64-linux-gnu/libm.so.6
+7f27020c3000-7f270215d000 r--p 00000000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f270215d000-7f270226e000 r-xp 0009a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f270226e000-7f27022dd000 r--p 001ab000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f27022dd000-7f27022de000 ---p 0021a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f27022de000-7f27022e9000 r--p 0021a000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f27022e9000-7f27022ec000 rw-p 00225000 00:108 8060345067                /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f27022ec000-7f27022ef000 rw-p 00000000 00:00 0 
+7f27022ef000-7f2702303000 r--p 00000000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f2702303000-7f270232f000 r-xp 00014000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f270232f000-7f2702339000 r--p 00040000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f2702339000-7f270233a000 ---p 0004a000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f270233a000-7f270233c000 r--p 0004a000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f270233c000-7f2702342000 rw-p 0004c000 00:108 11284168673               /usr/lib/x86_64-linux-gnu/libreadline.so.8.1
+7f2702342000-7f2702343000 rw-p 00000000 00:00 0 
+7f270234d000-7f270234f000 r--p 00000000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f270234f000-7f2702351000 r-xp 00002000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f2702351000-7f2702352000 r--p 00004000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f2702352000-7f2702353000 r--p 00004000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f2702353000-7f2702354000 rw-p 00005000 00:13e 23053051767               /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/raw_results/whole01/hook.so
+7f2702354000-7f27024dc000 rw-p 00000000 00:00 0 
+7f27024dc000-7f27024de000 r--p 00000000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f27024de000-7f2702508000 r-xp 00002000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f2702508000-7f2702513000 r--p 0002c000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f2702514000-7f2702516000 r--p 00037000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f2702516000-7f2702518000 rw-p 00039000 00:108 8060345524                /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffe81e5f000-7ffe81e82000 rw-p 00000000 00:00 0                          [stack]
+7ffe81ed8000-7ffe81edc000 r--p 00000000 00:00 0                          [vvar]
+7ffe81edc000-7ffe81ede000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

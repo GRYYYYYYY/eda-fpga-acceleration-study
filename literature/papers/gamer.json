@@ -1,0 +1,322 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        7
+      ]
+    ],
+    "date-time": "2026-11-07T03:43:43Z",
+    "timestamp": 1794023023797,
+    "version": "4.8.0"
+  },
+  "reference-count": 15,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "2",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "funder": [
+    {
+      "name": "AI Chip Center for Emerging Smart Systems Ltd"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1109/tcad.2022.3184281",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        6,
+        17
+      ]
+    ],
+    "date-time": "2022-06-17T15:29:44Z",
+    "timestamp": 1655479784000
+  },
+  "page": "583-593",
+  "source": "Crossref",
+  "is-referenced-by-count": 40,
+  "title": [
+    "GAMER: GPU-Accelerated Maze Routing"
+  ],
+  "prefix": "10.1109",
+  "volume": "42",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6556-7038",
+      "authenticated-orcid": false,
+      "given": "Shiju",
+      "family": "Lin",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jinwei",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Evangeline F. Y.",
+      "family": "Young",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Martin D. F.",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "first-page": "351",
+      "article-title": "GRPlacer: Improving routability and wire-length of global routing with circuit replacement",
+      "volume-title": "Int. Conf. Comput.-Aided Des. Dig. Tech.",
+      "author": "Dai"
+    },
+    {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD.2011.6105307"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/201310.201328"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASPDAC.2007.357994"
+    },
+    {
+      "key": "ref5",
+      "first-page": "200",
+      "article-title": "Multi-threaded collision-aware global routing with bounded-length maze routing",
+      "volume-title": "Proc. 47th Des. Autom. Conf.",
+      "author": "Liu"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICASIC.2003.1277524"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DSD.2013.70"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD45719.2019.8942105"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2012.2235124"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCD.2013.6657028"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18072.2020.9218646"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/12.42122"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/322217.322232"
+    },
+    {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD45719.2019.8942107"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD45719.2019.8942074"
+    }
+  ],
+  "container-title": [
+    "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx7/43/10021949/09799536.pdf?arnumber=9799536",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        2,
+        1
+      ]
+    ],
+    "date-time": "2024-02-01T00:55:44Z",
+    "timestamp": 1706748944000
+  },
+  "score": 59.751556,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9799536/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "references-count": 15,
+  "journal-issue": {
+    "issue": "2"
+  },
+  "URL": "https://doi.org/10.1109/tcad.2022.3184281",
+  "ISSN": [
+    "0278-0070",
+    "1937-4151"
+  ],
+  "issn-type": [
+    {
+      "value": "0278-0070",
+      "type": "print"
+    },
+    {
+      "value": "1937-4151",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "match": 1.0
+}

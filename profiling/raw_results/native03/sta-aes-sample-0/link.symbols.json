@@ -1,0 +1,62 @@
+[
+  [
+    "libc.so.6",
+    20
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    2
+  ],
+  [
+    "odb::dbITerm::connect(odb::dbNet*)",
+    2
+  ],
+  [
+    "sta::VerilogReader::makeLibertyInst(sta::VerilogLibertyInst*, sta::Instance*, sta::VerilogModule*, sta::VerilogBindingTbl*)",
+    1
+  ],
+  [
+    "sta::PortDirection::isAnyOutput() const",
+    1
+  ],
+  [
+    "sta::VerilogBindingTbl::find(std::basic_string_view<char, std::char_traits<char> >, sta::NetworkReader*)",
+    1
+  ],
+  [
+    "sta::ConcreteInstance::addNet(sta::ConcreteNet*)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbBlock, 128u>::newPage()",
+    1
+  ],
+  [
+    "void std::vector<sta::Instance const*, std::allocator<sta::Instance const*> >::_M_realloc_insert<sta::Instance const*>(__gnu_cxx::__normal_iterator<sta::Instance const**, std::vector<sta::Instance const*, std::allocator<sta::Instance const*> > >, sta::Instance const*&&)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::id(sta::Pin const*) const",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::hasMember(char const*)",
+    1
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbMTerm, 4u>::next(unsigned int, ...) const",
+    1
+  ]
+]

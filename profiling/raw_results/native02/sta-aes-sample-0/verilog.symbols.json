@@ -1,0 +1,30 @@
+[
+  [
+    "sta::VerilogScanner::lex(sta::VerilogParse::value_type*, sta::location*)",
+    6
+  ],
+  [
+    "libc.so.6",
+    4
+  ],
+  [
+    "sta::VerilogParse::stack_symbol_type::stack_symbol_type(short, sta::VerilogParse::symbol_type&&)",
+    2
+  ],
+  [
+    "sta::VerilogParse::stack_symbol_type::stack_symbol_type(sta::VerilogParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::VerilogParse::parse()",
+    1
+  ],
+  [
+    "sta::VerilogParse::yypush_(char const*, short, sta::VerilogParse::symbol_type&&)",
+    1
+  ],
+  [
+    "std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::vector(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) [clone .lto_priv.0]",
+    1
+  ]
+]

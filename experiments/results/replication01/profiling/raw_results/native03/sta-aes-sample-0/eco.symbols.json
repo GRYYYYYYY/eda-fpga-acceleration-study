@@ -1,0 +1,10 @@
+[
+  [
+    "std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",
+    1
+  ],
+  [
+    "sta::DelayOpsSkewNormal::isInf(sta::Delay const&) const",
+    1
+  ]
+]

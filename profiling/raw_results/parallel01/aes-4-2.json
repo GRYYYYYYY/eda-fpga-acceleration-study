@@ -1,0 +1,1 @@
+{"threads": 4, "read_s": 0.023215135093778372, "merge_s": 0.24291281308978796, "check_s": 1.0848889700137079, "materialize_s": 0.3453976451419294, "total_s": 1.6964145633392036, "emitted": 72127, "unique": 66069, "digest": "36ccd5a746b7ecdd45b5cb25b5bb432d7a3ff1d05780ab412c6c882d1f585b1a"}

@@ -1,0 +1,410 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        13
+      ]
+    ],
+    "date-time": "2026-11-13T03:07:12Z",
+    "timestamp": 1794539232639,
+    "version": "4.9.1"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 31,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            27
+          ]
+        ],
+        "date-time": "2024-10-27T00:00:00Z",
+        "timestamp": 1729987200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        27
+      ]
+    ]
+  },
+  "DOI": "10.1145/3676536.3676787",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        4,
+        9
+      ]
+    ],
+    "date-time": "2025-04-09T08:53:56Z",
+    "timestamp": 1744188836000
+  },
+  "page": "1-8",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 19,
+  "title": [
+    "InstantGR: Scalable GPU Parallelization for Global Routing"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6556-7038",
+      "authenticated-orcid": false,
+      "given": "Shiju",
+      "family": "Lin",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "The Chinese University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0003-4111-3781",
+      "authenticated-orcid": false,
+      "given": "Liang",
+      "family": "Xiao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Chinese University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6451-8074",
+      "authenticated-orcid": false,
+      "given": "Jinwei",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Chinese University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0623-1590",
+      "authenticated-orcid": false,
+      "given": "Evangeline F. Y.",
+      "family": "Young",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Chinese University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        4,
+        9
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/1370949"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "volume-title": "Proceedings of the 24th Asia and South Pacific Design Automation Conference",
+      "author": "Chen Gengjie",
+      "unstructured": "Gengjie Chen, Chak-Wa Pui, Haocheng Li, Jingsong Chen, Bentian Jiang, and Evangeline F. Y. Young. 2019. Detailed routing by sparse grid graph and minimum-area-captured path search. In Proceedings of the 24th Asia and South Pacific Design Automation Conference (Tokyo, Japan) (ASPDAC '19). Association for Computing Machinery, New York, NY, USA, 754--760."
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2019.2927542"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "volume-title": "GPU-accelerated matrix cover algorithm for multiple patterning layout decomposition",
+      "author": "Chen Guojin",
+      "unstructured": "Guojin Chen, Haoyu Yang, and Bei Yu. 2023. GPU-accelerated matrix cover algorithm for multiple patterning layout decomposition. In DTCO and Computational Patterning II, Ryoung-Han Kim and Neal V. Lafferty (Eds.), Vol. 12495. International Society for Optics and Photonics, SPIE, 124951P."
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3272274"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "GPU-accelerated Critical Path Generation with Path Constraints. In 2021 IEEE/ACM International Conference On Computer Aided Design (ICCAD). 1--9.",
+      "author": "Guo Guannan",
+      "year": "2021",
+      "unstructured": "Guannan Guo, Tsung-Wei Huang, Yibo Lin, and Martin Wong. 2021. GPU-accelerated Critical Path Generation with Path Constraints. In 2021 IEEE/ACM International Conference On Computer Aided Design (ICCAD). 1--9."
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18074.2021.9586316"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549434"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3400302.3415631"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18074.2021.9586149"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549383"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC56929.2023.10247734"
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2024.3436521"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "2019 IEEE/ACM International Conference on Computer-Aided Design (ICCAD). 1--7.",
+      "author": "Li Haocheng",
+      "unstructured": "Haocheng Li, Gengjie Chen, Bentian Jiang, Jingsong Chen, and Evangeline F. Y. Young. 2019. Dr. CU 2.0: A Scalable Detailed Routing Framework with Correct-by-Construction Design Rule Satisfaction. In 2019 IEEE/ACM International Conference on Computer-Aided Design (ICCAD). 1--7."
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3626184.3639693"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC56929.2023.10247942"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "volume-title": "Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC '24)",
+      "author": "Lin Shiju",
+      "unstructured": "Shiju Lin, Guannan Guo, Tsung-Wei Huang, Weihua Sheng, Evangeline F.Y. Young, and Martin D.F. Wong. 2024. GCS-Timer: GPU-Accelerated Current Source Model Based Static Timing Analysis. In Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC '24). Association for Computing Machinery, New York, NY, USA, 6 pages."
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3489517.3530462"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2022.3184281"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549474"
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2020.2971531"
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18072.2020.9218646"
+    },
+    {
+      "key": "e_1_3_2_1_23_1",
+      "volume-title": "EDGE: Efficient DAG-based Global Routing Engine. In 2023 60th ACM/IEEE Design Automation Conference (DAC). 1--6.",
+      "author": "Liu Jinwei",
+      "unstructured": "Jinwei Liu and Evangeline F.Y. Young. 2023. EDGE: Efficient DAG-based Global Routing Engine. In 2023 60th ACM/IEEE Design Automation Conference (DAC). 1--6."
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3346291"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3489517.3530485"
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2022.3217668"
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "volume-title": "Young",
+      "author": "Liu Tianji",
+      "year": "2024",
+      "unstructured": "Tianji Liu, Lei Chen, Xing Li, Mingxuan Yuan, and Evangeline F. Y. Young. 2024. FineMap: A Fine-Grained GPU-Parallel LUT Mapping Engine. In Proceedings of the 29th Asia and South Pacific Design Automation Conference (Incheon, Republic of Korea) (ASPDAC '24). IEEE Press, 392--397."
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2024.3429079"
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC56929.2023.10247961"
+    },
+    {
+      "key": "e_1_3_2_1_30_1",
+      "volume-title": "Massively Parallel AIG Resubstitution. In 2024 61st ACM/IEEE Design Automation Conference (DAC).",
+      "author": "Sun Yang",
+      "unstructured": "Yang Sun, Tianji Liu, Martin D.F. Wong, and Evangeline F.Y. Young. 2024. Massively Parallel AIG Resubstitution. In 2024 61st ACM/IEEE Design Automation Conference (DAC)."
+    },
+    {
+      "key": "e_1_3_2_1_31_1",
+      "volume-title": "The Free Encyclopedia. https://en.wikipedia.org/wiki/Bit_array. [Online",
+      "year": "2024",
+      "unstructured": "Wikipedia. 2024. Bit array --- Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/Bit_array. [Online; accessed 29-April-2024]."
+    }
+  ],
+  "event": {
+    "name": "ICCAD '24: 43rd IEEE/ACM International Conference on Computer-Aided Design",
+    "location": "Newark Liberty International Airport Marriott New York NY USA",
+    "acronym": "ICCAD '24",
+    "sponsor": [
+      "SIGDA ACM Special Interest Group on Design Automation",
+      "IEEE CAS",
+      "IEEE CEDA",
+      "IEEE EDS"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/3676536.3676787",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3676536.3676787",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T21:18:44Z",
+    "timestamp": 1750281524000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3676536.3676787"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        27
+      ]
+    ]
+  },
+  "references-count": 31,
+  "alternative-id": [
+    "10.1145/3676536.3676787",
+    "10.1145/3676536"
+  ],
+  "URL": "https://doi.org/10.1145/3676536.3676787",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        27
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2025-04-09",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

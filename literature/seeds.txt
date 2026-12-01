@@ -1,0 +1,35 @@
+endpoint|An edge-endpoint-based configurable hardware architecture for VLSI CAD layout design rule checking
+xcheck|X-Check: GPU-Accelerated Design Rule Checking via Parallel Sweepline Algorithms
+dateDRC|Efficient Design Rule Checking with GPU Acceleration
+opendrc|OpenDRC: An Efficient Open-Source Design Rule Checking Engine with Hierarchical GPU Acceleration
+swift|SwiftSpatial: Spatial Joins on Modern Hardware
+rtree|R-trees: A dynamic index structure for spatial searching
+incre|IncreGPUSTA: GPU-Accelerated Incremental Static Timing Analysis for Iterative Design Flows
+hetero|HeteroSTA: A CPU-GPU Heterogeneous Static Timing Analysis Engine with Holistic Industrial Design Support
+ot|OpenTimer v2: A New Parallel Incremental Timing Analysis Engine
+mcsta|Accelerating Monte Carlo based SSTA using FPGA
+sstax|SSTA-X: GPU-Accelerated First-Order Block-Based Statistical Static Timing Analysis
+flex|FLEX: Leveraging FPGA-CPU Synergy for Mixed-Cell-Height Legalization Acceleration
+legal|Mixed-Cell-Height Legalization on CPU-GPU
+dream|DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement
+abacus|Abacus: Fast legalization of standard cell circuits with minimal movement
+path|PathFinder: A negotiation-based performance-driven router for FPGAs
+route|Accelerating FPGA Routing Through Algorithmic Enhancements and Connection-aware Parallelization
+gamer|GAMER: GPU-Accelerated Maze Routing
+instant|InstantGR: Scalable GPU Parallelization for 3-D Global Routing
+rcml|Capacitance Extraction via Machine Learning with Application to Interconnect Geometry Exploration
+rwcap|Volume Reduction and Fast Generation of the Precharacterization Data for Floating Random Walk Based Capacitance Extraction
+fastcap|FastCap: a multipole accelerated 3-D capacitance extraction program
+graphpulse|GraphPulse: An Event-Driven Hardware Accelerator for Asynchronous Graph Processing
+jet|JetStream: Graph Analytics on Streaming Data with Event-Driven Hardware Accelerator
+thunder|ThunderGP: HLS-based Graph Processing Framework on FPGAs
+sat|SAT-Accel: A Modern SAT Solver on a FPGA
+bcp|A practical reconfigurable hardware accelerator for Boolean satisfiability solvers
+hwbc|HW-BCP: A Custom Hardware Accelerator for SAT Suitable for Single Chip Implementation for Large Benchmarks
+gats|GATSPI: GPU Accelerated Gate-Level Simulation for Power Improvement
+gem|GEM: GPU-Accelerated Emulator-Inspired RTL Simulation
+ir|Multigrid on GPU: Tackling power grid analysis on parallel SIMT platforms
+em|Encoder-Decoder Networks for Analyzing Thermal and Power Delivery Networks
+hit|HitGraph: High-throughput Graph Processing Framework on FPGA
+place|DREAMPlaceFPGA: An Open-Source Analytical Placer for Large Scale Heterogeneous FPGAs using Deep-Learning Toolkit
+heteroq|Hetero-DB: Next Generation High-Performance Database Systems by Best Utilizing Heterogeneous Computing Resources

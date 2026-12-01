@@ -1,0 +1,90 @@
+[
+  [
+    "libc.so.6",
+    106
+  ],
+  [
+    "rcx::compareCC::operator()(odb::dbCCSeg*, odb::dbCCSeg*) [clone .constprop.0]",
+    12
+  ],
+  [
+    "odb::dbCapNode::getNet()",
+    7
+  ],
+  [
+    "odb::dbNet::getTotalCouplingCap(unsigned int)",
+    7
+  ],
+  [
+    "odb::dbRSeg::getCapTable(double*)",
+    3
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    2
+  ],
+  [
+    "odb::dbCCSeg::getTargetCapNode()",
+    2
+  ],
+  [
+    "rcx::extSpef::writeCouplingCaps(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> > const&, unsigned int)",
+    2
+  ],
+  [
+    "bool rcx::(anonymous namespace)::compareDbObjectsByNameAndId<odb::dbNet>(odb::dbNet*, odb::dbNet*)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeCapNode(odb::dbCapNode*, unsigned int)",
+    1
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    1
+  ],
+  [
+    "rcx::extSpef::writeBlock(char const*, char const*, char const*, bool, std::vector<odb::dbNet*, std::allocator<odb::dbNet*> > const&, bool, bool, bool, bool, bool, bool, bool, bool, bool)",
+    1
+  ],
+  [
+    "odb::dbNet::getTgtCCSegs(std::vector<odb::dbCCSeg*, std::allocator<odb::dbCCSeg*> >&)",
+    1
+  ],
+  [
+    "rcx::extSpef::writeITerms(odb::dbNet*)",
+    1
+  ],
+  [
+    "odb::dbRSeg::getResistance(int)",
+    1
+  ],
+  [
+    "rcx::extSpef::computeCaps(odb::dbSet<odb::dbRSeg>&, double*)",
+    1
+  ],
+  [
+    "rcx::extSpef::addEscChar(char const*, bool) [clone .constprop.0]",
+    1
+  ],
+  [
+    "odb::dbCCSeg::getSourceCapNode()",
+    1
+  ],
+  [
+    "odb::dbCapNodeItr::getObject(unsigned int, ...)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "rcx::extSpef::writeITermNode(unsigned int)",
+    1
+  ],
+  [
+    "odb::dbCCSegItr::getObject(unsigned int, ...)",
+    1
+  ]
+]

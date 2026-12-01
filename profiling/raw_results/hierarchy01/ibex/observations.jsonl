@@ -1,0 +1,4 @@
+{"instances": 45068, "masters": 190, "dbu": 0.0009999999999999998, "markers": 54411, "merge_s": 2.846139883156866, "check_key_s": 1.4375963220372796}
+{"edit": "instance_move", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 0, "retired": 0, "merge_s": 2.862039969768375, "check_key_s": 1.43866249313578}
+{"edit": "master_deletion", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 0, "retired": 0, "merge_s": 2.366225996054709, "check_key_s": 1.433856704737991}
+{"edit": "rollback", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 0, "retired": 0, "merge_s": 2.838491984177381, "check_key_s": 1.430896152742207}

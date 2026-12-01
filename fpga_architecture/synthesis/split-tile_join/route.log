@@ -1,0 +1,336 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Tue Dec  1 16:44:03 2026
+# Process ID: 494752
+# Current directory: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/fpga_architecture/synthesis/split-tile_join
+# Command line: vivado -mode batch -log route.log -journal route.jou -source /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/scripts/split_impl.tcl
+# Log file: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/fpga_architecture/synthesis/split-tile_join/route.log
+# Journal file: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/fpga_architecture/synthesis/split-tile_join/route.jou
+# Running On: fpgaacc-1--5e8de292dbd1-mfvkfirjde, OS: Linux, CPU Frequency: 2700.000 MHz, CPU Physical cores: 32, Host memory: 1622661 MB
+#-----------------------------------------------------------
+source /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/scripts/split_impl.tcl
+# set top $::env(TOP)
+# set_param general.maxThreads 4
+# if {$::env(PHASE) eq "place"} {
+#   create_project -in_memory -part xcu280-fsvh2892-2L-e
+#   set dir [file normalize [file join [file dirname [info script]] ../../fpga_architecture/synthesis/hls01/$top-run/$top/solution/syn/verilog]]
+#   read_verilog [glob $dir/*.v]
+#   synth_design -top $top -mode out_of_context -part xcu280-fsvh2892-2L-e
+#   create_clock -name kernel -period 5 [get_ports ap_clk]
+#   set_input_delay 0.5 -clock kernel [get_ports -filter {DIRECTION == IN && NAME != ap_clk}]
+#   set_output_delay 0.5 -clock kernel [all_outputs]
+#   opt_design
+#   place_design
+#   report_utilization -file placed-util.rpt
+#   write_checkpoint placed.dcp
+# } else {
+#   open_checkpoint placed.dcp
+#   route_design
+#   report_route_status -file routed.rpt
+#   report_utilization -file routed-util.rpt
+#   report_timing_summary -file routed-timing.rpt
+# }
+Command: open_checkpoint placed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.05 . Memory (MB): peak = 1679.828 ; gain = 0.000 ; free physical = 497606 ; free virtual = 1392391
+INFO: [Device 21-403] Loading part xcu280-fsvh2892-2L-e
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3049.477 ; gain = 0.000 ; free physical = 494712 ; free virtual = 1389463
+INFO: [Netlist 29-17] Analyzing 246 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF Files: Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3551.180 ; gain = 0.000 ; free physical = 493871 ; free virtual = 1388624
+Restored from archive | CPU: 0.160000 secs | Memory: 2.239082 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3551.180 ; gain = 0.000 ; free physical = 493871 ; free virtual = 1388624
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3811.914 ; gain = 0.000 ; free physical = 493348 ; free virtual = 1388098
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 192 instances were transformed.
+  RAM32X1S => RAM32X1S (RAMS32): 192 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2022.2 (64-bit) build 3671981
+OpenCheckpoint Checksum | Checksum: 12ad82ae7
+----- Checksum: PlaceDB: ce1a6c81 ShapeSum: 5cbdbe66 RouteDB: 00000000 
+open_checkpoint: Time (s): cpu = 00:00:27 ; elapsed = 00:00:40 . Memory (MB): peak = 3811.914 ; gain = 2132.086 ; free physical = 493356 ; free virtual = 1388106
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xcu280'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xcu280'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 4 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 4 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: ce1a6c81 ConstDB: 0 ShapeSum: 5cbdbe66 RouteDB: 0
+Nodegraph reading from file.  Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 4288.477 ; gain = 344.391 ; free physical = 492485 ; free virtual = 1387236
+WARNING: [Route 35-198] Port "gap[12]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[12]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[13]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[13]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[9]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[9]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[8]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[8]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-197] Clock port "ap_clk" does not have an associated HD.CLK_SRC. Without this constraint, timing analysis may not be accurate and upstream checks cannot be done to ensure correct clock placement.
+WARNING: [Route 35-198] Port "gap[11]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[11]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[23]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[23]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[22]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[22]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[10]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[10]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[30]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[30]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[31]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[31]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[27]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[27]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[21]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[21]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[19]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[19]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[20]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[20]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[18]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[18]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[17]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[17]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[16]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[16]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[29]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[29]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[28]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[28]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[25]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[25]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[26]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[26]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[24]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[24]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[14]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[14]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[15]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[15]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[1]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[1]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[0]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[0]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "gap[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "gap[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[7]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[7]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[4]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[4]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[2]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[2]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[1]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[1]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[0]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[0]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[15]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[15]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[14]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[14]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[13]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[13]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[12]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[12]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[11]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[11]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[10]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[10]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[9]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[9]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[8]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[8]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[23]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[23]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[22]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[22]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[21]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[21]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[20]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[20]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[19]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[19]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[18]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[18]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[17]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[17]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[16]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[16]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[30]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[30]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[29]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[29]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[28]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[28]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[27]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[27]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[26]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[26]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[25]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[25]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[24]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[24]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[31]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[31]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[64]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[64]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[74]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[74]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[75]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[75]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[76]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[76]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[77]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[77]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[78]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[78]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[79]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[79]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[80]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[80]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[81]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[81]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[82]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[82]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[83]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[83]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[65]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[65]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[84]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[84]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[85]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[85]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[86]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[86]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "b_q0[87]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "b_q0[87]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[71]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[71]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[70]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[70]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[69]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[69]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[68]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[68]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[67]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[67]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[66]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[66]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[65]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[65]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[64]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[64]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[79]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[79]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[78]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[78]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[77]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[77]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[76]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[76]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[75]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[75]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[74]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[74]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[73]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[73]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[72]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[72]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[87]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[87]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[86]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[86]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[85]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[85]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[84]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[84]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[83]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[83]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a_q0[82]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a_q0[82]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+INFO: [Common 17-14] Message 'Route 35-198' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Post Restoration Checksum: NetGraph: d0c7c38f NumContArr: 18fcdf3a Constraints: 0 Timing: 0
+Phase 1 Build RT Design | Checksum: e9c4a2c9
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:27 . Memory (MB): peak = 5263.652 ; gain = 1319.566 ; free physical = 490719 ; free virtual = 1385473
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: e9c4a2c9
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:27 . Memory (MB): peak = 5263.652 ; gain = 1319.566 ; free physical = 490614 ; free virtual = 1385368
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: e9c4a2c9
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:27 . Memory (MB): peak = 5263.652 ; gain = 1319.566 ; free physical = 490609 ; free virtual = 1385363
+
+Phase 2.3 Global Clock Net Routing
+Phase 2.3 Global Clock Net Routing | Checksum: e9c4a2c9
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:00:29 . Memory (MB): peak = 5818.035 ; gain = 1873.949 ; free physical = 490665 ; free virtual = 1385420
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 1951280db
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:00:30 . Memory (MB): peak = 5818.035 ; gain = 1873.949 ; free physical = 490620 ; free virtual = 1385375
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.382  | TNS=0.000  | WHS=0.033  | THS=0.000  |
+
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 1090
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 870
+  Number of Partially Routed Nets     = 220
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 1daaf1049
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:32 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490826 ; free virtual = 1385582
+
+Phase 3 Initial Routing
+
+Phase 3.1 Global Routing
+Phase 3.1 Global Routing | Checksum: 1daaf1049
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:32 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490827 ; free virtual = 1385583
+Phase 3 Initial Routing | Checksum: 168773aec
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:34 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490712 ; free virtual = 1385469
+
+Phase 4 Rip-up And Reroute
+
+Phase 4.1 Global Iteration 0
+ Number of Nodes with overlaps = 414
+ Number of Nodes with overlaps = 22
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.941  | TNS=0.000  | WHS=0.042  | THS=0.000  |
+
+Phase 4.1 Global Iteration 0 | Checksum: 20fbdecff
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490673 ; free virtual = 1385430
+
+Phase 4.2 Additional Iteration for Hold
+Phase 4.2 Additional Iteration for Hold | Checksum: 15cf8cdd3
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490674 ; free virtual = 1385430
+Phase 4 Rip-up And Reroute | Checksum: 15cf8cdd3
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490674 ; free virtual = 1385431
+
+Phase 5 Delay and Skew Optimization
+
+Phase 5.1 Delay CleanUp
+Phase 5.1 Delay CleanUp | Checksum: 15cf8cdd3
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490672 ; free virtual = 1385429
+
+Phase 5.2 Clock Skew Optimization
+Phase 5.2 Clock Skew Optimization | Checksum: 15cf8cdd3
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490672 ; free virtual = 1385428
+Phase 5 Delay and Skew Optimization | Checksum: 15cf8cdd3
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490672 ; free virtual = 1385428
+
+Phase 6 Post Hold Fix
+
+Phase 6.1 Hold Fix Iter
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 20f6813d9
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490660 ; free virtual = 1385416
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.941  | TNS=0.000  | WHS=0.042  | THS=0.000  |
+
+Phase 6.1 Hold Fix Iter | Checksum: 20f6813d9
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490649 ; free virtual = 1385406
+Phase 6 Post Hold Fix | Checksum: 20f6813d9
+
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:36 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490646 ; free virtual = 1385403
+
+Phase 7 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.00689375 %
+  Global Horizontal Routing Utilization  = 0.00839637 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 7 Route finalize | Checksum: 1f0982778
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490503 ; free virtual = 1385260
+
+Phase 8 Verifying routed nets
+
+ Verification completed successfully
+Phase 8 Verifying routed nets | Checksum: 1f0982778
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490492 ; free virtual = 1385249
+
+Phase 9 Depositing Routes
+Phase 9 Depositing Routes | Checksum: 1f0982778
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490491 ; free virtual = 1385248
+
+Phase 10 Resolve XTalk
+Phase 10 Resolve XTalk | Checksum: 1f0982778
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490503 ; free virtual = 1385260
+
+Phase 11 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=1.941  | TNS=0.000  | WHS=0.042  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 11 Post Router Timing | Checksum: 1f0982778
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490503 ; free virtual = 1385260
+INFO: [Route 35-16] Router Completed Successfully
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:37 . Memory (MB): peak = 5827.441 ; gain = 1883.355 ; free physical = 490640 ; free virtual = 1385397
+
+Routing Is Done.

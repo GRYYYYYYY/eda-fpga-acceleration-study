@@ -1,0 +1,10 @@
+[
+  [
+    "sta::DelayOpsScalar::greater(sta::Delay const&, sta::Delay const&, sta::StaState const*) const",
+    1
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    1
+  ]
+]

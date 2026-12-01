@@ -1,0 +1,341 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        6
+      ]
+    ],
+    "date-time": "2026-11-06T18:04:19Z",
+    "timestamp": 1793988259892,
+    "version": "4.8.0"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 19,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            7,
+            10
+          ]
+        ],
+        "date-time": "2022-07-10T00:00:00Z",
+        "timestamp": 1657411200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        7,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1145/3489517.3530601",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        8,
+        23
+      ]
+    ],
+    "date-time": "2022-08-23T23:19:29Z",
+    "timestamp": 1661296769000
+  },
+  "page": "1231-1236",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 24,
+  "title": [
+    "GATSPI"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Yanqing",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "NVIDIA Corporation"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Haoxing",
+      "family": "Ren",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NVIDIA Corporation"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Akshay",
+      "family": "Sridharan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NVIDIA Corporation"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Brucek",
+      "family": "Khailany",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NVIDIA Corporation"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2022,
+        8,
+        23
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3400302.3415740"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2714564"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1970353.1970362"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISPDC.2010.26"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1970353.1970363"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ITC-Asia51099.2020.00032"
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643571"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "volume-title": "https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/nvidia-ampere-architecture-whitepaper.pdf",
+      "author": "Tensor IDIA",
+      "year": "2020",
+      "unstructured": "NVIDIA A100 Tensor Core GPU Architecture. https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/nvidia-ampere-architecture-whitepaper.pdf, 2020."
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "volume-title": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/tesla-t4/t4-tensor-core-product-brief.pdf",
+      "year": "2020",
+      "unstructured": "T4 Tensor Core Product Brief. https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/tesla-t4/t4-tensor-core-product-brief.pdf, 2020."
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "volume-title": "PyTorch: An Imperative Style",
+      "author": "Paszke A.",
+      "year": "2019",
+      "unstructured": "A. Paszke et al. PyTorch: An Imperative Style, High-Performance Deep Learning Library. In NeurIPS. 2019."
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "unstructured": "M. Wang et al. Deep Graph Library: A Graph-Centric Highly-Performant Package for Graph Neural Networks. arXiv preprint arXiv:1909.01315."
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3316781.3317803"
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18072.2020.9218643"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "ICCAD 2020 CAD Contest Video Shows of Problem C: cada0143",
+      "author": "Sadati S. M.",
+      "year": "2020",
+      "unstructured": "S. M. Sadati, M. Shahidzade, and B. Ghavami. ICCAD 2020 CAD Contest Video Shows of Problem C: cada0143. http://iccad-contest.org/2020/winners.html, 2020."
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "volume-title": "GTC",
+      "author": "Thomas-Collignon G.",
+      "year": "2020",
+      "unstructured": "G. Thomas-Collignon and V. Mehta. Optimizing Applications for NVIDIA Ampere GPU Architecture. In GTC, 2020."
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "volume-title": "http://nvdla.org/",
+      "author": "Open Source Project VDLA",
+      "year": "2019",
+      "unstructured": "NVDLA Open Source Project. http://nvdla.org/, 2019."
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "unstructured": "NVIDIA Nsight. https://developer.nvidia.com/nsight-visual-studio-edition."
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "volume-title": "https://www.dell.com/support/kbdoc/en-us/000132094/deep-learning-performance-on-t4-gpus-with-mlperf-benchmarks",
+      "year": "2021",
+      "unstructured": "Deep Learning Performance on T4 GPUs with MLPerf Benchmarks. https://www.dell.com/support/kbdoc/en-us/000132094/deep-learning-performance-on-t4-gpus-with-mlperf-benchmarks, 2021."
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/DAC18072.2020.9218632"
+    }
+  ],
+  "event": {
+    "name": "DAC '22: 59th ACM/IEEE Design Automation Conference",
+    "location": "San Francisco California",
+    "acronym": "DAC '22",
+    "sponsor": [
+      "SIGDA ACM Special Interest Group on Design Automation",
+      "IEEE CEDA"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 59th ACM/IEEE Design Automation Conference"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/3489517.3530601",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3489517.3530601",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        17
+      ]
+    ],
+    "date-time": "2025-06-17T19:02:23Z",
+    "timestamp": 1750186943000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3489517.3530601"
+    }
+  },
+  "subtitle": [
+    "GPU accelerated gate-level simulation for power improvement"
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        7,
+        10
+      ]
+    ]
+  },
+  "references-count": 19,
+  "alternative-id": [
+    "10.1145/3489517.3530601",
+    "10.1145/3489517"
+  ],
+  "URL": "https://doi.org/10.1145/3489517.3530601",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        7,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2022-08-23",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

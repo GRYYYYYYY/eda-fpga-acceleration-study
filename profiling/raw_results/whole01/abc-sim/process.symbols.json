@@ -1,0 +1,46 @@
+[
+  [
+    "abc::Fra_SmlNodeSimulate(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, int)",
+    354
+  ],
+  [
+    "abc::Fra_SmlSimulateOne(abc::Fra_Sml_t_*)",
+    9
+  ],
+  [
+    "abc::Fra_SmlAssignRandom(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*)",
+    6
+  ],
+  [
+    "abc::Aig_ManRandom(int)",
+    6
+  ],
+  [
+    "abc::Dar_TruthPermute(unsigned int, char*, int, int)",
+    2
+  ],
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "abc::Dar_TruthPermute_int(int*, int, char*, int, int*)",
+    1
+  ],
+  [
+    "abc::Dar_LibSetup(abc::Dar_Lib_t_*, abc::Vec_Int_t_*, abc::Vec_Int_t_*)",
+    1
+  ],
+  [
+    "abc::Abc_AigAndLookup(abc::Abc_Aig_t_*, abc::Abc_Obj_t_*, abc::Abc_Obj_t_*)",
+    1
+  ],
+  [
+    "abc::Fra_SmlNodeTransferNext(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, abc::Aig_Obj_t_*, int)",
+    1
+  ],
+  [
+    "abc::Map_SuperLibFree(abc::Map_SuperLibStruct_t_*)",
+    1
+  ]
+]

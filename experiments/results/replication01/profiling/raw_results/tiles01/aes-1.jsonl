@@ -1,0 +1,4 @@
+{"rep": 0, "threads": 1, "flat_s": 4.141015330795199, "tiled_s": 4.228626321069896, "reduce_s": 0.6333884573541582, "reference": 104145, "emitted": 124582, "missing": 35, "extra": 855, "equal_multiset": false}
+{"rep": 1, "threads": 1, "flat_s": 4.141015330795199, "tiled_s": 4.210002473089844, "reduce_s": 0.666766120120883, "reference": 104145, "emitted": 124582, "missing": 35, "extra": 855, "equal_multiset": false}
+{"rep": 2, "threads": 1, "flat_s": 4.141015330795199, "tiled_s": 4.218983662780374, "reduce_s": 0.6778706819750369, "reference": 104145, "emitted": 124582, "missing": 35, "extra": 855, "equal_multiset": false}
+{"rep": 3, "threads": 1, "flat_s": 4.141015330795199, "tiled_s": 4.234099579043686, "reduce_s": 0.6865085889585316, "reference": 104145, "emitted": 124582, "missing": 35, "extra": 855, "equal_multiset": false}

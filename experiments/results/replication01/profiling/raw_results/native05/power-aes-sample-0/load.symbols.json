@@ -1,0 +1,142 @@
+[
+  [
+    "libc.so.6",
+    37
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    15
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    6
+  ],
+  [
+    "_init",
+    5
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    3
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "odb::definSNet::connect_all(odb::dbNet*, char const*)",
+    2
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    2
+  ],
+  [
+    "LefParser::lefyyparse()",
+    1
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    1
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "odb::definComponent::getMaster(char const*)",
+    1
+  ],
+  [
+    "odb::dbInst::setOrient(odb::dbOrientType)",
+    1
+  ],
+  [
+    "DefParser::defrData::sublex(DefParser::YYSTYPE*)",
+    1
+  ],
+  [
+    "DefParser::defrData::GETC()",
+    1
+  ],
+  [
+    "odb::dbNetITermItr::reverse(odb::dbObject*)",
+    1
+  ],
+  [
+    "DefParser::defiPath::addWidth(int)",
+    1
+  ],
+  [
+    "odb::dbVia::getTopLayer()",
+    1
+  ],
+  [
+    "DefParser::defrData::uc_array(char*, char*)",
+    1
+  ],
+  [
+    "odb::dbNet::create(odb::dbBlock*, char const*, bool) [clone .constprop.0]",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::_dbObject::getLogger() const",
+    1
+  ],
+  [
+    "libtcl8.6.so",
+    1
+  ],
+  [
+    "sta::LibertyReader::makeFloatTable(sta::LibertyComplexAttr const*, sta::LibertyGroup const*, unsigned long, unsigned long, float)",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    1
+  ],
+  [
+    "sta::LibertyParse::yypush_(char const*, signed char, sta::LibertyParse::symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibExprParse::yypush_(char const*, signed char, sta::LibExprParse::symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyParser::groupBegin(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&, std::vector<sta::LibertyAttrValue*, std::allocator<sta::LibertyAttrValue*> >*, int)",
+    1
+  ],
+  [
+    "sta::FuncExpr::equiv(sta::FuncExpr const*, sta::FuncExpr const*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::readLeakageGrouops(sta::LibertyCell*, sta::LibertyGroup const*)",
+    1
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    1
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    1
+  ],
+  [
+    "sta::LibertyReader::readTableModel(sta::LibertyGroup const*, sta::RiseFall const*, sta::TableTemplateType, float, sta::ScaleFactorType, std::function<bool (sta::TableModel*)> const&)",
+    1
+  ]
+]

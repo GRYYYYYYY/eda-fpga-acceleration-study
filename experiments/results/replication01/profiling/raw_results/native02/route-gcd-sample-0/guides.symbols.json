@@ -1,0 +1,18 @@
+[
+  [
+    "libc.so.6",
+    33
+  ],
+  [
+    "boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag> std::__copy_move<false, false, boost::iterators::detail::iterator_category_with_traversal<std::input_iterator_tag, boost::iterators::random_access_traversal_tag> >::__copy_m<boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag> >(boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag>)",
+    5
+  ],
+  [
+    "odb::dbNet::getPowerWireCount(unsigned int&, unsigned int&)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::setGridsAndLayers(int, int, int)",
+    1
+  ]
+]

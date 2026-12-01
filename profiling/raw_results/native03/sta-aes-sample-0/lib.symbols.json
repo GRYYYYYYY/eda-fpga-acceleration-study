@@ -1,0 +1,70 @@
+[
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    15
+  ],
+  [
+    "libc.so.6",
+    12
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    5
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    1
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "LibertyFlexLexer::yy_get_next_buffer()",
+    1
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::makeFloatTable(sta::LibertyComplexAttr const*, sta::LibertyGroup const*, unsigned long, unsigned long, float)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "libz.so.1.3.1",
+    1
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    1
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    1
+  ],
+  [
+    "sta::LibertyLibrary::makeSceneMap(sta::LibertyCell*, sta::LibertyCell*, sta::Scene*, sta::MinMaxAll const*, sta::Report*)",
+    1
+  ]
+]

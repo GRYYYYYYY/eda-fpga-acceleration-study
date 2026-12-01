@@ -1,0 +1,250 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2022.2 (64-bit)
+  **** SW Build 3670227 on Oct 13 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'root' on host 'fpgaacc-1--5e8de292dbd1-mfvkfirjde' (Linux_x86_64 version 5.15.0-119-generic) on Tue Dec 01 17:24:56 UTC 2026
+INFO: [HLS 200-10] On os Ubuntu 22.04.4 LTS
+INFO: [HLS 200-10] In directory '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run'
+Sourcing Tcl script '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/experiments/scripts/hls.tcl'
+INFO: [HLS 200-1510] Running: open_project tile_join 
+INFO: [HLS 200-10] Creating and opening project '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join'.
+INFO: [HLS 200-1510] Running: set_top tile_join 
+INFO: [HLS 200-1510] Running: add_files /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp -cflags -std=c++14 
+INFO: [HLS 200-10] Adding design file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/check.cpp -cflags -std=c++14 
+INFO: [HLS 200-10] Adding test bench file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/check.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/words.txt 
+INFO: [HLS 200-10] Adding test bench file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/words.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tiles.txt 
+INFO: [HLS 200-10] Adding test bench file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tiles.txt' to the project
+INFO: [HLS 200-1510] Running: open_solution solution -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution'.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.2;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vivado' configuration: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xcu280-fsvh2892-2L-e 
+INFO: [HLS 200-1611] Setting target device to 'xcu280-fsvh2892-2L-e'
+INFO: [HLS 200-1510] Running: create_clock -period 5 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 5ns.
+INFO: [HLS 200-1510] Running: csim_design 
+Running Dispatch Server on port: 36849
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../../../hls/check.cpp in debug mode
+   Compiling ../../../../../../../hls/kernels.cpp in debug mode
+   Generating csim.exe
+all outputs match
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 0.3 seconds. CPU system time: 0.35 seconds. Elapsed time: 0.68 seconds; current allocated memory: 16.000 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 765.375 MB.
+INFO: [HLS 200-10] Analyzing design file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0.2 seconds. CPU system time: 0.87 seconds. Elapsed time: 1.09 seconds; current allocated memory: 767.246 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-178] Inlining function 'maximum(int, int)' into 'tile_join(RectRec const*, RectRec const*, unsigned int*, int, int, int, int, int, int)' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:5:0)
+INFO: [HLS 214-241] Aggregating bram variable 'b' with compact=bit mode in 192-bits (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:5:0)
+INFO: [HLS 214-241] Aggregating bram variable 'a' with compact=bit mode in 192-bits (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:5:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2.47 seconds. CPU system time: 0.71 seconds. Elapsed time: 3.32 seconds; current allocated memory: 768.574 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 768.574 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 769.344 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 769.430 MB.
+INFO: [XFORM 203-11] Balancing expressions in function 'tile_join' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:2:20)...9 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.05 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 791.016 MB.
+INFO: [XFORM 203-541] Flattening a loop nest 'left' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:14:18) in function 'tile_join'.
+INFO: [HLS 200-472] Inferring partial write operation for 'right.x' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/hls/kernels.cpp:12:10)
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.04 seconds; current allocated memory: 800.125 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'tile_join' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'tile_join_Pipeline_load_right' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'load_right'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'load_right'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.08 seconds; current allocated memory: 800.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'tile_join_Pipeline_left_right_scan' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'left_right_scan'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'left_right_scan'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.09 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.11 seconds; current allocated memory: 816.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.1 seconds. CPU system time: 0 seconds. Elapsed time: 0.1 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'tile_join' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.17 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.18 seconds; current allocated memory: 816.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.09 seconds. CPU system time: 0 seconds. Elapsed time: 0.09 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'tile_join_Pipeline_load_right' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'tile_join_Pipeline_load_right' pipeline 'load_right' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'tile_join_Pipeline_load_right'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.14 seconds. CPU system time: 0 seconds. Elapsed time: 0.15 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'tile_join_Pipeline_left_right_scan' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'tile_join_Pipeline_left_right_scan' pipeline 'left_right_scan' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'tile_join_Pipeline_left_right_scan'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0 seconds. Elapsed time: 0.08 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'tile_join' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/a' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/b' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/out_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/na' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/nb' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/ox' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/oy' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/side' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'tile_join/gap' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'tile_join' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'tile_join'.
+INFO: [RTMG 210-278] Implementing memory 'tile_join_right_x_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.37 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.53 seconds; current allocated memory: 816.125 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.55 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.61 seconds; current allocated memory: 848.125 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0.26 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.29 seconds; current allocated memory: 848.125 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for tile_join.
+INFO: [VLOG 209-307] Generating Verilog RTL for tile_join.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 280.03 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 4.7 seconds. CPU system time: 1.76 seconds. Elapsed time: 6.84 seconds; current allocated memory: 82.750 MB.
+INFO: [HLS 200-1510] Running: cosim_design -rtl verilog -tool xsim 
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/tps/lnx64/gcc-8.3.0/bin/g++"
+   Compiling apatb_tile_join.cpp
+   Compiling check.cpp_pre.cpp.tb.cpp
+   Compiling kernels.cpp_pre.cpp.tb.cpp
+   Compiling apatb_tile_join_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+all outputs match
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vivado/2022.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_tile_join_top glbl -Oenable_linking_all_libraries -prj tile_join.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_15 --lib ieee_proposed=./ieee_proposed -s tile_join 
+Multi-threading is on. Using 126 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_a.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_a
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_out_r.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_out_r
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_tile_join_Pipeline_load_right.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_tile_join_Pipeline_load_right
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/AESL_automem_b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_b
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_tile_join_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_tile_join_Pipeline_left_right_scan.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_tile_join_Pipeline_left_right_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join_right_x_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tile_join_right_x_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.tile_join_right_x_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.tile_join_flow_control_loop_pipe...
+Compiling module xil_defaultlib.tile_join_tile_join_Pipeline_loa...
+Compiling module xil_defaultlib.tile_join_tile_join_Pipeline_lef...
+Compiling module xil_defaultlib.tile_join
+Compiling module xil_defaultlib.AESL_automem_a
+Compiling module xil_defaultlib.AESL_automem_b
+Compiling module xil_defaultlib.AESL_automem_out_r
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_tile_join_top
+Compiling module work.glbl
+Built simulation snapshot tile_join
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tile_join/xsim_script.tcl
+# xsim {tile_join} -autoloadwcfg -tclbatch {tile_join.tcl}
+Time resolution is 1 ps
+source tile_join.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 18 [0.00%] @ "113000"
+// RTL Simulation : 1 / 18 [100.00%] @ "5423000"
+// RTL Simulation : 2 / 18 [100.00%] @ "10728000"
+// RTL Simulation : 3 / 18 [100.00%] @ "16033000"
+// RTL Simulation : 4 / 18 [100.00%] @ "21338000"
+// RTL Simulation : 5 / 18 [100.00%] @ "26643000"
+// RTL Simulation : 6 / 18 [100.00%] @ "31948000"
+// RTL Simulation : 7 / 18 [100.00%] @ "37253000"
+// RTL Simulation : 8 / 18 [100.00%] @ "42558000"
+// RTL Simulation : 9 / 18 [100.00%] @ "47863000"
+// RTL Simulation : 10 / 18 [100.00%] @ "53168000"
+// RTL Simulation : 11 / 18 [100.00%] @ "58473000"
+// RTL Simulation : 12 / 18 [100.00%] @ "63778000"
+// RTL Simulation : 13 / 18 [100.00%] @ "69083000"
+// RTL Simulation : 14 / 18 [100.00%] @ "74388000"
+// RTL Simulation : 15 / 18 [100.00%] @ "79693000"
+// RTL Simulation : 16 / 18 [100.00%] @ "84998000"
+// RTL Simulation : 17 / 18 [100.00%] @ "90303000"
+// RTL Simulation : 18 / 18 [100.00%] @ "95608000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 95637500 ps : File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/experiments/results/replication01/fpga_architecture/synthesis/hls01/tile_join-run/tile_join/solution/sim/verilog/tile_join.autotb.v" Line 679
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 17:25:32 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+all outputs match
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-111] Finished Command cosim_design CPU user time: 23.66 seconds. CPU system time: 2.72 seconds. Elapsed time: 16.46 seconds; current allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 30.87 seconds. Total CPU system time: 5.75 seconds. Total elapsed time: 36.95 seconds; peak allocated memory: 848.125 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Tue Dec  1 17:25:32 2026...

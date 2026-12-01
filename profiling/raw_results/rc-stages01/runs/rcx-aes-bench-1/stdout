@@ -1,0 +1,36 @@
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+STAGE load 198965
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+STAGE config 414
+RC_CLOCK start order 3439316975786825
+RC_CLOCK end order 3439317361560142
+RC_CLOCK start rules 3439317361596824
+[INFO RCX-0435] Reading extraction model file /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hs/rcx_patterns.rules ...
+RC_CLOCK end rules 3439317365060697
+RC_CLOCK start segments 3439317365333372
+[INFO RCX-0436] RC segment generation aes_cipher_top (max_merge_res 0.0) ...
+RC_CLOCK end segments 3439317523387738
+[INFO RCX-0040] Final 177381 rc segments
+[INFO RCX-0439] Coupling Cap extraction aes_cipher_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+RC_CLOCK start coupling 3439317523467692
+RC_CLOCK start bitmap 3439317543455347
+RC_CLOCK end bitmap 3439317556604705
+RC_CLOCK start track_load 3439317556622710
+RC_CLOCK end track_load 3439317584738334
+RC_CLOCK start context_compute_commit 3439317584755175
+RC_CLOCK end context_compute_commit 3439318524514544
+[INFO RCX-0442] 51% of 139903 wires extracted
+RC_CLOCK start bitmap 3439318527954716
+RC_CLOCK end bitmap 3439318542016717
+RC_CLOCK start track_load 3439318542034015
+RC_CLOCK end track_load 3439318568334592
+RC_CLOCK start context_compute_commit 3439318568351453
+RC_CLOCK end context_compute_commit 3439319513803014
+[INFO RCX-0442] 100% of 139903 wires extracted
+RC_CLOCK end coupling 3439319517047072
+[INFO RCX-0045] Extract 15355 nets, 192736 rsegs, 192736 caps, 211375 ccs
+STAGE extract 2541724
+[INFO RCX-0443] 15355 nets finished
+STAGE spef 617736

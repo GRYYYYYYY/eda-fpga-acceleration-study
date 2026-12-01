@@ -1,0 +1,25 @@
+{"nodes": 1934, "edges": 5254, "build_ns": 12210888}
+{"k": 1, "rep": 0, "visited": 4, "edges": 10, "local_ns": 19335, "full_ns": 1230982}
+{"k": 1, "rep": 1, "visited": 2, "edges": 8, "local_ns": 5425, "full_ns": 1303809}
+{"k": 1, "rep": 2, "visited": 1, "edges": 2, "local_ns": 2935, "full_ns": 1296181}
+{"k": 1, "rep": 3, "visited": 5, "edges": 19, "local_ns": 9368, "full_ns": 1240029}
+{"k": 1, "rep": 4, "visited": 2, "edges": 8, "local_ns": 4205, "full_ns": 1248960}
+{"k": 1, "rep": 5, "visited": 2, "edges": 6, "local_ns": 3830, "full_ns": 1244224}
+{"k": 1, "rep": 6, "visited": 2, "edges": 6, "local_ns": 3696, "full_ns": 1232204}
+{"k": 1, "rep": 7, "visited": 1, "edges": 3, "local_ns": 2197, "full_ns": 1233266}
+{"k": 8, "rep": 0, "visited": 116, "edges": 417, "local_ns": 192380, "full_ns": 1267922}
+{"k": 8, "rep": 1, "visited": 28, "edges": 95, "local_ns": 44558, "full_ns": 1249126}
+{"k": 8, "rep": 2, "visited": 16, "edges": 59, "local_ns": 24516, "full_ns": 1226771}
+{"k": 8, "rep": 3, "visited": 48, "edges": 169, "local_ns": 73187, "full_ns": 1235748}
+{"k": 8, "rep": 4, "visited": 13, "edges": 42, "local_ns": 20119, "full_ns": 1218606}
+{"k": 8, "rep": 5, "visited": 80, "edges": 293, "local_ns": 129649, "full_ns": 1225573}
+{"k": 8, "rep": 6, "visited": 32, "edges": 112, "local_ns": 48572, "full_ns": 1232237}
+{"k": 8, "rep": 7, "visited": 43, "edges": 157, "local_ns": 63766, "full_ns": 1216145}
+{"k": 193, "rep": 0, "visited": 994, "edges": 3468, "local_ns": 1527323, "full_ns": 1243632}
+{"k": 193, "rep": 1, "visited": 970, "edges": 3380, "local_ns": 1530540, "full_ns": 1229103}
+{"k": 193, "rep": 2, "visited": 644, "edges": 2182, "local_ns": 1000441, "full_ns": 1235481}
+{"k": 193, "rep": 3, "visited": 861, "edges": 2961, "local_ns": 1364490, "full_ns": 1253674}
+{"k": 193, "rep": 4, "visited": 665, "edges": 2293, "local_ns": 1062337, "full_ns": 1257649}
+{"k": 193, "rep": 5, "visited": 855, "edges": 3000, "local_ns": 1385415, "full_ns": 1237551}
+{"k": 193, "rep": 6, "visited": 840, "edges": 2949, "local_ns": 1339598, "full_ns": 1242627}
+{"k": 193, "rep": 7, "visited": 725, "edges": 2453, "local_ns": 1143828, "full_ns": 1231006}

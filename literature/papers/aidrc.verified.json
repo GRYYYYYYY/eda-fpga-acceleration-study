@@ -1,0 +1,559 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        20
+      ]
+    ],
+    "date-time": "2026-06-20T16:19:02Z",
+    "timestamp": 1781972342356,
+    "version": "3.54.5"
+  },
+  "reference-count": 35,
+  "publisher": "Association for Computing Machinery (ACM)",
+  "issue": "6",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            12
+          ]
+        ],
+        "date-time": "2026-06-12T00:00:00Z",
+        "timestamp": 1781222400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Major Key Project of PCL",
+      "award": [
+        "No. PCL2025AS04, PCL2025AS05"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "No. PCL2025AS04, PCL2025AS05"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NSF of Fujian Province",
+      "award": [
+        "2024J09045"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2024J09045"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "ACM Trans. Des. Autom. Electron. Syst."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        30
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Design rule violation (DRV) evaluation and optimization constitute a critical challenge in modern VLSI physical design. Fast and accurate assessments of routability and DRV have gained significant research attention due to their pivotal role in improving design closure efficiency. Traditional detailed routing and design rule checking (DRC) are computationally expensive. To address the above challenges, this work leverages AI models for the specific location prediction of DRVs in the pre-detailed routing stage and the checking of DRVs during detailed routing, which achieves fast and precise DRV evaluation. By integrating the crisscross attention mechanism and channel transformer within a ResNet backbone, our proposed DRV prediction and checking model gains the capability to learn non-local and cross-layer feature relationships and mitigates the negative impact of data imbalance. Experiments demonstrate the effectiveness of our prediction model and checking model, with area under curve (AUC) of 0.987 and F1-score of 0.934, respectively. Remarkably, when integrated into an open-source detailed routing tool, our DRV prediction model achieves 16\u00d7 acceleration, while our DRV checking model achieves a 293\u00d7 acceleration over the conventional DRC engine. By applying the predicted DRVs to the detailed routing tool, our framework eliminates an average of 44% DRVs of the initial detailed routing results, effectively bridging the gap between data-driven predictions and rule-based detailed routing workflows.</jats:p>",
+  "DOI": "10.1145/3769306",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        25
+      ]
+    ],
+    "date-time": "2025-09-25T11:05:29Z",
+    "timestamp": 1758798329000
+  },
+  "page": "1-28",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "AiDRC: Accelerating Detailed Routing by AI-Driven Design Rule Violation Prediction and Checking"
+  ],
+  "prefix": "10.1145",
+  "volume": "31",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-0804-7236",
+      "authenticated-orcid": false,
+      "given": "Yifan",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Pengcheng Laboratory",
+          "place": [
+            "Shenzhen, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0007-2229-8206",
+      "authenticated-orcid": false,
+      "given": "Ruizhi",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Computing Technology Chinese Academy of Sciences",
+          "place": [
+            "Beijing, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-3686-4576",
+      "authenticated-orcid": false,
+      "given": "Zhisheng",
+      "family": "Zeng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Pengcheng Laboratory",
+          "place": [
+            "Shenzhen, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-7211-0899",
+      "authenticated-orcid": false,
+      "given": "Zengrong",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Pengcheng Laboratory",
+          "place": [
+            "Shenzhen, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0004-1762-479X",
+      "authenticated-orcid": false,
+      "given": "Zhipeng",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Institute of Open Source Chip",
+          "place": [
+            "Beijing, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4119-4238",
+      "authenticated-orcid": false,
+      "given": "Dongbo",
+      "family": "Bu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "SKLP, Institute of Computing Technology Chinese Academy of Sciences",
+          "place": [
+            "Beijing, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7145-9391",
+      "authenticated-orcid": false,
+      "given": "Xingquan",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Pengcheng Laboratory",
+          "place": [
+            "Shenzhen, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        12
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_1_2_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE.2019.8715126"
+    },
+    {
+      "key": "e_1_3_1_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2019.2917130"
+    },
+    {
+      "key": "e_1_3_1_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/VLSI-TSA/VLSI-DAT57221.2023.10134516"
+    },
+    {
+      "key": "e_1_3_1_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASP-DAC58780.2024.10473939"
+    },
+    {
+      "key": "e_1_3_1_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.23919/DATE56975.2023.10136974"
+    },
+    {
+      "key": "e_1_3_1_7_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3694968"
+    },
+    {
+      "key": "e_1_3_1_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD57390.2023.10323630"
+    },
+    {
+      "key": "e_1_3_1_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCAD51958.2021.9643483"
+    },
+    {
+      "key": "e_1_3_1_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3583781.3590216"
+    },
+    {
+      "key": "e_1_3_1_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2024.3405894"
+    },
+    {
+      "key": "e_1_3_1_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3240765.3240843"
+    },
+    {
+      "key": "e_1_3_1_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TVLSI.2023.3271932"
+    },
+    {
+      "key": "e_1_3_1_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICJECE.2022.3200075"
+    },
+    {
+      "key": "e_1_3_1_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/VLSI-DAT52063.2021.9427321"
+    },
+    {
+      "key": "e_1_3_1_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3372780.3375557"
+    },
+    {
+      "key": "e_1_3_1_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3508352.3549347"
+    },
+    {
+      "key": "e_1_3_1_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3380446.3430625"
+    },
+    {
+      "key": "e_1_3_1_19_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3036669.3036681"
+    },
+    {
+      "key": "e_1_3_1_20_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISEDA62518.2024.10617987"
+    },
+    {
+      "key": "e_1_3_1_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2021.3079268"
+    },
+    {
+      "key": "e_1_3_1_22_2",
+      "first-page": "127346",
+      "article-title": "NeuralSteiner: Learning steiner tree for overflow-avoiding global routing in chip design",
+      "volume": "37",
+      "author": "Liu Ruizhi",
+      "year": "2025",
+      "unstructured": "Ruizhi Liu, Shizhe Ding, Jingyan Sui, Xingquan Li, and Dongbo Bu. 2025. NeuralSteiner: Learning steiner tree for overflow-avoiding global routing in chip design. Advances in Neural Information Processing Systems (NIPS) 37 (2025), 127346\u2013127368.",
+      "journal-title": "Advances in Neural Information Processing Systems (NIPS)"
+    },
+    {
+      "key": "e_1_3_1_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3649329.3658463"
+    },
+    {
+      "key": "e_1_3_1_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR.2016.90"
+    },
+    {
+      "key": "e_1_3_1_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TPAMI.2020.3007032"
+    },
+    {
+      "key": "e_1_3_1_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCAD.2023.3243544"
+    },
+    {
+      "key": "e_1_3_1_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/3295222.3295349"
+    },
+    {
+      "key": "e_1_3_1_28_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JIOT.2024.3401697"
+    },
+    {
+      "key": "e_1_3_1_29_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/aaai.v36i3.20144"
+    },
+    {
+      "key": "e_1_3_1_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV48922.2021.00274"
+    },
+    {
+      "key": "e_1_3_1_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASP-DAC58780.2024.10473932"
+    },
+    {
+      "key": "e_1_3_1_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISCAS51556.2021.9401274"
+    },
+    {
+      "key": "e_1_3_1_33_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV.2017.324"
+    },
+    {
+      "key": "e_1_3_1_34_2",
+      "unstructured": "Xingquan Li Simin Tao Zengrong Huang Shijian Chen Zhisheng Zeng Liwei Ni Zhipeng Huang Chunan Zhuang Hongxi Wu Weiguo Li et\u00a0al. 2023. iEDA: An open-source intelligent physical implementation toolkit and library .arXiv:2308.01857. Retrieved from https://arxiv.org/abs/2308.01857. Retrieved from https://github.com/OSCC-Project/iEDA"
+    },
+    {
+      "key": "e_1_3_1_35_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISEDA65950.2025.11101240"
+    },
+    {
+      "key": "e_1_3_1_36_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3372780.3375560"
+    }
+  ],
+  "container-title": [
+    "ACM Transactions on Design Automation of Electronic Systems"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3769306",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        12
+      ]
+    ],
+    "date-time": "2026-06-12T11:47:29Z",
+    "timestamp": 1781264849000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3769306"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        12
+      ]
+    ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+    "issue": "6",
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1145/3769306"
+  ],
+  "URL": "https://doi.org/10.1145/3769306",
+  "relation": {},
+  "ISSN": [
+    "1084-4309",
+    "1557-7309"
+  ],
+  "issn-type": [
+    {
+      "value": "1084-4309",
+      "type": "print"
+    },
+    {
+      "value": "1557-7309",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2025-03-15",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2025-09-11",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2026-06-12",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

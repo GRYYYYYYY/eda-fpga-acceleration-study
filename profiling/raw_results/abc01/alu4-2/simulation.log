@@ -1,0 +1,2 @@
+======== ABC command line "read_aiger start.aig; sim -m -F 512 -W 64 -v"
+Simulation of 512 frames with 64 words did not assert the outputs.    Time =     0.00 sec

@@ -1,0 +1,647 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        15
+      ]
+    ],
+    "date-time": "2026-09-15T01:10:09Z",
+    "timestamp": 1789434609665,
+    "version": "build-2803163510"
+  },
+  "reference-count": 80,
+  "publisher": "Association for Computing Machinery (ACM)",
+  "issue": "3",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Proc. ACM Manag. Data"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        17
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Spatial joins are among the most time-consuming spatial queries, remaining costly even in parallel and distributed systems. In this paper, we explore hardware acceleration for spatial joins by proposing SwiftSpatial, an FPGA-based accelerator that can be deployed in data centers and at the edge. SwiftSpatial contains multiple high-performance join units with innovative hybrid parallelism, several efficient memory management units, and an extensible on-chip join scheduler that supports the popular R-tree synchronous traversal and partition-based spatial-merge (PBSM) algorithms. Benchmarked against various CPU and GPU-based spatial data processing systems, SwiftSpatial demonstrates a latency reduction of up to 41.03x relative to the best-performing baseline, while requiring 6.16x less power. The performance and energy efficiency of SwiftSpatial demonstrate its potential to be used in a variety of configurations (e.g., as an accelerator, near storage, in-network) as well as on different devices (e.g., data centers where FPGAs are widely available or mobile devices, which also contain FPGAs for specialized processing).</jats:p>",
+  "DOI": "10.1145/3725361",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T21:22:29Z",
+    "timestamp": 1750281749000
+  },
+  "page": "1-27",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "SwiftSpatial: Spatial Joins on Modern Hardware"
+  ],
+  "prefix": "10.1145",
+  "volume": "3",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-3895-7943",
+      "authenticated-orcid": false,
+      "given": "Wenqi",
+      "family": "Jiang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Systems Group, ETH Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-6650-6630",
+      "authenticated-orcid": false,
+      "given": "Oleh-Yevhen",
+      "family": "Khavrona",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Systems Group, ETH Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-5558-1273",
+      "authenticated-orcid": false,
+      "given": "Martin",
+      "family": "Parvanov",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Systems Group, ETH Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4396-6695",
+      "authenticated-orcid": false,
+      "given": "Gustavo",
+      "family": "Alonso",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Systems Group, ETH Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_2_2_1_1",
+      "unstructured": "[n. d.]. Apache Sedona. sedona.apache.org."
+    },
+    {
+      "key": "e_1_2_2_2_1",
+      "unstructured": "[n. d.]. AQUA (Advanced Query Accelerator) -- A Speed Boost for Your Amazon Redshift Queries. https://aws.amazon.com/blogs/aws/new-aqua-advanced-query-accelerator-for-amazon-redshift/."
+    },
+    {
+      "key": "e_1_2_2_3_1",
+      "unstructured": "[n. d.]. AWS EC2 On-Demand Pricing. https://aws.amazon.com/ec2/pricing/on-demand/"
+    },
+    {
+      "key": "e_1_2_2_4_1",
+      "unstructured": "[n. d.]. AWS EC2 P4 Instances. https://aws.amazon.com/ec2/instance-types/p4/"
+    },
+    {
+      "key": "e_1_2_2_5_1",
+      "unstructured": "[n. d.]. AWS F1 FPGA Instances. https://aws.amazon.com/ec2/instance-types/f1/"
+    },
+    {
+      "key": "e_1_2_2_6_1",
+      "unstructured": "[n. d.]. cuSpatial. https://github.com/rapidsai/cuspatial."
+    },
+    {
+      "key": "e_1_2_2_7_1",
+      "unstructured": "[n. d.]. Intel FPGA SDK for OpenCL™ Software Technology. https://www.intel.com/content/www/us/en/software/programmable/sdk-for-opencl/overview.html."
+    },
+    {
+      "key": "e_1_2_2_8_1",
+      "unstructured": "[n. d.]. PostGIS. http://postgis.net/."
+    },
+    {
+      "key": "e_1_2_2_9_1",
+      "unstructured": "[n. d.]. Vivado High-Level Synthesis. https://www.xilinx.com/products/design-tools/vivado/integration/esl-design.html"
+    },
+    {
+      "key": "e_1_2_2_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/2536222.2536227"
+    },
+    {
+      "key": "e_1_2_2_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/93597.98741"
+    },
+    {
+      "key": "e_1_2_2_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/191843.191880"
+    },
+    {
+      "key": "e_1_2_2_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/170036.170075"
+    },
+    {
+      "key": "e_1_2_2_14_1",
+      "unstructured": "Xinyu Chen Yao Chen Ronak Bajaj Jiong He Bingsheng He Weng-Fai Wong and Deming Chen. 2020. Is FPGA useful for hash joins?. In CIDR."
+    },
+    {
+      "key": "e_1_2_2_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3431920.3439290"
+    },
+    {
+      "key": "e_1_2_2_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3554821.3554822"
+    },
+    {
+      "key": "e_1_2_2_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3476249.3476287"
+    },
+    {
+      "key": "e_1_2_2_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3503222.3507742"
+    },
+    {
+      "key": "e_1_2_2_19_1",
+      "volume-title": "Mark Overmars, Otfried Schwarzkopf",
+      "author": "Berg Mark De",
+      "year": "1997",
+      "unstructured": "Mark De Berg, Marc Van Kreveld, Mark Overmars, Otfried Schwarzkopf, Mark de Berg, Marc van Kreveld, Mark Overmars, and Otfried Schwarzkopf. 1997. Computational Geometry: Introduction. Springer."
+    },
+    {
+      "key": "e_1_2_2_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDE.2000.839452"
+    },
+    {
+      "key": "e_1_2_2_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3318464.3389774"
+    },
+    {
+      "key": "e_1_2_2_22_1",
+      "volume-title": "SPADE: GPU-Powered Spatial Database Engine for Commodity Hardware. In 2022 IEEE 38th International Conference on Data Engineering (ICDE). IEEE, 2669--2681",
+      "author": "Doraiswamy Harish",
+      "year": "2022",
+      "unstructured": "Harish Doraiswamy and Juliana Freire. 2022. SPADE: GPU-Powered Spatial Database Engine for Commodity Hardware. In 2022 IEEE 38th International Conference on Data Engineering (ICDE). IEEE, 2669--2681."
+    },
+    {
+      "key": "e_1_2_2_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/2824032.2824057"
+    },
+    {
+      "key": "e_1_2_2_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDEW.2015.7129542"
+    },
+    {
+      "key": "e_1_2_2_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDE.2015.7113382"
+    },
+    {
+      "key": "e_1_2_2_26_1",
+      "unstructured": "Daniel Firestone Andrew Putnam Sambhrama Mundkur Derek Chiou Alireza Dabagh Mike Andrewartha Hari Angepat Vivek Bhanu Adrian Caulfield Eric Chung et al. 2018. Azure accelerated networking: Smartnics in the public cloud. In 15th {USENIX} Symposium on Networked Systems Design and Implementation ({NSDI} 18). 51--66."
+    },
+    {
+      "key": "e_1_2_2_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3588716"
+    },
+    {
+      "key": "e_1_2_2_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3588917"
+    },
+    {
+      "key": "e_1_2_2_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3503222.3507762"
+    },
+    {
+      "key": "e_1_2_2_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/602259.602266"
+    },
+    {
+      "key": "e_1_2_2_31_1",
+      "volume-title": "ACCL: an FPGA-Based Collective Engine for Distributed Applications. arXiv preprint arXiv:2312.11742",
+      "author": "He Zhenhao",
+      "year": "2023",
+      "unstructured": "Zhenhao He, Dario Korolija, Yu Zhu, Benjamin Ramhorst, Tristan Laan, Lucian Petrica, Michaela Blott, and Gustavo Alonso. 2023. ACCL: an FPGA-Based Collective Engine for Distributed Applications. arXiv preprint arXiv:2312.11742 (2023)."
+    },
+    {
+      "key": "e_1_2_2_32_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3299869.3314041"
+    },
+    {
+      "key": "e_1_2_2_33_1",
+      "first-page": "25",
+      "article-title": "Spatial joins using R-trees: Breadth-first traversal with global optimizations",
+      "volume": "97",
+      "author": "Huang Yun-Wu",
+      "year": "1997",
+      "unstructured": "Yun-Wu Huang, Ning Jing, Elke A Rundensteiner, et al. 1997. Spatial joins using R-trees: Breadth-first traversal with global optimizations. In VLDB, Vol. 97. 25--29.",
+      "journal-title": "VLDB"
+    },
+    {
+      "key": "e_1_2_2_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3137628.3137632"
+    },
+    {
+      "key": "e_1_2_2_35_1",
+      "first-page": "845",
+      "article-title": "MicroRec: efficient recommendation inference by hardware and data structure solutions",
+      "volume": "3",
+      "author": "Jiang Wenqi",
+      "year": "2021",
+      "unstructured": "Wenqi Jiang, Zhenhao He, Shuai Zhang, Thomas B Preußer, Kai Zeng, Liang Feng, Jiansong Zhang, Tongxuan Liu, Yong Li, Jingren Zhou, Ce Zhang, and Gustavo Alonso. 2021. MicroRec: efficient recommendation inference by hardware and data structure solutions. Proceedings of Machine Learning and Systems 3 (2021), 845--859.",
+      "journal-title": "Proceedings of Machine Learning and Systems"
+    },
+    {
+      "key": "e_1_2_2_36_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3447548.3467139"
+    },
+    {
+      "key": "e_1_2_2_37_1",
+      "volume-title": "Accelerating Graph-based Vector Search via Delayed-Synchronization Traversal. arXiv preprint arXiv:2406.12385",
+      "author": "Jiang Wenqi",
+      "year": "2024",
+      "unstructured": "Wenqi Jiang, Hang Hu, Torsten Hoefler, and Gustavo Alonso. 2024. Accelerating Graph-based Vector Search via Delayed-Synchronization Traversal. arXiv preprint arXiv:2406.12385 (2024)."
+    },
+    {
+      "key": "e_1_2_2_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3555041.3589410"
+    },
+    {
+      "key": "e_1_2_2_39_1",
+      "volume-title": "Zhenhao He, Runbin Shi, Cedric Renggli, Shuai Zhang, Theodoros Rekatsinas, Torsten Hoefler, and Gustavo Alonso.",
+      "author": "Jiang Wenqi",
+      "year": "2023",
+      "unstructured": "Wenqi Jiang, Shigang Li, Yu Zhu, Johannes de Fine Licht, Zhenhao He, Runbin Shi, Cedric Renggli, Shuai Zhang, Theodoros Rekatsinas, Torsten Hoefler, and Gustavo Alonso. 2023. Co-design Hardware and Algorithm for Vector Search. (2023), 1--15."
+    },
+    {
+      "key": "e_1_2_2_40_1",
+      "volume-title": "Proceedings of the VLDB Endowment 18",
+      "author": "Jiang Wenqi",
+      "year": "2025",
+      "unstructured": "Wenqi Jiang, Marco Zeller, Roger Waleffe, Torsten Hoefler, and Gustavo Alonso. 2025. Chameleon: a Heterogeneous and Disaggregated Accelerator System for Retrieval-Augmented Language Models. Proceedings of the VLDB Endowment 18 (2025)."
+    },
+    {
+      "key": "e_1_2_2_41_1",
+      "volume-title": "Hilbert R-tree: An improved R-tree using fractals. Technical Report.",
+      "author": "Kamel Ibrahim",
+      "year": "1993",
+      "unstructured": "Ibrahim Kamel and Christos Faloutsos. 1993. Hilbert R-tree: An improved R-tree using fractals. Technical Report."
+    },
+    {
+      "key": "e_1_2_2_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3035918.3035946"
+    },
+    {
+      "key": "e_1_2_2_43_1",
+      "volume-title": "13th USENIX Symposium on Operating Systems Design and Implementation (OSDI 18)",
+      "author": "Khawaja Ahmed",
+      "year": "2018",
+      "unstructured": "Ahmed Khawaja, Joshua Landgraf, Rohith Prakash, Michael Wei, Eric Schkufza, and Christopher J Rossbach. 2018. Sharing, Protection, and Compatibility for Reconfigurable Fabric with {AmorphOS}. In 13th USENIX Symposium on Operating Systems Design and Implementation (OSDI 18). 107--127."
+    },
+    {
+      "key": "e_1_2_2_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3579075.3579085"
+    },
+    {
+      "key": "e_1_2_2_45_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jpdc.2013.03.015"
+    },
+    {
+      "key": "e_1_2_2_46_1",
+      "volume-title": "14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20)",
+      "author": "Korolija Dario",
+      "year": "2020",
+      "unstructured": "Dario Korolija, Timothy Roscoe, and Gustavo Alonso. 2020. Do {OS} abstractions make sense on {FPGAs}?. In 14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20). 991--1010."
+    },
+    {
+      "key": "e_1_2_2_47_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/564691.564755"
+    },
+    {
+      "key": "e_1_2_2_48_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDE.1997.582015"
+    },
+    {
+      "key": "e_1_2_2_49_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3352063.3352141"
+    },
+    {
+      "key": "e_1_2_2_50_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASPDAC.2012.6164973"
+    },
+    {
+      "key": "e_1_2_2_51_1",
+      "volume-title": "DASH: Asynchronous Hardware Data Processing Services. In 13th Conference on Innovative Data Systems Research, CIDR.",
+      "author": "May Norman",
+      "year": "2023",
+      "unstructured": "Norman May, Daniel Ritter, Andre Dossinger, Christian Färber, and Suleyman Demirsoy. 2023. DASH: Asynchronous Hardware Data Processing Services. In 13th Conference on Innovative Data Systems Research, CIDR."
+    },
+    {
+      "key": "e_1_2_2_52_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2463676.2463700"
+    },
+    {
+      "key": "e_1_2_2_53_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2882903.2882962"
+    },
+    {
+      "key": "e_1_2_2_54_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/588011.588037"
+    },
+    {
+      "key": "e_1_2_2_55_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3357377.3357383"
+    },
+    {
+      "key": "e_1_2_2_56_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3236187.3236213"
+    },
+    {
+      "key": "e_1_2_2_57_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/235968.233338"
+    },
+    {
+      "key": "e_1_2_2_58_1",
+      "volume-title": "GPU-based Parallel R-tree Construction and Querying. In 2015 IEEE International Parallel and Distributed Processing Symposium Workshop. IEEE, 618--627",
+      "author": "Prasad Sushil K",
+      "year": "2015",
+      "unstructured": "Sushil K Prasad, Michael McDermott, Xi He, and Satish Puri. 2015. GPU-based Parallel R-tree Construction and Querying. In 2015 IEEE International Parallel and Distributed Processing Symposium Workshop. IEEE, 618--627."
+    },
+    {
+      "key": "e_1_2_2_59_1",
+      "volume-title": "Harish Doraiswamy, Peter Boncz, and Thomas Neumann Alfons Kemper.",
+      "author": "Harald Lang Varun Pandey Andreas Kipf",
+      "year": "2020",
+      "unstructured": "Andreas Kipf Harald Lang Varun Pandey Raul Alexandru Persa, Christoph Anneser Eleni Tzirita Zacharatou, Harish Doraiswamy, Peter Boncz, and Thomas Neumann Alfons Kemper. 2020. Adaptive Main-Memory Indexing for High-Performance Point-Polygon Joins. (2020)."
+    },
+    {
+      "key": "e_1_2_2_60_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3589132.3625610"
+    },
+    {
+      "key": "e_1_2_2_61_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/282957.282966"
+    },
+    {
+      "key": "e_1_2_2_62_1",
+      "unstructured": "Timos Sellis Nick Roussopoulos and Christos Faloutsos. 1987. The R-Tree: A Dynamic Index for Multi-Dimensional Objects. (1987)."
+    },
+    {
+      "key": "e_1_2_2_63_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/2735461.2735470"
+    },
+    {
+      "key": "e_1_2_2_64_1",
+      "volume-title": "Proceedings of the 17th ACM SIGSPATIAL international conference on Advances in Geographic Information Systems. 236--245",
+      "author": "Sidlauskas Darius",
+      "year": "2009",
+      "unstructured": "Darius Sidlauskas, Simonas Saltenis, Christian W Christiansen, Jan M Johansen, and Donatas Saulys. 2009. Trees or grids? Indexing moving objects in main memory. In Proceedings of the 17th ACM SIGSPATIAL international conference on Advances in Geographic Information Systems. 236--245."
+    },
+    {
+      "key": "e_1_2_2_65_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3035918.3035954"
+    },
+    {
+      "key": "e_1_2_2_66_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/2556549.2556570"
+    },
+    {
+      "key": "e_1_2_2_67_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/872757.872813"
+    },
+    {
+      "key": "e_1_2_2_68_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3007263.3007310"
+    },
+    {
+      "key": "e_1_2_2_69_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3347146.3359343"
+    },
+    {
+      "key": "e_1_2_2_70_1",
+      "volume-title": "2022 USENIX Annual Technical Conference (USENIX ATC 22)",
+      "author": "Wang Zeke",
+      "year": "2022",
+      "unstructured": "Zeke Wang, Hongjing Huang, Jie Zhang, Fei Wu, and Gustavo Alonso. 2022. {FpgaNIC}: An {FPGA-based} versatile 100gb {SmartNIC} for {GPUs}. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 967--986."
+    },
+    {
+      "key": "e_1_2_2_71_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2882903.2915237"
+    },
+    {
+      "key": "e_1_2_2_72_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2534921.2534949"
+    },
+    {
+      "key": "e_1_2_2_73_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDEW.2015.7129541"
+    },
+    {
+      "key": "e_1_2_2_74_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICDEW.2015.7129541"
+    },
+    {
+      "key": "e_1_2_2_75_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2820783.2820860"
+    },
+    {
+      "key": "e_1_2_2_76_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14778/3157794.3157803"
+    },
+    {
+      "key": "e_1_2_2_77_1",
+      "volume-title": "9th USENIX Symposium on Networked Systems Design and Implementation (NSDI 12)",
+      "author": "Zaharia Matei",
+      "year": "2012",
+      "unstructured": "Matei Zaharia, Mosharaf Chowdhury, Tathagata Das, Ankur Dave, Justin Ma, Murphy McCauly, Michael J Franklin, Scott Shenker, and Ion Stoica. 2012. Resilient distributed datasets: A {Fault-Tolerant} abstraction for {In-Memory} cluster computing. In 9th USENIX Symposium on Networked Systems Design and Implementation (NSDI 12). 15--28."
+    },
+    {
+      "key": "e_1_2_2_78_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3373376.3378491"
+    },
+    {
+      "key": "e_1_2_2_79_1",
+      "unstructured": "Teng Zhang Jianying Wang Xuntao Cheng Hao Xu Nanlong Yu Gui Huang Tieying Zhang Dengcheng He Feifei Li Wei Cao et al. 2020. FPGA-Accelerated Compactions for LSM-based Key-Value Store.. In FAST. 225--237."
+    },
+    {
+      "key": "e_1_2_2_80_1",
+      "first-page": "24",
+      "article-title": "A raster approximation for processing of spatial joins",
+      "volume": "98",
+      "author": "Zimbrao Geraldo",
+      "year": "1998",
+      "unstructured": "Geraldo Zimbrao and Jano Moreira de Souza. 1998. A raster approximation for processing of spatial joins. In VLDB, Vol. 98. 24--27.",
+      "journal-title": "VLDB"
+    }
+  ],
+  "container-title": [
+    "Proceedings of the ACM on Management of Data"
+  ],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3725361",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        31
+      ]
+    ],
+    "date-time": "2026-03-31T18:59:24Z",
+    "timestamp": 1774983564000
+  },
+  "score": 56.22975,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3725361"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        17
+      ]
+    ]
+  },
+  "references-count": 80,
+  "journal-issue": {
+    "issue": "3",
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          17
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1145/3725361"
+  ],
+  "URL": "https://doi.org/10.1145/3725361",
+  "ISSN": [
+    "2836-6573"
+  ],
+  "issn-type": [
+    {
+      "value": "2836-6573",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        17
+      ]
+    ]
+  },
+  "match": 1.0
+}

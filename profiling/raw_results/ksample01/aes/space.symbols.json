@@ -1,0 +1,186 @@
+[
+  [
+    "db::Edge2EdgeCheckBase::finish(db::edge<int> const*, unsigned long)",
+    102
+  ],
+  [
+    "libc.so.6",
+    87
+  ],
+  [
+    "std::_Rb_tree<std::pair<db::edge<int>, unsigned long>, std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long>, std::_Select1st<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> >, std::less<std::pair<db::edge<int>, unsigned long> >, std::allocator<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> > >::find(std::pair<db::edge<int>, unsigned long> const&)",
+    79
+  ],
+  [
+    "db::Edge2EdgeCheckBase::add(db::edge<int> const*, unsigned long, db::edge<int> const*, unsigned long)",
+    69
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    31
+  ],
+  [
+    "lib_edt.cpython-310-x86_64-linux-gnu.so",
+    24
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<std::pair<db::polygon<int> const*, db::polygon<int> const*> >, bool> std::_Rb_tree<std::pair<db::polygon<int> const*, db::polygon<int> const*>, std::pair<db::polygon<int> const*, db::polygon<int> const*>, std::_Identity<std::pair<db::polygon<int> const*, db::polygon<int> const*> >, std::less<std::pair<db::polygon<int> const*, db::polygon<int> const*> >, std::allocator<std::pair<db::polygon<int> const*, db::polygon<int> const*> > >::_M_insert_unique<std::pair<db::polygon<int> const*, db::polygon<int> const*> >(std::pair<db::polygon<int> const*, db::polygon<int> const*>&&)",
+    21
+  ],
+  [
+    "db::safe_box_enlarged(db::box<int, int> const&, int, int)",
+    18
+  ],
+  [
+    "db::edge<int>::intersect_point(db::edge<int> const&) const",
+    11
+  ],
+  [
+    "bool std::operator< <db::edge<int>, unsigned long>(std::pair<db::edge<int>, unsigned long> const&, std::pair<db::edge<int>, unsigned long> const&)",
+    10
+  ],
+  [
+    "db::EdgeRelationFilter::check(db::edge<int> const&, db::edge<int> const&, db::edge_pair<int>*) const",
+    9
+  ],
+  [
+    "db::euclidian_near_part_of_edge(db::zero_distance_mode, unsigned int, db::edge<int> const&, db::edge<int> const&, db::edge<int>*)",
+    8
+  ],
+  [
+    "std::_Hashtable<std::pair<unsigned int, unsigned int>, std::pair<unsigned int, unsigned int>, std::allocator<std::pair<unsigned int, unsigned int> >, std::__detail::_Identity, std::equal_to<std::pair<unsigned int, unsigned int> >, std::hash<std::pair<unsigned int, unsigned int> >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, true, true> >::find(std::pair<unsigned int, unsigned int> const&)",
+    7
+  ],
+  [
+    "lib_db.cpython-310-x86_64-linux-gnu.so",
+    7
+  ],
+  [
+    "void db::Region::insert<db::simple_trans<int> >(db::Shape const&, db::simple_trans<int> const&)",
+    6
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<std::pair<db::edge<int> const*, db::edge<int> const*> >, bool> std::_Rb_tree<std::pair<db::edge<int> const*, db::edge<int> const*>, std::pair<db::edge<int> const*, db::edge<int> const*>, std::_Identity<std::pair<db::edge<int> const*, db::edge<int> const*> >, std::less<std::pair<db::edge<int> const*, db::edge<int> const*> >, std::allocator<std::pair<db::edge<int> const*, db::edge<int> const*> > >::_M_insert_unique<std::pair<db::edge<int> const*, db::edge<int> const*> >(std::pair<db::edge<int> const*, db::edge<int> const*>&&)",
+    6
+  ],
+  [
+    "db::edge<int>::operator<(db::edge<int> const&) const",
+    5
+  ],
+  [
+    "std::__detail::_Map_base<unsigned int, std::pair<unsigned int const, std::vector<unsigned int, std::allocator<unsigned int> > >, std::allocator<std::pair<unsigned int const, std::vector<unsigned int, std::allocator<unsigned int> > > >, std::__detail::_Select1st, std::equal_to<unsigned int>, std::hash<unsigned int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned int const&)",
+    4
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_bottom<db::box<int, int> > > > >(__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, __gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_bottom<db::box<int, int> > > >)",
+    3
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_left<db::box<int, int> > > > >(__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, __gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_left<db::box<int, int> > > >)",
+    3
+  ],
+  [
+    "db::shape_interactions<db::polygon<int>, db::polygon<int> >::intruder_shape(unsigned int) const",
+    3
+  ],
+  [
+    "db::shape_interactions<db::polygon<int>, db::polygon<int> >::~shape_interactions()",
+    3
+  ],
+  [
+    "db::PolygonToEdgeLocalOperation::do_compute_local(db::Layout*, db::Cell*, db::shape_interactions<db::object_with_properties<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > >, db::object_with_properties<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > > > const&, std::vector<std::unordered_set<db::object_with_properties<db::edge<int> >, std::hash<db::object_with_properties<db::edge<int> > >, std::equal_to<db::object_with_properties<db::edge<int> > >, std::allocator<db::object_with_properties<db::edge<int> > > >, std::allocator<std::unordered_set<db::object_with_properties<db::edge<int> >, std::hash<db::object_with_properties<db::edge<int> > >, std::equal_to<db::object_with_properties<db::edge<int> > >, std::allocator<db::object_with_properties<db::edge<int> > > > > >&, db::LocalProcessorBase const*) const",
+    3
+  ],
+  [
+    "db::SelfOverlapMergeLocalOperation::do_compute_local(db::Layout*, db::Cell*, db::shape_interactions<db::polygon_ref<db::polygon<int>, db::disp_trans<int> >, db::polygon_ref<db::polygon<int>, db::disp_trans<int> > > const&, std::vector<std::unordered_set<db::polygon_ref<db::polygon<int>, db::disp_trans<int> >, std::hash<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > >, std::equal_to<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > >, std::allocator<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > > >, std::allocator<std::unordered_set<db::polygon_ref<db::polygon<int>, db::disp_trans<int> >, std::hash<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > >, std::equal_to<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > >, std::allocator<db::polygon_ref<db::polygon<int>, db::disp_trans<int> > > > > >&, db::LocalProcessorBase const*) const",
+    3
+  ],
+  [
+    "std::_Hashtable<std::pair<unsigned int, unsigned int>, std::pair<unsigned int, unsigned int>, std::allocator<std::pair<unsigned int, unsigned int> >, std::__detail::_Identity, std::equal_to<std::pair<unsigned int, unsigned int> >, std::hash<std::pair<unsigned int, unsigned int> >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, true, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned int, unsigned int>, true>*, unsigned long)",
+    2
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> > std::_Rb_tree<std::pair<db::edge<int>, unsigned long>, std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long>, std::_Select1st<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> >, std::less<std::pair<db::edge<int>, unsigned long> >, std::allocator<std::pair<std::pair<db::edge<int>, unsigned long> const, unsigned long> > >::_M_emplace_equal<std::pair<std::pair<db::edge<int>, unsigned long>, unsigned long> >(std::pair<std::pair<db::edge<int>, unsigned long>, unsigned long>&&)",
+    2
+  ],
+  [
+    "std::_Hashtable<unsigned int, std::pair<unsigned int const, std::pair<unsigned int, db::polygon<int> > >, std::allocator<std::pair<unsigned int const, std::pair<unsigned int, db::polygon<int> > > >, std::__detail::_Select1st, std::equal_to<unsigned int>, std::hash<unsigned int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned int const, std::pair<unsigned int, db::polygon<int> > >, false>*, unsigned long)",
+    2
+  ],
+  [
+    "db::local_operation<db::polygon<int>, db::polygon<int>, db::edge_pair<int> >::compute_local(db::Layout*, db::Cell*, db::shape_interactions<db::polygon<int>, db::polygon<int> > const&, std::vector<std::unordered_set<db::edge_pair<int>, std::hash<db::edge_pair<int> >, std::equal_to<db::edge_pair<int> >, std::allocator<db::edge_pair<int> > >, std::allocator<std::unordered_set<db::edge_pair<int>, std::hash<db::edge_pair<int> >, std::equal_to<db::edge_pair<int> >, std::allocator<db::edge_pair<int> > > > >&, db::LocalProcessorBase const*) const",
+    2
+  ],
+  [
+    "db::EdgeRelationFilter::EdgeRelationFilter(db::edge_relation_type, unsigned int, db::EdgesCheckOptions const&)",
+    1
+  ],
+  [
+    "void std::vector<db::edge_pair<int>, std::allocator<db::edge_pair<int> > >::_M_realloc_append<db::edge_pair<int> const&>(db::edge_pair<int> const&)",
+    1
+  ],
+  [
+    "db::poly2poly_check<db::polygon<int> >::enter(db::polygon<int> const&, unsigned long)",
+    1
+  ],
+  [
+    "db::hier_clusters<db::edge<int> >::build(db::Layout const&, db::Cell const&, db::Connectivity const&, std::map<unsigned int, tl::equivalence_clusters<unsigned long>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, tl::equivalence_clusters<unsigned long> > > > const*, std::set<unsigned int, std::less<unsigned int>, std::allocator<unsigned int> > const*, bool)",
+    1
+  ],
+  [
+    "db::generic_shapes_iterator_delegate<db::text_ref<db::text<int>, db::disp_trans<int> > >::get() const",
+    1
+  ],
+  [
+    "std::_Hashtable<unsigned int, std::pair<unsigned int const, db::polygon<int> >, std::allocator<std::pair<unsigned int const, db::polygon<int> > >, std::__detail::_Select1st, std::equal_to<unsigned int>, std::hash<unsigned int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned int const, db::polygon<int> >, false>*, unsigned long)",
+    1
+  ],
+  [
+    "void std::__sort<__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_left<db::box<int, int> > > > >(__gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, __gnu_cxx::__normal_iterator<std::pair<db::polygon<int> const*, unsigned int>*, std::vector<std::pair<db::polygon<int> const*, unsigned int>, std::allocator<std::pair<db::polygon<int> const*, unsigned int> > > >, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::polygon<int>, true>, db::polygon<int>, unsigned int, db::box_left<db::box<int, int> > > >)",
+    1
+  ],
+  [
+    "db::shape_interactions<db::polygon<int>, db::polygon<int> >::add_intruder_shape(unsigned int, unsigned int, db::polygon<int> const&)",
+    1
+  ],
+  [
+    "void std::vector<std::pair<db::edge<int> const*, unsigned long>, std::allocator<std::pair<db::edge<int> const*, unsigned long> > >::_M_realloc_append<std::pair<db::edge<int> const*, unsigned long> >(std::pair<db::edge<int> const*, unsigned long>&&)",
+    1
+  ],
+  [
+    "db::SelfOverlapMergeLocalOperation::description[abi:cxx11]() const",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<db::polygon<int> const*>, bool> std::_Rb_tree<db::polygon<int> const*, db::polygon<int> const*, std::_Identity<db::polygon<int> const*>, std::less<db::polygon<int> const*>, std::allocator<db::polygon<int> const*> >::_M_insert_unique<db::polygon<int> const*>(db::polygon<int> const*&&)",
+    1
+  ],
+  [
+    "unsigned long tl::hfunc<int>(db::edge_pair<int> const&)",
+    1
+  ],
+  [
+    "std::_Hashtable<db::edge_pair<int>, db::edge_pair<int>, std::allocator<db::edge_pair<int> >, std::__detail::_Identity, std::equal_to<db::edge_pair<int> >, std::hash<db::edge_pair<int> >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, true, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<db::edge_pair<int>, true>*, unsigned long)",
+    1
+  ],
+  [
+    "db::poly2poly_check<db::polygon<int> >::enter(db::polygon<int> const&, unsigned long, db::box<int, int> const&)",
+    1
+  ],
+  [
+    "db::Edge2EdgeCheckBase::prepare_next_pass()",
+    1
+  ],
+  [
+    "db::Edge2EdgeCheckBase::Edge2EdgeCheckBase(db::EdgeRelationFilter const&, bool, bool, bool, bool)",
+    1
+  ],
+  [
+    "db::Edge2EdgeCheckBase::put(db::edge_pair<int> const&, bool) const",
+    1
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<db::edge<int> const*, unsigned long>*, std::vector<std::pair<db::edge<int> const*, unsigned long>, std::allocator<std::pair<db::edge<int> const*, unsigned long> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::edge<int>, true>, db::edge<int>, unsigned long, db::box_left<db::box<int, int> > > > >(__gnu_cxx::__normal_iterator<std::pair<db::edge<int> const*, unsigned long>*, std::vector<std::pair<db::edge<int> const*, unsigned long>, std::allocator<std::pair<db::edge<int> const*, unsigned long> > > >, __gnu_cxx::__normal_iterator<std::pair<db::edge<int> const*, unsigned long>*, std::vector<std::pair<db::edge<int> const*, unsigned long>, std::allocator<std::pair<db::edge<int> const*, unsigned long> > > >, long, __gnu_cxx::__ops::_Iter_comp_iter<db::bs_side_compare_func<db::box_convert<db::edge<int>, true>, db::edge<int>, unsigned long, db::box_left<db::box<int, int> > > >)",
+    1
+  ]
+]

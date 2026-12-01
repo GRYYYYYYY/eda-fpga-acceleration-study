@@ -1,0 +1,309 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2025,
+        4,
+        30
+      ]
+    ],
+    "date-time": "2025-04-30T04:27:59Z",
+    "timestamp": 1745987279050,
+    "version": "3.40.4"
+  },
+  "reference-count": 21,
+  "publisher": "Institute of Electronics, Information and Communications Engineers (IEICE)",
+  "issue": "4",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEICE Trans. Electron."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2013
+      ]
+    ]
+  },
+  "DOI": "10.1587/transele.e96.c.473",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2013,
+        3,
+        31
+      ]
+    ],
+    "date-time": "2013-03-31T22:38:32Z",
+    "timestamp": 1364769512000
+  },
+  "page": "473-481",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "Parallel Acceleration Scheme for Monte Carlo Based SSTA Using Generalized STA Processing Element"
+  ],
+  "prefix": "10.1587",
+  "volume": "E96.C",
+  "author": [
+    {
+      "given": "Hiroshi",
+      "family": "YUASA",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Communications and Computer Engineering, the Graduate School of Informatics, Kyoto University"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Hiroshi",
+      "family": "TSUTSUI",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Communications and Computer Engineering, the Graduate School of Informatics, Kyoto University"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Hiroyuki",
+      "family": "OCHI",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Communications and Computer Engineering, the Graduate School of Informatics, Kyoto University"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Takashi",
+      "family": "SATO",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Communications and Computer Engineering, the Graduate School of Informatics, Kyoto University"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "532",
+  "reference": [
+    {
+      "key": "1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[1] S.R. Nassif, A.J. Strojwas, and S.W. Director, &ldquo;A methodology for worst-case analysis of integrated circuits,&rdquo; IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst., vol.5, no.1, pp.104-113, Jan. 1986.",
+      "DOI": "10.1109/TCAD.1986.1270181"
+    },
+    {
+      "key": "2",
+      "unstructured": "[2] Y. Zhan, A.J. Strojwas, M. Sharma, and D. Newmark, &ldquo;Statistical critical path analysis considering correlations,&rdquo; Proc. IEEE/ACM International Conference on Computer-Aided Design, pp.699-704, Nov. 2005."
+    },
+    {
+      "key": "3",
+      "unstructured": "[3] X. Li, J. Le, M. Celik, and L.T. Pileggi, &ldquo;Defining statistical sensitivity for timing optimization of logic circuits with large-scale process and environmental variations,&rdquo; Proc. IEEE/ACM International Conference on Computer-Aided Design, pp.844-851, Nov. 2005."
+    },
+    {
+      "key": "4",
+      "unstructured": "[4] M. Pan, C.C.N. Chu, and H. Zhou, &ldquo;Timing yield estimation using statistical static timing analysis,&rdquo; Proc. IEEE International Symposium on Circuits and Systems, pp.2461-2464, May 2005."
+    },
+    {
+      "key": "5",
+      "unstructured": "[5] H. Chang and S.S. Sapatnekar, &ldquo;Statistical timing analysis considering spatial correlations using a single PERT-like traversal,&rdquo; Proc. IEEE/ACM International Conference on Computer-Aided Design, pp.621-625, Nov. 2003."
+    },
+    {
+      "key": "6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[6] J. Le, X. Li, and L.T. Pileggi, &ldquo;STAC: Statistical timing analysis with correlation,&rdquo; Proc. IEEE/ACM Design Automation Conference, pp.343-348, June 2004.",
+      "DOI": "10.1145/996566.996665"
+    },
+    {
+      "key": "7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[7] C. Visweswariah, K. Ravindran, K. Kalafala, S.G. Walker, and S. Narayan, &ldquo;First-order incremental block-based statistical timing analysis,&rdquo; Proc. IEEE/ACM Design Automation Conference, pp.331-336, June 2004.",
+      "DOI": "10.1145/996566.996663"
+    },
+    {
+      "key": "8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[8] A. Agarwal, V. Zolotov, and D.T. Blaauw, &ldquo;Statistical timing analysis using bounds and selective enumeration,&rdquo; IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst., vol.22, no.9, pp.1243-1260, Sept. 2003.",
+      "DOI": "10.1109/TCAD.2003.816217"
+    },
+    {
+      "key": "9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[9] L. Lee, L.C. Wang, T.M. Mak, and K.T. Cheng, &ldquo;A path-based methodology for post-silicon timing validation,&rdquo; Proc. IEEE/ACM International Conference on Computer-Aided Design, pp.713-720, Nov. 2004.",
+      "DOI": "10.1109/ICCAD.2004.1382669"
+    },
+    {
+      "key": "10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[10] M. Orshansky and A. Bandyopadhyay, &ldquo;Fast statistical timing analysis handling arbitrary delay correlations,&rdquo; Proc. IEEE/ACM Design Automation Conference, pp.337-342, June 2004.",
+      "DOI": "10.1145/996566.996664"
+    },
+    {
+      "key": "11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[11] M. Imai, T. Sato, N. Nakayama, and K. Masu, &ldquo;Non-parametric statistical static timing analysis: An SSTA framework for arbitrary distribution,&rdquo; Proc. IEEE/ACM Design Automation Conference, pp.698-701, June 2008.",
+      "DOI": "10.1145/1391469.1391649"
+    },
+    {
+      "key": "12",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[12] V. Veetil, D. Sylvester, and D. Blaauw, &ldquo;Efficient Monte Carlo based incremental statistical static timing analysis,&rdquo; Proc. IEEE/ACM Design Automation Conference, pp.676-681, June 2008.",
+      "DOI": "10.1145/1391469.1391645"
+    },
+    {
+      "key": "13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[13] H. Yuasa, H. Tsutsui, H. Ochi, and T. Sato, &ldquo;A fully pipelined implementation of Monte Carlo based SSTA on FPGAs,&rdquo; Proc. IEEE International Symposium on Quality Electronic Design, pp.785-790, March 2011.",
+      "DOI": "10.1109/ISQED.2011.5770818"
+    },
+    {
+      "key": "14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[14] J. Cong, K. Gururaj, W. Jiang, B. Liu, K. Minkovich, B. Yuan, and Y. Zou, &ldquo;Accelerating Monte Carlo based SSTA using FPGA,&rdquo; Proc. ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, pp.111-114, Feb. 2010.",
+      "DOI": "10.1145/1723112.1723132"
+    },
+    {
+      "key": "15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[15] M.A. Breuer and A.D. Friedman, Diagnosis &amp; reliable design of digital systems, Computer Science Press, 1976.",
+      "DOI": "10.1007/978-3-642-95424-5"
+    },
+    {
+      "key": "16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[16] N. Ishiura, H. Yasuura, and S. Yajima, &ldquo;High-speed logic simulation on vector processors,&rdquo; IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst., vol.6, no.3, pp.305-321, May 1987.",
+      "DOI": "10.1109/TCAD.1987.1270276"
+    },
+    {
+      "key": "17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[17] K. Gulati and S.P. Khatri, &ldquo;Accelerating statistical static timing analysis using graphics processing units,&rdquo; Proc. IEEE/ACM Asia and South Pacific Design Automation Conference, pp.260-265, Jan. 2009.",
+      "DOI": "10.1109/ASPDAC.2009.4796490"
+    },
+    {
+      "key": "18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[18] V. Sriram and D. Kearney, &ldquo;An FPGA implementation of a parallelized MT19937 uniform random number generator,&rdquo; EURASIP J. Embedded Systems, pp.7: 1-7: 6, Jan. 2009.",
+      "DOI": "10.1155/2009/507426"
+    },
+    {
+      "key": "19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[19] D.B. Thomas and W. Luk, &ldquo;Non-uniform random number generation through piecewise linear approximations,&rdquo; IET Computers &amp; Digital Techniques, vol.1, no.4, pp.312-321, 2007.",
+      "DOI": "10.1049/iet-cdt:20060188"
+    },
+    {
+      "key": "20",
+      "unstructured": "[20] &ldquo;PATMOS'2011 timing analysis contest.&rdquo; http://patmos-tac.insec-id.pt/ (accessed on Nov. 1, 2012)."
+    },
+    {
+      "key": "21",
+      "unstructured": "[21] E. Sentovich, K. Singh, L. Lavagno, C. Moon, R. Murgai, A. Saldanha, H. Savoj, P. Stephan, R.K. Brayton, and A.L. Sangiovanni-Vincentelli, &ldquo;SIS: A system for sequential circuit synthesis,&rdquo; Tech. Rep. UCB/ERL M92/41, EECS Department, University of California, Berkeley, 1992."
+    }
+  ],
+  "container-title": [
+    "IEICE Transactions on Electronics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.jstage.jst.go.jp/article/transele/E96.C/4/E96.C_473/_pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        4,
+        30
+      ]
+    ],
+    "date-time": "2025-04-30T02:43:07Z",
+    "timestamp": 1745980987000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.jstage.jst.go.jp/article/transele/E96.C/4/E96.C_473/_article"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2013
+      ]
+    ]
+  },
+  "references-count": 21,
+  "journal-issue": {
+    "issue": "4",
+    "published-print": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1587/transele.e96.c.473",
+  "relation": {},
+  "ISSN": [
+    "0916-8524",
+    "1745-1353"
+  ],
+  "issn-type": [
+    {
+      "type": "print",
+      "value": "0916-8524"
+    },
+    {
+      "type": "electronic",
+      "value": "1745-1353"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2013
+      ]
+    ]
+  }
+}

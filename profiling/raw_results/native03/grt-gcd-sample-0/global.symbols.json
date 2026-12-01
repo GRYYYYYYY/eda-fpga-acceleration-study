@@ -1,0 +1,110 @@
+[
+  [
+    "grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)",
+    95
+  ],
+  [
+    "grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)::{lambda(int, int, int, int, bool, bool, int)#2}::operator()(int, int, int, int, bool, bool, int) const",
+    82
+  ],
+  [
+    "libc.so.6",
+    27
+  ],
+  [
+    "grt::FastRouteCore::getCost(int, bool, grt::CostParams const&)",
+    15
+  ],
+  [
+    "grt::updateHeap(std::vector<double*, std::allocator<double*> >&, int)",
+    14
+  ],
+  [
+    "grt::Graph2D::getUsageRedV(int, int) const",
+    12
+  ],
+  [
+    "grt::Graph2D::getUsageRedH(int, int) const",
+    11
+  ],
+  [
+    "grt::FastRouteCore::setupHeap(int, int, std::vector<double*, std::allocator<double*> >&, std::vector<double*, std::allocator<double*> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, int, int, int, int)",
+    7
+  ],
+  [
+    "grt::Graph2D::getLastUsageV(int, int) const",
+    6
+  ],
+  [
+    "grt::Graph2D::getLastUsageH(int, int) const",
+    6
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<std::pair<int, int> >, bool> std::_Rb_tree<std::pair<int, int>, std::pair<int, int>, std::_Identity<std::pair<int, int> >, std::less<std::pair<int, int> >, std::allocator<std::pair<int, int> > >::_M_insert_unique<std::pair<int, int> >(std::pair<int, int>&&)",
+    5
+  ],
+  [
+    "grt::Graph2D::updateUsageH(int, int, grt::FrNet*, int)",
+    2
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    2
+  ],
+  [
+    "double*& std::vector<double*, std::allocator<double*> >::emplace_back<double*>(double*&&) [clone .isra.0]",
+    2
+  ],
+  [
+    "grt::FastRouteCore::setGridsAndLayers(int, int, int)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::routeMonotonic(int, int, boost::multi_array<double, 2ul, std::allocator<double> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, int, int)",
+    1
+  ],
+  [
+    "grt::Graph2D::getCostNDRAware(grt::FrNet*, int, int, double, grt::EdgeDirection)",
+    1
+  ],
+  [
+    "void std::vector<grt::GPoint3D, std::allocator<grt::GPoint3D> >::_M_realloc_insert<grt::GPoint3D>(__gnu_cxx::__normal_iterator<grt::GPoint3D*, std::vector<grt::GPoint3D, std::allocator<grt::GPoint3D> > >, grt::GPoint3D&&)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::check2DEdgesUsage()",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "std::vector<grt::TreeEdge, std::allocator<grt::TreeEdge> >::operator[](unsigned long) [clone .isra.0]",
+    1
+  ],
+  [
+    "grt::FastRouteCore::newRipupCheck(grt::TreeEdge const*, int, int, int, int, int, float, int, int)",
+    1
+  ],
+  [
+    "double& std::vector<double, std::allocator<double> >::emplace_back<double>(double&&)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::StNetOrder()",
+    1
+  ],
+  [
+    "libm.so.6",
+    1
+  ],
+  [
+    "grt::FastRouteCore::assignEdge(int, int, bool)::{lambda(int, bool)#1}::operator()(int, bool) const",
+    1
+  ],
+  [
+    "grt::GlobalRouter::mergeSegments(std::vector<grt::Pin, std::allocator<grt::Pin> > const&, std::vector<grt::GSegment, std::allocator<grt::GSegment> >&)",
+    1
+  ]
+]

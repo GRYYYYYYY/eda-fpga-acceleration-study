@@ -1,0 +1,4 @@
+{"plane": "met1", "instances": 45068, "masters": 190, "dbu": 0.0009999999999999998, "markers": 76701, "merge_s": 0.5791533989831805, "check_key_s": 2.2193404198624194}
+{"edit": "instance_move", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 0, "retired": 0, "merge_s": 0.6191540597938001, "check_key_s": 2.2005902430973947}
+{"edit": "master_deletion", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 1923, "retired": 924, "merge_s": 0.5626917509362102, "check_key_s": 2.1900200191885233}
+{"edit": "rollback", "master": "sky130_fd_sc_hs__fill_8", "uses": 10725, "born": 0, "retired": 0, "merge_s": 0.5768330302089453, "check_key_s": 2.1670560319907963}

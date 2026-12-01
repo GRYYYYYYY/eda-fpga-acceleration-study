@@ -1,0 +1,74 @@
+[
+  [
+    "libstdc++.so.6.0.30",
+    104
+  ],
+  [
+    "python3.10",
+    48
+  ],
+  [
+    "libc.so.6",
+    19
+  ],
+  [
+    "lib_pya.cpython-310-x86_64-linux-gnu.so",
+    15
+  ],
+  [
+    "db::point<int>::to_string[abi:cxx11](double) const",
+    6
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > tl::to_string<int>(int const&)",
+    3
+  ],
+  [
+    "db::layer_class<db::object_with_properties<db::edge_pair<int> >, db::stable_layer_tag>::update_bbox()",
+    3
+  ],
+  [
+    "lib_tl.cpython-310-x86_64-linux-gnu.so",
+    2
+  ],
+  [
+    "lib_gsi.cpython-310-x86_64-linux-gnu.so",
+    2
+  ],
+  [
+    "lib_db.cpython-310-x86_64-linux-gnu.so",
+    2
+  ],
+  [
+    "bool db::ShapeIterator::advance_shape<db::edge_pair<int>, db::unstable_layer_tag, db::ShapeIterator::NoRegionTag>(int&)",
+    1
+  ],
+  [
+    "gsi::ConstMethod0<db::object_with_properties<db::edge_pair<int> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, gsi::arg_default_return_value_preference>::call(void*, gsi::SerialArgs&, gsi::SerialArgs&) const",
+    1
+  ],
+  [
+    "db::object_with_properties<db::edge_pair<int> >::to_string[abi:cxx11]() const",
+    1
+  ],
+  [
+    "gsi::Class<db::object_with_properties<db::edge_pair<int> >, gsi::NoAdaptorTag>::can_default_create() const",
+    1
+  ],
+  [
+    "db::layer_class<db::edge_pair<int>, db::unstable_layer_tag>::update_bbox()",
+    1
+  ],
+  [
+    "db::edge<int>::to_string[abi:cxx11](double) const",
+    1
+  ],
+  [
+    "gsi::FreeIterAdaptor<db::generic_shape_iterator<db::object_with_properties<db::edge_pair<int> > > >::inc()",
+    1
+  ],
+  [
+    "void std::vector<db::CompoundRegionOperationNode*, std::allocator<db::CompoundRegionOperationNode*> >::_M_realloc_append<db::CompoundRegionOperationNode* const&>(db::CompoundRegionOperationNode* const&)",
+    1
+  ]
+]
