@@ -1,0 +1,18 @@
+violation type: Recheck
+	srcs: net:rst
+	bbox = (21.3400, 19.9150) - (21.6000, 19.9850) on Layer metal2
+violation type: Recheck
+	srcs: net:sck
+	bbox = (19.9150, 6.3350) - (19.9850, 6.5450) on Layer metal3
+violation type: Recheck
+	srcs: net:_030_
+	bbox = (19.9150, 19.9150) - (19.9850, 20.1250) on Layer metal3
+violation type: Recheck
+	srcs: net:_053_
+	bbox = (22.7650, 19.9150) - (22.8350, 20.2650) on Layer metal3
+violation type: Short
+	srcs: net:clk net:dout_q\[1\]
+	bbox = (22.1000, 20.3000) - (22.1700, 20.4400) on Layer metal2
+violation type: Short
+	srcs: net:clk net:dout_q\[1\]
+	bbox = (22.1000, 20.3350) - (22.1700, 20.4050) on Layer metal2

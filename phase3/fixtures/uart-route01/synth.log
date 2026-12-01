@@ -1,0 +1,1095 @@
+
+-- Running command `read_verilog /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart.v /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v; synth -top uart -flatten; dfflibmap -liberty /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib; abc -liberty /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib; splitnets; clean; write_verilog -noattr -noexpr -nohex cells.v' --
+
+1. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart.v' to AST representation.
+Generating RTLIL representation for module `\uart'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v' to AST representation.
+Generating RTLIL representation for module `\uart_rx'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v' to AST representation.
+Generating RTLIL representation for module `\uart_tx'.
+Successfully finished Verilog frontend.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \uart_rx
+Used module:     \uart_tx
+Parameter \DATA_WIDTH = 8
+
+4.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Parameter \DATA_WIDTH = 8
+Generating RTLIL representation for module `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Parameter \DATA_WIDTH = 8
+
+4.1.3. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Parameter \DATA_WIDTH = 8
+Generating RTLIL representation for module `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000'.
+
+4.1.4. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000
+
+4.1.5. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000
+Removing unused module `\uart_tx'.
+Removing unused module `\uart_rx'.
+Removed 2 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77 in module $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.
+Marked 7 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49 in module $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 15 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:71$96'.
+  Set init value: \bit_cnt = 4'0000
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:70$95'.
+  Set init value: \prescale_reg = 19'0000000000000000000
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:69$94'.
+  Set init value: \data_reg = 9'000000000
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:67$93'.
+  Set init value: \busy_reg = 1'0
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:65$92'.
+  Set init value: \txd_reg = 1'1
+Found init rule in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:63$91'.
+  Set init value: \s_axis_tready_reg = 1'0
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:77$76'.
+  Set init value: \bit_cnt = 4'0000
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:76$75'.
+  Set init value: \prescale_reg = 19'0000000000000000000
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:75$74'.
+  Set init value: \data_reg = 8'00000000
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:73$73'.
+  Set init value: \frame_error_reg = 1'0
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:72$72'.
+  Set init value: \overrun_error_reg = 1'0
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:71$71'.
+  Set init value: \busy_reg = 1'0
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:69$70'.
+  Set init value: \rxd_reg = 1'1
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:67$69'.
+  Set init value: \m_axis_tvalid_reg = 1'0
+Found init rule in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:66$68'.
+  Set init value: \m_axis_tdata_reg = 8'00000000
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~16 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:71$96'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:70$95'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:69$94'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:67$93'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:65$92'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:63$91'.
+Creating decoders for process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+     1/6: $0\data_reg[8:0]
+     2/6: $0\s_axis_tready_reg[0:0]
+     3/6: $0\bit_cnt[3:0]
+     4/6: $0\prescale_reg[18:0]
+     5/6: $0\txd_reg[0:0]
+     6/6: $0\busy_reg[0:0]
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:77$76'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:76$75'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:75$74'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:73$73'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:72$72'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:71$71'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:69$70'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:67$69'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:66$68'.
+Creating decoders for process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+     1/9: $0\frame_error_reg[0:0]
+     2/9: $0\overrun_error_reg[0:0]
+     3/9: $0\rxd_reg[0:0]
+     4/9: $0\bit_cnt[3:0]
+     5/9: $0\prescale_reg[18:0]
+     6/9: $0\data_reg[7:0]
+     7/9: $0\busy_reg[0:0]
+     8/9: $0\m_axis_tvalid_reg[0:0]
+     9/9: $0\m_axis_tdata_reg[7:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\busy_reg' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$336' with positive edge clock.
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\data_reg' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$337' with positive edge clock.
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\prescale_reg' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$338' with positive edge clock.
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\bit_cnt' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$339' with positive edge clock.
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\s_axis_tready_reg' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$340' with positive edge clock.
+Creating register for signal `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.\txd_reg' using process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+  created $dff cell `$procdff$341' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\m_axis_tdata_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$342' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\m_axis_tvalid_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$343' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\rxd_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$344' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\busy_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$345' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\overrun_error_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$346' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\frame_error_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$347' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\data_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$348' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\prescale_reg' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$349' with positive edge clock.
+Creating register for signal `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.\bit_cnt' using process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+  created $dff cell `$procdff$350' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:71$96'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:70$95'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:69$94'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:67$93'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:65$92'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:63$91'.
+Found and cleaned up 6 empty switches in `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+Removing empty process `$paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:78$77'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:77$76'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:76$75'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:75$74'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:73$73'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:72$72'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:71$71'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:69$70'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:67$69'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:66$68'.
+Found and cleaned up 10 empty switches in `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+Removing empty process `$paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:86$49'.
+Cleaned up 16 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.
+<suppressed ~4 debug messages>
+Optimizing module $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.
+<suppressed ~9 debug messages>
+Optimizing module uart.
+
+4.3. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000...
+Checking module $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000...
+Checking module uart...
+Found and reported 0 problems.
+
+4.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000.
+Deleting now unused module $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000.
+<suppressed ~2 debug messages>
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 2 unused cells and 124 unused wires.
+<suppressed ~3 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module uart...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 126 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 120 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~108 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 120 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~110 debug messages>
+
+4.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing FSM pass (extract and optimize FSM).
+
+4.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.10. Executing OPT pass (performing simple optimizations).
+
+4.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~110 debug messages>
+
+4.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $flatten\uart_tx_inst.$procdff$338 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$149_Y, Q = \uart_tx_inst.prescale_reg, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$353 ($sdff) from module uart (D = $flatten\uart_tx_inst.$procmux$149_Y, Q = \uart_tx_inst.prescale_reg).
+Adding EN signal on $flatten\uart_tx_inst.$procdff$337 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$103_Y, Q = \uart_tx_inst.data_reg).
+Adding SRST signal on $flatten\uart_tx_inst.$procdff$336 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$176_Y, Q = \uart_tx_inst.busy_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$372 ($sdff) from module uart (D = $flatten\uart_tx_inst.$procmux$171_Y, Q = \uart_tx_inst.busy_reg).
+Adding SRST signal on $flatten\uart_tx_inst.$procdff$339 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$133_Y, Q = \uart_tx_inst.bit_cnt, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$378 ($sdff) from module uart (D = $flatten\uart_tx_inst.$procmux$130_Y, Q = \uart_tx_inst.bit_cnt).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$350 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$241_Y, Q = \uart_rx_inst.bit_cnt, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$388 ($sdff) from module uart (D = $flatten\uart_rx_inst.$procmux$238_Y, Q = \uart_rx_inst.bit_cnt).
+Adding SRST signal on $flatten\uart_tx_inst.$procdff$340 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$114_Y, Q = \uart_tx_inst.s_axis_tready_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$398 ($sdff) from module uart (D = $flatten\uart_tx_inst.$procmux$112_Y, Q = \uart_tx_inst.s_axis_tready_reg).
+Adding SRST signal on $flatten\uart_tx_inst.$procdff$341 ($dff) from module uart (D = $flatten\uart_tx_inst.$procmux$165_Y, Q = \uart_tx_inst.txd_reg, rval = 1'1).
+Adding EN signal on $auto$ff.cc:337:slice$402 ($sdff) from module uart (D = $flatten\uart_tx_inst.$procmux$162_Y, Q = \uart_tx_inst.txd_reg).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$347 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$183_Y, Q = \uart_rx_inst.frame_error_reg, rval = 1'0).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$346 ($dff) from module uart (D = \uart_rx_inst.m_axis_tvalid_reg, Q = \uart_rx_inst.overrun_error_reg, rval = 1'0).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$345 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$289_Y, Q = \uart_rx_inst.busy_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$428 ($sdff) from module uart (D = $flatten\uart_rx_inst.$procmux$183_Y, Q = \uart_rx_inst.busy_reg).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$344 ($dff) from module uart (D = \rxd, Q = \uart_rx_inst.rxd_reg, rval = 1'1).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$343 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$311_Y, Q = \uart_rx_inst.m_axis_tvalid_reg, rval = 1'0).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$342 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$331_Y, Q = \uart_rx_inst.m_axis_tdata_reg, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$438 ($sdff) from module uart (D = \uart_rx_inst.data_reg, Q = \uart_rx_inst.m_axis_tdata_reg).
+Adding EN signal on $flatten\uart_rx_inst.$procdff$348 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$275_Y, Q = \uart_rx_inst.data_reg).
+Adding SRST signal on $flatten\uart_rx_inst.$procdff$349 ($dff) from module uart (D = $flatten\uart_rx_inst.$procmux$261_Y, Q = \uart_rx_inst.prescale_reg, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$461 ($sdff) from module uart (D = $flatten\uart_rx_inst.$procmux$261_Y, Q = \uart_rx_inst.prescale_reg).
+
+4.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 43 unused cells and 43 unused wires.
+<suppressed ~44 debug messages>
+
+4.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~4 debug messages>
+
+4.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~60 debug messages>
+
+4.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 122 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 108 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 107 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+<suppressed ~45 debug messages>
+Removed a total of 15 cells.
+
+4.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~1 debug messages>
+
+4.10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~60 debug messages>
+
+4.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 107 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.10.23. Finished fast OPT passes. (There is nothing left to do.)
+
+4.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 4) from port B of cell uart.$auto$opt_dff.cc:320:make_patterns_logic$464 ($ne).
+Removed top 1 bits (of 3) from port B of cell uart.$auto$opt_dff.cc:320:make_patterns_logic$356 ($ne).
+Removed top 3 bits (of 4) from port B of cell uart.$flatten\uart_tx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:106$88 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85 ($sub).
+Removed top 28 bits (of 32) from port Y of cell uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:102$84 ($gt).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79 ($sub).
+Removed top 13 bits (of 32) from port Y of cell uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:86$78 ($gt).
+Removed top 14 bits (of 32) from port A of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67 ($sub).
+Removed top 30 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67 ($sub).
+Removed top 13 bits (of 32) from port Y of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67 ($sub).
+Removed top 3 bits (of 4) from port B of cell uart.$flatten\uart_rx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:120$63 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:116$59 ($gt).
+Removed top 13 bits (of 32) from port A of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58 ($sub).
+Removed top 13 bits (of 32) from port Y of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56 ($sub).
+Removed top 28 bits (of 32) from port Y of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56 ($sub).
+Removed top 28 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:108$54 ($gt).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:107$53 ($gt).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52 ($sub).
+Removed top 13 bits (of 32) from port Y of cell uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart.$flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:105$51 ($gt).
+Removed top 13 bits (of 32) from wire uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79_Y.
+Removed top 13 bits (of 32) from wire uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67_Y.
+Removed top 28 bits (of 32) from wire uart.$flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85_Y.
+Removed top 13 bits (of 32) from wire uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58_Y.
+Removed top 28 bits (of 32) from wire uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56_Y.
+Removed top 13 bits (of 32) from wire uart.$flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52_Y.
+
+4.12. Executing PEEPOPT pass (run peephole optimizers).
+
+4.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+4.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module uart:
+  creating $macc model for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52 ($sub).
+  creating $macc model for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58 ($sub).
+  creating $macc model for $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79 ($sub).
+  creating $macc model for $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85 ($sub).
+  creating $macc model for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56 ($sub).
+  creating $macc model for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67 ($sub).
+  creating $alu model for $macc $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67.
+  creating $alu model for $macc $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56.
+  creating $alu model for $macc $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85.
+  creating $alu model for $macc $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79.
+  creating $alu model for $macc $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58.
+  creating $alu model for $macc $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52.
+  creating $alu model for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:116$59 ($gt): merged with $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56.
+  creating $alu model for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:107$53 ($gt): new $alu
+  creating $alu model for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:108$54 ($gt): new $alu
+  creating $alu model for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:105$51 ($gt): new $alu
+  creating $alu model for $flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:102$84 ($gt): merged with $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85.
+  creating $alu model for $flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:86$78 ($gt): new $alu
+  creating $alu model for $flatten\uart_rx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:120$63 ($eq): merged with $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56.
+  creating $alu model for $flatten\uart_tx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:106$88 ($eq): merged with $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85.
+  creating $alu cell for $flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:86$78: $auto$alumacc.cc:548:replace_alu$479
+  creating $alu cell for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:105$51: $auto$alumacc.cc:548:replace_alu$490
+  creating $alu cell for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:108$54: $auto$alumacc.cc:548:replace_alu$501
+  creating $alu cell for $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:107$53: $auto$alumacc.cc:548:replace_alu$512
+  creating $alu cell for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:106$52: $auto$alumacc.cc:548:replace_alu$523
+  creating $alu cell for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:111$58: $auto$alumacc.cc:548:replace_alu$526
+  creating $alu cell for $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:88$79: $auto$alumacc.cc:548:replace_alu$529
+  creating $alu cell for $flatten\uart_tx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:103$85, $flatten\uart_tx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:102$84, $flatten\uart_tx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:106$88: $auto$alumacc.cc:548:replace_alu$532
+  creating $alu cell for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:110$56, $flatten\uart_rx_inst.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:116$59, $flatten\uart_rx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:120$63: $auto$alumacc.cc:548:replace_alu$543
+  creating $alu cell for $flatten\uart_rx_inst.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_rx.v:133$67: $auto$alumacc.cc:548:replace_alu$554
+  created 10 $alu and 0 $macc cells.
+
+4.15. Executing SHARE pass (SAT-based resource sharing).
+
+4.16. Executing OPT pass (performing simple optimizations).
+
+4.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~33 debug messages>
+
+4.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~60 debug messages>
+
+4.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$460: { $auto$rtlil.cc:3267:Not$367 $auto$opt_dff.cc:319:make_patterns_logic$392 $auto$opt_dff.cc:319:make_patterns_logic$449 $auto$opt_dff.cc:319:make_patterns_logic$451 $auto$rtlil.cc:3267:Not$560 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$435: { $auto$rtlil.cc:3267:Not$558 $auto$rtlil.cc:3267:Not$560 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$397: { $auto$opt_dff.cc:319:make_patterns_logic$390 $auto$opt_dff.cc:319:make_patterns_logic$392 $auto$rtlil.cc:3267:Not$560 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$387: { $auto$opt_dff.cc:319:make_patterns_logic$362 $auto$opt_dff.cc:319:make_patterns_logic$382 $auto$rtlil.cc:3267:Not$562 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$371: { $auto$opt_dff.cc:319:make_patterns_logic$362 $auto$opt_dff.cc:319:make_patterns_logic$364 $auto$rtlil.cc:3267:Not$367 $auto$rtlil.cc:3267:Not$562 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$377: { $flatten\uart_tx_inst.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/uart/uart_tx.v:89$80_Y $auto$rtlil.cc:3267:Not$562 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:337:make_patterns_logic$447: { \uart_rx_inst.rxd_reg $auto$rtlil.cc:3315:Or$509 $auto$rtlil.cc:3267:Not$522 $auto$alumacc.cc:564:replace_alu$544 $auto$rtlil.cc:3315:Or$551 $auto$rtlil.cc:3267:Not$560 }
+  Optimizing cells in module \uart.
+Performed a total of 7 changes.
+
+4.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 119 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 28 unused wires.
+<suppressed ~4 debug messages>
+
+4.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~60 debug messages>
+
+4.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 116 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.17. Executing MEMORY pass.
+
+4.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.19. Executing OPT pass (performing simple optimizations).
+
+4.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~29 debug messages>
+
+4.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 100 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 98 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+<suppressed ~8 debug messages>
+Removed a total of 2 cells.
+
+4.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$448 ($dffe) from module uart (D = $flatten\uart_rx_inst.$procmux$273_Y, Q = \uart_rx_inst.data_reg, rval = 8'00000000).
+
+4.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 1 unused cells and 26 unused wires.
+<suppressed ~2 debug messages>
+
+4.19.5. Rerunning OPT passes. (Removed registers in this run.)
+
+4.19.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~1 debug messages>
+
+4.19.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 97 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.19.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.19.10. Finished fast OPT passes.
+
+4.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.21. Executing OPT pass (performing simple optimizations).
+
+4.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 97 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+4.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+    Consolidated identical input bits for $mux cell $flatten\uart_rx_inst.$procmux$254:
+      Old ports: A={ $auto$wreduce.cc:514:run$472 [18:3] 2'11 $auto$wreduce.cc:514:run$470 [1] }, B=19'0000000000000000000, Y=$flatten\uart_rx_inst.$procmux$254_Y
+      New ports: A={ $auto$wreduce.cc:514:run$472 [18:3] 1'1 $auto$wreduce.cc:514:run$470 [1] }, B=18'000000000000000000, Y={ $flatten\uart_rx_inst.$procmux$254_Y [18:3] $flatten\uart_rx_inst.$procmux$254_Y [1:0] }
+      New connections: $flatten\uart_rx_inst.$procmux$254_Y [2] = $flatten\uart_rx_inst.$procmux$254_Y [1]
+    Consolidated identical input bits for $mux cell $flatten\uart_tx_inst.$procmux$141:
+      Old ports: A={ $auto$wreduce.cc:514:run$472 [18:3] 2'11 $auto$wreduce.cc:514:run$470 [1] }, B={ \prescale 3'000 }, Y=$flatten\uart_tx_inst.$procmux$141_Y
+      New ports: A={ $auto$wreduce.cc:514:run$472 [18:3] 1'1 $auto$wreduce.cc:514:run$470 [1] }, B={ \prescale 2'00 }, Y={ $flatten\uart_tx_inst.$procmux$141_Y [18:3] $flatten\uart_tx_inst.$procmux$141_Y [1:0] }
+      New connections: $flatten\uart_tx_inst.$procmux$141_Y [2] = $flatten\uart_tx_inst.$procmux$141_Y [1]
+  Optimizing cells in module \uart.
+    Consolidated identical input bits for $mux cell $flatten\uart_rx_inst.$procmux$256:
+      Old ports: A=$flatten\uart_rx_inst.$procmux$254_Y, B={ $auto$wreduce.cc:514:run$472 [18:3] 2'11 $auto$wreduce.cc:514:run$470 [1] }, Y=$flatten\uart_rx_inst.$procmux$256_Y
+      New ports: A={ $flatten\uart_rx_inst.$procmux$254_Y [18:3] $flatten\uart_rx_inst.$procmux$254_Y [1:0] }, B={ $auto$wreduce.cc:514:run$472 [18:3] 1'1 $auto$wreduce.cc:514:run$470 [1] }, Y={ $flatten\uart_rx_inst.$procmux$256_Y [18:3] $flatten\uart_rx_inst.$procmux$256_Y [1:0] }
+      New connections: $flatten\uart_rx_inst.$procmux$256_Y [2] = $flatten\uart_rx_inst.$procmux$256_Y [1]
+    Consolidated identical input bits for $mux cell $flatten\uart_tx_inst.$procmux$146:
+      Old ports: A=$flatten\uart_tx_inst.$procmux$141_Y, B={ $auto$wreduce.cc:514:run$472 [18:3] 2'11 $auto$wreduce.cc:514:run$470 [1] }, Y=$flatten\uart_tx_inst.$procmux$146_Y
+      New ports: A={ $flatten\uart_tx_inst.$procmux$141_Y [18:3] $flatten\uart_tx_inst.$procmux$141_Y [1:0] }, B={ $auto$wreduce.cc:514:run$472 [18:3] 1'1 $auto$wreduce.cc:514:run$470 [1] }, Y={ $flatten\uart_tx_inst.$procmux$146_Y [18:3] $flatten\uart_tx_inst.$procmux$146_Y [1:0] }
+      New connections: $flatten\uart_tx_inst.$procmux$146_Y [2] = $flatten\uart_tx_inst.$procmux$146_Y [1]
+  Optimizing cells in module \uart.
+Performed a total of 4 changes.
+
+4.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 97 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.21.6. Executing OPT_SHARE pass.
+
+4.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+4.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+4.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 97 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.21.14. Executing OPT_SHARE pass.
+
+4.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+
+4.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+
+4.21.18. Finished fast OPT passes. (There is nothing left to do.)
+
+4.22. Executing TECHMAP pass (map to technology primitives).
+
+4.22.1. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+4.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdffce.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod$3bb72ad0665cdca279bbc49ed6a39f403f16497f\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$3826c06832e910ed7e3a5e37dc9a6adea7917f5a\_90_alu for cells of type $alu.
+Using template $paramod$740b056ede97228d3eae64ea2fdc81f0a33e0fe7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~1344 debug messages>
+
+4.23. Executing OPT pass (performing simple optimizations).
+
+4.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~686 debug messages>
+
+4.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 995 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 858 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 793 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 765 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 749 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 743 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 737 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 733 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 725 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 720 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 713 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 710 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 706 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 705 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Computing hashes of 704 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+<suppressed ~873 debug messages>
+Removed a total of 291 cells.
+
+4.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 5 unused cells and 550 unused wires.
+<suppressed ~6 debug messages>
+
+4.23.5. Finished fast OPT passes.
+
+4.24. Executing ABC pass (technology mapping using ABC).
+
+4.24.1. Extracting gate netlist of module `\uart' to `<abc-temp-dir>/input.blif'..
+
+4.24.1.1. Executed ABC.
+Extracted 618 gates and 705 wires to a netlist network with 85 inputs and 72 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  9 2026 12:16:19)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+4.24.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       73
+ABC RESULTS:            ANDNOT cells:       33
+ABC RESULTS:               MUX cells:       34
+ABC RESULTS:              NAND cells:       49
+ABC RESULTS:               NOR cells:       17
+ABC RESULTS:               NOT cells:       22
+ABC RESULTS:                OR cells:       42
+ABC RESULTS:             ORNOT cells:       19
+ABC RESULTS:              XNOR cells:       30
+ABC RESULTS:               XOR cells:       20
+ABC RESULTS:        internal signals:      548
+ABC RESULTS:           input signals:       85
+ABC RESULTS:          output signals:       72
+Removing temp directory.
+Removing global temp directory.
+
+4.25. Executing OPT pass (performing simple optimizations).
+
+4.25.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~1 debug messages>
+
+4.25.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart'.
+Computing hashes of 420 cells of `\uart'.
+Finding duplicate cells in `\uart'.
+Removed a total of 0 cells.
+
+4.25.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.25.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 352 unused wires.
+<suppressed ~1 debug messages>
+
+4.25.5. Finished fast OPT passes.
+
+4.26. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `uart'. Setting top module to uart.
+
+4.26.1. Analyzing design hierarchy..
+Top module:  \uart
+
+4.26.2. Analyzing design hierarchy..
+Top module:  \uart
+Removed 0 unused modules.
+
+4.27. Printing statistics.
+
+=== uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      387 wires
+      524 wire bits
+       48 public wires
+      185 public wire bits
+       15 ports
+       44 port bits
+      420 cells
+       33   $_ANDNOT_
+       73   $_AND_
+        9   $_DFFE_PP_
+       34   $_MUX_
+       49   $_NAND_
+       17   $_NOR_
+       22   $_NOT_
+       19   $_ORNOT_
+       42   $_OR_
+        8   $_SDFFCE_PP0P_
+       57   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+        3   $_SDFF_PP0_
+        1   $_SDFF_PP1_
+       30   $_XNOR_
+       20   $_XOR_
+        2   $scopeinfo
+
+4.28. Executing CHECK pass (checking for obvious problems).
+Checking module uart...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\uart':
+  mapped 79 $_DFF_P_ cells to \DFF_X1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\uart' to `<abc-temp-dir>/input.blif'..
+
+6.1.1. Executed ABC.
+Extracted 484 gates and 594 wires to a netlist network with 108 inputs and 79 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  9 2026 12:16:19)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_4f3c7f04.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        8
+ABC RESULTS:           AND3_X1 cells:        3
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:       33
+ABC RESULTS:          AOI21_X1 cells:       28
+ABC RESULTS:         AOI221_X1 cells:        3
+ABC RESULTS:          AOI22_X1 cells:        6
+ABC RESULTS:            INV_X1 cells:       31
+ABC RESULTS:           MUX2_X1 cells:       22
+ABC RESULTS:          NAND2_X1 cells:       36
+ABC RESULTS:          NAND3_X1 cells:       15
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:       56
+ABC RESULTS:           NOR3_X1 cells:       20
+ABC RESULTS:           NOR4_X1 cells:        8
+ABC RESULTS:          OAI21_X1 cells:       31
+ABC RESULTS:         OAI221_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:        4
+ABC RESULTS:            OR2_X1 cells:       13
+ABC RESULTS:            OR3_X1 cells:        2
+ABC RESULTS:            OR4_X1 cells:       10
+ABC RESULTS:          XNOR2_X1 cells:       20
+ABC RESULTS:           XOR2_X1 cells:       15
+ABC RESULTS:        internal signals:      407
+ABC RESULTS:           input signals:      108
+ABC RESULTS:          output signals:       79
+Removing temp directory.
+Removing global temp directory.
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+Removed 0 unused cells and 595 unused wires.
+
+8. Executing Verilog backend.
+Dumping module `\uart'.
+
+End of script. Logfile hash: 528fdcd904, time: 0.64s, user: 0.22s, system: 0.05s, MEM: 31.74 MB peak
+Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /usr/bin/c++ 11.4.0) [github.com/The-OpenROAD-Project/yosys at HEAD]
+Time spent: 62% 2x abc (0 sec), 6% 1x dfflibmap (0 sec), ...

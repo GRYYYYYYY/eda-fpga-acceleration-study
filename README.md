@@ -71,3 +71,7 @@ A fresh-directory run completed the native benchmarks, CPU prototypes, layout/ST
 ## Phase 2 on the research branch
 
 The separate incremental-validation study includes independent DRC transaction oracles, native router edits, paired RC network reconciliation and structural two-scene STA. [Phase 2 decision and next experiment](phase2/PHASE2_RESEARCH_DECISION.md) · [Evidence and reproduction](phase2/README.md)
+
+## Phase 3
+
+The boundary-certificate study starts from Phase 2 commit `3c5cc7c`. It includes proofs, reduced counterexamples, two newly routed held-out designs and a paired CPU comparison. [Phase 3 decision and reproducible evidence](phase3/README.md)

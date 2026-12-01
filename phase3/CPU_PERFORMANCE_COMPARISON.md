@@ -1,0 +1,23 @@
+# Complete transaction latency
+
+**Neither original held-out group met the twofold p95 target.** Each figure below is a distinct marker-changing *forward* transaction. Compute the median wall time for that transaction across five paired orders, then report nearest-rank percentiles across transactions. Each call begins with decoding the serialized edit and ends when the new complete set can be queried. Timed work includes constructing the guard, fetching shapes, running geometry, reassembling marker identities, index mutations and synchronous commit. The independent oracle, archival serializer, and attribution replay are outside the wall time.
+
+|CPU algorithm|UART p50 / p95 / p99, ms (134 edits)|SPI p50 / p95 / p99, ms (50 edits)|
+|---|---:|---:|
+|Fixed two hops, empirical|0.162 / 3.090 / 6.297|0.046 / 0.502 / 0.968|
+|Conservative closure|0.239 / 3.546 / 7.513|**0.049 / 0.650 / 1.123**|
+|Boundary splice|0.253 / **5.570** / 13.124|0.085 / **1.038** / 1.786|
+|Persistent full-support recombination|0.245 / 5.557 / 12.374|0.080 / 1.018 / 1.786|
+|Two persistent axis workers|**0.209 / 3.525 / 7.558**|0.110 / 0.706 / 1.143|
+|Compiled full sweep|4.551 / 4.688 / 4.797|0.646 / 0.679 / 0.695|
+|Tight patch, exploratory|0.251 / 7.190 / 14.635|0.074 / 1.316 / 2.339|
+
+The best guaranteed baseline p95 divided by the splice p95 is **0.63× on both designs**. The paired-order p95 range for the splice is 5.514–6.378 ms on UART and 0.999–1.151 ms on SPI. For the winning baselines the ranges are 3.242–3.679 and 0.637–0.657 ms respectively. These repeated orders characterize run noise; sampling uncertainty is greater for the small SPI tail. Median cold initialization was 51.39/7.71 ms for the splice and 39.76/1.45 ms for the respective winners. The supplemental SPI group (175 active narrow edits) gave splice 0.076/0.197/0.244 ms and closure 0.053/0.122/0.181 ms. Full sweep took 0.714 ms p95 on that group. [All paired results, including quiet and inverse](results/tables01/latency.csv)
+
+**Where time goes.** Across marker-active forward time, the spatial query and materialization stage consumed 56.0% on UART and 48.4% on SPI. The local sweep consumed 17.2% and 18.7%; boundary construction and fragment comparison used 14.5% and 16.5%. Splicing and publishing keys took 0.9% and 6.0%. These shares are pooled time by stage, not percentiles. An originally clean mask has few complete keys to splice. At p95 UART visited 268 oriented tiles, read 17,642 edge endpoints (including re-reads) and performed 5,726 exact interval length tests. SPI's corresponding values were 87, 2,214 and 610. Using tighter patches improved small cases but re-read old and new material, making the mixed-workload tail worse. [Counters and stage times](results/tables01/stages.csv)
+
+**Difficulty matters.** On UART the splice p95 rose from 0.22 ms in the low-density active group (55 edits) to 8.24 ms in the high-density group (46). The complete pass took 49.44 ms at its median repetition. On SPI only four active transactions were in the high-density stratum. Quiet forward p95 was 1.15/0.34 ms on UART/SPI. Active rollback p95 was 5.64/1.05 ms. Keeping the batches and complete passes materially affects the result.
+
+**Native and coverage rules have different costs.** With exact native Euclidean edge identities, the empty-collar candidate's active p95 was 162.28/22.01 ms; Phase 2 certified closure took 35.74/3.49 ms. These are single validation-order measurements. In the cut-coverage follow-up the before/after group algorithm's five-order active p50/p95/p99 was 0.412/3.433/8.985 ms on UART and 0.228/1.051/4.117 ms on SPI. The persistent cached-group comparator reached **0.298/2.697/6.724** and **0.150/0.913/2.868 ms**. A clean database reconstruction took 126.63/25.55 ms p95 in the oracle replay. Most of the benefit is already available through conventional persistent cut grouping. The clean oracle has additional representation costs. [Native latency](results/tables01/native.csv) · [UART coverage comparisons](results/uart-cutpaired01.jsonl.gz) · [SPI coverage comparisons](results/spi-cutpaired01.jsonl.gz)
+
+The host is a dual-socket Xeon Gold 6530, Linux 5.15, Python 3.10, KLayout 0.30.5 and an optimized C++17 sweep. Replays used fixed CPU affinity sets, `PYTHONHASHSEED=307` for the primary comparisons, and seeds 1, 7, 23, 41 and 89. Single-process arms ran on one thread; the coordinator and two worker processes shared an assigned three-core set. Arm order was permuted per seed. Cold build is reported separately. The first transaction after initialization is included, and no fastest-of-N selection is used. This shared host had no frequency or exclusivity reservation. [Host record](results/host01.txt) · [Measurement harness](src/bench.py)

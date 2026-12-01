@@ -1,0 +1,3 @@
+# Preserve original native outputs and the CSV writer's line endings byte-for-byte.
+fixtures/*-route01/** -text
+results/** -text

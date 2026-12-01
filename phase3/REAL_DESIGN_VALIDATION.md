@@ -1,0 +1,29 @@
+# Held-out verification
+
+UART and SPI were absent from the Phase 1 and 2 DRC fixtures. Before inspecting their marker deltas we reserved these two ORFS RTL designs, the M2 projection, both complete route snapshots, ordinary thresholds, sampling rule and investment threshold. Each design was synthesized with Yosys/ABC for Nangate45, placed and legalized with OpenROAD, globally routed, then detailed-routed from the same placed database and guides with iteration limits 0 and 4. Both runs used one routing thread. The recorded before and after DEFs, signal wires and via subshapes are genuine router outputs. Only the complete pass reproduces the router's final state. A single-net transplant or batched subset is a controlled intermediate state. Physical figure perturbations have their own labels. [Frozen protocol](protocol/freeze.md) · [Capture script](src/capture.sh) · [Fixtures and source hashes](fixtures)
+
+|Forward transactions|UART|SPI|
+|---|---:|---:|
+|Placed components / DEF nets|446 / 554|85 / 123|
+|Initial M2 rectangles / via2 rectangles|5,119 / 1,548|853 / 287|
+|Individual physically changed M2 nets|306|43|
+|Batches / complete passes|39 / 1|6 / 1|
+|Narrow / move / insert perturbations|70 / 70 / 70|70 / 70 / 70|
+|Distinct transactions in original cohort|556|260|
+|Marker-active projected transactions|134|50|
+|Active single native-net / batch / complete pass|52 / 29 / 1|3 / 3 / 0|
+|Active narrow / move / insert|51 / 1 / 0|43 / 1 / 0|
+|Quiet projected transactions|422|210|
+|Marker-active native Euclidean transactions|135|50|
+
+The original SPI cohort fell below 100 distinct forward changes. All 260 transactions remain in its primary table. A separate follow-up selected 256 previously unused SPI figures without consulting their markers. Half-width perturbation changed the projected markers in 175. Thus there are 225 distinct active SPI forward cases across the two cohorts. The extra cohort has an easier single-operation distribution and is reported separately. Repetitions and rollbacks never count toward the active-forward total. The UART complete pass changed the projected markers; SPI's clean projected start and end had identical sets despite marker-active intermediate transplants. [Follow-up protocol](protocol/extra.md) · [Activity by source and native rule](results/tables01/activity.csv)
+
+**Independent oracle.** Each isolated transaction starts from the original raw geometry, applies all replacements, merges all material, sweeps all contour crossings, and computes both the maximal projected set and native Euclidean edge pairs. The inverse is applied and **checked in a new full evaluation**. The candidate never receives this state. The validator compares the live set and the two deltas directly. On top of the isolated cases it applies all changed nets in seed-907 order without resetting and unwinds the entire history. The composed final state must have the native complete pass's projected digest. There were 612 such intermediate/undo states on UART and 86 on SPI. Across the two designs and the SPI follow-up, all six single-process arms matched complete live sets and exact deltas on 2,842 states each. Five paired timing orders also checked all returned deltas and complete-set hashes, including the multiprocess arm. [Validator](src/validate.py) · [Direct set comparison](results/tables01/whole_sets.csv) · [Timed validation](results/tables01/checks.csv)
+
+**Historical regressions.** The projected certificate and the tight variant each matched all 104 AES, 104 Ibex, 154 GCD and 6 whole-die placed RISC-V epochs. The Phase 2 hierarchy and original edit semantics were preserved, including the missing SRAM macros in the RISC-V fixture. GCD's supplementary projected checks use 140 DBU on both axes; its separate native call retains the original 130-DBU spacing threshold. Native guarded checking, the Phase 2 fixed-depth algorithm, certified closure and native full also matched the fresh native oracle throughout these controls. AES and Ibex include cut layers and shared-master edits. A separate repeat of the original GCD M2 net-owned shorts control checks 426 forward/inverse epochs on 188 physically changed nets and the retirement of the six initial polygons. [Shorts replay](results/gcd-shorts01.jsonl)
+
+The full-die RISC-V input is placed geometry, not part of the held-out routed performance cohort. [Historical adapter](src/history.py) · [Native checks](results/tables01/native.csv)
+
+**Cross-layer follow-up.** Replay the actual M2 and via2 net replacements together, retain the three physical perturbation types, and add 100 seeded cut moves per design. For a zero-margin coverage rule and a 20-DBU square-mask diagnostic, compare complete canonical difference polygons with a clean global merge, sizing and subtraction at every epoch. UART had 468 forward changes to at least one margin and SPI had 205; only 48 and 50 respectively changed the zero-margin result. Both implementations matched the baseline, including rollback. An old/new group check and a comparator caching old group outputs were also replayed in five paired orders. The sensitivity margin is 0.010 µm and carries no signoff claim. [Independent coverage implementation and oracle](src/coverage.py) · [Persistent comparator](src/cut_baseline.py)
+
+Geometry density is the number of distinct initial M2 figures within 2d of at least one old/new edit box. Bins ≤10, 11–50 and >50 are diagnostics and never filter the primary comparison. Net ownership is retained for reproducibility; metal shapes are merged across owners under the projected rule. Device layers, cell pin polygons, special nets, other metal levels, width-dependent spacing tables and production rule decks remain outside the held-out mask. Scale is two small routed designs; historical sources add larger placed or windowed layouts. A general conclusion about signoff workloads would require a different corpus.

@@ -1,0 +1,1 @@
+First compilation failed. python3-config was absent, and the compiler could not locate Python.h. Build 02 locates the same interpreter headers using sysconfig.

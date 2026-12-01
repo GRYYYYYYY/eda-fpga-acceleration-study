@@ -1,0 +1,52 @@
+Tue Dec  1 20:39:19 UTC 2026
+Linux 5.15.0-119-generic
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        52 bits physical, 57 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               128
+On-line CPU(s) list:                  0-127
+Vendor ID:                            GenuineIntel
+Model name:                           INTEL(R) XEON(R) GOLD 6530
+CPU family:                           6
+Model:                                207
+Thread(s) per core:                   2
+Core(s) per socket:                   32
+Socket(s):                            2
+Stepping:                             2
+BogoMIPS:                             4200.00
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 invpcid_single intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities
+Virtualization:                       VT-x
+L1d cache:                            3 MiB (64 instances)
+L1i cache:                            2 MiB (64 instances)
+L2 cache:                             128 MiB (64 instances)
+Python 3.10.12
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+System Configuration
+  OS Name              : Linux
+  Release              : 5.15.0-119-generic
+  Version              : #129-Ubuntu SMP Fri Aug 2 19:25:20 UTC 2024
+  Machine              : x86_64
+  CPU Cores            : 128
+  Memory               : 1547490 MB
+  Distribution         : Ubuntu 22.04.4 LTS
+  GLIBC                : 2.35
+  Model                : SA5212-M7-A0-R0-00
+
+XRT
+  Version              : 2.14.354
+  Branch               : 2022.2
+  Hash                 : 43926231f7183688add2dccfd391b36a1f000bea
+  Hash Date            : 2022-10-08 09:49:53
+  XOCL                 : unknown, unknown
+  XCLMGMT              : unknown, unknown
+WARNING: xclmgmt version is unknown. Is xclmgmt driver loaded? Or is MSD/MPD running?
+
+Devices present
+  0 devices found
+BDF  :  Shell  Platform UUID  Device ID  Device Ready*  
+--------------------------------------------------------
+
+
+* Devices that are not ready will have reduced functionality when using XRT tools
+cda724b70e13965fbcf2e1860fa4cac4b7b713ba
