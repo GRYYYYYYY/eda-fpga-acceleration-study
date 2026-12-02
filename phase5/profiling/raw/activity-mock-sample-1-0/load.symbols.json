@@ -1,0 +1,374 @@
+[
+  [
+    "libc.so.6",
+    151
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    105
+  ],
+  [
+    "libz.so.1.3.1",
+    29
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    25
+  ],
+  [
+    "libtcl8.6.so",
+    19
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    15
+  ],
+  [
+    "sta::SpefScanner::lex(sta::SpefParse::value_type*, sta::location*)",
+    13
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    12
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",
+    12
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    9
+  ],
+  [
+    "sta::LibExprParse::parse()",
+    7
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    7
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    7
+  ],
+  [
+    "_init",
+    7
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::push_back(char)",
+    7
+  ],
+  [
+    "sta::LibertyGroup::clear()",
+    6
+  ],
+  [
+    "sta::ConcreteNetwork::id(sta::Pin const*) const",
+    6
+  ],
+  [
+    "sta::SpefParse::parse()",
+    6
+  ],
+  [
+    "sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",
+    5
+  ],
+  [
+    "void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) [clone .constprop.0]",
+    4
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    4
+  ],
+  [
+    "sta::SpefParse::stack<sta::SpefParse::stack_symbol_type, std::vector<sta::SpefParse::stack_symbol_type, std::allocator<sta::SpefParse::stack_symbol_type> > >::push(sta::SpefParse::stack_symbol_type&&)",
+    4
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    3
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    3
+  ],
+  [
+    "sta::ConcreteCell::findPort(std::basic_string_view<char, std::char_traits<char> >) const",
+    3
+  ],
+  [
+    "void std::vector<sta::LibertyComplexAttr*, std::allocator<sta::LibertyComplexAttr*> >::_M_realloc_insert<sta::LibertyComplexAttr* const&>(__gnu_cxx::__normal_iterator<sta::LibertyComplexAttr**, std::vector<sta::LibertyComplexAttr*, std::allocator<sta::LibertyComplexAttr*> > >, sta::LibertyComplexAttr* const&)",
+    2
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >& std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::emplace_back<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    2
+  ],
+  [
+    "sta::LibExprParse::yypush_(char const*, sta::LibExprParse::stack_symbol_type&&)",
+    2
+  ],
+  [
+    "sta::LibertyGroup::findSubgroups(std::basic_string_view<char, std::char_traits<char> >) const",
+    2
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long)",
+    2
+  ],
+  [
+    "sta::VerilogScanner::lex(sta::VerilogParse::value_type*, sta::location*)",
+    2
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)",
+    2
+  ],
+  [
+    "sta::ConcreteInstanceNetIterator::next()",
+    2
+  ],
+  [
+    "std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, sta::PinIdLess, std::allocator<sta::Pin const*> >::_M_get_insert_unique_pos(sta::Pin const* const&)",
+    2
+  ],
+  [
+    "sta::Network::pathName[abi:cxx11](sta::Instance const*) const",
+    2
+  ],
+  [
+    "sta::SpefParse::stack_symbol_type::stack_symbol_type(sta::SpefParse::stack_symbol_type&&)",
+    2
+  ],
+  [
+    "void std::vector<sta::TimingArcSet*, std::allocator<sta::TimingArcSet*> >::_M_realloc_insert<sta::TimingArcSet* const&>(__gnu_cxx::__normal_iterator<sta::TimingArcSet**, std::vector<sta::TimingArcSet*, std::allocator<sta::TimingArcSet*> > >, sta::TimingArcSet* const&)",
+    1
+  ],
+  [
+    "fmt::v11::basic_appender<char> fmt::v11::detail::copy_noinline<char, char const*, fmt::v11::basic_appender<char> >(char const*, char const*, fmt::v11::basic_appender<char>)",
+    1
+  ],
+  [
+    "std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, sta::LibertySimpleAttr*>, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, sta::LibertySimpleAttr*> >, std::less<void>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, sta::LibertySimpleAttr*> > >::_M_get_insert_unique_pos(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "sta::LibExprParse::yypush_(char const*, signed char, sta::LibExprParse::symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findSimpleAttr(std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr(unsigned long, unsigned long) const",
+    1
+  ],
+  [
+    "void fmt::v11::detail::parse_format_string<false, char, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler>(fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&&)",
+    1
+  ],
+  [
+    "std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_check_len(unsigned long, char const*) const [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "sta::FuncExpr::equiv(sta::FuncExpr const*, sta::FuncExpr const*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::parseFloatList(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, float, int)",
+    1
+  ],
+  [
+    "void fmt::v11::detail::buffer<char>::append<char>(char const*, char const*)",
+    1
+  ],
+  [
+    "sta::LibertyParser::groupBegin(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&, std::vector<sta::LibertyAttrValue*, std::allocator<sta::LibertyAttrValue*> >*, int)",
+    1
+  ],
+  [
+    "LibExprFlexLexer::~LibExprFlexLexer()",
+    1
+  ],
+  [
+    "sta::LibertyReader::readLvfModels(sta::LibertyGroup const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, sta::RiseFall const*, sta::TableModels*, std::function<bool (sta::TableModel*)> const&)",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(signed char, sta::LibertyParse::symbol_type&&)",
+    1
+  ],
+  [
+    "sta::timingArcSetLess(sta::TimingArcSet const*, sta::TimingArcSet const*)",
+    1
+  ],
+  [
+    "std::vector<sta::LibExprParse::stack_symbol_type, std::allocator<sta::LibExprParse::stack_symbol_type> >::operator[](unsigned long)",
+    1
+  ],
+  [
+    "LefParser::lefsublex()",
+    1
+  ],
+  [
+    "sta::VerilogParse::parse()",
+    1
+  ],
+  [
+    "sta::ConcreteCellPortBitIterator::findNext()",
+    1
+  ],
+  [
+    "sta::ConcreteInstance::addChild(sta::ConcreteInstance*)",
+    1
+  ],
+  [
+    "sta::ConcreteInstance::addNet(sta::ConcreteNet*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::insert(odb::_dbInst*)",
+    1
+  ],
+  [
+    "ord::Verilog2db::getMaster(sta::Cell*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::hasMember(char const*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::growTable()",
+    1
+  ],
+  [
+    "odb::dbBlock::getBaseName(char const*) const",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::isLeaf(sta::Instance const*) const",
+    1
+  ],
+  [
+    "std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, sta::PinIdLess, std::allocator<sta::Pin const*> >::find(sta::Pin const* const&) const",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::growTable()",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::insert(odb::_dbNet*)",
+    1
+  ],
+  [
+    "sta::Network::path(sta::Instance const*, std::vector<sta::Instance const*, std::allocator<sta::Instance const*> >&) const",
+    1
+  ],
+  [
+    "sta::ConnectedPinIterator1::next()",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::parent(sta::Instance const*) const",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::hasMember(char const*)",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::name[abi:cxx11](sta::Net const*) const",
+    1
+  ],
+  [
+    "odb::dbModule::findModInst(char const*) const",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::id(sta::Net const*) const",
+    1
+  ],
+  [
+    "odb::dbModInst::findModITerm(char const*)",
+    1
+  ],
+  [
+    "sta::ConcreteInstance::findNet(std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "char const* fmt::v11::detail::parse_replacement_field<char, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&>(char const*, char const*, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&)",
+    1
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    1
+  ],
+  [
+    "sta::dbNetwork::name[abi:cxx11](sta::Port const*) const",
+    1
+  ],
+  [
+    "sta::ConcreteNetwork::findBusBit(sta::Port const*, int) const",
+    1
+  ],
+  [
+    "sta::Network::findPortsMatching(sta::Cell const*, sta::PatternMatch const*) const",
+    1
+  ],
+  [
+    "SWIG_Tcl_GetArgs.lto_priv.10",
+    1
+  ],
+  [
+    "sta::patternMatch(std::basic_string_view<char, std::char_traits<char> >, std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "sta::dbNetwork::isBus(sta::Port const*) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::id(sta::Net const*) const",
+    1
+  ],
+  [
+    "sta::ConcreteParasitics::deleteReducedParasitics(sta::Net const*)",
+    1
+  ],
+  [
+    "sta::escapeBrackets[abi:cxx11](std::basic_string_view<char, std::char_traits<char> >, sta::Network const*)",
+    1
+  ],
+  [
+    "sta::dbNetwork::findNet(sta::Instance const*, std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::dbBlock::getTopModule() const",
+    1
+  ],
+  [
+    "sta::escapeChars[abi:cxx11](std::basic_string_view<char, std::char_traits<char> >, char, char, char, char)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_replace(unsigned long, unsigned long, char const*, unsigned long)",
+    1
+  ],
+  [
+    "odb::dbModuleModNetModBTermItr::next(unsigned int, ...) const",
+    1
+  ]
+]

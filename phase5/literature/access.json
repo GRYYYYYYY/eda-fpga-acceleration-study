@@ -1,0 +1,1166 @@
+[
+  {
+    "key": "sparseeco",
+    "requested_title": "Efficient incremental analysis of on-chip power grid via sparse approximation",
+    "url": "https://users.ece.cmu.edu/~xinli/papers/2011_DAC_pg.pdf",
+    "access": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "incverify",
+    "requested_title": "Incremental power grid verification",
+    "url": "https://www.eecg.toronto.edu/~najm/papers/dac12-abhishek.pdf",
+    "sha256": "4bb7f6eb42093319bc9f79eac3f8833fddd71331de0d8a9e979c34adcfff9d46",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "powerRush",
+    "requested_title": "PowerRush: An Efficient Simulator for Static Power Grid Analysis",
+    "url": "https://www.ci-lab.net/uploads/paper/tvlsi14_rush.pdf",
+    "access": "HTTP Error 404: Not Found",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "espsim",
+    "requested_title": "ESPSim: An Efficient Scalable Power Grid Simulator Based on Parallel Algebraic Multigrid",
+    "url": "https://doi.org/10.1145/3529533",
+    "access": "HTTP Error 403: Forbidden",
+    "match": 1.0,
+    "DOI": "10.1145/3529533",
+    "title": [
+      "ESPSim:\u00a0An Efficient Scalable Power Grid Simulator Based on Parallel Algebraic Multigrid"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "ACM Transactions on Design Automation of Electronic Systems"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-2198-4961",
+        "authenticated-orcid": false,
+        "given": "Chunqiao",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "State Key Lab of ASIC &amp; System, Microelectronics Department, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6456-2772",
+        "authenticated-orcid": false,
+        "given": "Chengtao",
+        "family": "An",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mathematical Sciences, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2164-8175",
+        "authenticated-orcid": false,
+        "given": "Fan",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Lab of ASIC &amp; System, Microelectronics Department, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8097-4053",
+        "authenticated-orcid": false,
+        "given": "Xuan",
+        "family": "Zeng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Lab of ASIC &amp; System, Microelectronics Department, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/3529533",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3529533",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "multigrid",
+    "requested_title": "Multigrid on GPU: Tackling Power Grid Analysis on Parallel SIMT Platforms",
+    "url": "https://websrv.cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.1.pdf",
+    "access": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>",
+    "match": 1.0,
+    "DOI": "10.1109/iccad.2008.4681645",
+    "title": [
+      "Multigrid on GPU: Tackling Power Grid Analysis on parallel SIMT platforms"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "2008 IEEE/ACM International Conference on Computer-Aided Design"
+    ],
+    "author": [
+      {
+        "given": "Zhuo",
+        "family": "Feng",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Peng",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/4670335/4681527/04681645.pdf?arnumber=4681645",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "effective",
+    "requested_title": "Computing Effective Resistances on Large Graphs Based on Approximate Inverse of Cholesky Factor",
+    "url": "https://arxiv.org/pdf/2303.03617",
+    "sha256": "5d3940a9eb6beeaa4096344a1cfb5f0080bff18e26fcc54dd04af35ab1e5d752",
+    "access": "PDF retrieved and text extracted",
+    "match": 1.0,
+    "DOI": "10.23919/date56975.2023.10137201",
+    "title": [
+      "Computing Effective Resistances on Large Graphs Based on Approximate Inverse of Cholesky Factor"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "2023 Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE)"
+    ],
+    "author": [
+      {
+        "given": "Zhiqiang",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "BNRist, Tsinghua University,Dept. Computer Science &#x0026; Tech.,Beijing,China,100084"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Wenjian",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "BNRist, Tsinghua University,Dept. Computer Science &#x0026; Tech.,Beijing,China,100084"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/10136870/10136706/10137201.pdf?arnumber=10137201",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "serpens",
+    "requested_title": "Serpens: A High Bandwidth Memory Based Accelerator for General-Purpose Sparse Matrix-Vector Multiplication",
+    "url": "https://arxiv.org/pdf/2111.12555",
+    "sha256": "0fbf98ecd2e896a8f6bc4899409048f48ae022658f4e00e0f2cde249d1b4ddcf",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "presto",
+    "requested_title": "PrEsto: An FPGA-Accelerated Power Estimation Methodology for Complex Systems",
+    "url": "https://users.ece.utexas.edu/~derek/Papers/FPL2010_PrEsto_final.pdf",
+    "access": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>",
+    "match": 1.0,
+    "DOI": "10.1109/fpl.2010.69",
+    "title": [
+      "PrEsto: An FPGA-accelerated Power Estimation Methodology for Complex Systems"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "2010 International Conference on Field Programmable Logic and Applications"
+    ],
+    "author": [
+      {
+        "given": "Dam",
+        "family": "Sunwoo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gene Y.",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nikhil A.",
+        "family": "Patil",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Derek",
+        "family": "Chiou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/5690273/5694025/05694268.pdf?arnumber=5694268",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "strober",
+    "requested_title": "Strober: Fast and Accurate Sample-Based Energy Simulation for Arbitrary RTL",
+    "url": "https://people.eecs.berkeley.edu/~krste/papers/strober-isca16.pdf",
+    "sha256": "61f639bb309d073d9a77f9e312586d4bf4bcc4ddbb5f74e3f2a3b526aacda99c",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "gta",
+    "requested_title": "GTA: GPU-Accelerated Track Assignment with Lightweight Lookup Table for Conflict Detection",
+    "url": "https://chunyuanzhao.me/pdf/GTA.pdf",
+    "sha256": "e4e9c0d8ff283387a92a286d4b53f0da0f76ea31176ab856b76f2c36b0c500d4",
+    "access": "PDF retrieved and text extracted",
+    "match": 1.0,
+    "DOI": "10.1109/iccad66269.2025.11240694",
+    "title": [
+      "GTA: GPU-Accelerated Track Assignment with Lightweight Lookup Table for Conflict Detection"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          26
+        ]
+      ]
+    },
+    "container-title": [
+      "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+    ],
+    "author": [
+      {
+        "given": "Chunyuan",
+        "family": "Zhao",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Peking University,School of Integrated Circuits,Beijing,China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiarui",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University,School of Integrated Circuits,Beijing,China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xun",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University,School of Integrated Circuits,Beijing,China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jincheng",
+        "family": "Lou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University,School of Integrated Circuits,Beijing,China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yibo",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University,School of Integrated Circuits,Beijing,China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx8/11240608/11240621/11240694.pdf?arnumber=11240694",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "icts",
+    "requested_title": "iCTS: Iterative and Hierarchical Clock Tree Synthesis With Skew-Latency-Load Tree",
+    "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J143-TCAD2025-iCTS.pdf",
+    "sha256": "176ecc8078bcdfa21861926ba614f7a88c4b8d73b98c89ec8939a8b349475681",
+    "access": "PDF retrieved and text extracted",
+    "match": 1.0,
+    "DOI": "10.1109/tcad.2025.3549355",
+    "title": [
+      "iCTS: Iterative and Hierarchical Clock Tree Synthesis With Skew-Latency-Load Tree"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-2916-0493",
+        "authenticated-orcid": false,
+        "given": "Weiguo",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Software Engineering, South China University of Technology, Guangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhipeng",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Beijing Institute of Open Source Chip, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6406-4810",
+        "authenticated-orcid": false,
+        "given": "Bei",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Shatin, SAR, Hong Kong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8698-0024",
+        "authenticated-orcid": false,
+        "given": "Wenxing",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Center for Discrete Mathematics and Theoretical Computer Science, Fuzhou University, Fuzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4769-1526",
+        "authenticated-orcid": false,
+        "given": "Jian",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Software Engineering, South China University of Technology, Guangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8533-2247",
+        "authenticated-orcid": false,
+        "given": "Zhixue",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Pengcheng Laboratory, Shenzhen, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7145-9391",
+        "authenticated-orcid": false,
+        "given": "Xingquan",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Pengcheng Laboratory, Shenzhen, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx8/43/11155107/10916748.pdf?arnumber=10916748",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "instant",
+    "requested_title": "InstantGR: Scalable GPU Parallelization for Global Routing",
+    "url": "https://shijulin.github.io/files/1239_Final_Manuscript.pdf",
+    "sha256": "7a3bcfd88c294e6bbf4d52d1260c0e491f2161852b26cdd0051a07da6385413c",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "signal",
+    "requested_title": "Using Temporal and Functional Information in Crosstalk Aware Static Timing Analysis",
+    "url": "https://doi.org/10.1080/1065514021000012264",
+    "access": "HTTP Error 403: Forbidden",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "event",
+    "requested_title": "Event-Driven Gate-Level Simulation with GP-GPUs",
+    "url": "https://web.eecs.umich.edu/~valeria/research/publications/DAC09Event.pdf",
+    "sha256": "59f68e6b44963ce09775ada779c0d63c48f97d09e772bcab27a7218a7a697926",
+    "access": "PDF retrieved and text extracted",
+    "match": 1.0,
+    "DOI": "10.1145/1629911.1630056",
+    "title": [
+      "Event-driven gate-level simulation with GP-GPUs"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2009,
+          7,
+          26
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 46th Annual Design Automation Conference"
+    ],
+    "author": [
+      {
+        "given": "Debapriya",
+        "family": "Chatterjee",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Michigan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew",
+        "family": "DeOrio",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Michigan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Valeria",
+        "family": "Bertacco",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Michigan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/1629911.1630056",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/1629911.1630056",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "speed",
+    "requested_title": "SPEED: A Path-Aware Structure-Pruning Sparse Direct Solver for Efficient ECO-Driven Power Grid Analysis",
+    "url": "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf",
+    "sha256": "257f1e313c48e4b1302b2b36d0db89445ab979e7b6aaf4326a0aab34d7c74cf6",
+    "access": "program PDF",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "helix",
+    "requested_title": "Helix: A Unified Programmable Accelerator for Diverse Krylov Subspace Solvers",
+    "url": "https://arxiv.org/pdf/2610.21096",
+    "sha256": "cb8de102285618b4814df2d56e4d13dd847f2652a7fb1dc3058d3cd2fcedb4b1",
+    "access": "PDF retrieved and text extracted",
+    "match": 0.417
+  },
+  {
+    "key": "fuILt",
+    "requested_title": "FuILT: Full Chip ILT System With Boundary Healing",
+    "url": "https://github.com/OpenOPC/OpenFuILT",
+    "sha256": "6c4cbd463e74a857bfda684302be35383d0fa7f3195305f2f80acd47c22a6ba3",
+    "access": "HTML response, full manuscript unverified",
+    "match": 1.0,
+    "DOI": "10.1145/3626184.3633315",
+    "title": [
+      "FuILT: Full Chip ILT System With Boundary Healing"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 2024 International Symposium on Physical Design"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7893-8814",
+        "authenticated-orcid": false,
+        "given": "Shuo",
+        "family": "Yin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9501-9254",
+        "authenticated-orcid": false,
+        "given": "Wenqian",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0008-1129-4530",
+        "authenticated-orcid": false,
+        "given": "Li",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shenzhen GWX Technology Co., Ltd., Shenzhen, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-7090-7962",
+        "authenticated-orcid": false,
+        "given": "Hong",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shenzhen GWX Technology Co., Ltd., Shenzhen, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3612-4182",
+        "authenticated-orcid": false,
+        "given": "Yuzhe",
+        "family": "Ma",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7348-5625",
+        "authenticated-orcid": false,
+        "given": "Tsung-Yi",
+        "family": "Ho",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6406-4810",
+        "authenticated-orcid": false,
+        "given": "Bei",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/3626184.3633315",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3626184.3633315",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "pggrass",
+    "requested_title": "pGRASS-Solver: A Graph Spectral Sparsification-Based Parallel Iterative Solver for Large-Scale Power Grid Analysis",
+    "url": "https://ieeexplore.ieee.org/document/10013713/",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "access": "HTML response, full manuscript unverified",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "contingency",
+    "requested_title": "Fast Algorithm for N-2 Contingency Problem",
+    "url": "https://www.mit.edu/~turitsyn/assets/pubs/Turitsyn2013ci.pdf",
+    "sha256": "6261d22fded5abfc9f49eba2caf51c3af9a4a81a43d75c30b0fd77263f68ea68",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "multirank",
+    "requested_title": "Multiple-Rank Modifications of a Sparse Cholesky Factorization",
+    "url": "https://people.engr.tamu.edu/davis/publications_files/MultipleRank_Modifications_of_a_Sparse_Cholesky_Factorization.pdf",
+    "sha256": "a9ff61a2c5f4dc26c40857bcbaad528c19670bf542e6b79d1ce27e2de648195d",
+    "access": "PDF retrieved and text extracted",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "interval",
+    "requested_title": "In-Memory Interval Joins",
+    "url": "https://doi.org/10.1007/s00778-020-00639-0",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "access": "HTML response, full manuscript unverified",
+    "match": 1.0,
+    "DOI": "10.1007/s00778-020-00639-0",
+    "title": [
+      "In-Memory Interval Joins"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "The VLDB Journal"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8846-4330",
+        "authenticated-orcid": false,
+        "given": "Panagiotis",
+        "family": "Bouros",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3423-4895",
+        "authenticated-orcid": false,
+        "given": "Nikos",
+        "family": "Mamoulis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dimitrios",
+        "family": "Tsitsigkos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manolis",
+        "family": "Terrovitis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s00778-020-00639-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1007/s00778-020-00639-0/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s00778-020-00639-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  {
+    "key": "openram",
+    "requested_title": "OpenRAM: An Open-Source Memory Compiler",
+    "url": "https://escholarship.org/content/qt8x19c778/qt8x19c778_noSplash_b2b3fbbb57f1269f86d0de77865b0691.pdf",
+    "access": "HTTP Error 403: Forbidden",
+    "metadata_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "sizing",
+    "requested_title": "Fusion of Global Placement and Gate Sizing with Differentiable Optimization",
+    "url": "https://doi.org/10.1145/3676536.3676670",
+    "access": "HTTP Error 403: Forbidden",
+    "match": 1.0,
+    "DOI": "10.1145/3676536.3676670",
+    "title": [
+      "Fusion of Global Placement and Gate Sizing with Differentiable Optimization"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          27
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0004-9623-5150",
+        "authenticated-orcid": false,
+        "given": "Yufan",
+        "family": "Du",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Peking University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0724-5356",
+        "authenticated-orcid": false,
+        "given": "Zizheng",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0977-2774",
+        "authenticated-orcid": false,
+        "given": "Yibo",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7514-0767",
+        "authenticated-orcid": false,
+        "given": "Runsheng",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8146-4821",
+        "authenticated-orcid": false,
+        "given": "Ru",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Peking University, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/3676536.3676670",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3676536.3676670",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  }
+]

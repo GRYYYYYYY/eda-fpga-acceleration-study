@@ -1,0 +1,198 @@
+[
+  [
+    "psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",
+    60
+  ],
+  [
+    "libc.so.6",
+    32
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    29
+  ],
+  [
+    "psm::IRSolver::generateCurrentMap(sta::Scene*) const",
+    25
+  ],
+  [
+    "psm::IRSolver::generateConductanceMap(sta::Scene*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > const&) const",
+    17
+  ],
+  [
+    "psm::IRSolver::getNodeConnectionMap(std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&) const",
+    13
+  ],
+  [
+    "Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::analyzePattern(Eigen::SparseMatrix<double, 0, int> const&)",
+    13
+  ],
+  [
+    "std::_Rb_tree<psm::Node*, psm::Node*, std::_Identity<psm::Node*>, psm::Node::Compare, std::allocator<psm::Node*> >::_M_get_insert_unique_pos(psm::Node* const&)",
+    10
+  ],
+  [
+    "psm::IRSolver::assignNodeIDs(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, unsigned long) const",
+    7
+  ],
+  [
+    "Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::factorize(Eigen::SparseMatrix<double, 0, int> const&)",
+    7
+  ],
+  [
+    "psm::Node::compare(psm::Node const*) const",
+    6
+  ],
+  [
+    "psm::IRSolver::solve(sta::Scene*, psm::GeneratedSourceType, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    5
+  ],
+  [
+    "psm::IRSolver::getSolution(sta::Scene*) const",
+    5
+  ],
+  [
+    "void Eigen::internal::LU_kernel_bmod<1>::run<Eigen::Ref<Eigen::Matrix<double, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >, Eigen::Matrix<double, -1, 1, 0, -1, 1>, Eigen::Matrix<int, -1, 1, 0, -1, 1> >(long, Eigen::Ref<Eigen::Matrix<double, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, long&, long, long, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, long, long) [clone .constprop.0]",
+    4
+  ],
+  [
+    "std::_Rb_tree<unsigned long, std::pair<unsigned long const, psm::Node*>, std::_Select1st<std::pair<unsigned long const, psm::Node*> >, std::less<unsigned long>, std::allocator<std::pair<unsigned long const, psm::Node*> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned long const, psm::Node*> >*)",
+    4
+  ],
+  [
+    "Eigen::internal::SparseLUImpl<double, int>::panel_bmod(long, long, long, long, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::internal::LU_GlobalLU_t<Eigen::Matrix<int, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >&) [clone .constprop.0]",
+    3
+  ],
+  [
+    "std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > >, std::_Select1st<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >*) [clone .isra.0]",
+    3
+  ],
+  [
+    "psm::IRSolver::writeEMFile(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, sta::Scene*) const",
+    3
+  ],
+  [
+    "int fmt::v11::detail::format_float<double>(double, int, fmt::v11::detail::float_specs, fmt::v11::detail::buffer<char>&)",
+    3
+  ],
+  [
+    "sta::dbNetwork::id(sta::Instance const*) const",
+    2
+  ],
+  [
+    "std::_Rb_tree_node<std::pair<psm::Node* const, unsigned long> >* std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, unsigned long>, std::_Select1st<std::pair<psm::Node* const, unsigned long> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > >::_M_copy<false, std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, unsigned long>, std::_Select1st<std::pair<psm::Node* const, unsigned long> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > >::_Alloc_node>(std::_Rb_tree_node<std::pair<psm::Node* const, unsigned long> >*, std::_Rb_tree_node_base*, std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, unsigned long>, std::_Select1st<std::pair<psm::Node* const, unsigned long> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > >::_Alloc_node&) [clone .isra.0]",
+    2
+  ],
+  [
+    "sta::MultiCyclePath::type() const",
+    2
+  ],
+  [
+    "void std::vector<Eigen::Triplet<double, int>, std::allocator<Eigen::Triplet<double, int> > >::_M_realloc_insert<unsigned long const&, unsigned long const&, double>(__gnu_cxx::__normal_iterator<Eigen::Triplet<double, int>*, std::vector<Eigen::Triplet<double, int>, std::allocator<Eigen::Triplet<double, int> > > >, unsigned long const&, unsigned long const&, double&&)",
+    2
+  ],
+  [
+    "psm::ITermNode::getTypeCompareInfo() const",
+    2
+  ],
+  [
+    "Eigen::internal::SparseLUImpl<double, int>::column_dfs(long, long, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, long, long&, Eigen::Ref<Eigen::Matrix<int, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Ref<Eigen::Matrix<int, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::internal::LU_GlobalLU_t<Eigen::Matrix<int, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >&)",
+    2
+  ],
+  [
+    "void Eigen::internal::LU_kernel_bmod<1>::run<Eigen::VectorBlock<Eigen::Matrix<double, -1, 1, 0, -1, 1>, -1>, Eigen::Matrix<double, -1, 1, 0, -1, 1>, Eigen::Matrix<int, -1, 1, 0, -1, 1> >(long, Eigen::VectorBlock<Eigen::Matrix<double, -1, 1, 0, -1, 1>, -1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, long&, long, long, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, long, long) [clone .constprop.0]",
+    2
+  ],
+  [
+    "fmt::v11::basic_appender<char> fmt::v11::detail::do_write_float<char, fmt::v11::basic_appender<char>, fmt::v11::detail::big_decimal_fp, fmt::v11::detail::digit_grouping<char> >(fmt::v11::basic_appender<char>, fmt::v11::detail::big_decimal_fp const&, fmt::v11::format_specs const&, fmt::v11::detail::float_specs, fmt::v11::detail::locale_ref)",
+    2
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > >, std::_Select1st<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<psm::Node* const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >, std::piecewise_construct_t const&, std::tuple<psm::Node* const&>&&, std::tuple<>&&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<psm::Node*>, bool> std::_Rb_tree<psm::Node*, psm::Node*, std::_Identity<psm::Node*>, psm::Node::Compare, std::allocator<psm::Node*> >::_M_insert_unique<psm::Node*>(psm::Node*&&)",
+    1
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    1
+  ],
+  [
+    "sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",
+    1
+  ],
+  [
+    "psm::IRSolver::buildNodeCurrentMap(sta::Scene*, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > >&) const",
+    1
+  ],
+  [
+    "odb::compare_by_id(odb::dbObject const*, odb::dbObject const*)",
+    1
+  ],
+  [
+    "Eigen::SparseMatrix<double, 0, int>& Eigen::SparseMatrix<double, 0, int>::operator=<Eigen::SparseMatrix<double, 1, int> >(Eigen::SparseMatrixBase<Eigen::SparseMatrix<double, 1, int> > const&) [clone .isra.0]",
+    1
+  ],
+  [
+    "void Eigen::SparseMatrix<double, 0, int>::reserveInnerVectors<Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<int>, Eigen::Matrix<int, -1, 1, 0, -1, 1> > >(Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<int>, Eigen::Matrix<int, -1, 1, 0, -1, 1> > const&)",
+    1
+  ],
+  [
+    "Eigen::SparseMatrix<double, 0, int>::operator=(Eigen::SparseMatrix<double, 0, int> const&) [clone .isra.0]",
+    1
+  ],
+  [
+    "void Eigen::internal::call_dense_assignment_loop<Eigen::Matrix<int, -1, 1, 0, -1, 1> >(Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar>, Eigen::Matrix<int, -1, 1, 0, -1, 1> > const&, Eigen::internal::assign_op<Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar, Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar> const&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "Eigen::internal::triangular_solve_vector<double, double, long, 1, 5, false, 0>::run(long, double const*, long, double*)",
+    1
+  ],
+  [
+    "Eigen::internal::gebp_kernel<double, double, long, Eigen::internal::blas_data_mapper<double, long, 0, 0, 1>, 4, 4, false, false>::operator()(Eigen::internal::blas_data_mapper<double, long, 0, 0, 1> const&, double const*, double const*, long, long, long, double, long, long, long, long) [clone .constprop.1]",
+    1
+  ],
+  [
+    "bool Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::_solve_impl<Eigen::Matrix<double, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >(Eigen::MatrixBase<Eigen::Matrix<double, -1, 1, 0, -1, 1> > const&, Eigen::MatrixBase<Eigen::Matrix<double, -1, 1, 0, -1, 1> >&) const [clone .isra.0]",
+    1
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    1
+  ],
+  [
+    "psm::LayerConnection::getResistance(std::map<odb::dbTechLayer*, double, odb::ODBPtrLess, std::allocator<std::pair<odb::dbTechLayer* const, double> > > const&) const",
+    1
+  ],
+  [
+    "psm::ViaConnection::getResistance(std::map<odb::dbTechLayer*, double, odb::ODBPtrLess, std::allocator<std::pair<odb::dbTechLayer* const, double> > > const&) const",
+    1
+  ],
+  [
+    "void fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)",
+    1
+  ],
+  [
+    "void fmt::v11::detail::buffer<char>::append<char>(char const*, char const*)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "fmt::v11::detail::dragonbox::get_cached_power(int)",
+    1
+  ],
+  [
+    "fmt::v11::vformat[abi:cxx11](fmt::v11::basic_string_view<char>, fmt::v11::basic_format_args<fmt::v11::context>)",
+    1
+  ],
+  [
+    "fmt::v11::basic_appender<char>::operator=(char) [clone .isra.0]",
+    1
+  ]
+]

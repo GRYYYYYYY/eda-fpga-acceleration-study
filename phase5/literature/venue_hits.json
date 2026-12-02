@@ -1,0 +1,513 @@
+[
+  {
+    "venue": "DAC",
+    "query": "power grid incremental verification voltage sensitivity branch conductance",
+    "url": "https://api.crossref.org/works?query.container-title=DAC&query.bibliographic=power+grid+incremental+verification+voltage+sensitivity+branch+conductance&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "hits": [
+      {
+        "title": [
+          "A static pattern-independent technique for power grid voltage integrity verification"
+        ],
+        "DOI": "10.1145/775859.775861",
+        "published": {
+          "date-parts": [
+            [
+              2003
+            ]
+          ]
+        },
+        "container-title": [
+          "Proceedings of the 40th conference on Design automation  - DAC '03"
+        ]
+      },
+      {
+        "title": [
+          "Fast vectorless power grid verification using maximum voltage drop location estimation"
+        ],
+        "DOI": "10.1109/aspdac.2014.6742998",
+        "published": {
+          "date-parts": [
+            [
+              2014,
+              1
+            ]
+          ]
+        },
+        "container-title": [
+          "2014 19th Asia and South Pacific Design Automation Conference (ASP-DAC)"
+        ]
+      },
+      {
+        "title": [
+          "Power grid simulation via efficient sampling-based sensitivity analysis and hierarchical symbolic relaxation"
+        ],
+        "DOI": "10.1145/1065579.1065753",
+        "published": {
+          "date-parts": [
+            [
+              2005
+            ]
+          ]
+        },
+        "container-title": [
+          "Proceedings of the 42nd annual conference on Design automation  - DAC '05"
+        ]
+      },
+      {
+        "title": [
+          "Efficient simulation-based optimization of power grid with on-chip voltage regulator"
+        ],
+        "DOI": "10.1109/aspdac.2014.6742946",
+        "published": {
+          "date-parts": [
+            [
+              2014,
+              1
+            ]
+          ]
+        },
+        "container-title": [
+          "2014 19th Asia and South Pacific Design Automation Conference (ASP-DAC)"
+        ]
+      },
+      {
+        "title": [
+          "A multilevel &amp;#x210C;-matrix-based approximate matrix inversion algorithm for vectorless power grid verification"
+        ],
+        "DOI": "10.1109/aspdac.2013.6509590",
+        "published": {
+          "date-parts": [
+            [
+              2013,
+              1
+            ]
+          ]
+        },
+        "container-title": [
+          "2013 18th Asia and South Pacific Design Automation Conference (ASP-DAC)"
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "ICCAD",
+    "query": "power grid ECO analysis structure pruning sparse solver",
+    "url": "https://api.crossref.org/works?query.container-title=ICCAD&query.bibliographic=power+grid+ECO+analysis+structure+pruning+sparse+solver&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "hits": [
+      {
+        "title": [
+          "pGRASS-Solver: A Parallel Iterative Solver for Scalable Power Grid Analysis Based on Graph Spectral Sparsification"
+        ],
+        "DOI": "10.1109/iccad51958.2021.9643489",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              11,
+              1
+            ]
+          ]
+        },
+        "container-title": [
+          "2021 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+        ]
+      },
+      {
+        "title": [
+          "Fast poisson solver preconditioned method for robust power grid analysis"
+        ],
+        "DOI": "10.1109/iccad.2011.6105381",
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              11
+            ]
+          ]
+        },
+        "container-title": [
+          "2011 IEEE/ACM International Conference on Computer-Aided Design (ICCAD)"
+        ]
+      },
+      {
+        "title": [
+          "Parallel power grid analysis using preconditioned GMRES solver on CPU-GPU platforms"
+        ],
+        "DOI": "10.1109/iccad.2013.6691171",
+        "published": {
+          "date-parts": [
+            [
+              2013,
+              11
+            ]
+          ]
+        },
+        "container-title": [
+          "2013 IEEE/ACM International Conference on Computer-Aided Design (ICCAD)"
+        ]
+      },
+      {
+        "title": [
+          "Session 6D: New Methods in Power Grid Analysis"
+        ],
+        "DOI": "10.1109/iccad.2004.1382624",
+        "published": {
+          "date-parts": [
+            [
+              2004
+            ]
+          ]
+        },
+        "container-title": [
+          "IEEE/ACM International Conference on Computer Aided Design 2004 ICCAD-2004 ICCAD-04"
+        ]
+      },
+      {
+        "title": [
+          "Power grid correction using sensitivity analysis"
+        ],
+        "DOI": "10.1109/iccad.2010.5653903",
+        "published": {
+          "date-parts": [
+            [
+              2010,
+              11
+            ]
+          ]
+        },
+        "container-title": [
+          "2010 IEEE/ACM International Conference on Computer-Aided Design (ICCAD)"
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "Design Automation and Test in Europe",
+    "query": "crosstalk aggressor timing windows propagation capacitance extraction",
+    "url": "https://api.crossref.org/works?query.container-title=Design+Automation+and+Test+in+Europe&query.bibliographic=crosstalk+aggressor+timing+windows+propagation+capacitance+extraction&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Asia and South Pacific Design Automation Conference",
+    "query": "clock tree skew buffer timing optimization",
+    "url": "https://api.crossref.org/works?query.container-title=Asia+and+South+Pacific+Design+Automation+Conference&query.bibliographic=clock+tree+skew+buffer+timing+optimization&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Physical Design",
+    "query": "congestion routing track assignment cost GPU incremental repair",
+    "url": "https://api.crossref.org/works?query.container-title=International+Symposium+on+Physical+Design&query.bibliographic=congestion+routing+track+assignment+cost+GPU+incremental+repair&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Field-Programmable Gate Arrays",
+    "query": "spatial joins geometry circuit simulation sparse graph acceleration",
+    "url": "https://api.crossref.org/works?query.container-title=International+Symposium+on+Field-Programmable+Gate+Arrays&query.bibliographic=spatial+joins+geometry+circuit+simulation+sparse+graph+acceleration&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field-Programmable Custom Computing Machines",
+    "query": "sparse triangular solve FPGA scientific computing",
+    "url": "https://api.crossref.org/works?query.container-title=Field-Programmable+Custom+Computing+Machines&query.bibliographic=sparse+triangular+solve+FPGA+scientific+computing&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field Programmable Logic and Applications",
+    "query": "power estimation FPGA activity simulation accelerated",
+    "url": "https://api.crossref.org/works?query.container-title=Field+Programmable+Logic+and+Applications&query.bibliographic=power+estimation+FPGA+activity+simulation+accelerated&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "hits": [
+      {
+        "title": [
+          "PrEsto: An FPGA-accelerated Power Estimation Methodology for Complex Systems"
+        ],
+        "DOI": "10.1109/fpl.2010.69",
+        "published": {
+          "date-parts": [
+            [
+              2010,
+              8
+            ]
+          ]
+        },
+        "container-title": [
+          "2010 International Conference on Field Programmable Logic and Applications"
+        ]
+      },
+      {
+        "title": [
+          "Demo: Event-Based Motion Estimation via FPGA-Accelerated Contrast Maximization"
+        ],
+        "DOI": "10.23919/fplcps00026.2026.00080",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "container-title": [
+          "2026 36th International Conference on Field-Programmable Logic and Applications (FPL)"
+        ]
+      },
+      {
+        "title": [
+          "FPGA Accelerated FPGA Placement"
+        ],
+        "DOI": "10.1109/fpl.2019.00070",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              9
+            ]
+          ]
+        },
+        "container-title": [
+          "2019 29th International Conference on Field Programmable Logic and Applications (FPL)"
+        ]
+      },
+      {
+        "title": [
+          "A Power Estimation Model for an FPGA-Based Softcore Processor"
+        ],
+        "DOI": "10.1109/fpl.2007.4380643",
+        "published": {
+          "date-parts": [
+            [
+              2007,
+              8
+            ]
+          ]
+        },
+        "container-title": [
+          "2007 International Conference on Field Programmable Logic and Applications"
+        ]
+      },
+      {
+        "title": [
+          "Fast RTL Power Estimation for FPGA Designs"
+        ],
+        "DOI": "10.1109/fpl.2011.68",
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              9
+            ]
+          ]
+        },
+        "container-title": [
+          "2011 21st International Conference on Field Programmable Logic and Applications"
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "query": "electromigration thermal sparse matrix power grid analysis",
+    "url": "https://api.crossref.org/works?query.container-title=IEEE+Transactions+on+Computer-Aided+Design+of+Integrated+Circuits+and+Systems&query.bibliographic=electromigration+thermal+sparse+matrix+power+grid+analysis&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "query": "technology mapping logic optimization circuit partitioning",
+    "url": "https://api.crossref.org/works?query.container-title=ACM+Transactions+on+Design+Automation+of+Electronic+Systems&query.bibliographic=technology+mapping+logic+optimization+circuit+partitioning&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "hits": [
+      {
+        "title": [
+          "Timing Optimization in Sequential Circuit by Exploiting Clock-Gating Logic"
+        ],
+        "DOI": "10.1145/2159542.2159548",
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              4
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ]
+      },
+      {
+        "title": [
+          "Technology mapping algorithms for domino logic"
+        ],
+        "DOI": "10.1145/544536.544541",
+        "published": {
+          "date-parts": [
+            [
+              2002,
+              4
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ]
+      },
+      {
+        "title": [
+          "Circuit optimization techniques to mitigate the effects of soft errors in combinational logic"
+        ],
+        "DOI": "10.1145/1640457.1640462",
+        "published": {
+          "date-parts": [
+            [
+              2009,
+              12
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ]
+      },
+      {
+        "title": [
+          "Nanometer MOSFET Effects on the Minimum-Energy Point of Sub-45nm Subthreshold Logic---Mitigation at Technology and Circuit Levels"
+        ],
+        "DOI": "10.1145/1870109.1870111",
+        "published": {
+          "date-parts": [
+            [
+              2010,
+              11
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ]
+      },
+      {
+        "title": [
+          "Power optimization of technology-dependent circuits based on symbolic computation of logic implications"
+        ],
+        "DOI": "10.1145/348019.348028",
+        "published": {
+          "date-parts": [
+            [
+              2000,
+              7
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+    "query": "sparse matrix dataflow FPGA graph processing",
+    "url": "https://api.crossref.org/works?query.container-title=ACM+Transactions+on+Reconfigurable+Technology+and+Systems&query.bibliographic=sparse+matrix+dataflow+FPGA+graph+processing&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "hits": [
+      {
+        "title": [
+          "GraVF-M"
+        ],
+        "DOI": "10.1145/3357596",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              11,
+              21
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Reconfigurable Technology and Systems"
+        ]
+      },
+      {
+        "title": [
+          "FPGA-Based Sparse Matrix Multiplication Accelerators: From State-of-the-Art to Future Opportunities"
+        ],
+        "DOI": "10.1145/3687480",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              11,
+              18
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Reconfigurable Technology and Systems"
+        ]
+      },
+      {
+        "title": [
+          "Accelerating Recommender Model ETL with a Streaming FPGA\u2013GPU Dataflow"
+        ],
+        "DOI": "10.1145/3871842",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              23
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Reconfigurable Technology and Systems"
+        ]
+      },
+      {
+        "title": [
+          "Streamlined Dataflow FPGA Architectures for Echo State Neural Networks in Time-Series Prediction and Classification Applications"
+        ],
+        "DOI": "10.1145/3811539",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              8
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Reconfigurable Technology and Systems"
+        ]
+      },
+      {
+        "title": [
+          "SPDFA: A Novel Dataflow Fusion Sparse Deep Neural Network Accelerator"
+        ],
+        "DOI": "10.1145/3737462",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8,
+              18
+            ]
+          ]
+        },
+        "container-title": [
+          "ACM Transactions on Reconfigurable Technology and Systems"
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "ACM SIGMOD",
+    "query": "temporal interval join spatial sweep",
+    "url": "https://api.crossref.org/works?query.container-title=ACM+SIGMOD&query.bibliographic=temporal+interval+join+spatial+sweep&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "SIAM Journal on Matrix Analysis and Applications",
+    "query": "sparse factor update downdate iterative refinement",
+    "url": "https://api.crossref.org/works?query.container-title=SIAM+Journal+on+Matrix+Analysis+and+Applications&query.bibliographic=sparse+factor+update+downdate+iterative+refinement&filter=until-pub-date%3A2026-12-02&rows=5&select=title%2CDOI%2Cpublished%2Ccontainer-title",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

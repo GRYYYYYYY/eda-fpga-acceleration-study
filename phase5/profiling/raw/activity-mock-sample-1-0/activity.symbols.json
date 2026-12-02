@@ -1,0 +1,70 @@
+[
+  [
+    "libc.so.6",
+    19
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    4
+  ],
+  [
+    "sta::VcdParse::getToken[abi:cxx11]()",
+    4
+  ],
+  [
+    "odb::dbModule::findModInst(char const*) const",
+    3
+  ],
+  [
+    "sta::VcdParse::parseVar()",
+    3
+  ],
+  [
+    "sta::VcdCountReader::addVarPin(std::basic_string_view<char, std::char_traits<char> >, std::basic_string_view<char, std::char_traits<char> >, unsigned long, unsigned long)",
+    2
+  ],
+  [
+    "_init",
+    2
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",
+    2
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::push_back(char)",
+    2
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append(char const*, unsigned long)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",
+    1
+  ],
+  [
+    "std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::push_back(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "sta::dbNetwork::getDbNwkObjectId(odb::dbObject const*) const",
+    1
+  ],
+  [
+    "std::__detail::_Map_base<sta::Pin const*, std::pair<sta::Pin const* const, sta::PwrActivity>, std::allocator<std::pair<sta::Pin const* const, sta::PwrActivity> >, std::__detail::_Select1st, std::equal_to<sta::Pin const*>, std::hash<sta::Pin const*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](sta::Pin const* const&)",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<sta::Pin const*>, bool> std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, std::less<sta::Pin const*>, std::allocator<sta::Pin const*> >::_M_insert_unique<sta::Pin const*>(sta::Pin const*&&)",
+    1
+  ]
+]

@@ -1,0 +1,102 @@
+[
+  [
+    "grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)",
+    101
+  ],
+  [
+    "grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)::{lambda(int, int, int, int, bool, bool, int)#2}::operator()(int, int, int, int, bool, bool, int) const",
+    91
+  ],
+  [
+    "libc.so.6",
+    20
+  ],
+  [
+    "grt::updateHeap(std::vector<double*, std::allocator<double*> >&, int)",
+    17
+  ],
+  [
+    "grt::FastRouteCore::getCost(int, bool, grt::CostParams const&)",
+    11
+  ],
+  [
+    "grt::Graph2D::getUsageRedV(int, int) const",
+    9
+  ],
+  [
+    "grt::Graph2D::getLastUsageV(int, int) const",
+    7
+  ],
+  [
+    "grt::Graph2D::getUsageRedH(int, int) const",
+    7
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<std::pair<int, int> >, bool> std::_Rb_tree<std::pair<int, int>, std::pair<int, int>, std::_Identity<std::pair<int, int> >, std::less<std::pair<int, int> >, std::allocator<std::pair<int, int> > >::_M_insert_unique<std::pair<int, int> >(std::pair<int, int>&&)",
+    6
+  ],
+  [
+    "grt::Graph2D::getLastUsageH(int, int) const",
+    6
+  ],
+  [
+    "grt::FastRouteCore::setupHeap(int, int, std::vector<double*, std::allocator<double*> >&, std::vector<double*, std::allocator<double*> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, int, int, int, int)",
+    4
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    2
+  ],
+  [
+    "double*& std::vector<double*, std::allocator<double*> >::emplace_back<double*>(double*&&) [clone .isra.0]",
+    2
+  ],
+  [
+    "grt::Graph2D::updateUsageV(int, int, grt::FrNet*, int)",
+    2
+  ],
+  [
+    "grt::FastRouteCore::netedgeOrderDec(int, std::vector<grt::OrderNetEdge, std::allocator<grt::OrderNetEdge> >&)",
+    2
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<int const, std::vector<odb::Rect, std::allocator<odb::Rect> > > > std::_Rb_tree<int, std::pair<int const, std::vector<odb::Rect, std::allocator<odb::Rect> > >, std::_Select1st<std::pair<int const, std::vector<odb::Rect, std::allocator<odb::Rect> > > >, std::less<int>, std::allocator<std::pair<int const, std::vector<odb::Rect, std::allocator<odb::Rect> > > > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<int&&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<int const, std::vector<odb::Rect, std::allocator<odb::Rect> > > >, std::piecewise_construct_t const&, std::tuple<int&&>&&, std::tuple<>&&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "void std::__merge_adaptive<int*, long, int*, __gnu_cxx::__ops::_Iter_comp_iter<pdr::get_nearest_neighbors(std::vector<odb::Point, std::allocator<odb::Point> > const&)::{lambda(int, int)#1}> >(int*, int*, int*, long, long, int*, long, __gnu_cxx::__ops::_Iter_comp_iter<pdr::get_nearest_neighbors(std::vector<odb::Point, std::allocator<odb::Point> > const&)::{lambda(int, int)#1}>)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::routeMonotonic(int, int, boost::multi_array<double, 2ul, std::allocator<double> >&, boost::multi_array<double, 2ul, std::allocator<double> >&, int, int)",
+    1
+  ],
+  [
+    "libm.so.6",
+    1
+  ],
+  [
+    "grt::FastRouteCore::updateRouteType1(int, std::vector<grt::TreeNode, std::allocator<grt::TreeNode> > const&, int, int, int, int, int, std::vector<grt::TreeEdge, std::allocator<grt::TreeEdge> >&, int, int)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::StNetOrder()",
+    1
+  ],
+  [
+    "grt::FastRouteCore::getOverflow2Dmaze(int*, int*)",
+    1
+  ],
+  [
+    "__gnu_cxx::new_allocator<int>::allocate(unsigned long, void const*) [clone .constprop.0]",
+    1
+  ],
+  [
+    "grt::FastRouteCore::assignEdge(int, int, bool)",
+    1
+  ],
+  [
+    "grt::FastRouteCore::updateDbCongestion(int, int) [clone .part.0]",
+    1
+  ]
+]

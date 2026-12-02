@@ -1,0 +1,4 @@
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp: In function ‘void hit(int, siginfo_t*, void*)’:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/profiling/scripts/probe.cpp:17:11: warning: ‘++’ expression of ‘volatile’-qualified type is deprecated [-Wvolatile]
+   17 |         ++count;
+      |           ^~~~~

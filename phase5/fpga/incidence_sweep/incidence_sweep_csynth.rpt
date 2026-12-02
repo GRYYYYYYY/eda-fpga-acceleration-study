@@ -1,0 +1,349 @@
+
+
+================================================================
+== Vitis HLS Report for 'incidence_sweep'
+================================================================
+* Date:           Wed Dec  2 15:11:49 2026
+
+* Version:        2022.2 (Build 3670227 on Oct 13 2022)
+* Project:        incidence_sweep
+* Solution:       solution (Vivado IP Flow Target)
+* Product family: virtexuplus
+* Target device:  xcu280-fsvh2892-2L-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  3.410 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |                                                     |                                          |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+        |                       Instance                      |                  Module                  |   min   |   max   |    min    |    max    | min | max |   Type  |
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |grp_incidence_sweep_Pipeline_VITIS_LOOP_9_1_fu_537   |incidence_sweep_Pipeline_VITIS_LOOP_9_1   |      514|      514|   2.570 us|   2.570 us|  514|  514|       no|
+        |grp_incidence_sweep_Pipeline_VITIS_LOOP_22_4_fu_575  |incidence_sweep_Pipeline_VITIS_LOOP_22_4  |        3|       12|  15.000 ns|  60.000 ns|    3|   12|       no|
+        |grp_incidence_sweep_Pipeline_VITIS_LOOP_32_6_fu_583  |incidence_sweep_Pipeline_VITIS_LOOP_32_6  |        2|       11|  10.000 ns|  55.000 ns|    2|   11|       no|
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_17_3  |        ?|        ?|   11 ~ 22|          -|          -|     ?|        no|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|     1396|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |        -|     -|      254|      583|    -|
+|Memory               |       18|     -|        0|        0|    0|
+|Multiplexer          |        -|     -|        -|     1292|    -|
+|Register             |        -|     -|      859|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |       18|     0|     1113|     3271|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1344|  3008|   869120|   434560|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |        1|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4032|  9024|  2607360|  1303680|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |       ~0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------------+------------------------------------------+---------+----+-----+-----+-----+
+    |                       Instance                      |                  Module                  | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-----------------------------------------------------+------------------------------------------+---------+----+-----+-----+-----+
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_22_4_fu_575  |incidence_sweep_Pipeline_VITIS_LOOP_22_4  |        0|   0|  175|  286|    0|
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_32_6_fu_583  |incidence_sweep_Pipeline_VITIS_LOOP_32_6  |        0|   0|   67|  177|    0|
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_9_1_fu_537   |incidence_sweep_Pipeline_VITIS_LOOP_9_1   |        0|   0|   12|   55|    0|
+    |mux_164_32_1_1_U25                                   |mux_164_32_1_1                            |        0|   0|    0|   65|    0|
+    +-----------------------------------------------------+------------------------------------------+---------+----+-----+-----+-----+
+    |Total                                                |                                          |        0|   0|  254|  583|    0|
+    +-----------------------------------------------------+------------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +-----------------------------------------------------------+---------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |                           Memory                          |                                Module                               | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +-----------------------------------------------------------+---------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |coarse_U                                                   |coarse_RAM_AUTO_1R1W                                                 |        2|  0|   0|    0|   513|   32|     1|        16416|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_U    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_U  |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_15_U                    |incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|   32|     1|        16384|
+    +-----------------------------------------------------------+---------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total                                                      |                                                                     |       18|  0|   0|    0|  8705|  544|    17|       278560|
+    +-----------------------------------------------------------+---------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +------------------------+----------+----+---+----+------------+------------+
+    |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------+----------+----+---+----+------------+------------+
+    |add_ln17_fu_614_p2      |         +|   0|  0|  38|          31|           1|
+    |add_ln21_fu_749_p2      |         +|   0|  0|  39|          32|          32|
+    |count_10_fu_824_p2      |         +|   0|  0|  39|          32|          32|
+    |count_12_fu_843_p2      |         +|   0|  0|  39|          32|          32|
+    |count_14_fu_859_p2      |         +|   0|  0|  39|          32|          32|
+    |count_16_fu_873_p2      |         +|   0|  0|  39|          32|          32|
+    |count_18_fu_891_p2      |         +|   0|  0|  39|          32|          32|
+    |count_20_fu_907_p2      |         +|   0|  0|  39|          32|          32|
+    |count_22_fu_926_p2      |         +|   0|  0|  39|          32|          32|
+    |count_24_fu_945_p2      |         +|   0|  0|  39|          32|          32|
+    |count_26_fu_961_p2      |         +|   0|  0|  39|          32|          32|
+    |count_28_fu_980_p2      |         +|   0|  0|  39|          32|          32|
+    |count_2_fu_765_p2       |         +|   0|  0|  39|          32|          32|
+    |count_30_fu_999_p2      |         +|   0|  0|  39|          32|          32|
+    |count_4_fu_777_p2       |         +|   0|  0|  39|          32|          32|
+    |count_6_fu_795_p2       |         +|   0|  0|  39|          32|          32|
+    |count_8_fu_806_p2       |         +|   0|  0|  39|          32|          32|
+    |delta_fu_660_p2         |         +|   0|  0|  10|           3|           2|
+    |i_fu_754_p2             |         +|   0|  0|  34|          27|           1|
+    |output_1_fu_1037_p2     |         +|   0|  0|  39|          32|           1|
+    |icmp_ln17_fu_609_p2     |      icmp|   0|  0|  20|          32|          32|
+    |icmp_ln20_fu_670_p2     |      icmp|   0|  0|   8|           3|           1|
+    |icmp_ln30_10_fu_940_p2  |      icmp|   0|  0|   9|           4|           4|
+    |icmp_ln30_11_fu_956_p2  |      icmp|   0|  0|   9|           4|           4|
+    |icmp_ln30_12_fu_975_p2  |      icmp|   0|  0|   9|           4|           3|
+    |icmp_ln30_13_fu_994_p2  |      icmp|   0|  0|   9|           4|           2|
+    |icmp_ln30_1_fu_685_p2   |      icmp|   0|  0|   8|           3|           1|
+    |icmp_ln30_2_fu_790_p2   |      icmp|   0|  0|   9|           4|           2|
+    |icmp_ln30_3_fu_700_p2   |      icmp|   0|  0|   8|           2|           1|
+    |icmp_ln30_4_fu_819_p2   |      icmp|   0|  0|   9|           4|           3|
+    |icmp_ln30_5_fu_838_p2   |      icmp|   0|  0|   9|           4|           3|
+    |icmp_ln30_6_fu_854_p2   |      icmp|   0|  0|   9|           4|           3|
+    |icmp_ln30_7_fu_886_p2   |      icmp|   0|  0|   9|           4|           5|
+    |icmp_ln30_8_fu_902_p2   |      icmp|   0|  0|   9|           4|           4|
+    |icmp_ln30_9_fu_921_p2   |      icmp|   0|  0|   9|           4|           4|
+    |icmp_ln30_fu_760_p2     |      icmp|   0|  0|   9|           4|           1|
+    |icmp_ln36_fu_1026_p2    |      icmp|   0|  0|  19|          31|           1|
+    |count_11_fu_830_p3      |    select|   0|  0|  32|           1|          32|
+    |count_13_fu_847_p3      |    select|   0|  0|  32|           1|          32|
+    |count_15_fu_865_p3      |    select|   0|  0|  32|           1|          32|
+    |count_17_fu_879_p3      |    select|   0|  0|  32|           1|          32|
+    |count_19_fu_895_p3      |    select|   0|  0|  32|           1|          32|
+    |count_21_fu_913_p3      |    select|   0|  0|  32|           1|          32|
+    |count_23_fu_932_p3      |    select|   0|  0|  32|           1|          32|
+    |count_25_fu_949_p3      |    select|   0|  0|  32|           1|          32|
+    |count_27_fu_967_p3      |    select|   0|  0|  32|           1|          32|
+    |count_29_fu_986_p3      |    select|   0|  0|  32|           1|          32|
+    |count_31_fu_1003_p3     |    select|   0|  0|  32|           1|          32|
+    |count_3_fu_770_p3       |    select|   0|  0|  32|           1|          32|
+    |count_5_fu_783_p3       |    select|   0|  0|  32|           1|          32|
+    |count_7_fu_799_p3       |    select|   0|  0|  32|           1|          32|
+    |count_9_fu_812_p3       |    select|   0|  0|  32|           1|          32|
+    +------------------------+----------+----+---+----+------------+------------+
+    |Total                   |          |   0|  0|1396|         739|        1071|
+    +------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------------------------------------------------+----+-----------+-----+-----------+
+    |                               Name                               | LUT| Input Size| Bits| Total Bits|
+    +------------------------------------------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                                                         |  91|         19|    1|         19|
+    |coarse_address0                                                   |  26|          5|   10|         50|
+    |coarse_ce0                                                        |  26|          5|    1|          5|
+    |coarse_ce1                                                        |   9|          2|    1|          2|
+    |coarse_d0                                                         |  20|          4|   32|        128|
+    |coarse_we0                                                        |  20|          4|    1|          4|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_address0  |  26|          5|    9|         45|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_ce0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_d0        |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_we0       |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_address0    |  20|          4|    9|         36|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_ce0         |  14|          3|    1|          3|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_d0          |  14|          3|   32|         96|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_we0         |  14|          3|    1|          3|
+    |k_fu_156                                                          |   9|          2|   31|         62|
+    |output_fu_160                                                     |   9|          2|   32|         64|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_we0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_we0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_we0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_we0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_we0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_15_address0                    |  26|          5|    9|         45|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_15_ce0                         |  14|          3|    1|          3|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_15_d0                          |  14|          3|   32|         96|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_15_we0                         |  14|          3|    1|          3|
+    +------------------------------------------------------------------+----+-----------+-----+-----------+
+    |Total                                                             |1292|        266|  797|       2677|
+    +------------------------------------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                                     Name                                                    | FF | LUT| Bits| Const Bits|
+    +-------------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |add_ln17_reg_1089                                                                                            |  31|   0|   31|          0|
+    |add_ln21_reg_1304                                                                                            |  32|   0|   32|          0|
+    |ap_CS_fsm                                                                                                    |  18|   0|   18|          0|
+    |code_reg_1099                                                                                                |  32|   0|   32|          0|
+    |count_11_reg_1355                                                                                            |  32|   0|   32|          0|
+    |count_17_reg_1381                                                                                            |  32|   0|   32|          0|
+    |count_23_reg_1407                                                                                            |  32|   0|   32|          0|
+    |count_29_reg_1433                                                                                            |  32|   0|   32|          0|
+    |count_31_reg_1449                                                                                            |  32|   0|   32|          0|
+    |count_5_reg_1329                                                                                             |  32|   0|   32|          0|
+    |count_reg_1192                                                                                               |  32|   0|   32|          0|
+    |delta_reg_1178                                                                                               |   3|   0|    3|          0|
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_22_4_fu_575_ap_start_reg                                             |   1|   0|    1|          0|
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_32_6_fu_583_ap_start_reg                                             |   1|   0|    1|          0|
+    |grp_incidence_sweep_Pipeline_VITIS_LOOP_9_1_fu_537_ap_start_reg                                              |   1|   0|    1|          0|
+    |i_5_reg_1128                                                                                                 |  26|   0|   26|          0|
+    |i_reg_1324                                                                                                   |  27|   0|   27|          0|
+    |icmp_ln20_reg_1188                                                                                           |   1|   0|    1|          0|
+    |icmp_ln30_13_reg_1439                                                                                        |   1|   0|    1|          0|
+    |icmp_ln30_1_reg_1279                                                                                         |   1|   0|    1|          0|
+    |icmp_ln30_3_reg_1294                                                                                         |   1|   0|    1|          0|
+    |idxprom46_reg_1134                                                                                           |  26|   0|   64|         38|
+    |incidence_mulmulsweep_int_const_unsigned_char_int_bool_fine_addr_1_reg_1269                                  |   9|   0|    9|          0|
+    |incidence_mulmulsweep_int_const_unsigned_char_int_bool_fine_l_unsigned_int128_signed_char_double_1_reg_1413  |  32|   0|   32|          0|
+    |incidence_mulmulsweep_int_const_unsigned_char_int_bool_fine_load_1_reg_1444                                  |  32|   0|   32|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_1_addr_1_reg_1199                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_2_addr_1_reg_1204                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_addr_1_reg_1209                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_3_load_1_reg_1335                                      |  32|   0|   32|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_4_addr_1_reg_1214                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_5_addr_1_reg_1219                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_addr_1_reg_1224                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_6_load_1_reg_1361                                      |  32|   0|   32|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_7_addr_1_reg_1229                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_8_addr_1_reg_1234                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_addr_1_reg_1239                                      |   9|   0|    9|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_9_load_1_reg_1387                                      |  32|   0|   32|          0|
+    |incidence_sweep_int_const_unsigned_char_int_bool_fine_addr_reg_1168                                          |   9|   0|    9|          0|
+    |k_fu_156                                                                                                     |  31|   0|   31|          0|
+    |output_fu_160                                                                                                |  32|   0|   32|          0|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_10_addr_1_reg_1244                                                        |   9|   0|    9|          0|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_11_addr_1_reg_1249                                                        |   9|   0|    9|          0|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_12_addr_1_reg_1254                                                        |   9|   0|    9|          0|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_13_addr_1_reg_1259                                                        |   9|   0|    9|          0|
+    |p_ZZ15incidence_sweepPKiPhibE4fine_14_addr_1_reg_1264                                                        |   9|   0|    9|          0|
+    |sext_ln19_reg_1183                                                                                           |  32|   0|   32|          0|
+    |sext_ln32_reg_1173                                                                                           |  27|   0|   27|          0|
+    |tmp_3_reg_1299                                                                                               |   1|   0|    1|          0|
+    |trunc_ln18_3_reg_1111                                                                                        |   4|   0|    4|          0|
+    |trunc_ln18_reg_1106                                                                                          |   2|   0|    2|          0|
+    +-------------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                                                        | 859|   0|  897|         38|
+    +-------------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------+-----+-----+------------+-----------------+--------------+
+|    RTL Ports   | Dir | Bits|  Protocol  |  Source Object  |    C Type    |
++----------------+-----+-----+------------+-----------------+--------------+
+|ap_clk          |   in|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|ap_rst          |   in|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|ap_start        |   in|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|ap_done         |  out|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|ap_idle         |  out|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|ap_ready        |  out|    1|  ap_ctrl_hs|  incidence_sweep|  return value|
+|codes_address0  |  out|   12|   ap_memory|            codes|         array|
+|codes_ce0       |  out|    1|   ap_memory|            codes|         array|
+|codes_q0        |   in|   32|   ap_memory|            codes|         array|
+|flags_address0  |  out|   12|   ap_memory|            flags|         array|
+|flags_ce0       |  out|    1|   ap_memory|            flags|         array|
+|flags_we0       |  out|    1|   ap_memory|            flags|         array|
+|flags_d0        |  out|    8|   ap_memory|            flags|         array|
+|n               |   in|   32|     ap_none|                n|        scalar|
+|reset           |   in|    1|     ap_none|            reset|        scalar|
++----------------+-----+-----+------------+-----------------+--------------+
+

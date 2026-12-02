@@ -1,0 +1,142 @@
+[
+  [
+    "libc.so.6",
+    39
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    12
+  ],
+  [
+    "DefParser::defrData::sublex(DefParser::YYSTYPE*)",
+    5
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    4
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    4
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    2
+  ],
+  [
+    "_init",
+    2
+  ],
+  [
+    "odb::definSNet::connect_all(odb::dbNet*, char const*)",
+    2
+  ],
+  [
+    "odb::dbNetITermItr::reverse(odb::dbObject*)",
+    2
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::find(char const*)",
+    2
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    2
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    2
+  ],
+  [
+    "odb::dbTable<odb::_dbInst, 128u>::create()",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::growTable()",
+    1
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "std::_Rb_tree<char const*, std::pair<char const* const, int>, std::_Select1st<std::pair<char const* const, int> >, DefParser::defCompareCStrings, std::allocator<std::pair<char const* const, int> > >::find(char const* const&) const",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbSBox, 128u>::create()",
+    1
+  ],
+  [
+    "DefParser::defrData::GETC()",
+    1
+  ],
+  [
+    "odb::definReader::netCallback(DefParser::defrCallbackType_e, DefParser::defiNet*, void*)",
+    1
+  ],
+  [
+    "odb::dbInst::getITerm(odb::dbMTerm*)",
+    1
+  ],
+  [
+    "DefParser::defrData::defyylex(DefParser::YYSTYPE*)",
+    1
+  ],
+  [
+    "void boost::polygon::line_intersection<int>::validate_scan<__gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > > >(std::vector<std::set<boost::polygon::point_data<int>, std::less<boost::polygon::point_data<int> >, std::allocator<boost::polygon::point_data<int> > >, std::allocator<std::set<boost::polygon::point_data<int>, std::less<boost::polygon::point_data<int> >, std::allocator<boost::polygon::point_data<int> > > > >&, __gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > >, __gnu_cxx::__normal_iterator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>*, std::vector<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int>, std::allocator<std::pair<std::pair<boost::polygon::point_data<int>, boost::polygon::point_data<int> >, int> > > >, int)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::clear()",
+    1
+  ],
+  [
+    "libz.so.1.3.1",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(signed char, sta::LibertyParse::symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::readCell(sta::LibertyCell*, sta::LibertyGroup const*)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr(unsigned long, unsigned long) const",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::readInternalPowerGroups(sta::LibertyCell*, std::vector<sta::LibertyPort*, std::allocator<sta::LibertyPort*> > const&, sta::LibertyGroup const*)",
+    1
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append(char const*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::makeTableAxis(sta::LibertyGroup const*, std::basic_string_view<char, std::char_traits<char> >, std::shared_ptr<sta::TableAxis>)",
+    1
+  ],
+  [
+    "libtcl8.6.so",
+    1
+  ]
+]

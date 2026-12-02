@@ -1,0 +1,7 @@
+# Three opportunities at different evidence levels
+
+1. **Answer voltage-limit queries directly after a physical rail edit.** A persistent CPU factor and branch bounds can avoid calculating a voltage field the user has not requested. One actual via deletion moved 40,052 voltages by more than 10 nV with zero 20 mV flag changes. A fixed current override changed 1,997 flags. These outcomes need different treatment. IBM PG2 rejected every simple screen in the sampled set. This is the only direction selected for the next detailed stage.
+2. **Share PDN geometry incidence across node protection, simplification and electrical assembly.** Cold construction is measurable and larger than the numerical solve on Nangate AES. All native flags matched on four captures. CPU indexing beats the tested FPGA partition once ordering cost is included. A fused representation merits a later source/profile check if it can remove multiple passes.
+3. **Batch electrical response evaluation inside physical optimization.** Root-finding, table evaluations and net/database access appear in the measured AES repair loop. The unresolved question is whether enough evaluations share a valid snapshot before a resize or buffer insertion invalidates the load. Establish candidate traces and compare actual final slew/timing before building hardware.
+
+[Dimension scores and nearest publications](../10_CANDIDATE_RANKING.md) · [Decision](PHASE5_FINAL_DECISION.md)

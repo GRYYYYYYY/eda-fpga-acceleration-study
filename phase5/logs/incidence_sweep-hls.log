@@ -1,0 +1,263 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2022.2 (64-bit)
+  **** SW Build 3670227 on Oct 13 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'root' on host 'fpgaacc-1--5e8de292dbd1-mfvkfirjde' (Linux_x86_64 version 5.15.0-119-generic) on Wed Dec 02 15:11:28 UTC 2026
+INFO: [HLS 200-10] On os Ubuntu 22.04.4 LTS
+INFO: [HLS 200-10] In directory '/tmp/phase5-hls-enclosed'
+Sourcing Tcl script '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/flow.tcl'
+INFO: [HLS 200-1510] Running: open_project incidence_sweep 
+INFO: [HLS 200-10] Creating and opening project '/tmp/phase5-hls-enclosed/incidence_sweep'.
+INFO: [HLS 200-1510] Running: set_top incidence_sweep 
+INFO: [HLS 200-1510] Running: add_files /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp 
+INFO: [HLS 200-10] Adding design file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/results/sweep.txt 
+INFO: [HLS 200-10] Adding test bench file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/results/sweep.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/check.cpp -cflags -std=c++14 -DGEOMETRY 
+INFO: [HLS 200-10] Adding test bench file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/check.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution '/tmp/phase5-hls-enclosed/incidence_sweep/solution'.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.2;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vivado' configuration: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xcu280-fsvh2892-2L-e 
+INFO: [HLS 200-1611] Setting target device to 'xcu280-fsvh2892-2L-e'
+INFO: [HLS 200-1510] Running: create_clock -period 5 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 5ns.
+INFO: [HLS 200-1510] Running: csim_design 
+Running Dispatch Server on port: 37275
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../../inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/check.cpp in debug mode
+   Compiling ../../../../../../inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp in debug mode
+   Generating csim.exe
+Verified 1637 outputs over 4096 records
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 0.26 seconds. CPU system time: 0.41 seconds. Elapsed time: 1.29 seconds; current allocated memory: 16.000 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 771.281 MB.
+INFO: [HLS 200-10] Analyzing design file '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0.26 seconds. CPU system time: 0.88 seconds. Elapsed time: 1.38 seconds; current allocated memory: 771.281 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_11_2' is marked as complete unroll implied by the pipeline pragma (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:11:19)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_28_5' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:28:30) in function 'incidence_sweep' completely with a factor of 16 (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:2:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_11_2' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:11:19) in function 'incidence_sweep' completely with a factor of 16 (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:2:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ15incidence_sweepPKiPhibE4fine': Complete partitioning on dimension 2. (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:5:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2.6 seconds. CPU system time: 0.66 seconds. Elapsed time: 3.39 seconds; current allocated memory: 771.281 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 771.281 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 771.281 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 771.281 MB.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_22_4' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:24) in function 'incidence_sweep' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_32_6' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:34) in function 'incidence_sweep' automatically.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:27:17) in function 'incidence_sweep'... converting 31 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.12 seconds. CPU system time: 0 seconds. Elapsed time: 0.13 seconds; current allocated memory: 782.738 MB.
+WARNING: [HLS 200-960] Cannot flatten loop 'VITIS_LOOP_17_3' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:17:30) in function 'incidence_sweep' more than one sub loop.
+Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.2;t=hls+guidance;d=200-960.html
+INFO: [HLS 200-472] Inferring partial write operation for 'incidence_sweep(int const*, unsigned char*, int, bool)fine' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:11:51)
+INFO: [HLS 200-472] Inferring partial write operation for 'coarse' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:12:18)
+INFO: [HLS 200-472] Inferring partial write operation for 'coarse' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:14:16)
+INFO: [HLS 200-472] Inferring partial write operation for 'incidence_sweep(int const*, unsigned char*, int, bool)fine' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:21:33)
+INFO: [HLS 200-472] Inferring partial write operation for 'coarse' (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/fpga/tops.cpp:24:11)
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 802.492 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'incidence_sweep' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'incidence_sweep_Pipeline_VITIS_LOOP_9_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_9_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'VITIS_LOOP_9_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.11 seconds; current allocated memory: 803.727 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 803.727 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'incidence_sweep_Pipeline_VITIS_LOOP_22_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_22_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_22_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 804.145 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 804.145 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'incidence_sweep_Pipeline_VITIS_LOOP_32_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_32_6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_32_6'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 804.371 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 804.371 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'incidence_sweep' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.23 seconds. CPU system time: 0 seconds. Elapsed time: 0.23 seconds; current allocated memory: 807.480 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.34 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.34 seconds; current allocated memory: 807.480 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'incidence_sweep_Pipeline_VITIS_LOOP_9_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'incidence_sweep_Pipeline_VITIS_LOOP_9_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.34 seconds. CPU system time: 0 seconds. Elapsed time: 0.34 seconds; current allocated memory: 807.480 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'incidence_sweep_Pipeline_VITIS_LOOP_22_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'incidence_sweep_Pipeline_VITIS_LOOP_22_4' pipeline 'VITIS_LOOP_22_4' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'incidence_sweep_Pipeline_VITIS_LOOP_22_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 807.480 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'incidence_sweep_Pipeline_VITIS_LOOP_32_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'incidence_sweep_Pipeline_VITIS_LOOP_32_6' pipeline 'VITIS_LOOP_32_6' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'incidence_sweep_Pipeline_VITIS_LOOP_32_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.07 seconds; current allocated memory: 807.926 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'incidence_sweep' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'incidence_sweep/codes' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'incidence_sweep/flags' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'incidence_sweep/n' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'incidence_sweep/reset' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'incidence_sweep' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Generating core module 'mux_164_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'incidence_sweep'.
+INFO: [RTMG 210-278] Implementing memory 'incidence_sweep_incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'incidence_sweep_coarse_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0 seconds. Elapsed time: 0.1 seconds; current allocated memory: 810.375 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1.41 seconds. CPU system time: 0.03 seconds. Elapsed time: 1.44 seconds; current allocated memory: 817.281 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0.22 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.23 seconds; current allocated memory: 835.191 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for incidence_sweep.
+INFO: [VLOG 209-307] Generating Verilog RTL for incidence_sweep.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 293.26 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 6.15 seconds. CPU system time: 1.67 seconds. Elapsed time: 8.18 seconds; current allocated memory: 63.910 MB.
+INFO: [HLS 200-1510] Running: cosim_design -rtl verilog -tool xsim 
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "/inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vitis_HLS/2022.2/tps/lnx64/gcc-8.3.0/bin/g++"
+   Compiling apatb_incidence_sweep.cpp
+   Compiling check.cpp_pre.cpp.tb.cpp
+   Compiling tops.cpp_pre.cpp.tb.cpp
+   Compiling apatb_incidence_sweep_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+Verified 1637 outputs over 4096 records
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /inspire/hdd/global_user/guoruiyuan-253208540291/Xilinx/Vivado/2022.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_incidence_sweep_top glbl -Oenable_linking_all_libraries -prj incidence_sweep.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_15 --lib ieee_proposed=./ieee_proposed -s incidence_sweep 
+Multi-threading is on. Using 126 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_incidence_sweep_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/AESL_automem_codes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_codes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/AESL_automem_flags.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_flags
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_9_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_9_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_22_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_22_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_32_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_incidence_sweep_Pipeline_VITIS_LOOP_32_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_incidence_sweep_int_const_unsigned_char_int_bool_fine_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_coarse_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_coarse_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep_mux_164_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module incidence_sweep_mux_164_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.incidence_sweep_incidence_sweep_...
+Compiling module xil_defaultlib.incidence_sweep_coarse_RAM_AUTO_...
+Compiling module xil_defaultlib.incidence_sweep_flow_control_loo...
+Compiling module xil_defaultlib.incidence_sweep_incidence_sweep_...
+Compiling module xil_defaultlib.incidence_sweep_incidence_sweep_...
+Compiling module xil_defaultlib.incidence_sweep_incidence_sweep_...
+Compiling module xil_defaultlib.incidence_sweep_mux_164_32_1_1(I...
+Compiling module xil_defaultlib.incidence_sweep
+Compiling module xil_defaultlib.AESL_automem_codes
+Compiling module xil_defaultlib.AESL_automem_flags
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=18)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_incidence_sweep_top
+Compiling module work.glbl
+Built simulation snapshot incidence_sweep
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/incidence_sweep/xsim_script.tcl
+# xsim {incidence_sweep} -autoloadwcfg -tclbatch {incidence_sweep.tcl}
+Time resolution is 1 ps
+source incidence_sweep.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 2 [n/a] @ "113000"
+// RTL Simulation : 1 / 2 [n/a] @ "157143000"
+// RTL Simulation : 2 / 2 [n/a] @ "311548000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 311577500 ps : File "/tmp/phase5-hls-enclosed/incidence_sweep/solution/sim/verilog/incidence_sweep.autotb.v" Line 385
+## quit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  2 15:12:06 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+Verified 1637 outputs over 4096 records
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-111] Finished Command cosim_design CPU user time: 14.34 seconds. CPU system time: 2.47 seconds. Elapsed time: 16.2 seconds; current allocated memory: 10.102 MB.
+INFO: [HLS 200-112] Total CPU user time: 22.97 seconds. Total CPU system time: 5.41 seconds. Total elapsed time: 38.63 seconds; peak allocated memory: 845.293 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Dec  2 15:12:06 2026...

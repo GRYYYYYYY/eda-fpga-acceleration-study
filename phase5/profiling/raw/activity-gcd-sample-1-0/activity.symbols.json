@@ -1,0 +1,10 @@
+[
+  [
+    "sta::verilogToSta(std::basic_string_view<char, std::char_traits<char> >) [clone .lto_priv.0]",
+    1
+  ],
+  [
+    "sta::VcdParse::getToken[abi:cxx11]()",
+    1
+  ]
+]

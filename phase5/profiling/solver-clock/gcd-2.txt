@@ -1,0 +1,199 @@
+230.1075 [INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/psm/test/Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+230.8285 [INFO ODB-0127] Reading DEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/psm/test/Nangate45_data/gcd.def
+231.4456 [INFO ODB-0128] Design: gcd
+236.9508 [INFO ODB-0130]     Created 54 pins.
+236.9694 [INFO ODB-0131]     Created 624 components and 2752 component-terminals.
+236.9798 [INFO ODB-0132]     Created 2 special nets and 1248 connections.
+236.9892 [INFO ODB-0133]     Created 581 nets and 1504 connections.
+236.9983 [INFO ODB-0134] Finished DEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/psm/test/Nangate45_data/gcd.def
+627.2096 STAGE load 422146
+709.5080 Group                  Internal  Switching    Leakage      Total
+709.5321                           Power      Power      Power      Power (Watts)
+709.5414 ----------------------------------------------------------------
+709.5623 Sequential             2.54e-05   1.36e-06   2.77e-06   2.96e-05  21.4%
+709.5720 Combinational          6.04e-05   3.59e-05   1.25e-05   1.09e-04  78.6%
+709.5817 Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+709.5902 Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+709.5992 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+709.6071 ----------------------------------------------------------------
+709.6161 Total                  8.59e-05   3.73e-05   1.53e-05   1.38e-04 100.0%
+709.6264                           62.1%      26.9%      11.0%
+709.6511 STAGE power 66510
+710.2086 [DEBUG PSM-timer] Generate shapes from SWire: 260.456 usec
+710.4325 [DEBUG PSM-timer] Generate shapes from SWire: 201.358 usec
+710.6692 [DEBUG PSM-timer] Generate shapes from SWire: 211.202 usec
+711.8693 [DEBUG PSM-timer] Generate shapes from ITerms: 1.15853 msec
+711.9307 [DEBUG PSM-timer] Generate shapes from BTerms: 861 nsec
+712.0939 [DEBUG PSM-timer] Construct terminal node rtree: 145.055 usec
+714.0124 [DEBUG PSM-timer] Shape reduction on metal1: 1.90073 msec
+714.0403 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal1: 1.93344 msec
+714.1766 [DEBUG PSM-timer] Shape reduction on metal2: 124.278 usec
+714.1995 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal2: 148.201 usec
+714.3105 [DEBUG PSM-timer] Shape reduction on metal3: 99.935 usec
+714.3287 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal3: 119.327 usec
+714.3877 [DEBUG PSM-timer] Shape reduction on metal4: 49.524 usec
+714.3970 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal4: 59.033 usec
+714.4167 [DEBUG PSM-timer] Shape reduction on metal5: 10.508 usec
+714.4259 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal5: 19.819 usec
+714.4419 [DEBUG PSM-timer] Shape reduction on metal6: 6.79 usec
+714.4510 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal6: 16.143 usec
+714.4743 [DEBUG PSM-timer] Shape reduction on metal7: 9.912 usec
+714.4858 [DEBUG PSM-timer] Convert shapes to polygons shapes on metal7: 23.673 usec
+718.2615 [DEBUG PSM-timer] Shape generation: 3.75659 msec
+731.3252 [DEBUG PSM-timer] Sorting shapes: 102.059 usec
+731.4718 [DEBUG PSM-timer] Generate shapes: 21.5405 msec
+731.8570 [DEBUG PSM-timer] Generate cut nodes and connections: 367.129 usec
+731.8880 [DEBUG PSM-timer] Generate top layer filler nodes: 18.211 usec
+732.3270 [DEBUG PSM-timer] Sorting nodes: 423.542 usec
+732.9429 [DEBUG PSM-timer] Build node -> connection mapping: 599.186 usec
+734.1609 [DEBUG PSM-timer] Remove nodes on metal1: 721.953 usec
+734.3661 [DEBUG PSM-timer] Remove nodes on metal2: 80.822 usec
+734.5706 [DEBUG PSM-timer] Remove nodes on metal3: 81.745 usec
+734.6568 [DEBUG PSM-timer] Remove nodes on metal4: 31.359 usec
+734.6807 [DEBUG PSM-timer] Remove nodes on metal5: 5.772 usec
+734.8210 [DEBUG PSM-timer] Remove nodes on metal6: 6.193 usec
+734.8377 [DEBUG PSM-timer] Remove nodes on metal7: 3.775 usec
+734.8487 [DEBUG PSM-timer] Cleanup overlapping nodes: 1.8921 msec
+737.7376 [DEBUG PSM-timer] Build node -> shape count: 2.87097 msec
+737.7527 [DEBUG PSM-timer] Total shapes to check for merging on metal1: 1983
+743.5841 [DEBUG PSM-timer] Total shapes to check for merging on metal2: 58
+759.0832 [DEBUG PSM-timer] Total shapes to check for merging on metal3: 58
+759.1302 [DEBUG PSM-timer] Total shapes to check for merging on metal4: 2
+759.2141 [DEBUG PSM-timer] Total shapes to check for merging on metal5: 4
+759.2271 [DEBUG PSM-timer] Total shapes to check for merging on metal6: 4
+759.2375 [DEBUG PSM-timer] Total shapes to check for merging on metal7: 2
+759.2729 [DEBUG PSM-timer] Perform merges: 21.5216 msec
+760.5850 [DEBUG PSM-timer] Remove nodes on metal1: 923.308 usec
+760.6046 [DEBUG PSM-timer] Remove nodes on metal4: 5.632 usec
+760.6180 [DEBUG PSM-timer] Remove nodes on metal7: 3.616 usec
+760.8833 [DEBUG PSM-timer] Merging nodes: 26.0196 msec
+761.1274 [DEBUG PSM-timer] Cleanup nodes: 28.7866 msec
+761.1487 [DEBUG PSM-timer] Cleanup invalid connections: 8.966 usec
+761.7133 [DEBUG PSM-timer] Remove connections: 132.287 usec
+761.7966 [DEBUG PSM-timer] Cleanup duplicate connections: 635.352 usec
+762.0767 [DEBUG PSM-timer] Cleanup connections: 933.686 usec
+764.2752 [DEBUG PSM-timer] Connect nodes: 2.17842 msec
+764.6886 [DEBUG PSM-timer] Sorting connections: 397.138 usec
+764.7341 [DEBUG PSM-timer] Cleanup invalid connections: 33.783 usec
+765.8335 [DEBUG PSM-timer] Remove connections: 252.062 usec
+765.9832 [DEBUG PSM-timer] Cleanup duplicate connections: 1.23528 msec
+766.1814 [DEBUG PSM-timer] Cleanup connections: 1.47889 msec
+766.3860 [DEBUG PSM-timer] Sorting connections: 193.67 usec
+766.3965 [DEBUG PSM-timer] Construct: 56.4759 msec
+767.6345 [DEBUG PSM-timer] Build node -> connection mapping: 1.21522 msec
+768.2102 [DEBUG PSM-timer] Check open: 1.79415 msec
+768.2234 [DEBUG PSM-timer] Check short: 778 nsec
+768.2332 [DEBUG PSM-timer] Check: 1.82632 msec
+768.2457 Shapes on metal1: 1983
+768.2542 Shapes on metal2: 58
+768.2620 Shapes on metal3: 58
+768.2699 Shapes on metal4: 2
+768.2778 Shapes on metal5: 4
+768.2855 Shapes on metal6: 4
+768.2932 Shapes on metal7: 2
+768.3014 Total shapes: 2111
+768.3099 Nodes on metal1: 2272
+768.3176 Nodes on metal2: 58
+768.3252 Nodes on metal3: 58
+768.3326 Nodes on metal4: 58
+768.3401 Nodes on metal5: 4
+768.3474 Nodes on metal6: 4
+768.3549 Nodes on metal7: 20
+768.3640 Total nodes: 2474
+768.3718 Total connections: 3874
+768.3824 [INFO PSM-0040] All shapes on net VDD are connected.
+768.6274 [INFO PSM-0015] Reading location of sources from: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/psm/test/Vsrc_gcd_vdd.loc.
+768.6954 [DEBUG PSM-timer] Generate source nodes from voltage source file: 265.714 usec
+768.7063 [DEBUG PSM-timer] Generate source nodes: 281.369 usec
+769.2653 [DEBUG PSM-timer] Generate conductance map: 547.73 usec
+769.2788 [DEBUG PSM-stats] Connections in conductance map: 3874
+770.5980 [DEBUG PSM-timer] Build node/connection mapping: 1.29695 msec
+771.3060 [DEBUG PSM-timer] Generate instance node map: 61.945 usec
+771.5744 [DEBUG PSM-timer] Power calculation: 251.539 usec
+771.8251 [DEBUG PSM-timer] Build node/current map: 585.391 usec
+772.4824 [DEBUG PSM-stats] Nodes in all nodes: 3098
+772.4923 [DEBUG PSM-stats] Nodes in matrix: 3100
+775.7336 [DEBUG PSM-timer] Build G and J: 3.2091 msec
+791.1724 [DEBUG PSM-solve] Factorizing the G matrix
+794.3385 [DEBUG PSM-solve] Solving system of equations GV=J
+794.4618 [DEBUG PSM-solve] Solving system of equations GV=J complete
+795.3300 [DEBUG PSM-timer] Solve: 26.9248 msec
+795.5657 ########## IR report #################
+795.5775 Net              : VDD
+795.5859 Corner           : default
+795.5959 Total power      : 1.38e-04 W
+795.6047 Supply voltage   : 1.10e+00 V
+795.6126 Worstcase voltage: 1.10e+00 V
+795.6208 Average voltage  : 1.10e+00 V
+795.6289 Average IR drop  : 3.13e-04 V
+795.6370 Worstcase IR drop: 5.04e-04 V
+795.6461 Percentage drop  : 0.05 %
+795.6539 ######################################
+796.2476 [DEBUG PSM-timer] Generate conductance map: 557.261 usec
+797.3581 [DEBUG PSM-timer] EM solution: 1.6681 msec
+797.3684 ########## EM analysis ###############
+797.3770 Net                : VDD
+797.3852 Corner             : default
+797.3956 Maximum current    : 8.10e-05 A
+797.4057 Average current    : 1.20e-06 A
+797.4169 Number of resistors: 2503
+797.4268 ######################################
+798.8319 [DEBUG PSM-timer] Generate conductance map: 551.226 usec
+804.6136 STAGE ir 94740
+804.7395 [DEBUG PSM-timer] Check: 2.97 usec
+804.7515 Shapes on metal1: 1983
+804.7599 Shapes on metal2: 58
+804.7677 Shapes on metal3: 58
+804.7754 Shapes on metal4: 2
+804.7832 Shapes on metal5: 4
+804.7911 Shapes on metal6: 4
+804.7988 Shapes on metal7: 2
+804.8067 Total shapes: 2111
+804.8148 Nodes on metal1: 2272
+804.8225 Nodes on metal2: 58
+804.8300 Nodes on metal3: 58
+804.8375 Nodes on metal4: 58
+804.8455 Nodes on metal5: 4
+804.8529 Nodes on metal6: 4
+804.8603 Nodes on metal7: 20
+804.8682 Total nodes: 2474
+804.8760 Total connections: 3874
+804.8862 [INFO PSM-0040] All shapes on net VDD are connected.
+805.0455 [INFO PSM-0015] Reading location of sources from: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/src/psm/test/Vsrc_gcd_vdd.loc.
+805.0890 [DEBUG PSM-timer] Generate source nodes from voltage source file: 108.611 usec
+805.1000 [DEBUG PSM-timer] Generate source nodes: 122.215 usec
+805.6736 [DEBUG PSM-timer] Generate conductance map: 560.431 usec
+805.6834 [DEBUG PSM-stats] Connections in conductance map: 3874
+806.9926 [DEBUG PSM-timer] Build node/connection mapping: 1.29332 msec
+807.6980 [DEBUG PSM-timer] Generate instance node map: 59.879 usec
+807.9524 [DEBUG PSM-timer] Power calculation: 241.468 usec
+808.1600 [DEBUG PSM-timer] Build node/current map: 527.98 usec
+808.7069 [DEBUG PSM-stats] Nodes in all nodes: 3098
+808.7169 [DEBUG PSM-stats] Nodes in matrix: 3100
+811.7621 [DEBUG PSM-timer] Build G and J: 3.01238 msec
+827.1343 [DEBUG PSM-solve] Factorizing the G matrix
+830.1489 [DEBUG PSM-solve] Solving system of equations GV=J
+830.2661 [DEBUG PSM-solve] Solving system of equations GV=J complete
+831.1283 [DEBUG PSM-timer] Solve: 26.2183 msec
+831.3590 ########## IR report #################
+831.3687 Net              : VDD
+831.3771 Corner           : default
+831.3869 Total power      : 1.38e-04 W
+831.3951 Supply voltage   : 1.10e+00 V
+831.4043 Worstcase voltage: 1.10e+00 V
+831.4166 Average voltage  : 1.10e+00 V
+831.4277 Average IR drop  : 3.13e-04 V
+831.4386 Worstcase IR drop: 5.04e-04 V
+831.4480 Percentage drop  : 0.05 %
+831.4562 ######################################
+832.0114 [DEBUG PSM-timer] Generate conductance map: 535.057 usec
+833.1013 [DEBUG PSM-timer] EM solution: 1.62378 msec
+833.1108 ########## EM analysis ###############
+833.1190 Net                : VDD
+833.1271 Corner             : default
+833.1356 Maximum current    : 8.10e-05 A
+833.1436 Average current    : 1.20e-06 A
+833.1519 Number of resistors: 2503
+833.1598 ######################################
+834.3964 [DEBUG PSM-timer] Generate conductance map: 546.631 usec
+859.0337 STAGE repeated 47212

@@ -1,0 +1,14 @@
+# What a new contribution would have to establish
+
+|Formulation|Classification|Closest verified work|Residual question and failure condition|
+|---|---|---|---|
+|CG/SpMV or sparse-direct factor reuse alone|DIRECT_DUPLICATION|Serpens, Helix, PowerRush, sparse updates of Davis–Hager|A faster arithmetic loop has no novelty claim here.|
+|Guaranteed voltage-limit set after a physical PDN edit|TRANSFER_OPPORTUNITY, ALGORITHM_GAP (hypothesis)|N−2 contingency screening; Sun et al.; incremental grid verification; SPEED|Derive the changed grounded stamps from physical objects, cheaply bound affected voltage decisions, escalate remaining queries and prove what can be reused across edits. If a known sensitivity screen gives equivalent coverage/time, or dense thresholds force full solves, this fails.|
+|Node/shape incidence reused across PDN simplification|SYSTEM_GAP, EXTENSION_OPPORTUNITY|PDNSim native R-trees, R-tree joins and SwiftSpatial|Multiple passes ask related questions over changing nodes. Need a representation shared by geometry and electrical stages, including survivor/connection semantics. A standalone rank query fails our offload comparison.|
+|Persistent banked geometry sweep|ARCHITECTURE_GAP (conditional)|SwiftSpatial, AccDRC, DFMAcc|Must reduce host sorting and reused-state traffic. Programmable comparisons and parallel banks are established contributions.|
+|Trace-conditioned SI temporal screening|INCONCLUSIVE|Xiao and Marek-Sadowska, GPU pruning patent, interval joins|Need conservative windows and independent analog missed-critical-event measurements. Sparse activity in a short testbench cannot establish signoff safety.|
+|Congestion and track-conflict updates|EXTENSION_OPPORTUNITY|InstantGR, GTA, CUGR, VPR|Prove consistent price epochs and measure downstream reroutes. GPU conflict detection already exists.|
+|CTS ECO and electrical repair evaluation|INCONCLUSIVE|iCTS, differentiated sizing/placement, heterogeneous STA|Measure actual candidate reuse across corners and coupled clock/data repair with a matched QoR contract.|
+|Event replay, proof scheduling, analytical placement|DIRECT_DUPLICATION for basic batching/BCP; INCONCLUSIVE for new scheduling|GATSPI, Strober, SAT-Accel, HW-BCP, DREAMPlace, FLEX|Prove that scheduling or persistent state changes complete latency at equal waveform/proof/placement quality.|
+
+Type A is a possible output-sensitive electrical verification problem. Type B is a persistent geometry-to-network builder. Type C transfers contingency bounds and spatial aggregation. These categories overlap. Neither the single-edge perturbation identity nor the closed-rectangle sweep constitutes a new algorithm by itself. SPEED's full text, the closest industrial workflows and more recent unindexed December publications are material uncertainties. [Sources and access](02_LITERATURE_REVIEW.md) · [Numerical counterexample regime](06_ALGORITHMIC_PROTOTYPES.md)

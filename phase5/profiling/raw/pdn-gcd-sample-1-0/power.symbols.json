@@ -1,0 +1,30 @@
+[
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "sta::Sdc::portCapacitance(sta::Instance*, sta::LibertyPort*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*) const",
+    1
+  ],
+  [
+    "sta::GraphDelayCalc::parasiticLoad(sta::Pin const*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*, sta::MultiDrvrNet const*, sta::ArcDelayCalc*, float&, float&, sta::Parasitic const*&) const",
+    1
+  ],
+  [
+    "sta::TagGroupBldr::copyPaths(sta::TagGroup*, sta::Path*)",
+    1
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    1
+  ],
+  [
+    "sta::dbNetwork::findPin(sta::Instance const*, std::basic_string_view<char, std::char_traits<char> >) const",
+    1
+  ],
+  [
+    "sta::Bdd::ensureNode(sta::LibertyPort const*)",
+    1
+  ]
+]

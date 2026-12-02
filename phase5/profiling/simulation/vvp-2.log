@@ -1,0 +1,39 @@
+ ... Linking
+ ... Removing symbol tables
+ ... Compiletf functions
+Compiling VVP ...
+ ... VVP file version 11.0 (stable)
+Compile cleanup...
+ ...     9956 functors (net_fun pool=524288 bytes)
+               9499 logic
+                 13 bufif
+                  0 resolv
+                  6 signals
+ ...     9803 filters (net_fil pool=1310720 bytes)
+ ...       74 opcodes (24576 bytes)
+ ...    13008 nets
+ ...     9956 vvp_nets (1048544 bytes)
+ ...        0 arrays (0 words)
+ ...        0 memories
+                  0 logic (0 words)
+                  0 real (0 words)
+ ...     3362 scopes
+ ... 0.119223 seconds, 23292.0/15236.0/5384.0 KBytes size/rss/shared
+Running ...
+ ...execute EndOfCompile callbacks
+ ...propagate initialization events
+ ...execute StartOfSim callbacks
+ ...run scheduler
+VCD info: dumpfile gcd_sky130hd.vcd opened for output.
+ ...execute Postsim callbacks
+ ... 0.013633 seconds, 23292.0/15624.0/5528.0 KBytes size/rss/shared
+Event counts:
+          76 time steps (pool=113)
+          79 thread schedule events
+       31986 assign events
+             ...assign(vec4) pool=28086
+             ...assign(vec8) pool=6936
+             ...assign(real) pool=256
+             ...assign(word) pool=128
+             ...assign(word/r) pool=204
+       10097 other events (pool=4096)

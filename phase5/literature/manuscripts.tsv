@@ -1,0 +1,24 @@
+key	title	url
+sparseeco	Efficient incremental analysis of on-chip power grid via sparse approximation	https://users.ece.cmu.edu/~xinli/papers/2011_DAC_pg.pdf
+incverify	Incremental power grid verification	https://www.eecg.toronto.edu/~najm/papers/dac12-abhishek.pdf
+powerRush	PowerRush: An Efficient Simulator for Static Power Grid Analysis	https://www.ci-lab.net/uploads/paper/tvlsi14_rush.pdf
+espsim	ESPSim: An Efficient Scalable Power Grid Simulator Based on Parallel Algebraic Multigrid	https://doi.org/10.1145/3529533
+multigrid	Multigrid on GPU: Tackling Power Grid Analysis on Parallel SIMT Platforms	https://websrv.cecs.uci.edu/~papers/iccad08/PDFs/Papers/08D.1.pdf
+effective	Computing Effective Resistances on Large Graphs Based on Approximate Inverse of Cholesky Factor	https://arxiv.org/pdf/2303.03617
+serpens	Serpens: A High Bandwidth Memory Based Accelerator for General-Purpose Sparse Matrix-Vector Multiplication	https://arxiv.org/pdf/2111.12555
+presto	PrEsto: An FPGA-Accelerated Power Estimation Methodology for Complex Systems	https://users.ece.utexas.edu/~derek/Papers/FPL2010_PrEsto_final.pdf
+strober	Strober: Fast and Accurate Sample-Based Energy Simulation for Arbitrary RTL	https://people.eecs.berkeley.edu/~krste/papers/strober-isca16.pdf
+gta	GTA: GPU-Accelerated Track Assignment with Lightweight Lookup Table for Conflict Detection	https://chunyuanzhao.me/pdf/GTA.pdf
+icts	iCTS: Iterative and Hierarchical Clock Tree Synthesis With Skew-Latency-Load Tree	https://www.cse.cuhk.edu.hk/~byu/papers/J143-TCAD2025-iCTS.pdf
+instant	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf
+signal	Using Temporal and Functional Information in Crosstalk Aware Static Timing Analysis	https://doi.org/10.1080/1065514021000012264
+event	Event-Driven Gate-Level Simulation with GP-GPUs	https://web.eecs.umich.edu/~valeria/research/publications/DAC09Event.pdf
+speed	SPEED: A Path-Aware Structure-Pruning Sparse Direct Solver for Efficient ECO-Driven Power Grid Analysis	https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf
+helix	Helix: A Unified Programmable Accelerator for Diverse Krylov Subspace Solvers	https://arxiv.org/pdf/2610.21096
+fuILt	FuILT: Full Chip ILT System With Boundary Healing	https://github.com/OpenOPC/OpenFuILT
+pggrass	pGRASS-Solver: A Graph Spectral Sparsification-Based Parallel Iterative Solver for Large-Scale Power Grid Analysis	https://ieeexplore.ieee.org/document/10013713/
+contingency	Fast Algorithm for N-2 Contingency Problem	https://www.mit.edu/~turitsyn/assets/pubs/Turitsyn2013ci.pdf
+multirank	Multiple-Rank Modifications of a Sparse Cholesky Factorization	https://people.engr.tamu.edu/davis/publications_files/MultipleRank_Modifications_of_a_Sparse_Cholesky_Factorization.pdf
+interval	In-Memory Interval Joins	https://doi.org/10.1007/s00778-020-00639-0
+openram	OpenRAM: An Open-Source Memory Compiler	https://escholarship.org/content/qt8x19c778/qt8x19c778_noSplash_b2b3fbbb57f1269f86d0de77865b0691.pdf
+sizing	Fusion of Global Placement and Gate Sizing with Differentiable Optimization	https://doi.org/10.1145/3676536.3676670

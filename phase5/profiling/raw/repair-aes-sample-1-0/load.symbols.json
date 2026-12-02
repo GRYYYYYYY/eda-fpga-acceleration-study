@@ -1,0 +1,130 @@
+[
+  [
+    "libc.so.6",
+    42
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    19
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    7
+  ],
+  [
+    "DefParser::defrData::sublex(DefParser::YYSTYPE*)",
+    3
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "char const* fmt::v11::detail::parse_replacement_field<char, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&>(char const*, char const*, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&)",
+    2
+  ],
+  [
+    "LefParser::lefyyparse()",
+    1
+  ],
+  [
+    "odb::dbMaster::getPlacementBoundary(odb::Rect&)",
+    1
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbBox, 1024u>::create()",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::insert(odb::_dbInst*)",
+    1
+  ],
+  [
+    "DefParser::defrData::ringCopy(char const*)",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbITerm, 1024u>::create()",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbITerm, 1024u>::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbSBox, 128u>::create()",
+    1
+  ],
+  [
+    "DefParser::defrData::uc_array(char*, char*)",
+    1
+  ],
+  [
+    "odb::definSNet::connect_all(odb::dbNet*, char const*)",
+    1
+  ],
+  [
+    "odb::dbITerm::connect(odb::dbNet*)",
+    1
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "DefParser::defrData::GETC()",
+    1
+  ],
+  [
+    "std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> >::operator[](unsigned long)",
+    1
+  ],
+  [
+    "sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::readFloatSeq(sta::LibertyComplexAttr const*, float)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::clear()",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findAttrFloat(std::basic_string_view<char, std::char_traits<char> >, float&, bool&) const",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::parseFloatList(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, float, int)",
+    1
+  ],
+  [
+    "_init",
+    1
+  ],
+  [
+    "void fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)",
+    1
+  ]
+]

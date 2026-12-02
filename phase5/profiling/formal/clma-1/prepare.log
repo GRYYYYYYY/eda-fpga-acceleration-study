@@ -1,0 +1,3 @@
+======== ABC command line "read_blif /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/../../FPGA_Acc/projects/tileplace/third_party/vtr-verilog-to-routing-8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/benchmarks/blif/clma.blif; strash; print_stats; write_aiger start.aig; balance; rewrite; refactor; print_stats; write_aiger end.aig"
+[1;37mtop                           :[0m i/o =  383/   82  lat =   33  and =  13393  lev = 42
+[1;37mtop                           :[0m i/o =  383/   82  lat =   33  and =  10420  lev = 38

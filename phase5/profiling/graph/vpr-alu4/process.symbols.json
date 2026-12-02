@@ -1,0 +1,494 @@
+[
+  [
+    "libc.so.6",
+    45
+  ],
+  [
+    "expand_edges(t_lb_router_data*, int, int, float, int, reservable_pq<t_expansion_node, std::vector<t_expansion_node, std::allocator<t_expansion_node> >, compare_expansion_node>&)",
+    37
+  ],
+  [
+    "get_seg_end(t_chan_seg_details const*, int, int, int, int)",
+    33
+  ],
+  [
+    "label_wire_muxes(int, int, t_chan_seg_details const*, int, int, Direction, int, bool, std::vector<int, std::allocator<int> >&, int*, int*) [clone .constprop.0]",
+    24
+  ],
+  [
+    "try_intra_lb_route(t_lb_router_data*, int, t_mode_selection_status*)",
+    17
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    12
+  ],
+  [
+    "util::get_routing_cost_map(int, int, e_rr_type const&, t_segment_inf const&, std::unordered_map<int, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> >, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<int const, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> > > > > const&, bool)",
+    11
+  ],
+  [
+    "t_rr_switch_inf::configurable() const",
+    9
+  ],
+  [
+    "is_inter_cluster_node(RRGraphView const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>)",
+    9
+  ],
+  [
+    "ClbDelayCalc::trace_delay(ClusterBlockId, int, int, DelayType) const",
+    9
+  ],
+  [
+    "vtr::secure_digest_stream[abi:cxx11](std::istream&)",
+    6
+  ],
+  [
+    "tatum::TimingTags::add_tag(tatum::TimingTag const&)",
+    6
+  ],
+  [
+    "get_seg_start(t_chan_seg_details const*, int, int, int)",
+    5
+  ],
+  [
+    "edge_sort_iterator std::__move_merge<t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first> >(t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first>)",
+    5
+  ],
+  [
+    "_init",
+    4
+  ],
+  [
+    "get_molecule_gain(t_pack_molecule*, std::map<AtomBlockId, float, std::less<AtomBlockId>, std::allocator<std::pair<AtomBlockId const, float> > >&, vtr::StrongId<attraction_id_tag, int, -1>, AttractionInfo&, int)",
+    4
+  ],
+  [
+    "clustering_xml_block(pugi::xml_node&, t_logical_block_type const*, IntraLbPbPinLookup const&, t_pb*, int, vtr::flat_map2<int, t_pb_route, std::less<int>, std::vector<std::pair<int, t_pb_route>, std::allocator<std::pair<int, t_pb_route> > > > const&)",
+    4
+  ],
+  [
+    "t_rr_edge_info* std::__move_merge<edge_sort_iterator, t_rr_edge_info*, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node> >(edge_sort_iterator, edge_sort_iterator, edge_sort_iterator, edge_sort_iterator, t_rr_edge_info*, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node>) [clone .isra.0]",
+    4
+  ],
+  [
+    "t_rr_switch_inf::type() const",
+    4
+  ],
+  [
+    "t_rr_edge_info* std::__move_merge<edge_sort_iterator, t_rr_edge_info*, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first> >(edge_sort_iterator, edge_sort_iterator, edge_sort_iterator, edge_sort_iterator, t_rr_edge_info*, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first>)",
+    4
+  ],
+  [
+    "find_pb_route_clb_input_net_pin(ClusterBlockId, int)",
+    4
+  ],
+  [
+    "NetCostHandler::get_non_updatable_cube_bb_(ClusterNetId, bool)",
+    4
+  ],
+  [
+    "tatum::detail::CommonAnalysisVisitor<tatum::detail::SetupAnalysisOps>::do_arrival_traverse_edge(tatum::TimingGraph const&, tatum::TimingConstraints const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>, tatum::util::StrongId<tatum::edge_id_tag, int, -1>)",
+    4
+  ],
+  [
+    "ConnectionRouter<DAryHeap<4u> >::timing_driven_add_to_heap(t_conn_cost_params const&, RTExploredNode const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, vtr::StrongId<rr_edge_id_tag, unsigned int, 4294967295u>, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>)",
+    4
+  ],
+  [
+    "ConnectionRouter<DAryHeap<4u> >::evaluate_timing_driven_node_costs(RTExploredNode*, t_conn_cost_params const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>)",
+    4
+  ],
+  [
+    "clustering_xml_interconnect_text(t_logical_block_type const*, IntraLbPbPinLookup const&, int, vtr::flat_map2<int, t_pb_route, std::less<int>, std::vector<std::pair<int, t_pb_route>, std::allocator<std::pair<int, t_pb_route> > > > const&)",
+    3
+  ],
+  [
+    "free_hash_table(t_hash**)",
+    3
+  ],
+  [
+    "check_netlist(int)",
+    3
+  ],
+  [
+    "NetCostHandler::update_net_info_on_pin_move_(PlaceDelayModel const*, PlacerCriticalities const*, ClusterPinId, t_pl_moved_block const&, std::vector<ClusterPinId, std::allocator<ClusterPinId> >&, double&, bool)",
+    3
+  ],
+  [
+    "NetCostHandler::update_bb_(ClusterNetId, t_physical_tile_loc, t_physical_tile_loc, bool)",
+    3
+  ],
+  [
+    "comp_td_single_connection_delay(PlaceDelayModel const*, vtr::vector_map<ClusterBlockId, t_block_loc, vtr::DefaultSentinel<t_block_loc> > const&, ClusterNetId, int)",
+    3
+  ],
+  [
+    "NetCostHandler::find_affected_nets_and_update_costs(PlaceDelayModel const*, PlacerCriticalities const*, t_pl_blocks_to_be_moved&, double&, double&)",
+    3
+  ],
+  [
+    "MapLookahead::get_expected_delay_and_cong(vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, t_conn_cost_params const&, float) const",
+    3
+  ],
+  [
+    "update_total_gain(float, float, bool, bool, t_pb*, AttractionInfo&)",
+    2
+  ],
+  [
+    "AtomLookup::pb_atom(t_pb const*) const",
+    2
+  ],
+  [
+    "try_update_lookahead_pins_used(t_pb*, vtr::vector_map<AtomBlockId, vtr::StrongId<legalization_cluster_id_tag, unsigned long, 18446744073709551615ul>, vtr::DefaultSentinel<vtr::StrongId<legalization_cluster_id_tag, unsigned long, 18446744073709551615ul> > > const&)",
+    2
+  ],
+  [
+    "load_atom_index_for_pb_pin(vtr::flat_map2<int, t_pb_route, std::less<int>, std::vector<std::pair<int, t_pb_route>, std::allocator<std::pair<int, t_pb_route> > > >&, int)",
+    2
+  ],
+  [
+    "processComplexBlock(pugi::xml_node, ClusterBlockId, int*, pugiutil::loc_data const&, ClusteredNetlist*)",
+    2
+  ],
+  [
+    "edge_sort_iterator std::__move_merge<t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node> >(t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node>) [clone .isra.0]",
+    2
+  ],
+  [
+    "void std::__insertion_sort<edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first> >(edge_sort_iterator, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first>)",
+    2
+  ],
+  [
+    "RRGraphView::node_coordinate_to_string[abi:cxx11](vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>) const",
+    2
+  ],
+  [
+    "NetCostHandler::update_net_bb_(ClusterNetId, ClusterBlockId, ClusterPinId, t_pl_moved_block const&)",
+    2
+  ],
+  [
+    "NetCostHandler::get_net_cube_bb_cost_(ClusterNetId, bool)",
+    2
+  ],
+  [
+    "physical_tile_type(t_pl_loc)",
+    2
+  ],
+  [
+    "tatum::detail::CommonAnalysisVisitor<tatum::detail::SetupAnalysisOps>::do_slack_traverse_node(tatum::TimingGraph const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>)",
+    2
+  ],
+  [
+    "PostClusterDelayCalculator::atom_net_delay(tatum::TimingGraph const&, tatum::util::StrongId<tatum::edge_id_tag, int, -1>, DelayType) const",
+    2
+  ],
+  [
+    "BlkLocRegistry::get_coordinate_of_pin(ClusterPinId) const",
+    2
+  ],
+  [
+    "NetCostHandler::update_td_delta_costs_(PlaceDelayModel const*, PlacerCriticalities const&, ClusterNetId, ClusterPinId, std::vector<ClusterPinId, std::allocator<ClusterPinId> >&, double&, bool)",
+    2
+  ],
+  [
+    "tatum::detail::CommonAnalysisVisitor<tatum::detail::SetupAnalysisOps>::do_required_traverse_node(tatum::TimingGraph const&, tatum::TimingConstraints const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>)",
+    2
+  ],
+  [
+    "get_num_bends_and_length(vtr::StrongId<general_net_id_tag, int, -1>, int*, int*, int*, bool*)",
+    2
+  ],
+  [
+    "RouteTree::add_subtree_from_heap(RTExploredNode*, int, bool)",
+    2
+  ],
+  [
+    "t_rr_switch_inf::buffered() const",
+    2
+  ],
+  [
+    "ConnectionRouter<DAryHeap<4u> >::timing_driven_expand_neighbours(RTExploredNode const&, t_conn_cost_params const&, t_bb const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, t_bb const&)",
+    2
+  ],
+  [
+    "get_rr_cong_cost(vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, float)",
+    2
+  ],
+  [
+    "tatum::TimingTags::find_matching_tag(tatum::TimingTag const&, bool) [clone .isra.0]",
+    2
+  ],
+  [
+    "Netlist<AtomBlockId, AtomPortId, AtomPinId, AtomNetId>::create_pin(AtomPortId, unsigned int, AtomNetId, PinType, bool)",
+    1
+  ],
+  [
+    "sweep_inputs(AtomNetlist&, int)",
+    1
+  ],
+  [
+    "AtomNetlist::block_model(AtomBlockId) const",
+    1
+  ],
+  [
+    "tatum::TimingConstraints::clock_domains() const",
+    1
+  ],
+  [
+    "void std::vector<int, std::allocator<int> >::_M_realloc_insert<int const&>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int const&)",
+    1
+  ],
+  [
+    "set_reset_pb_modes(t_lb_router_data*, t_pb const*, bool)",
+    1
+  ],
+  [
+    "add_cluster_molecule_candidates_by_connectivity_and_timing(t_pb*, vtr::StrongId<legalization_cluster_id_tag, unsigned long, 18446744073709551615ul>, Prepacker const&, ClusterLegalizer const&, int, AttractionInfo&)",
+    1
+  ],
+  [
+    "add_pin_to_rt_terminals(t_lb_router_data*, AtomPinId)",
+    1
+  ],
+  [
+    "add_cluster_molecule_candidates_by_highfanout_connectivity(t_pb*, vtr::StrongId<legalization_cluster_id_tag, unsigned long, 18446744073709551615ul>, Prepacker const&, ClusterLegalizer const&, int, AttractionInfo&)",
+    1
+  ],
+  [
+    "vtr::t_formula_data::get_var_value(vtr::string_view) const",
+    1
+  ],
+  [
+    "pugi::impl::(anonymous namespace)::node_output_attributes(pugi::impl::(anonymous namespace)::xml_buffered_writer&, pugi::xml_node_struct*, char const*, unsigned long, unsigned int, unsigned int)",
+    1
+  ],
+  [
+    "pugiutil::loc_data::build_loc_data()",
+    1
+  ],
+  [
+    "pugi::impl::(anonymous namespace)::load_buffer_impl(pugi::impl::(anonymous namespace)::xml_document_struct*, pugi::xml_node_struct*, void*, unsigned long, unsigned int, pugi::xml_encoding, bool, bool, char**) [clone .part.0]",
+    1
+  ],
+  [
+    "processPorts(pugi::xml_node, t_pb*, vtr::flat_map2<int, t_pb_route, std::less<int>, std::vector<std::pair<int, t_pb_route>, std::allocator<std::pair<int, t_pb_route> > > >&, pugiutil::loc_data const&)",
+    1
+  ],
+  [
+    "pugi::xml_node::attribute(char const*) const",
+    1
+  ],
+  [
+    "vtr::strdup(char const*)",
+    1
+  ],
+  [
+    "read_netlist(char const*, t_arch const*, bool, int)",
+    1
+  ],
+  [
+    "get_layers_pin_is_connected_to(t_physical_tile_type const*, int, int)",
+    1
+  ],
+  [
+    "RRSpatialLookup::find_node(int, int, int, e_rr_type, int, e_side) const",
+    1
+  ],
+  [
+    "std::vector<vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, std::allocator<vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u> > >::reserve(unsigned long)",
+    1
+  ],
+  [
+    "t_rr_graph_storage::emplace_back_edge(vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, short, bool)",
+    1
+  ],
+  [
+    "get_track_to_pins(RRGraphBuilder&, int, int, int, int, int, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, std::vector<t_rr_edge_info, std::allocator<t_rr_edge_info> >&, std::vector<vtr::NdMatrix<std::vector<int, std::allocator<int> >, 5ul>, std::allocator<vtr::NdMatrix<std::vector<int, std::allocator<int> >, 5ul> > > const&, t_chan_seg_details const*, e_rr_type, int, int, int, e_directionality)",
+    1
+  ],
+  [
+    "std::_Temporary_buffer<edge_sort_iterator, t_rr_edge_info>::_Temporary_buffer(edge_sort_iterator, long)",
+    1
+  ],
+  [
+    "void std::__insertion_sort<edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node> >(edge_sort_iterator, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_dest_node>) [clone .isra.0]",
+    1
+  ],
+  [
+    "t_rr_graph_storage::count_rr_switches(std::vector<t_arch_switch_inf, std::allocator<t_arch_switch_inf> > const&, std::vector<std::map<int, int, std::less<int>, std::allocator<std::pair<int const, int> > >, std::allocator<std::map<int, int, std::less<int>, std::allocator<std::pair<int const, int> > > > >&)",
+    1
+  ],
+  [
+    "void std::__merge_adaptive<edge_sort_iterator, long, t_rr_edge_info*, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first> >(edge_sort_iterator, edge_sort_iterator, edge_sort_iterator, long, long, t_rr_edge_info*, long, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first>)",
+    1
+  ],
+  [
+    "add_rr_graph_C_from_switches(float)",
+    1
+  ],
+  [
+    "get_fan_in_list(RRGraphView const&)",
+    1
+  ],
+  [
+    "check_rr_graph(RRGraphView const&, std::vector<t_physical_tile_type, std::allocator<t_physical_tile_type> > const&, vtr::vector<vtr::StrongId<rr_indexed_data_id_tag, unsigned int, 4294967295u>, t_rr_indexed_data, std::allocator<t_rr_indexed_data> > const&, DeviceGrid const&, t_chan_width const&, e_graph_type, bool)",
+    1
+  ],
+  [
+    "util::compute_router_src_opin_lookahead(bool)",
+    1
+  ],
+  [
+    "t_pb::get_mode() const",
+    1
+  ],
+  [
+    "tatum::TimingTags::begin(tatum::TagType) const",
+    1
+  ],
+  [
+    "calculate_clb_net_pin_criticality(SetupTimingInfo const&, ClusteredPinAtomPinsLookup const&, vtr::StrongId<general_pin_id_tag, int, -1>, bool)",
+    1
+  ],
+  [
+    "CentroidMoveGenerator::calculate_centroid_loc_(ClusterBlockId, PlacerCriticalities const*)",
+    1
+  ],
+  [
+    "ClusteredPinAtomPinsLookup::connected_clb_pin(AtomPinId) const",
+    1
+  ],
+  [
+    "NetCostHandler::set_ts_bb_coord_(ClusterNetId)",
+    1
+  ],
+  [
+    "tatum::detail::FullSetupTimingAnalyzer<tatum::ParallelLevelizedWalker>::update_setup_timing_impl()",
+    1
+  ],
+  [
+    "MedianMoveGenerator::get_bb_from_scratch_excluding_block(ClusterNetId, t_bb&, ClusterBlockId, bool&)",
+    1
+  ],
+  [
+    "calc_relaxed_criticality(std::map<DomainPair, float, std::less<DomainPair>, std::allocator<std::pair<DomainPair const, float> > > const&, std::map<DomainPair, float, std::less<DomainPair>, std::allocator<std::pair<DomainPair const, float> > > const&, tatum::util::Range<tatum::TimingTags::Iterator<tatum::TimingTag const> >)",
+    1
+  ],
+  [
+    "libm.so.6",
+    1
+  ],
+  [
+    "tatum::TimingConstraints::find_node_source_clock_domain(tatum::util::StrongId<tatum::node_id_tag, int, -1>) const",
+    1
+  ],
+  [
+    "t_pl_blocks_to_be_moved::driven_by_moved_block(ClusterNetId) const",
+    1
+  ],
+  [
+    "calculate_clb_net_pin_setup_slack(SetupTimingInfo const&, ClusteredPinAtomPinsLookup const&, ClusterPinId)",
+    1
+  ],
+  [
+    "tatum::detail::CommonAnalysisVisitor<tatum::detail::SetupAnalysisOps>::do_arrival_traverse_node(tatum::TimingGraph const&, tatum::TimingConstraints const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>)",
+    1
+  ],
+  [
+    "SetupSlackCrit::update_pin_criticality(tatum::util::StrongId<tatum::node_id_tag, int, -1>, tatum::SetupTimingAnalyzer const&)",
+    1
+  ],
+  [
+    "KArmedBanditAgent::process_outcome(double, e_reward_function)",
+    1
+  ],
+  [
+    "pick_from_highly_critical_block(ClusterNetId&, int&, PlacerState const&, vtr::RngContainer&)",
+    1
+  ],
+  [
+    "get_compressed_grid_bounded_search_range(t_compressed_block_grid const&, t_physical_tile_loc const&, t_physical_tile_loc const&, float)",
+    1
+  ],
+  [
+    "SimpleRLMoveGenerator::propose_move(t_pl_blocks_to_be_moved&, t_propose_action&, float, t_placer_opts const&, PlacerCriticalities const*) [clone .localalias]",
+    1
+  ],
+  [
+    "vtr::flat_map2<int, t_pb_route, std::less<int>, std::vector<std::pair<int, t_pb_route>, std::allocator<std::pair<int, t_pb_route> > > >::operator[](int const&) const",
+    1
+  ],
+  [
+    "IntraLbPbPinLookup::pb_gpin(unsigned int, int) const",
+    1
+  ],
+  [
+    "ConnectionRouter<DAryHeap<4u> >::timing_driven_route_connection_from_heap(vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, t_conn_cost_params const&, t_bb const&)",
+    1
+  ],
+  [
+    "RouteTree::load_new_subtree_R_upstream(RouteTreeNode&) [clone .localalias]",
+    1
+  ],
+  [
+    "tatum::TimingTags::end(tatum::TagType) const",
+    1
+  ],
+  [
+    "ConnectionRouter<DAryHeap<4u> >::add_route_tree_node_to_heap(RouteTreeNode const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, t_conn_cost_params const&, t_bb const&)",
+    1
+  ],
+  [
+    "non-virtual thunk to tatum::detail::FullSetupHoldTimingAnalyzer<tatum::ParallelLevelizedWalker>::hold_node_slacks_impl(tatum::util::StrongId<tatum::node_id_tag, int, -1>) const",
+    1
+  ],
+  [
+    "reset_path_costs(std::vector<vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>, std::allocator<vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u> > > const&)",
+    1
+  ],
+  [
+    "grid_to_bin_y(unsigned long, vtr::NdMatrix<std::vector<std::reference_wrapper<RouteTreeNode const>, std::allocator<std::reference_wrapper<RouteTreeNode const> > >, 2ul> const&)",
+    1
+  ],
+  [
+    "tatum::detail::CommonAnalysisVisitor<tatum::detail::HoldAnalysisOps>::do_arrival_traverse_node(tatum::TimingGraph const&, tatum::TimingConstraints const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>)",
+    1
+  ],
+  [
+    "tatum::SetupHoldAnalysis::do_arrival_traverse_node(tatum::TimingGraph const&, tatum::TimingConstraints const&, tatum::DelayCalculator const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>)",
+    1
+  ],
+  [
+    "validate_traceback_recurr(t_trace*, std::set<int, std::less<int>, std::allocator<int> >&)",
+    1
+  ],
+  [
+    "check_route(Netlist<vtr::StrongId<general_blk_id_tag, int, -1>, vtr::StrongId<general_port_id_tag, int, -1>, vtr::StrongId<general_pin_id_tag, int, -1>, vtr::StrongId<general_net_id_tag, int, -1> > const&, e_route_type, e_check_route_option, bool)",
+    1
+  ],
+  [
+    "get_pb_graph_node_pin_from_pb_graph_node(t_pb_graph_node*, int)",
+    1
+  ],
+  [
+    "pugi::impl::(anonymous namespace)::compact_string<5, 3>::operator=(char*)",
+    1
+  ],
+  [
+    "pugi::xml_attribute::operator=(char const*)",
+    1
+  ],
+  [
+    "pugi::impl::(anonymous namespace)::text_output_escaped(pugi::impl::(anonymous namespace)::xml_buffered_writer&, char const*, pugi::impl::(anonymous namespace)::chartypex_t)",
+    1
+  ],
+  [
+    "calculate_routing_usage(e_rr_type, bool, bool)",
+    1
+  ],
+  [
+    "tatum::TimingTags::max(tatum::Time const&, tatum::util::StrongId<tatum::node_id_tag, int, -1>, tatum::TimingTag const&, bool)",
+    1
+  ]
+]

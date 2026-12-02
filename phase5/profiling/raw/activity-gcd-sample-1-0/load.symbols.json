@@ -1,0 +1,130 @@
+[
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    28
+  ],
+  [
+    "libc.so.6",
+    27
+  ],
+  [
+    "libz.so.1.3.1",
+    9
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    5
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    3
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "LefParser::lefGetc()",
+    2
+  ],
+  [
+    "_init",
+    2
+  ],
+  [
+    "sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",
+    2
+  ],
+  [
+    "LefParser::GetToken(char**, int*)",
+    1
+  ],
+  [
+    "LefParser::lefyyparse()",
+    1
+  ],
+  [
+    "LefParser::lefsublex()",
+    1
+  ],
+  [
+    "sta::LibertyReader::makeFloatTable(sta::LibertyComplexAttr const*, sta::LibertyGroup const*, unsigned long, unsigned long, float)",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    1
+  ],
+  [
+    "std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count(std::__shared_count<(__gnu_cxx::_Lock_policy)2> const&) [clone .lto_priv.0]",
+    1
+  ],
+  [
+    "sta::LibertyGroup::clear()",
+    1
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    1
+  ],
+  [
+    "void fmt::v11::detail::buffer<char>::append<char>(char const*, char const*)",
+    1
+  ],
+  [
+    "gzstream::gzstreambuf::underflow()",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "sta::LibExprParse::yypush_(char const*, sta::LibExprParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "LibExprFlexLexer::LibExprFlexLexer(std::istream*, std::ostream*)",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(signed char, sta::LibertyParse::symbol_type&&)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::parseFloatList(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, float, int)",
+    1
+  ],
+  [
+    "sta::VerilogScanner::lex(sta::VerilogParse::value_type*, sta::location*)",
+    1
+  ],
+  [
+    "libtcl8.6.so",
+    1
+  ],
+  [
+    "std::vector<sta::SpefParse::stack_symbol_type, std::allocator<sta::SpefParse::stack_symbol_type> >::operator[](unsigned long)",
+    1
+  ],
+  [
+    "odb::dbModule::findModInst(char const*) const",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",
+    1
+  ]
+]

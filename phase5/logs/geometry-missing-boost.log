@@ -1,0 +1,4 @@
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/prototypes/incidence.cpp:10:10: fatal error: boost/geometry.hpp: No such file or directory
+   10 | #include <boost/geometry.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~
+compilation terminated.

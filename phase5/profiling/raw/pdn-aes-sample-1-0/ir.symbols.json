@@ -1,0 +1,410 @@
+[
+  [
+    "libc.so.6",
+    147
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    62
+  ],
+  [
+    "psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",
+    56
+  ],
+  [
+    "psm::IRNetwork::copy(psm::Node*, psm::Node*, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > >&)",
+    28
+  ],
+  [
+    "psm::IRSolver::generateCurrentMap(sta::Scene*) const",
+    27
+  ],
+  [
+    "psm::IRNetwork::removeNodes(std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, odb::dbTechLayer*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > > const&)",
+    26
+  ],
+  [
+    "boost::geometry::index::detail::rtree::iterators::query_iterator_wrapper<psm::Shape*, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::iterators::spatial_query_iterator<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> > >::increment()",
+    23
+  ],
+  [
+    "psm::IRSolver::generateConductanceMap(sta::Scene*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > const&) const",
+    18
+  ],
+  [
+    "psm::IRNetwork::processPolygonToRectangles(odb::dbTechLayer*, boost::polygon::polygon_90_with_holes_data<int> const&, boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> > const&, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > >&, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Shape*, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >&)",
+    16
+  ],
+  [
+    "psm::Shape::createNodeDataValue(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > const&, std::vector<std::unique_ptr<psm::Shape::NodeData, std::default_delete<psm::Shape::NodeData> >, std::allocator<std::unique_ptr<psm::Shape::NodeData, std::default_delete<psm::Shape::NodeData> > > >&, std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> >&) const",
+    16
+  ],
+  [
+    "psm::Shape::getNodes(boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> > const&) const",
+    16
+  ],
+  [
+    "psm::IRSolver::getNodeConnectionMap(std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&) const",
+    15
+  ],
+  [
+    "psm::IRNetwork::getConnectionMap() const",
+    13
+  ],
+  [
+    "Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::analyzePattern(Eigen::SparseMatrix<double, 0, int> const&)",
+    13
+  ],
+  [
+    "Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::factorize(Eigen::SparseMatrix<double, 0, int> const&)",
+    13
+  ],
+  [
+    "psm::Node::compare(psm::Node const*) const",
+    12
+  ],
+  [
+    "psm::IRSolver::checkOpen()",
+    11
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<psm::Node*>, bool> std::_Rb_tree<psm::Node*, psm::Node*, std::_Identity<psm::Node*>, std::less<psm::Node*>, std::allocator<psm::Node*> >::_M_insert_unique<psm::Node*>(psm::Node*&&)",
+    10
+  ],
+  [
+    "psm::IRNetwork::cleanupDuplicateConnections()",
+    10
+  ],
+  [
+    "void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, __gnu_cxx::__normal_iterator<std::pair<int, std::pair<int, int> >*, std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > > >, long, __gnu_cxx::__ops::_Iter_less_iter) [clone .constprop.0]",
+    8
+  ],
+  [
+    "void boost::polygon::boolean_op::default_arg_workaround<int>::applyBooleanOr<int>(std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >&)",
+    8
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::per_level_packets<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false>, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::varray<boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>, 17ul>&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy>&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    8
+  ],
+  [
+    "_init",
+    7
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> >::members_holder, std::tuple<boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, boost::geometry::index::detail::predicates::satisfies<psm::IRNetwork::processPolygonToRectangles(odb::dbTechLayer*, boost::polygon::polygon_90_with_holes_data<int> const&, boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> > const&, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > >&, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Shape*, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >&)::{lambda(auto:1 const&)#2}, false> > >::search_value()",
+    7
+  ],
+  [
+    "psm::IRNetwork::getSharedShapeNodes() const",
+    7
+  ],
+  [
+    "boost::geometry::index::detail::rtree::iterators::query_iterator<psm::Node*, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag> > boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::qbegin<boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >(boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> const&) const",
+    7
+  ],
+  [
+    "std::_Rb_tree<psm::Node*, psm::Node*, std::_Identity<psm::Node*>, psm::Node::Compare, std::allocator<psm::Node*> >::_M_get_insert_unique_pos(psm::Node* const&)",
+    7
+  ],
+  [
+    "psm::IRNetwork::mergeNodes(std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > >&)",
+    7
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    6
+  ],
+  [
+    "std::unique_ptr<psm::Node, std::default_delete<psm::Node> >* std::__move_merge<__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>) [clone .constprop.0]",
+    6
+  ],
+  [
+    "psm::Connection::compare(psm::Connection const*) const",
+    6
+  ],
+  [
+    "void boost::polygon::polygon_90_set_data<int>::insert<boost::polygon::polygon_90_with_holes_data<int> >(boost::polygon::polygon_90_with_holes_data<int> const&, bool, boost::polygon::orientation_2d) [clone .constprop.0]",
+    5
+  ],
+  [
+    "psm::IRSolver::solve(sta::Scene*, psm::GeneratedSourceType, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    5
+  ],
+  [
+    "psm::IRSolver::getSolution(sta::Scene*) const",
+    5
+  ],
+  [
+    "std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long> >::_M_erase(std::_Rb_tree_node<unsigned long>*)",
+    4
+  ],
+  [
+    "psm::IRNetwork::removeConnections(std::set<psm::Connection*, std::less<psm::Connection*>, std::allocator<psm::Connection*> >&)",
+    4
+  ],
+  [
+    "psm::IRSolver::writeEMFile(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, sta::Scene*) const",
+    4
+  ],
+  [
+    "psm::IRNetwork::generatePolygonsFromBox(odb::dbBox*, odb::dbTransform const&) const",
+    3
+  ],
+  [
+    "boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<psm::Node*, boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>::result_type boost::detail::variant::visitation_impl_invoke<boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<psm::Node*, boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>, void*, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_>(int, boost::detail::variant::invoke_visitor<boost::geometry::index::detail::rtree::visitors::insert<psm::Node*, boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::rtree::insert_default_tag>, false>&, void*, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>*, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >::has_fallback_type_, int) [clone .constprop.0] [clone .isra.0]",
+    3
+  ],
+  [
+    "psm::IRSolver::assignNodeIDs(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, unsigned long) const",
+    3
+  ],
+  [
+    "void std::vector<Eigen::Triplet<double, int>, std::allocator<Eigen::Triplet<double, int> > >::_M_realloc_insert<unsigned long const&, unsigned long const&, double>(__gnu_cxx::__normal_iterator<Eigen::Triplet<double, int>*, std::vector<Eigen::Triplet<double, int>, std::allocator<Eigen::Triplet<double, int> > > >, unsigned long const&, unsigned long const&, double&&)",
+    3
+  ],
+  [
+    "Eigen::internal::SparseLUImpl<double, int>::column_dfs(long, long, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, long, long&, Eigen::Ref<Eigen::Matrix<int, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Ref<Eigen::Matrix<int, -1, 1, 0, -1, 1>, 0, Eigen::InnerStride<1> >, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::internal::LU_GlobalLU_t<Eigen::Matrix<int, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >&)",
+    3
+  ],
+  [
+    "std::_Rb_tree<unsigned long, std::pair<unsigned long const, psm::Node*>, std::_Select1st<std::pair<unsigned long const, psm::Node*> >, std::less<unsigned long>, std::allocator<std::pair<unsigned long const, psm::Node*> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned long const, psm::Node*> >*)",
+    3
+  ],
+  [
+    "fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler::on_format_specs(int, char const*, char const*)",
+    3
+  ],
+  [
+    "psm::IRNetwork::generatePolygonsFromSWire(odb::dbSWire*)",
+    2
+  ],
+  [
+    "std::unique_ptr<psm::Node, std::default_delete<psm::Node> >& std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >::emplace_back<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > >(std::unique_ptr<psm::Node, std::default_delete<psm::Node> >&&) [clone .isra.0]",
+    2
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder>::per_level_packets<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Shape**, std::vector<psm::Shape*, std::allocator<psm::Shape*> > > >*, false>, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Shape**, std::vector<psm::Shape*, std::allocator<psm::Shape*> > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Shape**, std::vector<psm::Shape*, std::allocator<psm::Shape*> > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::detail::varray<boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*>, 17ul>&, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder>::expandable_box<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::default_strategy>&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    2
+  ],
+  [
+    "psm::IRNetwork::getNodeTree(odb::dbTechLayer*) const",
+    2
+  ],
+  [
+    "void std::vector<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data, std::allocator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data> >::_M_realloc_insert<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data>(__gnu_cxx::__normal_iterator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data*, std::vector<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data, std::allocator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data> > >, boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data&&)",
+    2
+  ],
+  [
+    "std::_Rb_tree<std::pair<psm::Node*, psm::Node*>, std::pair<std::pair<psm::Node*, psm::Node*> const, std::set<psm::Connection*, std::less<psm::Connection*>, std::allocator<psm::Connection*> > >, std::_Select1st<std::pair<std::pair<psm::Node*, psm::Node*> const, std::set<psm::Connection*, std::less<psm::Connection*>, std::allocator<psm::Connection*> > > >, std::less<std::pair<psm::Node*, psm::Node*> >, std::allocator<std::pair<std::pair<psm::Node*, psm::Node*> const, std::set<psm::Connection*, std::less<psm::Connection*>, std::allocator<psm::Connection*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<std::pair<psm::Node*, psm::Node*> const, std::set<psm::Connection*, std::less<psm::Connection*>, std::allocator<psm::Connection*> > > >*)",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, std::_Rb_tree_const_iterator<psm::Node*> >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, std::_Rb_tree_const_iterator<psm::Node*> >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, std::_Rb_tree_const_iterator<psm::Node*> >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    2
+  ],
+  [
+    "psm::Shape::connectNodes(boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> > const&)",
+    2
+  ],
+  [
+    "sta::FalsePath::type() const",
+    2
+  ],
+  [
+    "Eigen::SparseMatrix<double, 0, int>::operator=(Eigen::SparseMatrix<double, 0, int> const&) [clone .isra.0]",
+    2
+  ],
+  [
+    "void Eigen::internal::call_dense_assignment_loop<Eigen::Matrix<int, -1, 1, 0, -1, 1> >(Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar>, Eigen::Matrix<int, -1, 1, 0, -1, 1> > const&, Eigen::internal::assign_op<Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar, Eigen::Matrix<int, -1, 1, 0, -1, 1>::Scalar> const&) [clone .constprop.0]",
+    2
+  ],
+  [
+    "Eigen::internal::SparseLUImpl<double, int>::panel_bmod(long, long, long, long, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::Matrix<int, -1, 1, 0, -1, 1>&, Eigen::internal::LU_GlobalLU_t<Eigen::Matrix<int, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >&) [clone .constprop.0]",
+    2
+  ],
+  [
+    "psm::LayerConnection::getResistance(std::map<odb::dbTechLayer*, double, odb::ODBPtrLess, std::allocator<std::pair<odb::dbTechLayer* const, double> > > const&) const",
+    2
+  ],
+  [
+    "fmt::v11::basic_appender<char> fmt::v11::detail::write_significand<fmt::v11::basic_appender<char>, char, char const*, fmt::v11::detail::digit_grouping<char> >(fmt::v11::basic_appender<char>, char const*, int, int, char, fmt::v11::detail::digit_grouping<char> const&)",
+    2
+  ],
+  [
+    "int fmt::v11::detail::format_float<double>(double, int, fmt::v11::detail::float_specs, fmt::v11::detail::buffer<char>&)",
+    2
+  ],
+  [
+    "void std::vector<odb::dbShape, std::allocator<odb::dbShape> >::_M_realloc_insert<odb::dbShape const&>(__gnu_cxx::__normal_iterator<odb::dbShape*, std::vector<odb::dbShape, std::allocator<odb::dbShape> > >, odb::dbShape const&)",
+    1
+  ],
+  [
+    "boost::polygon::iterator_geometry_to_set<boost::polygon::polygon_90_concept, boost::polygon::polygon_90_with_holes_data<int> >::iterator_geometry_to_set(boost::polygon::polygon_90_with_holes_data<int> const&, boost::polygon::direction_1d, boost::polygon::orientation_2d, bool, bool, boost::polygon::direction_1d) [clone .constprop.0]",
+    1
+  ],
+  [
+    "psm::IRNetwork::generatePolygonsFromITerms(std::vector<psm::TerminalNode*, std::allocator<psm::TerminalNode*> >&)",
+    1
+  ],
+  [
+    "odb::dbTransform::apply(odb::Rect&) const",
+    1
+  ],
+  [
+    "psm::IRNetwork::getTerminalTree(std::vector<psm::TerminalNode*, std::allocator<psm::TerminalNode*> > const&) const",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::TerminalNode*>, psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::TerminalNode*>, psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::TerminalNode* const*, std::vector<psm::TerminalNode*, std::allocator<psm::TerminalNode*> > > >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::TerminalNode* const*, std::vector<psm::TerminalNode*, std::allocator<psm::TerminalNode*> > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::TerminalNode* const*, std::vector<psm::TerminalNode*, std::allocator<psm::TerminalNode*> > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::TerminalNode*>, psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    1
+  ],
+  [
+    "boost::polygon::polygon_90_set_data<int>::sort() const [clone .part.0] [clone .lto_priv.7] [clone .lto_priv.0]",
+    1
+  ],
+  [
+    "boost::polygon::enable_if<boost::polygon::gtl_and<boost::polygon::is_mutable_polygon_90_with_holes_type<boost::polygon::polygon_90_with_holes_data<int> >::type, boost::polygon::is_polygon_90_with_holes_type<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> >::type>::type, boost::polygon::polygon_90_with_holes_data<int> >::type& boost::polygon::assign<boost::polygon::polygon_90_with_holes_data<int>, boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> >(boost::polygon::polygon_90_with_holes_data<int>&, boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> const&) [clone .isra.0]",
+    1
+  ],
+  [
+    "void boost::geometry::index::detail::rtree::redistribute_elements<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder, boost::geometry::index::detail::rtree::quadratic_tag>::apply<boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >(boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "psm::IRNetwork::generateRoutingLayerShapesAndNodes()",
+    1
+  ],
+  [
+    "__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > > std::__move_merge<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>) [clone .constprop.0]",
+    1
+  ],
+  [
+    "void std::__merge_adaptive<__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, long, std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > > >, long, long, std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >*, long, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortShapes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>)",
+    1
+  ],
+  [
+    "std::_Rb_tree<psm::Shape*, std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > >, std::_Select1st<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > >*) [clone .isra.0]",
+    1
+  ],
+  [
+    "psm::IRNetwork::generateCutNodesForSBox(odb::dbSBox*, bool, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > >&)",
+    1
+  ],
+  [
+    "psm::IRNetwork::generateCutLayerNodes()",
+    1
+  ],
+  [
+    "__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > > std::__move_merge<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortNodes()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>) [clone .constprop.0]",
+    1
+  ],
+  [
+    "void std::vector<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data, std::allocator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data> >::_M_realloc_insert<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data>(__gnu_cxx::__normal_iterator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data*, std::vector<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data, std::allocator<boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data> > >, boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> >::internal_data&&)",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::iterators::query_iterator_wrapper<psm::Shape*, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::iterators::spatial_query_iterator<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> > >::clone() const",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::ptr_pair<boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::variant<boost::geometry::index::detail::rtree::variant_leaf<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::variant_internal_node<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::node_variant_static_tag> >*> boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::per_level<boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false> >(boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false>, boost::container::vec_iterator<std::pair<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian>, __gnu_cxx::__normal_iterator<psm::Node**, std::vector<psm::Node*, std::allocator<psm::Node*> > > >*, false>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> > const&, unsigned long, boost::geometry::index::detail::rtree::pack<boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> >::members_holder>::subtree_elements_counts const&, boost::geometry::index::quadratic<16ul, 4ul> const&, boost::geometry::index::detail::translator<psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*> > const&, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Node*>, psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>&) [clone .isra.0]",
+    1
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::Shape::NodeData*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Shape::NodeData>, boost::geometry::index::equal_to<psm::Shape::NodeData*>, boost::container::new_allocator<psm::Shape::NodeData*> >::members_holder, std::tuple<boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, boost::geometry::index::detail::predicates::satisfies<psm::Shape::mergeNodes(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, int, boost::geometry::index::rtree<psm::Shape::NodeData*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Shape::NodeData>, boost::geometry::index::equal_to<psm::Shape::NodeData*>, boost::container::new_allocator<psm::Shape::NodeData*> > const&, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, std::function<void (psm::Node*, psm::Node*)> const&) const::{lambda(auto:1 const&)#1}, false>, boost::geometry::index::detail::predicates::satisfies<psm::Shape::mergeNodes(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, int, boost::geometry::index::rtree<psm::Shape::NodeData*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Shape::NodeData>, boost::geometry::index::equal_to<psm::Shape::NodeData*>, boost::container::new_allocator<psm::Shape::NodeData*> > const&, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, std::function<void (psm::Node*, psm::Node*)> const&) const::{lambda(auto:1 const&)#2}, false> > >::search_value()",
+    1
+  ],
+  [
+    "psm::Shape::cleanupNodes(int, boost::geometry::index::rtree<psm::Node*, boost::geometry::index::quadratic<16ul, 4ul>, psm::PointIndexableGetter<psm::Node>, boost::geometry::index::equal_to<psm::Node*>, boost::container::new_allocator<psm::Node*> > const&, std::function<void (psm::Node*, psm::Node*)> const&, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > const&)",
+    1
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<psm::Connection*>, bool> std::_Rb_tree<psm::Connection*, psm::Connection*, std::_Identity<psm::Connection*>, std::less<psm::Connection*>, std::allocator<psm::Connection*> >::_M_insert_unique<psm::Connection*>(psm::Connection*&&)",
+    1
+  ],
+  [
+    "psm::TermConnection::mergeWith(psm::Connection const*)",
+    1
+  ],
+  [
+    "psm::IRNetwork::recoverMemory()",
+    1
+  ],
+  [
+    "psm::IRNetwork::connectLayerNodes()",
+    1
+  ],
+  [
+    "__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > > std::__move_merge<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > >, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>) [clone .constprop.0]",
+    1
+  ],
+  [
+    "void std::__merge_sort_with_buffer<__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > >, std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}> >(__gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > >, __gnu_cxx::__normal_iterator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > >, std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >*, __gnu_cxx::__ops::_Iter_comp_iter<std::ranges::__detail::__make_comp_proj<psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}, std::identity>(psm::IRNetwork::sortConnections()::{lambda(auto:1 const&, auto:2 const&)#1}&, std::identity&)::{lambda(auto:1&&, auto:2&&)#1}>)",
+    1
+  ],
+  [
+    "psm::IRNetwork::sortConnections()",
+    1
+  ],
+  [
+    "psm::IRNetwork::getLayers() const",
+    1
+  ],
+  [
+    "psm::TermConnection::getResistance(std::map<odb::dbTechLayer*, double, odb::ODBPtrLess, std::allocator<std::pair<odb::dbTechLayer* const, double> > > const&) const",
+    1
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > std::_Rb_tree<psm::Node*, std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > >, std::_Select1st<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<psm::Node* const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > >, std::piecewise_construct_t const&, std::tuple<psm::Node* const&>&&, std::tuple<>&&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    1
+  ],
+  [
+    "psm::IRSolver::getInstancePower(sta::Scene*) const",
+    1
+  ],
+  [
+    "psm::IRSolver::buildNodeCurrentMap(sta::Scene*, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > >&) const",
+    1
+  ],
+  [
+    "Eigen::SparseMatrix<double, 0, int>& Eigen::SparseMatrix<double, 0, int>::operator=<Eigen::SparseMatrix<double, 1, int> >(Eigen::SparseMatrixBase<Eigen::SparseMatrix<double, 1, int> > const&) [clone .isra.0]",
+    1
+  ],
+  [
+    "Eigen::internal::triangular_solve_vector<double, double, long, 1, 5, false, 0>::run(long, double const*, long, double*)",
+    1
+  ],
+  [
+    "Eigen::PermutationBase<Eigen::PermutationMatrix<-1, -1, int> >::determinant() const",
+    1
+  ],
+  [
+    "bool Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::_solve_impl<Eigen::Matrix<double, -1, 1, 0, -1, 1>, Eigen::Matrix<double, -1, 1, 0, -1, 1> >(Eigen::MatrixBase<Eigen::Matrix<double, -1, 1, 0, -1, 1> > const&, Eigen::MatrixBase<Eigen::Matrix<double, -1, 1, 0, -1, 1> >&) const [clone .isra.0]",
+    1
+  ],
+  [
+    "std::_Rb_tree<psm::Connection*, std::pair<psm::Connection* const, double>, std::_Select1st<std::pair<psm::Connection* const, double> >, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > >::_M_get_insert_hint_unique_pos(std::_Rb_tree_const_iterator<std::pair<psm::Connection* const, double> >, psm::Connection* const&)",
+    1
+  ],
+  [
+    "odb::compare_by_id(odb::dbObject const*, odb::dbObject const*)",
+    1
+  ],
+  [
+    "void fmt::v11::detail::buffer<char>::append<char>(char const*, char const*)",
+    1
+  ],
+  [
+    "void fmt::v11::detail::parse_format_string<false, char, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler>(fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&&)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) [clone .constprop.0]",
+    1
+  ]
+]

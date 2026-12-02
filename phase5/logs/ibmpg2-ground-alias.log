@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/benchmarks/ibmpg2.py", line 91, in <module>
+    print(json.dumps(run(Path(sys.argv[1])),indent=2))
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase5/benchmarks/ibmpg2.py", line 68, in run
+    predicted=v[ids[p]] if p in ids else pins[p]
+KeyError: 'G'

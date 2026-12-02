@@ -1,0 +1,22 @@
+[
+  [
+    "sta::DelayOpsScalar::greater(sta::Delay const&, sta::Delay const&, sta::StaState const*) const",
+    1
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    1
+  ],
+  [
+    "odb::dbTable<odb::_dbInst, 128u>::getObject(unsigned int, ...)",
+    1
+  ],
+  [
+    "sta::Bdd::funcBdd(sta::FuncExpr const*)",
+    1
+  ],
+  [
+    "sta::Power::findActivity(sta::Pin const*)",
+    1
+  ]
+]

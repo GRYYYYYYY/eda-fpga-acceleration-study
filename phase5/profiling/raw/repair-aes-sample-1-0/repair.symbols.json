@@ -1,0 +1,510 @@
+[
+  [
+    "sta::DmpPi::Vl0(double)",
+    28
+  ],
+  [
+    "libc.so.6",
+    27
+  ],
+  [
+    "sta::findRoot(std::function<void (double, double&, double&)> const&, double, double, double, double, double, int)",
+    22
+  ],
+  [
+    "sta::Table::findValueOrder2(float, float) const",
+    20
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",
+    19
+  ],
+  [
+    "sta::DmpPi::V0(double)",
+    17
+  ],
+  [
+    "sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",
+    15
+  ],
+  [
+    "sta::DmpPi::init(sta::LibertyLibrary const*, sta::LibertyCell const*, sta::Pvt const*, sta::GateTableModel const*, sta::RiseFall const*, double, double, double, double, double)",
+    13
+  ],
+  [
+    "std::_Function_handler<void (double, double&, double&), sta::DmpAlg::findVlCrossing(double, double, double)::{lambda(double, double&, double&)#1}>::_M_invoke(std::_Any_data const&, double&&, double&, double&)",
+    12
+  ],
+  [
+    "sta::DmpAlg::solveNewtonStep(Eigen::Matrix<double, 3, 3, 0, 3, 3> const&, Eigen::Matrix<double, 3, 1, 0, 3, 1> const&)",
+    12
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    11
+  ],
+  [
+    "sta::findValueIndex(float, std::vector<float, std::allocator<float> > const*)",
+    10
+  ],
+  [
+    "cuddInitCache",
+    7
+  ],
+  [
+    "sta::LibertyPort::capacitance(sta::RiseFall const*, sta::MinMax const*, sta::OperatingConditions const*, sta::Pvt const*) const",
+    7
+  ],
+  [
+    "sta::DmpPi::evalDmpEqns(Eigen::Matrix<double, 3, 1, 0, 3, 1>&, Eigen::Matrix<double, 3, 1, 0, 3, 1>&, Eigen::Matrix<double, 3, 3, 0, 3, 3>&)",
+    7
+  ],
+  [
+    "sta::exp2(double) [clone .part.0]",
+    7
+  ],
+  [
+    "sta::GateTableModel::findAxisValues(sta::TableModel const*, float, float, float, float&, float&, float&) const",
+    7
+  ],
+  [
+    "sta::GateTableModel::findValue(sta::Pvt const*, sta::TableModel const*, float, float, float) const [clone .part.0]",
+    7
+  ],
+  [
+    "sta::dbNetwork::staToDb(sta::Pin const*, odb::dbITerm*&, odb::dbBTerm*&, odb::dbModITerm*&) const",
+    6
+  ],
+  [
+    "std::_Function_handler<void (double, double&, double&), sta::DmpAlg::findVoCrossing(double, double, double)::{lambda(double, double&, double&)#1}>::_M_invoke(std::_Any_data const&, double&&, double&, double&)",
+    5
+  ],
+  [
+    "sta::ConcreteParasitics::findPiElmore(sta::Pin const*, sta::RiseFall const*, sta::MinMax const*) const",
+    5
+  ],
+  [
+    "sta::GraphDelayCalc::annotateLoadDelays(sta::Vertex*, sta::RiseFall const*, sta::ArcDcalcResult&, std::map<sta::Pin const*, unsigned long, sta::PinIdLess, std::allocator<std::pair<sta::Pin const* const, unsigned long> > >&, sta::Delay const&, bool, sta::Scene const*, sta::MinMax const*)",
+    5
+  ],
+  [
+    "sta::dbNetwork::libertyPort(sta::Pin const*) const",
+    4
+  ],
+  [
+    "sta::ConcretePiElmore::findElmore(sta::Pin const*, float&, bool&) const",
+    4
+  ],
+  [
+    "sta::Graph::vertex(unsigned int) const",
+    4
+  ],
+  [
+    "odb::dbITerm::getNet() const",
+    4
+  ],
+  [
+    "sta::DmpAlg::newtonRaphson(Eigen::Matrix<double, 3, 1, 0, 3, 1>&)",
+    4
+  ],
+  [
+    "sta::DmpAlg::y(double, double, double, double)",
+    4
+  ],
+  [
+    "_init",
+    4
+  ],
+  [
+    "sta::GraphDelayCalc::annotateDelaySlew(sta::Edge*, sta::TimingArc const*, sta::Delay const&, sta::Delay const&, sta::Scene const*, sta::MinMax const*)",
+    3
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    3
+  ],
+  [
+    "sta::FindNetCaps::operator()(sta::Pin const*)",
+    3
+  ],
+  [
+    "sta::dbNetwork::port(sta::Pin const*) const",
+    3
+  ],
+  [
+    "sta::TagGroupBldr::tagMatchPath(sta::Tag*, sta::Path*&, unsigned long&)",
+    3
+  ],
+  [
+    "sta::dbNetwork::instance(sta::Pin const*) const",
+    3
+  ],
+  [
+    "pdr::steinerize(lemon::ListGraph&, lemon::GraphExtender<lemon::ListGraphBase>::NodeMap<odb::Point>&)",
+    3
+  ],
+  [
+    "sta::dbNetwork::parent(sta::Instance const*) const",
+    3
+  ],
+  [
+    "sta::dbNetwork::id(sta::Pin const*) const",
+    2
+  ],
+  [
+    "std::vector<sta::Delay, std::allocator<sta::Delay> >::_M_default_append(unsigned long)",
+    2
+  ],
+  [
+    "sta::DmpAlg::findDriverParams(double)",
+    2
+  ],
+  [
+    "sta::LumpedCapDelayCalc::findParasitic(sta::Pin const*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*)",
+    2
+  ],
+  [
+    "odb::dbNet::getITerms() const",
+    2
+  ],
+  [
+    "sta::DmpAlg::findVlCrossing(double, double, double)",
+    2
+  ],
+  [
+    "sta::DmpAlg::loadDelaySlew(sta::Pin const*, double)",
+    2
+  ],
+  [
+    "sta::DmpAlg::dy(double, double, double, double)",
+    2
+  ],
+  [
+    "sta::Sim::simTimingSense(sta::Edge const*) const",
+    2
+  ],
+  [
+    "sta::Search::setVertexArrivals(sta::Vertex*, sta::TagGroupBldr*)",
+    2
+  ],
+  [
+    "sta::PathVisitor::visitFromPath(sta::Pin const*, sta::Vertex*, sta::RiseFall const*, sta::Path*, sta::Edge*, sta::TimingArc*, sta::Pin const*, sta::Vertex*, sta::RiseFall const*, sta::MinMax const*)",
+    2
+  ],
+  [
+    "sta::TagGroupBldr::setMatchPath(sta::Path*, unsigned long, sta::Tag*, sta::Delay, sta::Path*, sta::Edge*, sta::TimingArc*)",
+    2
+  ],
+  [
+    "sta::TagGroupBldr::copyPaths(sta::TagGroup*, sta::Path*)",
+    2
+  ],
+  [
+    "sta::Sdc::isDisabledConstraint(sta::Pin const*) const",
+    2
+  ],
+  [
+    "sta::PathVisitor::visitFaninPaths(sta::Vertex*, bool)",
+    2
+  ],
+  [
+    "odb::dbInstITermItr::next(unsigned int, ...) const",
+    2
+  ],
+  [
+    "sta::dbNetwork::name[abi:cxx11](sta::Instance const*) const",
+    2
+  ],
+  [
+    "void std::vector<sta::Instance const*, std::allocator<sta::Instance const*> >::_M_realloc_insert<sta::Instance const*>(__gnu_cxx::__normal_iterator<sta::Instance const**, std::vector<sta::Instance const*, std::allocator<sta::Instance const*> > >, sta::Instance const*&&)",
+    2
+  ],
+  [
+    "sta::Sdc::connectedCap(sta::Pin const*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*, float&, float&, float&, bool&) const",
+    2
+  ],
+  [
+    "sta::Graph::wireDelayAnnotated(sta::Edge const*, sta::RiseFall const*, int) const",
+    2
+  ],
+  [
+    "rsz::makeBufferedNetFromTree(est::SteinerTree const*, int, int, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > > const&, int, std::unordered_set<odb::Point, est::PointHash, est::PointEqual, std::allocator<odb::Point> >&, sta::Scene const*, rsz::Resizer const*, est::EstimateParasitics const*, utl::Logger*, sta::Network const*)",
+    2
+  ],
+  [
+    "sta::Graph::slew(sta::Vertex const*, sta::RiseFall const*, int)",
+    2
+  ],
+  [
+    "sta::GraphDelayCalc::findDriverDelays1(sta::Vertex*, sta::MultiDrvrNet*, sta::ArcDelayCalc*, std::map<sta::Pin const*, unsigned long, sta::PinIdLess, std::allocator<std::pair<sta::Pin const* const, unsigned long> > >&)",
+    2
+  ],
+  [
+    "sta::FindConnectedPins::operator()(sta::Pin const*)",
+    2
+  ],
+  [
+    "sta::CheckCapacitances::check(sta::Pin const*, bool, std::vector<sta::Scene*, std::allocator<sta::Scene*> > const&, sta::MinMax const*) const",
+    2
+  ],
+  [
+    "libgcc_s.so.1",
+    1
+  ],
+  [
+    "sta::GateTableModel::driveResistance(sta::Pvt const*) const",
+    1
+  ],
+  [
+    "sta::GateTableModel::gateDelay(sta::Pvt const*, float, float, float&, float&) const",
+    1
+  ],
+  [
+    "sta::VerilogNetScalar::isScalar() const",
+    1
+  ],
+  [
+    "odb::dbObject::getObjectType() const",
+    1
+  ],
+  [
+    "sta::SearchPred::searchThru(sta::Edge*) const",
+    1
+  ],
+  [
+    "sta::Graph::visitFanouts(sta::Vertex*, sta::SearchPred*, std::function<void (sta::Vertex*)> const&)",
+    1
+  ],
+  [
+    "sta::dbNetwork::direction(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::DmpAlg::Vl(double)",
+    1
+  ],
+  [
+    "sta::gateModelRd(sta::LibertyCell const*, sta::GateTableModel const*, sta::RiseFall const*, double, double, double, sta::Pvt const*) [clone .lto_priv.1] [clone .lto_priv.0]",
+    1
+  ],
+  [
+    "odb::dbNetITermItr::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "std::_Function_handler<void (sta::Vertex*), sta::GraphDelayCalc::findVertexDelay(sta::Vertex*, sta::ArcDelayCalc*)::{lambda(sta::Vertex*)#2}>::_M_invoke(std::_Any_data const&, sta::Vertex*&&)",
+    1
+  ],
+  [
+    "sta::DmpCeffElmoreDelayCalc::loadDelaySlew(sta::Pin const*, double, sta::RiseFall const*, sta::LibertyLibrary const*, sta::Parasitic const*, double&, double&)",
+    1
+  ],
+  [
+    "sta::dbNetwork::cell(sta::Instance const*) const",
+    1
+  ],
+  [
+    "odb::dbNetITermItr::begin(odb::dbObject*) const",
+    1
+  ],
+  [
+    "sta::DelayOpsScalar::greater(sta::Delay const&, sta::Delay const&, sta::StaState const*) const",
+    1
+  ],
+  [
+    "odb::dbITerm::getModNet() const",
+    1
+  ],
+  [
+    "sta::dbNetwork::visitConnectedPins(sta::Net const*, sta::PinVisitor&, sta::NetSet&) const",
+    1
+  ],
+  [
+    "sta::DmpPi::ipiIceff(double, double, double, double)",
+    1
+  ],
+  [
+    "sta::FindVertexDelays::visit(sta::Vertex*)",
+    1
+  ],
+  [
+    "sta::GraphDelayCalc::findDriverEdgeDelays(sta::Vertex*, sta::MultiDrvrNet const*, sta::Edge*, sta::ArcDelayCalc*, std::map<sta::Pin const*, unsigned long, sta::PinIdLess, std::allocator<std::pair<sta::Pin const* const, unsigned long> > >&, std::array<bool, 2ul>&)",
+    1
+  ],
+  [
+    "sta::GraphDelayCalc::initSlew(sta::Vertex*)",
+    1
+  ],
+  [
+    "sta::LeafInstanceIterator1::nextInst()",
+    1
+  ],
+  [
+    "sta::BfsIterator::enqueue(sta::Vertex*) [clone .constprop.2]",
+    1
+  ],
+  [
+    "std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, sta::PinIdLess, std::allocator<sta::Pin const*> >::find(sta::Pin const* const&) const",
+    1
+  ],
+  [
+    "sta::Sdc::isDisabledConstraint(sta::Edge const*) const",
+    1
+  ],
+  [
+    "sta::ArrivalVisitor::visitFromToPath(sta::Pin const*, sta::Vertex*, sta::RiseFall const*, sta::Tag*, sta::Path*, sta::Delay const&, sta::Edge*, sta::TimingArc*, sta::Delay, sta::Vertex*, sta::RiseFall const*, sta::Tag*, sta::Delay&, sta::MinMax const*)",
+    1
+  ],
+  [
+    "std::vector<std::pair<sta::Tag*, unsigned long>, std::allocator<std::pair<sta::Tag*, unsigned long> > >::_M_insert_rval(__gnu_cxx::__normal_iterator<std::pair<sta::Tag*, unsigned long> const*, std::vector<std::pair<sta::Tag*, unsigned long>, std::allocator<std::pair<sta::Tag*, unsigned long> > > >, std::pair<sta::Tag*, unsigned long>&&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "std::_Hashtable<sta::Pin const*, std::pair<sta::Pin const* const, std::set<sta::Clock*, sta::ClockIndexLess, std::allocator<sta::Clock*> >*>, std::allocator<std::pair<sta::Pin const* const, std::set<sta::Clock*, sta::ClockIndexLess, std::allocator<sta::Clock*> >*> >, std::__detail::_Select1st, std::equal_to<sta::Pin const*>, sta::PinIdHash, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true> >::find(sta::Pin const* const&) const",
+    1
+  ],
+  [
+    "sta::TagGroupBldr::insertPath(sta::Tag*, sta::Delay, sta::Path*, sta::Edge*, sta::TimingArc*)",
+    1
+  ],
+  [
+    "sta::Network::libertyCell(sta::Instance const*) const",
+    1
+  ],
+  [
+    "sta::Search::deratedDelay(sta::Vertex const*, sta::TimingArc const*, sta::Edge const*, bool, sta::MinMax const*, int, sta::Sdc const*)",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)",
+    1
+  ],
+  [
+    "sta::Network::pathDivider() const",
+    1
+  ],
+  [
+    "void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) [clone .constprop.0]",
+    1
+  ],
+  [
+    "sta::dbNetwork::name[abi:cxx11](sta::Port const*) const",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::push_back(char)",
+    1
+  ],
+  [
+    "sta::Network::pathNameCmp(sta::Pin const*, sta::Pin const*) const",
+    1
+  ],
+  [
+    "libm.so.6",
+    1
+  ],
+  [
+    "odb::dbITerm::getAvgXY(int*, int*) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::vertexId(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::isGround(sta::Net const*) const",
+    1
+  ],
+  [
+    "pdr::primDijkstra(std::vector<int, std::allocator<int> > const&, std::vector<int, std::allocator<int> > const&, int, float, utl::Logger*)",
+    1
+  ],
+  [
+    "odb::dbMPinItr::begin(odb::dbObject*) const",
+    1
+  ],
+  [
+    "sta::DelayCalcBase::thresholdAdjust(sta::Pin const*, sta::LibertyLibrary const*, sta::RiseFall const*, double&, double&)",
+    1
+  ],
+  [
+    "sta::DmpAlg::findVoCrossing(double, double, double)",
+    1
+  ],
+  [
+    "sta::DmpAlg::Vo(double)",
+    1
+  ],
+  [
+    "sta::Network::isTopLevelPort(sta::Pin const*) const",
+    1
+  ],
+  [
+    "odb::Rect& std::vector<odb::Rect, std::allocator<odb::Rect> >::emplace_back<int const&, int const&, int const&, int>(int const&, int const&, int const&, int&&) [clone .isra.0]",
+    1
+  ],
+  [
+    "rsz::RepairDesign::repairDesign(double, double, double, bool, bool, int&, int&, int&, int&, int&)",
+    1
+  ],
+  [
+    "rsz::BufferedNet::BufferedNet(rsz::BufferedNetType, odb::Point const&, sta::Pin const*, sta::Scene const*, rsz::Resizer const*)",
+    1
+  ],
+  [
+    "void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)",
+    1
+  ],
+  [
+    "sta::dbNetwork::isPower(sta::Net const*) const",
+    1
+  ],
+  [
+    "est::SteinerTree::pins(int) const",
+    1
+  ],
+  [
+    "sta::GraphDelayCalc::findDriverArcDelays(sta::Vertex*, sta::MultiDrvrNet const*, sta::Edge*, sta::TimingArc const*, sta::Scene const*, sta::MinMax const*, sta::ArcDelayCalc*, std::map<sta::Pin const*, unsigned long, sta::PinIdLess, std::allocator<std::pair<sta::Pin const* const, unsigned long> > >&)",
+    1
+  ],
+  [
+    "rsz::Resizer::maxInputSlew(sta::LibertyPort const*, sta::Scene const*) const",
+    1
+  ],
+  [
+    "stt::SteinerTreeBuilder::checkTree(stt::Tree const&) const",
+    1
+  ],
+  [
+    "std::pair<std::__detail::_Node_iterator<odb::Point, true, true>, bool> std::_Hashtable<odb::Point, odb::Point, std::allocator<odb::Point>, std::__detail::_Identity, est::PointEqual, est::PointHash, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, true, true> >::_M_insert<odb::Point const&, std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<odb::Point, true> > > >(odb::Point const&, std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<odb::Point, true> > > const&, std::integral_constant<bool, true>) [clone .constprop.0] [clone .isra.0]",
+    1
+  ],
+  [
+    "rsz::Resizer::makeBufferedNetSteiner(sta::Pin const*, sta::Scene const*)",
+    1
+  ],
+  [
+    "sta::Sdc::fanoutLimit(sta::Cell*, sta::MinMax const*, float&, bool&) const",
+    1
+  ],
+  [
+    "rsz::BufferedNet::wireRC(sta::Scene const*, rsz::Resizer const*, est::EstimateParasitics const*, double&, double&)",
+    1
+  ],
+  [
+    "pdr::best_steiner_for_node(lemon::ListGraph const&, lemon::ListGraphBase::Node const&, lemon::GraphExtender<lemon::ListGraphBase>::NodeMap<odb::Point> const&)",
+    1
+  ],
+  [
+    "sta::Graph::arcDelay(sta::Edge const*, sta::TimingArc const*, int) const",
+    1
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    1
+  ],
+  [
+    "rsz::Resizer::computeDesignArea()",
+    1
+  ]
+]

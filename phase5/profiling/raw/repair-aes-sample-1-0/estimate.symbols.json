@@ -1,0 +1,258 @@
+[
+  [
+    "libc.so.6",
+    41
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    15
+  ],
+  [
+    "sta::ReduceToPi::reducePiDfs(sta::Pin const*, sta::ParasiticNode*, sta::ParasiticResistor*, double, double&, double&, double&, double&, double&)",
+    10
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",
+    8
+  ],
+  [
+    "sta::ReduceToPiElmore::reduceElmoreDfs(sta::Pin const*, sta::ParasiticNode*, sta::ParasiticResistor*, double, sta::Parasitic*)",
+    7
+  ],
+  [
+    "sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",
+    5
+  ],
+  [
+    "sta::Levelize::findTopologicalOrder()",
+    5
+  ],
+  [
+    "sta::dbNetwork::id(sta::Pin const*) const",
+    5
+  ],
+  [
+    "std::_Rb_tree<sta::ParasiticNode*, sta::ParasiticNode*, std::_Identity<sta::ParasiticNode*>, std::less<sta::ParasiticNode*>, std::allocator<sta::ParasiticNode*> >::erase(sta::ParasiticNode* const&) [clone .isra.0]",
+    5
+  ],
+  [
+    "odb::dbITerm::getInst() const",
+    4
+  ],
+  [
+    "std::pair<std::_Rb_tree_iterator<sta::ParasiticNode*>, bool> std::_Rb_tree<sta::ParasiticNode*, sta::ParasiticNode*, std::_Identity<sta::ParasiticNode*>, std::less<sta::ParasiticNode*>, std::allocator<sta::ParasiticNode*> >::_M_insert_unique<sta::ParasiticNode* const&>(sta::ParasiticNode* const&)",
+    4
+  ],
+  [
+    "std::map<sta::ParasiticNode*, double, std::less<sta::ParasiticNode*>, std::allocator<std::pair<sta::ParasiticNode* const, double> > >::operator[](sta::ParasiticNode* const&)",
+    4
+  ],
+  [
+    "sta::dbNetwork::staToDb(sta::Pin const*, odb::dbITerm*&, odb::dbBTerm*&, odb::dbModITerm*&) const",
+    3
+  ],
+  [
+    "sta::DbInstancePinIterator::hasNext()",
+    3
+  ],
+  [
+    "odb::dbITerm::getNet() const",
+    3
+  ],
+  [
+    "odb::dbInstITermItr::next(unsigned int, ...) const",
+    3
+  ],
+  [
+    "sta::Graph::makeVertex(sta::Pin*, bool, bool)",
+    2
+  ],
+  [
+    "sta::PortDirection::isAnyOutput() const",
+    2
+  ],
+  [
+    "sta::dbNetwork::visitConnectedPins(sta::Net const*, sta::PinVisitor&, sta::NetSet&) const",
+    2
+  ],
+  [
+    "sta::Levelize::findBackEdges(std::vector<sta::Edge*, std::allocator<sta::Edge*> >&, std::stack<std::pair<sta::Vertex*, sta::VertexOutEdgeIterator*>, std::deque<std::pair<sta::Vertex*, sta::VertexOutEdgeIterator*>, std::allocator<std::pair<sta::Vertex*, sta::VertexOutEdgeIterator*> > > >&)",
+    2
+  ],
+  [
+    "sta::dbNetwork::instance(sta::Pin const*) const",
+    2
+  ],
+  [
+    "std::_Rb_tree<sta::Pin const*, sta::Pin const*, std::_Identity<sta::Pin const*>, sta::PinIdLess, std::allocator<sta::Pin const*> >::_M_get_insert_unique_pos(sta::Pin const* const&)",
+    2
+  ],
+  [
+    "sta::dbNetwork::id(sta::Instance const*) const",
+    2
+  ],
+  [
+    "sta::Sim::setSimTimingSense(sta::Edge*, sta::TimingSense)",
+    2
+  ],
+  [
+    "pdr::makeTreeRecursive(lemon::ListGraph const&, lemon::ListGraphBase::Node const&, lemon::ListGraphBase::Node const&, lemon::GraphExtender<lemon::ListGraphBase>::NodeMap<odb::Point> const&, stt::Tree&)",
+    2
+  ],
+  [
+    "sta::ReduceToPi::pinCapacitance(sta::ParasiticNode*)",
+    2
+  ],
+  [
+    "_init",
+    2
+  ],
+  [
+    "est::EstimateParasitics::estimateWireParasiticSteiner(sta::Pin const*, sta::Net const*, sta::SpefWriter*)",
+    2
+  ],
+  [
+    "std::_Rb_tree<sta::ParasiticNode*, std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticResistor*, std::allocator<sta::ParasiticResistor*> > >, std::_Select1st<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticResistor*, std::allocator<sta::ParasiticResistor*> > > >, std::less<sta::ParasiticNode*>, std::allocator<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticResistor*, std::allocator<sta::ParasiticResistor*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticResistor*, std::allocator<sta::ParasiticResistor*> > > >*)",
+    2
+  ],
+  [
+    "odb::dbITerm::getAvgXY(int*, int*) const",
+    2
+  ],
+  [
+    "sta::reduceToPiElmore(sta::Parasitic const*, sta::Pin const*, sta::RiseFall const*, float, sta::Scene const*, sta::MinMax const*, sta::StaState*)",
+    2
+  ],
+  [
+    "sta::dbNetwork::drivers(sta::Net const*)",
+    2
+  ],
+  [
+    "sta::Graph::pinVertices(sta::Pin const*, sta::Vertex*&, sta::Vertex*&) const",
+    1
+  ],
+  [
+    "sta::Sim::simValue(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::vertexId(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::Bdd::ensureNode(sta::LibertyPort const*)",
+    1
+  ],
+  [
+    "sta::dbNetwork::port(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::Sim::funcBddSim(sta::FuncExpr const*, sta::Instance const*)",
+    1
+  ],
+  [
+    "sta::LibertyCell::timingArcSets(sta::LibertyPort const*, sta::LibertyPort const*) const",
+    1
+  ],
+  [
+    "cuddCacheLookup2",
+    1
+  ],
+  [
+    "sta::Bdd::funcBdd(sta::FuncExpr const*)",
+    1
+  ],
+  [
+    "sta::Sim::findDisabledEdges(sta::Instance const*, sta::Pin const*, sta::Vertex*)",
+    1
+  ],
+  [
+    "odb::dbInstITermItr::getObject(unsigned int, ...)",
+    1
+  ],
+  [
+    "sta::Sim::isDisabledMode(sta::Edge*, sta::Instance const*, bool&, sta::FuncExpr*&)",
+    1
+  ],
+  [
+    "sta::Sim::functionSense(sta::Instance const*, sta::Pin const*, sta::Pin const*)",
+    1
+  ],
+  [
+    "pdr::best_steiner_for_node(lemon::ListGraph const&, lemon::ListGraphBase::Node const&, lemon::GraphExtender<lemon::ListGraphBase>::NodeMap<odb::Point> const&)",
+    1
+  ],
+  [
+    "void std::__merge_adaptive<int*, long, int*, __gnu_cxx::__ops::_Iter_comp_iter<pdr::get_nearest_neighbors(std::vector<odb::Point, std::allocator<odb::Point> > const&)::{lambda(int, int)#1}> >(int*, int*, int*, long, long, int*, long, __gnu_cxx::__ops::_Iter_comp_iter<pdr::get_nearest_neighbors(std::vector<odb::Point, std::allocator<odb::Point> > const&)::{lambda(int, int)#1}>)",
+    1
+  ],
+  [
+    "odb::dbMTerm::getMPins()",
+    1
+  ],
+  [
+    "sta::Parasitics::parasiticNodeResistorMap(sta::Parasitic const*) const",
+    1
+  ],
+  [
+    "sta::NetIdLess::operator()(sta::Net const*, sta::Net const*) const",
+    1
+  ],
+  [
+    "stt::SteinerTreeBuilder::checkTree(stt::Tree const&) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::id(sta::Net const*) const",
+    1
+  ],
+  [
+    "void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)",
+    1
+  ],
+  [
+    "est::EstimateParasitics::parasiticNodeConnectPins(sta::Parasitics*, sta::Parasitic*, sta::ParasiticNode*, est::SteinerTree*, int, unsigned long&, sta::Scene*, std::set<sta::Pin const*, std::less<sta::Pin const*>, std::allocator<sta::Pin const*> >&, sta::Net const*, int&, bool)",
+    1
+  ],
+  [
+    "sta::Network::defaultLibertyLibrary() const",
+    1
+  ],
+  [
+    "sta::dbNetwork::net(sta::Pin const*) const",
+    1
+  ],
+  [
+    "sta::Parasitics::otherNode(sta::ParasiticResistor const*, sta::ParasiticNode*) const",
+    1
+  ],
+  [
+    "sta::dbNetwork::libertyPort(sta::Pin const*) const",
+    1
+  ],
+  [
+    "std::_Rb_tree_iterator<std::pair<sta::ParasiticNode* const, double> > std::_Rb_tree<sta::ParasiticNode*, std::pair<sta::ParasiticNode* const, double>, std::_Select1st<std::pair<sta::ParasiticNode* const, double> >, std::less<sta::ParasiticNode*>, std::allocator<std::pair<sta::ParasiticNode* const, double> > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<sta::ParasiticNode* const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<sta::ParasiticNode* const, double> >, std::piecewise_construct_t const&, std::tuple<sta::ParasiticNode* const&>&&, std::tuple<>&&) [clone .constprop.0]",
+    1
+  ],
+  [
+    "std::_Rb_tree<sta::ParasiticNode*, std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticCapacitor*, std::allocator<sta::ParasiticCapacitor*> > >, std::_Select1st<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticCapacitor*, std::allocator<sta::ParasiticCapacitor*> > > >, std::less<sta::ParasiticNode*>, std::allocator<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticCapacitor*, std::allocator<sta::ParasiticCapacitor*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<sta::ParasiticNode* const, std::vector<sta::ParasiticCapacitor*, std::allocator<sta::ParasiticCapacitor*> > > >*)",
+    1
+  ],
+  [
+    "pdr::get_nearest_neighbors(std::vector<odb::Point, std::allocator<odb::Point> > const&)",
+    1
+  ],
+  [
+    "sta::ConcreteParasiticNetwork::ensureParasiticNode(sta::Net const*, unsigned int, sta::Network const*)",
+    1
+  ],
+  [
+    "sta::dbNetwork::libertyPort(sta::Port const*) const",
+    1
+  ],
+  [
+    "odb::dbTransform::apply(odb::Rect&) const",
+    1
+  ]
+]

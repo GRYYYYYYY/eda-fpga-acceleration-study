@@ -1,0 +1,38 @@
+[
+  [
+    "libstdc++.so.6.0.30",
+    3
+  ],
+  [
+    "libc.so.6",
+    2
+  ],
+  [
+    "boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> >::members_holder, std::tuple<boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, boost::geometry::index::detail::predicates::satisfies<psm::IRNetwork::processPolygonToRectangles(odb::dbTechLayer*, boost::polygon::polygon_90_with_holes_data<int> const&, boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> > const&, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > >&, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Shape*, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >&)::{lambda(auto:1 const&)#2}, false> > >::search_value()",
+    1
+  ],
+  [
+    "psm::IRNetwork::copy(psm::Node*, psm::Node*, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > >&)",
+    1
+  ],
+  [
+    "psm::IRNetwork::removeNodes(std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, odb::dbTechLayer*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > > const&)",
+    1
+  ],
+  [
+    "psm::Node::compare(psm::Node const*) const",
+    1
+  ],
+  [
+    "psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",
+    1
+  ],
+  [
+    "Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::analyzePattern(Eigen::SparseMatrix<double, 0, int> const&)",
+    1
+  ],
+  [
+    "int fmt::v11::detail::format_float<double>(double, int, fmt::v11::detail::float_specs, fmt::v11::detail::buffer<char>&)",
+    1
+  ]
+]

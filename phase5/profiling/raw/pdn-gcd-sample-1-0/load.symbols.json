@@ -1,0 +1,62 @@
+[
+  [
+    "libc.so.6",
+    18
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    12
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    5
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    3
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    2
+  ],
+  [
+    "sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",
+    2
+  ],
+  [
+    "LefParser::lefsublex()",
+    1
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> >::operator[](unsigned long)",
+    1
+  ],
+  [
+    "sta::LibertyCell::makeTimingArcSet(sta::LibertyPort*, sta::LibertyPort*, sta::LibertyPort*, sta::TimingRole const*, std::shared_ptr<sta::TimingArcAttrs>)",
+    1
+  ],
+  [
+    "sta::LibertyParse::basic_symbol<sta::LibertyParse::by_state>::clear()",
+    1
+  ],
+  [
+    "sta::LibExprScanner::lex(sta::LibExprParse::value_type*)",
+    1
+  ],
+  [
+    "libtcl8.6.so",
+    1
+  ]
+]

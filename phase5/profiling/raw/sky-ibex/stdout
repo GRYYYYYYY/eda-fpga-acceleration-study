@@ -1,0 +1,75 @@
+SUPPLY VDD
+[DEBUG PSM-timer] Generate shapes from SWire: 9.38267 msec
+[DEBUG PSM-timer] Generate shapes from ITerms: 22.8708 msec
+[DEBUG PSM-timer] Generate shapes from BTerms: 27.954 usec
+[DEBUG PSM-timer] Construct terminal node rtree: 4.3062 msec
+[DEBUG PSM-timer] Shape reduction on met1: 33.9416 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met1: 34.0321 msec
+[DEBUG PSM-timer] Shape reduction on met2: 3.77653 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met2: 4.11774 msec
+[DEBUG PSM-timer] Shape reduction on met3: 3.8355 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met3: 4.13202 msec
+[DEBUG PSM-timer] Shape reduction on met4: 976.411 usec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met4: 987.196 usec
+[DEBUG PSM-timer] Shape reduction on met5: 280.517 usec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met5: 287.794 usec
+[DEBUG PSM-timer] Shape generation: 68.9148 msec
+[DEBUG PSM-timer] Sorting shapes: 2.12025 msec
+[DEBUG PSM-timer] Generate shapes: 158.54 msec
+[DEBUG PSM-timer] Generate cut nodes and connections: 4.25555 msec
+[DEBUG PSM-timer] Generate top layer filler nodes: 244.069 usec
+[DEBUG PSM-timer] Sorting nodes: 10.0168 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 37.9068 msec
+[DEBUG PSM-timer] Remove nodes on met1: 9.02817 msec
+[DEBUG PSM-timer] Remove nodes on met2: 1.40477 msec
+[DEBUG PSM-timer] Remove nodes on met3: 1.41757 msec
+[DEBUG PSM-timer] Remove nodes on met5: 87.41 usec
+[DEBUG PSM-timer] Cleanup overlapping nodes: 19.795 msec
+[DEBUG PSM-timer] Build node -> shape count: 55.3964 msec
+[DEBUG PSM-timer] Build node -> shape count: 56.4682 msec
+[DEBUG PSM-timer] Total shapes to check for merging on met1: 29355
+[DEBUG PSM-timer] Total shapes to check for merging on met2: 2208
+[DEBUG PSM-timer] Total shapes to check for merging on met3: 2208
+[DEBUG PSM-timer] Total shapes to check for merging on met4: 23
+[DEBUG PSM-timer] Total shapes to check for merging on met5: 23
+[DEBUG PSM-timer] Perform merges: 140.694 msec
+[DEBUG PSM-timer] Remove nodes on met1: 31.4585 msec
+[DEBUG PSM-timer] Remove nodes on met4: 430.252 usec
+[DEBUG PSM-timer] Remove nodes on met5: 294.164 usec
+[DEBUG PSM-timer] Merging nodes: 349.026 msec
+[DEBUG PSM-timer] Cleanup nodes: 412.212 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 167.932 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 8.66995 msec
+[DEBUG PSM-timer] Cleanup connections: 8.88588 msec
+[DEBUG PSM-timer] Connect nodes: 45.0667 msec
+[DEBUG PSM-timer] Sorting connections: 14.9569 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 316.294 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 26.022 msec
+[DEBUG PSM-timer] Cleanup connections: 33.9183 msec
+[DEBUG PSM-timer] Sorting connections: 7.2153 msec
+[DEBUG PSM-timer] Construct: 984.798 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 38.7109 msec
+[DEBUG PSM-timer] Check open: 64.7219 msec
+[DEBUG PSM-timer] Check short: 778 nsec
+[DEBUG PSM-timer] Check: 64.7519 msec
+[INFO PSM-0040] All shapes on net VDD are connected.
+[DEBUG PSM-timer] Generate source nodes from bterms: 9.73571 msec
+[DEBUG PSM-timer] Generate source nodes: 9.77293 msec
+[DEBUG PSM-timer] Generate conductance map: 12.4064 msec
+[DEBUG PSM-timer] Build node/connection mapping: 39.6938 msec
+[DEBUG PSM-timer] Generate instance node map: 5.204 msec
+[DEBUG PSM-timer] Power calculation: 3.5442 sec
+[DEBUG PSM-timer] Build node/current map: 3.55761 sec
+[DEBUG PSM-timer] Build G and J: 133.911 msec
+[DEBUG PSM-timer] Solve: 4.1833 sec
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 3.28e-02 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 2.24e-05 V
+Worstcase IR drop: 1.42e-04 V
+Percentage drop  : 0.01 %
+######################################

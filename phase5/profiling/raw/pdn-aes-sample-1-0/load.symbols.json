@@ -1,0 +1,134 @@
+[
+  [
+    "libc.so.6",
+    33
+  ],
+  [
+    "sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",
+    19
+  ],
+  [
+    "DefParser::defrData::DefGetToken(char**, int*)",
+    6
+  ],
+  [
+    "DefParser::defyyparse(DefParser::defrData*)",
+    4
+  ],
+  [
+    "libstdc++.so.6.0.30",
+    4
+  ],
+  [
+    "odb::dbInst::getMaster() const",
+    3
+  ],
+  [
+    "_init",
+    3
+  ],
+  [
+    "DefParser::defrData::sublex(DefParser::YYSTYPE*)",
+    2
+  ],
+  [
+    "odb::dbITerm::connect(odb::dbNet*)",
+    2
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::hasMember(char const*)",
+    2
+  ],
+  [
+    "odb::dbTable<odb::_dbMTerm, 4u>::next(unsigned int, ...) const",
+    1
+  ],
+  [
+    "odb::dbInst::create(odb::dbBlock*, odb::dbMaster*, char const*, odb::dbRegion*, bool, odb::dbModule*)",
+    1
+  ],
+  [
+    "std::vector<char, std::allocator<char> >::resize(unsigned long)",
+    1
+  ],
+  [
+    "std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "libm.so.6",
+    1
+  ],
+  [
+    "DefParser::defrData::uc_array(char*, char*)",
+    1
+  ],
+  [
+    "odb::definSNet::connect_all(odb::dbNet*, char const*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbTechVia, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::dbSBox::create(odb::dbSWire*, odb::dbVia*, int, int, odb::dbWireShapeType)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::dbHashTable<odb::_dbNet, 128u>::find(char const*)",
+    1
+  ],
+  [
+    "odb::dbBTerm::getBlock() const",
+    1
+  ],
+  [
+    "odb::definNet::end()",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::LibertyPort::equiv(sta::LibertyPort const*, sta::LibertyPort const*)",
+    1
+  ],
+  [
+    "sta::LibertyReader::makeTableModels(sta::LibertyCell*, sta::LibertyGroup const*, sta::TimingArcAttrs&)",
+    1
+  ],
+  [
+    "sta::LibertyGroup::findAttrFloat(std::basic_string_view<char, std::char_traits<char> >, float&, bool&) const",
+    1
+  ],
+  [
+    "sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&)",
+    1
+  ],
+  [
+    "sta::parseTokens(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::basic_string_view<char, std::char_traits<char> >)",
+    1
+  ],
+  [
+    "sta::LibertyParse::parse()",
+    1
+  ],
+  [
+    "std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)",
+    1
+  ],
+  [
+    "void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",
+    1
+  ],
+  [
+    "sta::LibertyReader::readOutputWaveforms(sta::LibertyGroup const*, sta::RiseFall const*)",
+    1
+  ]
+]

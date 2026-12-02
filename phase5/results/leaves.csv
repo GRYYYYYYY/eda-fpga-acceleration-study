@@ -1,0 +1,238 @@
+job,stage,leaf,ticks,total
+activity-gcd-sample-1-0,activity,"sta::verilogToSta(std::basic_string_view<char, std::char_traits<char> >) [clone .lto_priv.0]",1,2
+activity-gcd-sample-1-0,activity,sta::VcdParse::getToken[abi:cxx11](),1,2
+activity-gcd-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",28,104
+activity-gcd-sample-1-0,load,libc.so.6,27,104
+activity-gcd-sample-1-0,load,libz.so.1.3.1,9,104
+activity-gcd-sample-1-0,load,sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&),5,104
+activity-gcd-sample-1-0,load,sta::LibertyParse::parse(),3,104
+activity-gcd-sample-1-0,load,libstdc++.so.6.0.30,3,104
+activity-gcd-sample-1-0,load,LefParser::lefGetc(),2,104
+activity-gcd-sample-1-0,load,_init,2,104
+activity-gcd-sample-1-0,load,"sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",2,104
+activity-gcd-sample-1-0,load,"LefParser::GetToken(char**, int*)",1,104
+activity-gcd-sample-1-0,report,"sta::DelayOpsScalar::greater(sta::Delay const&, sta::Delay const&, sta::StaState const*) const",1,5
+activity-gcd-sample-1-0,report,libstdc++.so.6.0.30,1,5
+activity-gcd-sample-1-0,report,"odb::dbTable<odb::_dbInst, 128u>::getObject(unsigned int, ...)",1,5
+activity-gcd-sample-1-0,report,sta::Bdd::funcBdd(sta::FuncExpr const*),1,5
+activity-gcd-sample-1-0,report,sta::Power::findActivity(sta::Pin const*),1,5
+activity-mock-sample-1-0,activity,libc.so.6,19,49
+activity-mock-sample-1-0,activity,libstdc++.so.6.0.30,4,49
+activity-mock-sample-1-0,activity,sta::VcdParse::getToken[abi:cxx11](),4,49
+activity-mock-sample-1-0,activity,odb::dbModule::findModInst(char const*) const,3,49
+activity-mock-sample-1-0,activity,sta::VcdParse::parseVar(),3,49
+activity-mock-sample-1-0,activity,"sta::VcdCountReader::addVarPin(std::basic_string_view<char, std::char_traits<char> >, std::basic_string_view<char, std::char_traits<char> >, unsigned long, unsigned long)",2,49
+activity-mock-sample-1-0,activity,_init,2,49
+activity-mock-sample-1-0,activity,"odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",2,49
+activity-mock-sample-1-0,activity,"std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::push_back(char)",2,49
+activity-mock-sample-1-0,activity,"std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const",1,49
+activity-mock-sample-1-0,load,libc.so.6,151,548
+activity-mock-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",105,548
+activity-mock-sample-1-0,load,libz.so.1.3.1,29,548
+activity-mock-sample-1-0,load,libstdc++.so.6.0.30,25,548
+activity-mock-sample-1-0,load,libtcl8.6.so,19,548
+activity-mock-sample-1-0,load,sta::LibertyParse::parse(),15,548
+activity-mock-sample-1-0,load,"sta::SpefScanner::lex(sta::SpefParse::value_type*, sta::location*)",13,548
+activity-mock-sample-1-0,load,sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&),12,548
+activity-mock-sample-1-0,load,"odb::dbHashTable<odb::_dbInst, 128u>::find(char const*)",12,548
+activity-mock-sample-1-0,load,"sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",9,548
+activity-mock-sample-1-0,report,libc.so.6,45,323
+activity-mock-sample-1-0,report,odb::dbInst::getMaster() const,21,323
+activity-mock-sample-1-0,report,sta::dbNetwork::libertyPort(sta::Port const*) const,15,323
+activity-mock-sample-1-0,report,sta::Power::findActivity(sta::Pin const*),14,323
+activity-mock-sample-1-0,report,"sta::Power::evalBddDuty(DdNode*, sta::Instance const*)",13,323
+activity-mock-sample-1-0,report,"sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",11,323
+activity-mock-sample-1-0,report,"odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",10,323
+activity-mock-sample-1-0,report,sta::dbNetwork::getDbNwkObjectId(odb::dbObject const*) const,9,323
+activity-mock-sample-1-0,report,libstdc++.so.6.0.30,9,323
+activity-mock-sample-1-0,report,"sta::Table::findValueOrder2(float, float) const",7,323
+repair-aes-sample-1-0,repair,sta::DmpPi::Vl0(double),28,436
+repair-aes-sample-1-0,repair,libc.so.6,27,436
+repair-aes-sample-1-0,repair,"sta::findRoot(std::function<void (double, double&, double&)> const&, double, double, double, double, double, int)",22,436
+repair-aes-sample-1-0,repair,"sta::Table::findValueOrder2(float, float) const",20,436
+repair-aes-sample-1-0,repair,"std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",19,436
+repair-aes-sample-1-0,repair,sta::DmpPi::V0(double),17,436
+repair-aes-sample-1-0,repair,"sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",15,436
+repair-aes-sample-1-0,repair,"sta::DmpPi::init(sta::LibertyLibrary const*, sta::LibertyCell const*, sta::Pvt const*, sta::GateTableModel const*, sta::RiseFall const*, double, double, double, double, double)",13,436
+repair-aes-sample-1-0,repair,"std::_Function_handler<void (double, double&, double&), sta::DmpAlg::findVlCrossing(double, double, double)::{lambda(double, double&, double&)#1}>::_M_invoke(std::_Any_data const&, double&&, double&, double&)",12,436
+repair-aes-sample-1-0,repair,"sta::DmpAlg::solveNewtonStep(Eigen::Matrix<double, 3, 3, 0, 3, 3> const&, Eigen::Matrix<double, 3, 1, 0, 3, 1> const&)",12,436
+repair-aes-sample-1-0,estimate,libc.so.6,41,189
+repair-aes-sample-1-0,estimate,libstdc++.so.6.0.30,15,189
+repair-aes-sample-1-0,estimate,"sta::ReduceToPi::reducePiDfs(sta::Pin const*, sta::ParasiticNode*, sta::ParasiticResistor*, double, double&, double&, double&, double&, double&)",10,189
+repair-aes-sample-1-0,estimate,"std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",8,189
+repair-aes-sample-1-0,estimate,"sta::ReduceToPiElmore::reduceElmoreDfs(sta::Pin const*, sta::ParasiticNode*, sta::ParasiticResistor*, double, sta::Parasitic*)",7,189
+repair-aes-sample-1-0,estimate,"sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",5,189
+repair-aes-sample-1-0,estimate,sta::Levelize::findTopologicalOrder(),5,189
+repair-aes-sample-1-0,estimate,sta::dbNetwork::id(sta::Pin const*) const,5,189
+repair-aes-sample-1-0,estimate,"std::_Rb_tree<sta::ParasiticNode*, sta::ParasiticNode*, std::_Identity<sta::ParasiticNode*>, std::less<sta::ParasiticNode*>, std::allocator<sta::ParasiticNode*> >::erase(sta::ParasiticNode* const&) [clone .isra.0]",5,189
+repair-aes-sample-1-0,estimate,odb::dbITerm::getInst() const,4,189
+repair-aes-sample-1-0,load,libc.so.6,42,102
+repair-aes-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",19,102
+repair-aes-sample-1-0,load,DefParser::defyyparse(DefParser::defrData*),7,102
+repair-aes-sample-1-0,load,DefParser::defrData::sublex(DefParser::YYSTYPE*),3,102
+repair-aes-sample-1-0,load,libstdc++.so.6.0.30,3,102
+repair-aes-sample-1-0,load,"char const* fmt::v11::detail::parse_replacement_field<char, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&>(char const*, char const*, fmt::v11::detail::vformat_to<char>(fmt::v11::detail::buffer<char>&, fmt::v11::basic_string_view<char>, fmt::v11::detail::vformat_args<char>::type, fmt::v11::detail::locale_ref)::format_handler&)",2,102
+repair-aes-sample-1-0,load,LefParser::lefyyparse(),1,102
+repair-aes-sample-1-0,load,odb::dbMaster::getPlacementBoundary(odb::Rect&),1,102
+repair-aes-sample-1-0,load,"std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, odb::dbId<odb::_dbInst> > >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",1,102
+repair-aes-sample-1-0,load,"odb::dbTable<odb::_dbBox, 1024u>::create()",1,102
+cts-aes-sample-1-0,cts,libc.so.6,65,395
+cts-aes-sample-1-0,cts,libstdc++.so.6.0.30,21,395
+cts-aes-sample-1-0,cts,"sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",13,395
+cts-aes-sample-1-0,cts,sta::DbInstancePinIterator::hasNext(),11,395
+cts-aes-sample-1-0,cts,"odb::dbInstITermItr::next(unsigned int, ...) const",9,395
+cts-aes-sample-1-0,cts,"sta::dbNetwork::staToDb(sta::Pin const*, odb::dbITerm*&, odb::dbBTerm*&, odb::dbModITerm*&) const",9,395
+cts-aes-sample-1-0,cts,cuddInitCache,9,395
+cts-aes-sample-1-0,cts,_init,9,395
+cts-aes-sample-1-0,cts,odb::dbITerm::getInst() const,8,395
+cts-aes-sample-1-0,cts,"std::pair<std::_Rb_tree_iterator<sta::Vertex*>, bool> std::_Rb_tree<sta::Vertex*, sta::Vertex*, std::_Identity<sta::Vertex*>, sta::VertexIdLess, std::allocator<sta::Vertex*> >::_M_insert_unique<sta::Vertex*>(sta::Vertex*&&)",8,395
+cts-aes-sample-1-0,load,libc.so.6,39,103
+cts-aes-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",12,103
+cts-aes-sample-1-0,load,DefParser::defrData::sublex(DefParser::YYSTYPE*),5,103
+cts-aes-sample-1-0,load,DefParser::defyyparse(DefParser::defrData*),4,103
+cts-aes-sample-1-0,load,libstdc++.so.6.0.30,4,103
+cts-aes-sample-1-0,load,sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&),3,103
+cts-aes-sample-1-0,load,"DefParser::defrData::DefGetToken(char**, int*)",2,103
+cts-aes-sample-1-0,load,_init,2,103
+cts-aes-sample-1-0,load,"odb::definSNet::connect_all(odb::dbNet*, char const*)",2,103
+cts-aes-sample-1-0,load,odb::dbNetITermItr::reverse(odb::dbObject*),2,103
+pdn-gcd-sample-1-0,ir,libstdc++.so.6.0.30,3,12
+pdn-gcd-sample-1-0,ir,libc.so.6,2,12
+pdn-gcd-sample-1-0,ir,"boost::geometry::index::detail::rtree::visitors::spatial_query_incremental<boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> >::members_holder, std::tuple<boost::geometry::index::detail::predicates::spatial_predicate<odb::Rect, boost::geometry::index::detail::predicates::intersects_tag, false>, boost::geometry::index::detail::predicates::satisfies<psm::IRNetwork::processPolygonToRectangles(odb::dbTechLayer*, boost::polygon::polygon_90_with_holes_data<int> const&, boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> > const&, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > >&, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Shape*, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >&)::{lambda(auto:1 const&)#2}, false> > >::search_value()",1,12
+pdn-gcd-sample-1-0,ir,"psm::IRNetwork::copy(psm::Node*, psm::Node*, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > >&)",1,12
+pdn-gcd-sample-1-0,ir,"psm::IRNetwork::removeNodes(std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, odb::dbTechLayer*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > > const&)",1,12
+pdn-gcd-sample-1-0,ir,psm::Node::compare(psm::Node const*) const,1,12
+pdn-gcd-sample-1-0,ir,"psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",1,12
+pdn-gcd-sample-1-0,ir,"Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::analyzePattern(Eigen::SparseMatrix<double, 0, int> const&)",1,12
+pdn-gcd-sample-1-0,ir,"int fmt::v11::detail::format_float<double>(double, int, fmt::v11::detail::float_specs, fmt::v11::detail::buffer<char>&)",1,12
+pdn-gcd-sample-1-0,repeated,"psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",1,3
+pdn-gcd-sample-1-0,repeated,"std::_Rb_tree<unsigned long, std::pair<unsigned long const, psm::Node*>, std::_Select1st<std::pair<unsigned long const, psm::Node*> >, std::less<unsigned long>, std::allocator<std::pair<unsigned long const, psm::Node*> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned long const, psm::Node*> >*)",1,3
+pdn-gcd-sample-1-0,repeated,libc.so.6,1,3
+pdn-gcd-sample-1-0,load,libc.so.6,18,53
+pdn-gcd-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",12,53
+pdn-gcd-sample-1-0,load,libstdc++.so.6.0.30,5,53
+pdn-gcd-sample-1-0,load,sta::LibertyParse::stack_symbol_type::stack_symbol_type(sta::LibertyParse::stack_symbol_type&&),3,53
+pdn-gcd-sample-1-0,load,"sta::LibertyParse::stack<sta::LibertyParse::stack_symbol_type, std::vector<sta::LibertyParse::stack_symbol_type, std::allocator<sta::LibertyParse::stack_symbol_type> > >::push(sta::LibertyParse::stack_symbol_type&&)",3,53
+pdn-gcd-sample-1-0,load,sta::LibertyParse::parse(),2,53
+pdn-gcd-sample-1-0,load,"sta::parseFuncExpr(std::basic_string_view<char, std::char_traits<char> >, sta::LibertyCell const*, std::basic_string_view<char, std::char_traits<char> >, sta::Report*)",2,53
+pdn-gcd-sample-1-0,load,LefParser::lefsublex(),1,53
+pdn-gcd-sample-1-0,load,DefParser::defyyparse(DefParser::defrData*),1,53
+pdn-gcd-sample-1-0,load,"void std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)",1,53
+pdn-gcd-sample-1-0,power,libc.so.6,2,8
+pdn-gcd-sample-1-0,power,"sta::Sdc::portCapacitance(sta::Instance*, sta::LibertyPort*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*) const",1,8
+pdn-gcd-sample-1-0,power,"sta::GraphDelayCalc::parasiticLoad(sta::Pin const*, sta::RiseFall const*, sta::Scene const*, sta::MinMax const*, sta::MultiDrvrNet const*, sta::ArcDelayCalc*, float&, float&, sta::Parasitic const*&) const",1,8
+pdn-gcd-sample-1-0,power,"sta::TagGroupBldr::copyPaths(sta::TagGroup*, sta::Path*)",1,8
+pdn-gcd-sample-1-0,power,odb::dbInst::getMaster() const,1,8
+pdn-gcd-sample-1-0,power,"sta::dbNetwork::findPin(sta::Instance const*, std::basic_string_view<char, std::char_traits<char> >) const",1,8
+pdn-gcd-sample-1-0,power,sta::Bdd::ensureNode(sta::LibertyPort const*),1,8
+pdn-aes-sample-1-0,ir,libc.so.6,147,737
+pdn-aes-sample-1-0,ir,libstdc++.so.6.0.30,62,737
+pdn-aes-sample-1-0,ir,"psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",56,737
+pdn-aes-sample-1-0,ir,"psm::IRNetwork::copy(psm::Node*, psm::Node*, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > >&)",28,737
+pdn-aes-sample-1-0,ir,psm::IRSolver::generateCurrentMap(sta::Scene*) const,27,737
+pdn-aes-sample-1-0,ir,"psm::IRNetwork::removeNodes(std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >&, odb::dbTechLayer*, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Node*, std::vector<psm::Connection*, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::vector<psm::Connection*, std::allocator<psm::Connection*> > > > > const&)",26,737
+pdn-aes-sample-1-0,ir,"boost::geometry::index::detail::rtree::iterators::query_iterator_wrapper<psm::Shape*, boost::geometry::index::detail::rtree::allocators<boost::container::new_allocator<psm::Shape*>, psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, boost::geometry::model::box<boost::geometry::model::point<int, 2ul, boost::geometry::cs::cartesian> >, boost::geometry::index::detail::rtree::node_variant_static_tag>, boost::geometry::index::detail::rtree::iterators::spatial_query_iterator<boost::geometry::index::rtree<psm::Shape*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::Shape>, boost::geometry::index::equal_to<psm::Shape*>, boost::container::new_allocator<psm::Shape*> >::members_holder, boost::geometry::index::detail::predicates::spatial_predicate<odb::Point, boost::geometry::index::detail::predicates::intersects_tag, false> > >::increment()",23,737
+pdn-aes-sample-1-0,ir,"psm::IRSolver::generateConductanceMap(sta::Scene*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > const&) const",18,737
+pdn-aes-sample-1-0,ir,"psm::IRNetwork::processPolygonToRectangles(odb::dbTechLayer*, boost::polygon::polygon_90_with_holes_data<int> const&, boost::geometry::index::rtree<psm::TerminalNode*, boost::geometry::index::quadratic<16ul, 4ul>, psm::RectIndexableGetter<psm::TerminalNode>, boost::geometry::index::equal_to<psm::TerminalNode*>, boost::container::new_allocator<psm::TerminalNode*> > const&, std::vector<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> >, std::allocator<std::unique_ptr<psm::Shape, std::default_delete<psm::Shape> > > >&, std::vector<std::unique_ptr<psm::Node, std::default_delete<psm::Node> >, std::allocator<std::unique_ptr<psm::Node, std::default_delete<psm::Node> > > >&, std::map<psm::Shape*, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> >, std::less<psm::Shape*>, std::allocator<std::pair<psm::Shape* const, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > > > >&)",16,737
+pdn-aes-sample-1-0,ir,"psm::Shape::createNodeDataValue(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, std::set<psm::Node*, std::less<psm::Node*>, std::allocator<psm::Node*> > const&, std::vector<std::unique_ptr<psm::Shape::NodeData, std::default_delete<psm::Shape::NodeData> >, std::allocator<std::unique_ptr<psm::Shape::NodeData, std::default_delete<psm::Shape::NodeData> > > >&, std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> >&) const",16,737
+pdn-aes-sample-1-0,repeated,"psm::IRSolver::buildCondMatrixAndVoltages(bool, std::map<psm::Node*, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> >, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, std::set<psm::Connection*, psm::Connection::Compare, std::allocator<psm::Connection*> > > > > const&, std::map<psm::Node const*, double, std::less<psm::Node const*>, std::allocator<std::pair<psm::Node const* const, double> > > const&, std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&, std::map<psm::Node*, unsigned long, std::less<psm::Node*>, std::allocator<std::pair<psm::Node* const, unsigned long> > > const&, Eigen::SparseMatrix<double, 0, int>&, Eigen::Matrix<double, -1, 1, 0, -1, 1>&) const",60,287
+pdn-aes-sample-1-0,repeated,libc.so.6,32,287
+pdn-aes-sample-1-0,repeated,libstdc++.so.6.0.30,29,287
+pdn-aes-sample-1-0,repeated,psm::IRSolver::generateCurrentMap(sta::Scene*) const,25,287
+pdn-aes-sample-1-0,repeated,"psm::IRSolver::generateConductanceMap(sta::Scene*, std::vector<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> >, std::allocator<std::unique_ptr<psm::Connection, std::default_delete<psm::Connection> > > > const&) const",17,287
+pdn-aes-sample-1-0,repeated,"psm::IRSolver::getNodeConnectionMap(std::map<psm::Connection*, double, psm::Connection::Compare, std::allocator<std::pair<psm::Connection* const, double> > > const&) const",13,287
+pdn-aes-sample-1-0,repeated,"Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::analyzePattern(Eigen::SparseMatrix<double, 0, int> const&)",13,287
+pdn-aes-sample-1-0,repeated,"std::_Rb_tree<psm::Node*, psm::Node*, std::_Identity<psm::Node*>, psm::Node::Compare, std::allocator<psm::Node*> >::_M_get_insert_unique_pos(psm::Node* const&)",10,287
+pdn-aes-sample-1-0,repeated,"psm::IRSolver::assignNodeIDs(std::set<psm::Node*, psm::Node::Compare, std::allocator<psm::Node*> > const&, unsigned long) const",7,287
+pdn-aes-sample-1-0,repeated,"Eigen::SparseLU<Eigen::SparseMatrix<double, 0, int>, Eigen::COLAMDOrdering<int> >::factorize(Eigen::SparseMatrix<double, 0, int> const&)",7,287
+pdn-aes-sample-1-0,load,libc.so.6,33,101
+pdn-aes-sample-1-0,load,"sta::LibertyScanner::lex(sta::LibertyParse::value_type*, sta::location*)",19,101
+pdn-aes-sample-1-0,load,"DefParser::defrData::DefGetToken(char**, int*)",6,101
+pdn-aes-sample-1-0,load,DefParser::defyyparse(DefParser::defrData*),4,101
+pdn-aes-sample-1-0,load,libstdc++.so.6.0.30,4,101
+pdn-aes-sample-1-0,load,odb::dbInst::getMaster() const,3,101
+pdn-aes-sample-1-0,load,_init,3,101
+pdn-aes-sample-1-0,load,DefParser::defrData::sublex(DefParser::YYSTYPE*),2,101
+pdn-aes-sample-1-0,load,odb::dbITerm::connect(odb::dbNet*),2,101
+pdn-aes-sample-1-0,load,"odb::dbHashTable<odb::_dbNet, 128u>::hasMember(char const*)",2,101
+pdn-aes-sample-1-0,power,libc.so.6,53,339
+pdn-aes-sample-1-0,power,sta::Power::findActivity(sta::Pin const*),17,339
+pdn-aes-sample-1-0,power,odb::dbInst::getMaster() const,16,339
+pdn-aes-sample-1-0,power,libstdc++.so.6.0.30,14,339
+pdn-aes-sample-1-0,power,"sta::dbNetwork::staToDb(sta::Instance const*, odb::dbInst*&, odb::dbModInst*&) const",14,339
+pdn-aes-sample-1-0,power,"odb::dbHashTable<odb::_dbMTerm, 4u>::find(char const*)",9,339
+pdn-aes-sample-1-0,power,"sta::dbNetwork::staToDb(sta::Pin const*, odb::dbITerm*&, odb::dbBTerm*&, odb::dbModITerm*&) const",8,339
+pdn-aes-sample-1-0,power,sta::DbInstancePinIterator::hasNext(),8,339
+pdn-aes-sample-1-0,power,sta::Levelize::findTopologicalOrder(),8,339
+pdn-aes-sample-1-0,power,sta::Bdd::ensureNode(sta::LibertyPort const*),8,339
+route-gcd-sample-0,guides,libc.so.6,31,39
+route-gcd-sample-0,guides,"boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag> std::__copy_move<false, false, boost::iterators::detail::iterator_category_with_traversal<std::input_iterator_tag, boost::iterators::random_access_traversal_tag> >::__copy_m<boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag> >(boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int const*, mpl_::size_t<2ul>, boost::detail::multi_array::const_sub_array<int, 1ul, int const*>, boost::iterators::random_access_traversal_tag>, boost::detail::multi_array::array_iterator<int, int*, mpl_::size_t<2ul>, boost::detail::multi_array::sub_array<int, 1ul>, boost::iterators::random_access_traversal_tag>)",5,39
+route-gcd-sample-0,guides,"odb::compare_by_id(odb::dbObject const*, odb::dbObject const*)",1,39
+route-gcd-sample-0,guides,"boost::multi_array<double, 2ul, std::allocator<double> >::resize(boost::detail::multi_array::extent_gen<2ul> const&) [clone .isra.0]",1,39
+route-gcd-sample-0,guides,grt::FastRouteCore::init3DEdges(),1,39
+route-gcd-sample-0,detail,libc.so.6,759,1991
+route-gcd-sample-0,detail,libstdc++.so.6.0.30,121,1991
+route-gcd-sample-0,detail,"boost::polygon::polygon_formation::ScanLineToPolygonItrs<false, int, boost::polygon::polygon_90_with_holes_concept>::processEdges(__gnu_cxx::__normal_iterator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>*, std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > > >&, __gnu_cxx::__normal_iterator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>*, std::vector<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int>, std::allocator<boost::polygon::polygon_formation::PolyLinePolygonWithHolesData<false, int> > > >&, int, std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > >&, std::vector<boost::polygon::interval_data<int>, std::allocator<boost::polygon::interval_data<int> > >&, unsigned long) [clone .constprop.0]",78,1991
+route-gcd-sample-0,detail,"drt::FlexGridGraph::search(std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, drt::drPin*, std::vector<drt::FlexMazeIdx, std::allocator<drt::FlexMazeIdx> >&, drt::FlexMazeIdx&, drt::FlexMazeIdx&, odb::Point const&, std::map<drt::FlexMazeIdx, drt::frBox3D*, std::less<drt::FlexMazeIdx>, std::allocator<std::pair<drt::FlexMazeIdx const, drt::frBox3D*> > >&, bool)",60,1991
+route-gcd-sample-0,detail,"drt::FlexGridGraph::expand(drt::FlexWavefrontGrid&, drt::frDirEnum const&, drt::FlexMazeIdx const&, drt::FlexMazeIdx const&, odb::Point const&, bool)",54,1991
+route-gcd-sample-0,detail,"drt::FlexGridGraph::initEdges(drt::frDesign const*, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, boost::container::flat_map<int, drt::frTrackPattern*, std::less<int>, void>, std::less<int>, void>&, boost::container::flat_map<int, odb::dbTechLayerDir, std::less<int>, void> const&, odb::Rect const&, bool)",34,1991
+route-gcd-sample-0,detail,boost::polygon::polygon_formation::ActiveTail<int>::pushCoordinate(int),29,1991
+route-gcd-sample-0,detail,_init,29,1991
+route-gcd-sample-0,detail,"drt::FlexGridGraph::isExpandable(drt::FlexWavefrontGrid const&, drt::frDirEnum) const",29,1991
+route-gcd-sample-0,detail,"void boost::polygon::boolean_op::default_arg_workaround<int>::applyBooleanOr<int>(std::vector<std::pair<int, std::pair<int, int> >, std::allocator<std::pair<int, std::pair<int, int> > > >&)",27,1991
+route-gcd-sample-0,load,"odb::dbHashTable<odb::_dbMaster, 128u>::growTable()",1,3
+route-gcd-sample-0,load,libc.so.6,1,3
+route-gcd-sample-0,load,DefParser::defyyparse(DefParser::defrData*),1,3
+grt-gcd-sample-0,global,"grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)",101,297
+grt-gcd-sample-0,global,"grt::FastRouteCore::mazeRouteMSMDSequential(int, int, int, int, bool, int, int, grt::CostParams const&, float&)::{lambda(int, int, int, int, bool, bool, int)#2}::operator()(int, int, int, int, bool, bool, int) const",91,297
+grt-gcd-sample-0,global,libc.so.6,20,297
+grt-gcd-sample-0,global,"grt::updateHeap(std::vector<double*, std::allocator<double*> >&, int)",17,297
+grt-gcd-sample-0,global,"grt::FastRouteCore::getCost(int, bool, grt::CostParams const&)",11,297
+grt-gcd-sample-0,global,"grt::Graph2D::getUsageRedV(int, int) const",9,297
+grt-gcd-sample-0,global,"grt::Graph2D::getLastUsageV(int, int) const",7,297
+grt-gcd-sample-0,global,"grt::Graph2D::getUsageRedH(int, int) const",7,297
+grt-gcd-sample-0,global,"std::pair<std::_Rb_tree_iterator<std::pair<int, int> >, bool> std::_Rb_tree<std::pair<int, int>, std::pair<int, int>, std::_Identity<std::pair<int, int> >, std::less<std::pair<int, int> >, std::allocator<std::pair<int, int> > >::_M_insert_unique<std::pair<int, int> >(std::pair<int, int>&&)",6,297
+grt-gcd-sample-0,global,"grt::Graph2D::getLastUsageH(int, int) const",6,297
+grt-gcd-sample-0,load,"LefParser::GetToken(char**, int*)",1,3
+grt-gcd-sample-0,load,libtcl8.6.so,1,3
+grt-gcd-sample-0,load,"void std::__introsort_loop<__gnu_cxx::__normal_iterator<std::pair<int, int>*, std::vector<std::pair<int, int>, std::allocator<std::pair<int, int> > > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<std::pair<int, int>*, std::vector<std::pair<int, int>, std::allocator<std::pair<int, int> > > >, __gnu_cxx::__normal_iterator<std::pair<int, int>*, std::vector<std::pair<int, int>, std::allocator<std::pair<int, int> > > >, long, __gnu_cxx::__ops::_Iter_less_iter) [clone .constprop.0]",1,3
+vpr-alu4,process,libc.so.6,45,408
+vpr-alu4,process,"expand_edges(t_lb_router_data*, int, int, float, int, reservable_pq<t_expansion_node, std::vector<t_expansion_node, std::allocator<t_expansion_node> >, compare_expansion_node>&)",37,408
+vpr-alu4,process,"get_seg_end(t_chan_seg_details const*, int, int, int, int)",33,408
+vpr-alu4,process,"label_wire_muxes(int, int, t_chan_seg_details const*, int, int, Direction, int, bool, std::vector<int, std::allocator<int> >&, int*, int*) [clone .constprop.0]",24,408
+vpr-alu4,process,"try_intra_lb_route(t_lb_router_data*, int, t_mode_selection_status*)",17,408
+vpr-alu4,process,libstdc++.so.6.0.30,12,408
+vpr-alu4,process,"util::get_routing_cost_map(int, int, e_rr_type const&, t_segment_inf const&, std::unordered_map<int, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> >, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<int const, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> > > > > const&, bool)",11,408
+vpr-alu4,process,t_rr_switch_inf::configurable() const,9,408
+vpr-alu4,process,"is_inter_cluster_node(RRGraphView const&, vtr::StrongId<rr_node_id_tag, unsigned int, 4294967295u>)",9,408
+vpr-alu4,process,"ClbDelayCalc::trace_delay(ClusterBlockId, int, int, DelayType) const",9,408
+vpr-diffeq,process,libc.so.6,55,454
+vpr-diffeq,process,"expand_edges(t_lb_router_data*, int, int, float, int, reservable_pq<t_expansion_node, std::vector<t_expansion_node, std::allocator<t_expansion_node> >, compare_expansion_node>&)",32,454
+vpr-diffeq,process,"label_wire_muxes(int, int, t_chan_seg_details const*, int, int, Direction, int, bool, std::vector<int, std::allocator<int> >&, int*, int*) [clone .constprop.0]",29,454
+vpr-diffeq,process,"get_seg_end(t_chan_seg_details const*, int, int, int, int)",27,454
+vpr-diffeq,process,"util::get_routing_cost_map(int, int, e_rr_type const&, t_segment_inf const&, std::unordered_map<int, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> >, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<int const, std::unordered_set<int, std::hash<int>, std::equal_to<int>, std::allocator<int> > > > > const&, bool)",17,454
+vpr-diffeq,process,libstdc++.so.6.0.30,15,454
+vpr-diffeq,process,"try_intra_lb_route(t_lb_router_data*, int, t_mode_selection_status*)",13,454
+vpr-diffeq,process,"edge_sort_iterator std::__move_merge<t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first> >(t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, t_rr_edge_info*, edge_sort_iterator, __gnu_cxx::__ops::_Iter_comp_iter<edge_compare_src_node_and_configurable_first>)",9,454
+vpr-diffeq,process,"ClbDelayCalc::trace_delay(ClusterBlockId, int, int, DelayType) const",9,454
+vpr-diffeq,process,"comp_td_single_connection_delay(PlaceDelayModel const*, vtr::vector_map<ClusterBlockId, t_block_loc, vtr::DefaultSentinel<t_block_loc> > const&, ClusterNetId, int)",9,454
+abc-cec,process,abc::sat_solver_propagate(abc::sat_solver_t*),137,265
+abc-cec,process,"abc::sat_solver_search(abc::sat_solver_t*, long)",19,265
+abc-cec,process,"abc::Abc_AigAndLookup(abc::Abc_Aig_t_*, abc::Abc_Obj_t_*, abc::Abc_Obj_t_*)",14,265
+abc-cec,process,"abc::sat_solver_canceluntil(abc::sat_solver_t*, int)",10,265
+abc-cec,process,libc.so.6,9,265
+abc-cec,process,"abc::Ivy_NodeSimulate(abc::Ivy_FraigMan_t_*, abc::Ivy_Obj_t_*)",9,265
+abc-cec,process,[vdso],6,265
+abc-cec,process,"abc::Dar_ObjComputeCuts(abc::Dar_Man_t_*, abc::Aig_Obj_t_*, int)",5,265
+abc-cec,process,"abc::Rwr_NodeRewrite(abc::Rwr_Man_t_*, abc::Cut_ManStruct_t_*, abc::Abc_Obj_t_*, int, int, int)",5,265
+abc-cec,process,"abc::Extra_TruthPermute_int(int*, int, char*, int, int*)",3,265
+abc-sim,process,"abc::Fra_SmlNodeSimulate(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, int)",348,381
+abc-sim,process,"abc::Fra_SmlAssignRandom(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*)",10,381
+abc-sim,process,abc::Fra_SmlSimulateOne(abc::Fra_Sml_t_*),8,381
+abc-sim,process,"abc::Fra_SmlNodeCopyFanin(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, int)",5,381
+abc-sim,process,"abc::Dar_TruthPermute_int(int*, int, char*, int, int*)",4,381
+abc-sim,process,abc::Aig_ManRandom(int),2,381
+abc-sim,process,"abc::Dar_LibSetup_rec(abc::Dar_Lib_t_*, abc::Dar_LibObj_t_*, int, int) [clone .localalias]",1,381
+abc-sim,process,"abc::Abc_AigAndLookup(abc::Abc_Aig_t_*, abc::Abc_Obj_t_*, abc::Abc_Obj_t_*)",1,381
+abc-sim,process,"abc::Fra_SmlNodeTransferNext(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, abc::Aig_Obj_t_*, int)",1,381
+abc-sim,process,libc.so.6,1,381

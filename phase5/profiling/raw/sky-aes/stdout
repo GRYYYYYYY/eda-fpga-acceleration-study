@@ -1,0 +1,77 @@
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+SUPPLY VDD
+[DEBUG PSM-timer] Generate shapes from SWire: 6.11055 msec
+[DEBUG PSM-timer] Generate shapes from ITerms: 20.6844 msec
+[DEBUG PSM-timer] Generate shapes from BTerms: 22.186 usec
+[DEBUG PSM-timer] Construct terminal node rtree: 3.60137 msec
+[DEBUG PSM-timer] Shape reduction on met1: 29.3907 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met1: 29.4729 msec
+[DEBUG PSM-timer] Shape reduction on met2: 2.38513 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met2: 2.58569 msec
+[DEBUG PSM-timer] Shape reduction on met3: 2.37234 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met3: 2.53597 msec
+[DEBUG PSM-timer] Shape reduction on met4: 606.525 usec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met4: 613.908 usec
+[DEBUG PSM-timer] Shape reduction on met5: 176.458 usec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met5: 183.534 usec
+[DEBUG PSM-timer] Shape generation: 59.6214 msec
+[DEBUG PSM-timer] Sorting shapes: 1.7888 msec
+[DEBUG PSM-timer] Generate shapes: 133.885 msec
+[DEBUG PSM-timer] Generate cut nodes and connections: 2.87063 msec
+[DEBUG PSM-timer] Generate top layer filler nodes: 159.588 usec
+[DEBUG PSM-timer] Sorting nodes: 8.65111 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 13.2276 msec
+[DEBUG PSM-timer] Remove nodes on met1: 7.40491 msec
+[DEBUG PSM-timer] Remove nodes on met2: 779.013 usec
+[DEBUG PSM-timer] Remove nodes on met3: 750.762 usec
+[DEBUG PSM-timer] Remove nodes on met4: 80.095 usec
+[DEBUG PSM-timer] Remove nodes on met5: 52.261 usec
+[DEBUG PSM-timer] Cleanup overlapping nodes: 13.2007 msec
+[DEBUG PSM-timer] Build node -> shape count: 55.1377 msec
+[DEBUG PSM-timer] Build node -> shape count: 55.3085 msec
+[DEBUG PSM-timer] Total shapes to check for merging on met1: 26496
+[DEBUG PSM-timer] Total shapes to check for merging on met2: 1386
+[DEBUG PSM-timer] Total shapes to check for merging on met3: 1386
+[DEBUG PSM-timer] Total shapes to check for merging on met4: 18
+[DEBUG PSM-timer] Total shapes to check for merging on met5: 18
+[DEBUG PSM-timer] Perform merges: 123.13 msec
+[DEBUG PSM-timer] Remove nodes on met1: 28.4451 msec
+[DEBUG PSM-timer] Remove nodes on met4: 271.88 usec
+[DEBUG PSM-timer] Remove nodes on met5: 211.257 usec
+[DEBUG PSM-timer] Merging nodes: 317.383 msec
+[DEBUG PSM-timer] Cleanup nodes: 348.347 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 134.788 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 6.25943 msec
+[DEBUG PSM-timer] Cleanup connections: 6.42724 msec
+[DEBUG PSM-timer] Connect nodes: 36.7281 msec
+[DEBUG PSM-timer] Sorting connections: 9.34163 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 250.801 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 20.7867 msec
+[DEBUG PSM-timer] Cleanup connections: 26.9638 msec
+[DEBUG PSM-timer] Sorting connections: 5.80571 msec
+[DEBUG PSM-timer] Construct: 796.841 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 30.8471 msec
+[DEBUG PSM-timer] Check open: 52.9969 msec
+[DEBUG PSM-timer] Check short: 743 nsec
+[DEBUG PSM-timer] Check: 53.0243 msec
+[INFO PSM-0040] All shapes on net VDD are connected.
+[DEBUG PSM-timer] Generate source nodes from bterms: 5.78407 msec
+[DEBUG PSM-timer] Generate source nodes: 5.80466 msec
+[DEBUG PSM-timer] Generate conductance map: 9.87996 msec
+[DEBUG PSM-timer] Build node/connection mapping: 33.2971 msec
+[DEBUG PSM-timer] Generate instance node map: 3.95159 msec
+[DEBUG PSM-timer] Power calculation: 1.72817 sec
+[DEBUG PSM-timer] Build node/current map: 1.73981 sec
+[DEBUG PSM-timer] Build G and J: 106.339 msec
+[DEBUG PSM-timer] Solve: 2.22011 sec
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 1.14e-01 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 1.34e-04 V
+Worstcase IR drop: 6.05e-04 V
+Percentage drop  : 0.03 %
+######################################

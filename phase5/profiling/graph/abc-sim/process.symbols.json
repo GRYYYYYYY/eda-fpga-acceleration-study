@@ -1,0 +1,42 @@
+[
+  [
+    "abc::Fra_SmlNodeSimulate(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, int)",
+    348
+  ],
+  [
+    "abc::Fra_SmlAssignRandom(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*)",
+    10
+  ],
+  [
+    "abc::Fra_SmlSimulateOne(abc::Fra_Sml_t_*)",
+    8
+  ],
+  [
+    "abc::Fra_SmlNodeCopyFanin(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, int)",
+    5
+  ],
+  [
+    "abc::Dar_TruthPermute_int(int*, int, char*, int, int*)",
+    4
+  ],
+  [
+    "abc::Aig_ManRandom(int)",
+    2
+  ],
+  [
+    "abc::Dar_LibSetup_rec(abc::Dar_Lib_t_*, abc::Dar_LibObj_t_*, int, int) [clone .localalias]",
+    1
+  ],
+  [
+    "abc::Abc_AigAndLookup(abc::Abc_Aig_t_*, abc::Abc_Obj_t_*, abc::Abc_Obj_t_*)",
+    1
+  ],
+  [
+    "abc::Fra_SmlNodeTransferNext(abc::Fra_Sml_t_*, abc::Aig_Obj_t_*, abc::Aig_Obj_t_*, int)",
+    1
+  ],
+  [
+    "libc.so.6",
+    1
+  ]
+]
