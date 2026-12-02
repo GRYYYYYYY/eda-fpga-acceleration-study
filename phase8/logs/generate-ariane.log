@@ -1,0 +1,153 @@
+OpenROAD 26Q3-1860-g0b54bb3203 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_256x16.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_256x32.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_64x64.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_128x32.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_128x256.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /tmp/p8-input/ariane.def
+[INFO ODB-0128] Design: ariane
+[INFO ODB-0130]     Created 495 pins.
+[INFO ODB-0131]     Created 133 components and 8113 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 266 connections.
+[INFO ODB-0134] Finished DEF file: /tmp/p8-input/ariane.def
+[INFO ODB-0303] The initial 962 rows (6820580 sites) were cut with 133 shapes for a total of 2032 rows (1937344 sites).
+[INFO PDN-0001] Inserting grid: core
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[0\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[1\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[2\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_icache/sram_block\[3\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[0\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[1\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[2\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[3\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[4\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[5\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[6\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[3\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[4\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[5\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[6\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].data_sram/macro_mem\[7\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].tag_sram/macro_mem\[0\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].tag_sram/macro_mem\[1\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/sram_block\[7\].tag_sram/macro_mem\[2\].i_ram
+[INFO PDN-0001] Inserting grid: memory - i_cache_subsystem/i_nbdcache/valid_dirty_sram/macro_mem\[0\].i_ram
+[INFO PDN-0500] Runtime: 0.25s

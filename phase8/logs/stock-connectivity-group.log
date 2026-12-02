@@ -1,0 +1,93 @@
+OpenROAD 26Q3-1860-g0b54bb3203 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[DEBUG PSM-timer] Generate shapes from SWire: 47.6087 msec
+[DEBUG PSM-timer] Generate shapes from ITerms: 2.86783 msec
+[DEBUG PSM-timer] Generate shapes from BTerms: 55.73 usec
+[DEBUG PSM-timer] Construct terminal node rtree: 398.948 usec
+[DEBUG PSM-timer] Shape reduction on metal4: 25.6753 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on metal4: 26.4409 msec
+[DEBUG PSM-timer] Shape reduction on metal5: 26.7587 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on metal5: 26.7791 msec
+[DEBUG PSM-timer] Shape reduction on metal6: 4.60528 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on metal6: 4.62092 msec
+[DEBUG PSM-timer] Shape generation: 7.22131 msec
+[DEBUG PSM-timer] Sorting shapes: 216.926 usec
+[DEBUG PSM-timer] Generate shapes: 119.806 msec
+[DEBUG PSM-timer] Generate cut nodes and connections: 21.8592 msec
+[DEBUG PSM-timer] Generate top layer filler nodes: 7.84053 msec
+[DEBUG PSM-timer] Sorting nodes: 9.2138 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 14.9692 msec
+[DEBUG PSM-timer] Remove nodes on metal4: 4.75533 msec
+[DEBUG PSM-timer] Remove nodes on metal6: 6.08079 msec
+[DEBUG PSM-timer] Cleanup overlapping nodes: 14.5479 msec
+[DEBUG PSM-timer] Build node -> shape count: 39.8543 msec
+[DEBUG PSM-timer] Total shapes to check for merging on metal4: 5434
+[DEBUG PSM-timer] Total shapes to check for merging on metal5: 140
+[DEBUG PSM-timer] Total shapes to check for merging on metal6: 84
+[DEBUG PSM-timer] Perform merges: 140.751 msec
+[DEBUG PSM-timer] Remove nodes on metal4: 2.38708 msec
+[DEBUG PSM-timer] Remove nodes on metal5: 3.03907 msec
+[DEBUG PSM-timer] Remove nodes on metal6: 9.12539 msec
+[DEBUG PSM-timer] Merging nodes: 201.497 msec
+[DEBUG PSM-timer] Cleanup nodes: 236.268 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 282.777 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 11.5416 msec
+[DEBUG PSM-timer] Cleanup connections: 11.8516 msec
+[DEBUG PSM-timer] Connect nodes: 259.983 msec
+[DEBUG PSM-timer] Sorting connections: 23.5286 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 840.848 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 60.2687 msec
+[DEBUG PSM-timer] Cleanup connections: 71.4504 msec
+[DEBUG PSM-timer] Sorting connections: 18.545 msec
+[DEBUG PSM-timer] Construct: 780.492 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 64.3482 msec
+[DEBUG PSM-timer] Check open: 112.889 msec
+[DEBUG PSM-timer] Check short: 805 nsec
+[DEBUG PSM-timer] Check: 112.917 msec
+Shapes on metal4: 5434
+Shapes on metal5: 140
+Shapes on metal6: 84
+Total shapes: 5658
+Nodes on metal4: 39860
+Nodes on metal5: 44353
+Nodes on metal6: 101136
+Total nodes: 185349
+Total connections: 231961
+[INFO PSM-0040] All shapes on net VDD are connected.
+[DEBUG PSM-timer] Generate source nodes from bterms: 40.0931 msec
+[DEBUG PSM-timer] Generate source nodes: 40.1199 msec
+[DEBUG PSM-timer] Generate conductance map: 53.9779 msec
+[DEBUG PSM-stats] Connections in conductance map: 231961
+[DEBUG PSM-timer] Build node/connection mapping: 76.1592 msec
+[DEBUG PSM-timer] Generate instance node map: 78.037 usec
+[DEBUG PSM-timer] Power calculation: 195.647 msec
+[DEBUG PSM-timer] Build node/current map: 195.987 msec
+[DEBUG PSM-stats] Nodes in all nodes: 185757
+[DEBUG PSM-stats] Nodes in matrix: 286893
+[DEBUG PSM-timer] Build G and J: 225.9 msec
+[DEBUG PSM-timer] Solve: 1.21572 sec
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 3.24e-01 W
+Supply voltage   : 1.10e+00 V
+Worstcase voltage: 1.10e+00 V
+Average voltage  : 1.10e+00 V
+Average IR drop  : 1.28e-04 V
+Worstcase IR drop: 1.12e-03 V
+Percentage drop  : 0.10 %
+######################################
+[DEBUG PSM-timer] Generate conductance map: 50.2807 msec
+[DEBUG PSM-timer] EM solution: 184.267 msec
+########## EM analysis ###############
+Net                : VDD
+Corner             : default
+Maximum current    : 6.82e-04 A
+Average current    : 1.33e-05 A
+Number of resistors: 226443
+######################################
+[DEBUG PSM-timer] Generate conductance map: 48.6093 msec
+TIMES 79301 2687657 2766958

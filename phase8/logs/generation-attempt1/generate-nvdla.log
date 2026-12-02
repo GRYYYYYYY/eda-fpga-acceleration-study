@@ -1,0 +1,15 @@
+OpenROAD 26Q3-1860-g0b54bb3203 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/ASAP7/lef/asap7_tech_1x_201209.lef, created 24 layers, 9 vias
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/ASAP7/lef/asap7sc7p5t_27_R_1x_201211.lef, created 212 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/ASAP7/lef/sram_asap7_64x256_1rw.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /tmp/p8-input/nvdla.def
+[INFO ODB-0128] Design: NV_NVDLA_partition_c
+[INFO ODB-0130]     Created 797 pins.
+[INFO ODB-0131]     Created 128 components and 18048 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 256 connections.
+[INFO ODB-0134] Finished DEF file: /tmp/p8-input/nvdla.def
+[ERROR PDN-0008] memory - u_NV_NVDLA_cbuf/u_cbuf_ram_bank0_ram0/rmod/rmod_a halo overlaps row CORE_ROW_833 (and 15 other row(s)); reduce the halo to at most "2.0000 0.1050 2.0000 0.0450".
+Error: generate.tcl, 37 PDN-0008
