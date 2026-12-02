@@ -1,0 +1,77 @@
+[
+  {
+    "source": "Crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=SPEED%3A+A+Path-Aware+Structure-Pruning+Sparse+Direct+Solver+for+Efficient+ECO-Driven+Power+Grid+Analysis&rows=5",
+    "status": 200,
+    "sha256": "f6b2e1ff10eacfc0e844ec36a4af238d9ac8b510e88a3dcdb24979bbf2516340",
+    "bytes": 18366,
+    "titles": [
+      [
+        "Fast structure-aware direct time-domain finite element solver for large-scale on-die power grid simulation"
+      ],
+      [
+        "EffMoP: Efficient Motion Planning Based on Heuristic-Guided Motion Primitives Pruning and Path Optimization With Sparse-Banded Structure"
+      ],
+      [
+        "EffMoP: Efficient Motion Planning Based on Heuristic-Guided Motion Primitives Pruning and Path Optimization With Sparse-Banded Structure"
+      ],
+      [
+        "E3MoP: Efficient Motion Planning Based on Heuristic-Guided Motion Primitives Pruning and Path Optimization With Sparse-Banded Structure"
+      ],
+      [
+        "E&lt;sup&gt;3&lt;/sup&gt;MoP: Efficient Motion Planning Based on Heuristic-Guided Motion Primitives Pruning and Path Optimization With Sparse-Banded Structure"
+      ]
+    ]
+  },
+  {
+    "source": "DBLP",
+    "url": "https://dblp.org/search/publ/api?q=SPEED%3A+A+Path-Aware+Structure-Pruning+Sparse+Direct+Solver+for+Efficient+ECO-Driven+Power+Grid+Analysis&format=json&h=4",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "source": "OpenAlex",
+    "url": "https://api.openalex.org/works?search=SPEED%3A+A+Path-Aware+Structure-Pruning+Sparse+Direct+Solver+for+Efficient+ECO-Driven+Power+Grid+Analysis&per_page=3",
+    "status": 200,
+    "sha256": "53dcb81acca51d0c54947173c26250b54e05f8aa57b96301f964321d7f180a73",
+    "bytes": 107376,
+    "titles": [
+      "PanguLU: A Scalable Regular Two-Dimensional Block-Cyclic Sparse Direct Solver on Distributed Heterogeneous Systems",
+      "VANET-Enabled Eco-Friendly Road Characteristics-Aware Routing for Vehicular Traffic",
+      "A survey on the development status and application prospects of knowledge graph in smart grids"
+    ]
+  },
+  {
+    "source": "SemanticScholar",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=SPEED%3A+A+Path-Aware+Structure-Pruning+Sparse+Direct+Solver+for+Efficient+ECO-Driven+Power+Grid+Analysis&fields=title%2CopenAccessPdf%2Curl&limit=3",
+    "error": "HTTP Error 429: "
+  },
+  {
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Path-Aware+Structure-Pruning%22&max_results=5",
+    "status": 200,
+    "sha256": "9d3b5894e16f28e4480175d1184ade6e2cb594d48d1b12746dd26703c60384b7",
+    "bytes": 741,
+    "body_excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/FM7ftNWJjQqKXzak4xPp+02ySTc</id>\n  <title>arXiv Query: search_query=ti:\"Path-Aware Structure-Pruning\"&amp;id_list=&amp;start=0&amp;max_results=5</title>\n  <updated>2026-12-02T16:13:57Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=ti:%22Path-Aware+Structure-Pruning%22&amp;start=0&amp;max_results=5&amp;id_list=\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>\n  <opensearch:totalResults>0</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n</feed>\n"
+  },
+  {
+    "source": "ACM",
+    "url": "https://dl.acm.org/action/doSearch?AllField=SPEED%3A+A+Path-Aware+Structure-Pruning+Sparse+Direct+Solver+for+Efficient+ECO-Driven+Power+Grid+Analysis",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "source": "author",
+    "url": "https://zju-idea.github.io/research/",
+    "status": 200,
+    "sha256": "85f2111372cdc4707825016bdf07b11eaf11f3f55e84867c860da576eefe4e91",
+    "bytes": 16275,
+    "title_in_html": false
+  },
+  {
+    "source": "conference",
+    "url": "https://iccad.com/2026/full-program",
+    "status": 200,
+    "sha256": "29887a6195cf11ae1e082bff55703896b79fc37fdfef5f7db52d0c85932e95ce",
+    "bytes": 232530,
+    "title_in_html": false
+  }
+]

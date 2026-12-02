@@ -1,0 +1,11 @@
+cmd,design,gen,live,ms,nodes_added,nodes_removed,objects,oracle,pairs_changed,rhs_changes
+initial,gcd,0,ports,83.53264746069908,0,0,0,solved,0,0
+new_master,gcd,1,rebuild,41.452513352036476,0,0,1,solved,1,0
+restore_master,gcd,2,rebuild,40.937952253967524,0,0,1,solved,1,0
+cut,gcd,3,no_solution,75.26255495846272,,,12,no_solution,,
+rejoin,gcd,4,rebuild,42.726028613746166,0,0,12,solved,0,0
+initial,aes,0,ports,4542.288907747716,0,0,0,solved,0,0
+new_master,aes,1,rebuild,2885.373937152326,0,0,1,solved,1,0
+restore_master,aes,2,rebuild,2933.657585300505,0,0,1,solved,1,0
+cut,aes,3,no_solution,4336.189830671996,,,495,no_solution,,
+rejoin,aes,4,rebuild,2962.735069975257,0,0,495,solved,0,0

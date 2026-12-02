@@ -1,0 +1,24 @@
+Linux 5.15.0-119-generic x86_64 GNU/Linux
+CPU(s):                               128
+Model name:                           INTEL(R) XEON(R) GOLD 6530
+Socket(s):                            2
+NUMA node0 CPU(s):                    0-31,64-95
+NUMA node1 CPU(s):                    32-63,96-127
+1
+Wed Dec  2 16:17:33 UTC 2026
+26Q3-1860-g0b54bb3203
+11.4.0
+0b54bb3203e0895f87940ff982358a6e4d406e28
+8b29d58eba8a9cf90f55a279daa7f00f67b22d3c84b792061449db37a94ebc2a  /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/tools/OpenROAD/build-cpu-20260909/bin/openroad
+31a593a90784a06f7fe5a0d7499b8dddda7455be2f8ad746f325d6674a175bf7  /tmp/p6-final/openroad
+a4b1f727f6afd754d516312f7ee3de8e0b52045e722f96f547c2f325d9cb6912  /tmp/p6-final/bridge.so
+      8 0x144d
+      2 0x14e4
+      2 0x15b3
+      1 0x1bd4
+    336 0x8086
+      1 0x9005
+ls: cannot access '/dev/nvidia*': No such file or directory
+ls: cannot access '/dev/kfd': No such file or directory
+46f18d2fc8fde15e2e1802cc81ceb73607e2c579989ec77e8ecb9ea61c2448ff  /tmp/p6-checked/bridge.so
+1f709630fd76e97ab43a7b426a76073317df1cbf4f3635e2ca659be181010922  /tmp/p6-vfy/bridge.so

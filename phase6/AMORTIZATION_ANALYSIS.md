@@ -1,0 +1,26 @@
+# Lifetime of a committed design generation
+
+One transaction includes the physical edit (including native invalidation callbacks), journal verification, stamp application, response-cache maintenance or rebuild, threshold screening, exact row evaluations and copying the full alarm-ID arrays. Initial setup includes the native seed solve, reduced factor, baseline certificate and sorted index. Response columns and baseline threshold sets are populated on first use. Input design loading is measured separately. Hashing for differential validation, on-disk diagnostics and offline full-vector reconstruction are outside the timing. Normal performance replays return immediately after publication and verification hashing without reconstructing an additional voltage vector.
+
+| Complete primary replay | Queries | GCD ms | AES ms |
+|---|---:|---:|---:|
+| Stock native solve once per committed generation, four alarm queries | 124 | 1,370.76 | 105,440.29 |
+| Indexed, one threshold per generation (A) | 31 | 1,042.94 | 80,843.19 |
+| Indexed, four thresholds per generation (B) | 124 | 1,021.81 | 80,238.74 |
+| Three committed transactions per lookup, one limit (C) | 11 | 422.12 | 31,062.65 |
+| Three committed transactions per lookup, four limits (D) | 44 | 422.52 | 31,133.48 |
+| Indexed with exact-integer physical certification after each fallback, four limits | 124 | 1,828.93 | 103,345.72 |
+
+Rows include the initial state. The stock and four-query indexed rows are medians of three replays. Schedule variants and strict mode have one run apiece. Small inversions between schedules fall within run variation. Deferring a query permits multiple unsupported edits to share one native reconstruction. An ordinary native client can do the same. The reduced totals for C and D measure a different transaction lifetime and publication schedule.
+
+**Rollback and reapply (E).** Generations 3, 4 and 5 commit the slot-3 addition, removal, and reapplication on top of two slot-1 copies. The first filled an additional response column. On AES in indexed replicate 1 these transactions took 37.41, 0.71 and 0.81 ms respectively. Native reconstruction confirmed the recovery of the previous electrical state and all four published sets. Dropping three copies in generation 6 restored the initial matrix.
+
+**Break-even against native reanalysis.** With one fixed 1.080 V query per generation, initialization plus the first actual copy-and-query cost 86.38 versus 115.06 ms on GCD and 4,856.48 versus 7,716.97 ms on AES. The first committed query paid back the indexed seed on these edits. The live CHOLMOD counterpart took 84.21 and 4,329.61 ms. More thresholds did not establish a repeatable break-even against that prepared alternative. For nine complete commits at 1, 4, 16 and 32 limits, indexed GCD took 7.00, 7.67, 9.66 and 12.44 ms. CHOLMOD took 2.13, 2.66, 4.40 and 6.69 ms. On AES the same comparison was 145.50, 148.71, 31,015.69 and 173.06 ms against 63.54, 65.22, 81.94 and 105.80 ms. These are observed finite query counts, with seed time separately available in query_counts.csv.
+
+At 16 limits one AES comparison triggered native boundary handling on the first edit. That invalidated the epoch and later commits used native reconstruction. The separately chosen 32 limits did not hit that boundary. A linear extrapolation in query count would miss this discontinuity. Frequent reconstructions, changes in the number of live alarm IDs and the lifetime of a protected physical port matter more than repeated lookups at a stationary baseline.
+
+The first nine indexed commits took 7.73 and 149.81 ms in the four-query full traces. Twenty-one later commits per design used native fallback. The fallback count dominates the full-replay result. transactions.csv and the compressed traces separate design load, initial and repeated reconstruction, editing, recognition, numerical state, queries and publication. A native-boundary query includes its own escalation in query_ms. Its separate rebuild_ms is diagnostic and must not be added twice.
+
+**Cold start with no pre-edit query.** A native client can apply the first ECO and solve only the edited state. Charging it for an initial solve would give the indexed method a spurious advantage. With one threshold, the cold single-edit indexed costs were 84.79 ms on GCD and 4,814.97 ms on AES, against native 73.37 ms and 4,365.92 ms. At 4, 16 and 32 distinct thresholds the cold indexed method also lost on both designs. Consequently there was **no measured number of same-commit threshold queries, through 32, that repaid initialization**. In a separate cold replay with one 1.080 V query after each of two committed additions, GCD crossed over on the second edit (85.53 ms indexed versus 115.03 ms native cumulative). AES also crossed over on the second edit (4,448.77 versus 6,958.39 ms). The checked CHOLMOD implementation reached 85.58 and 4,317.92 ms at that point. These break-even observations apply only while the protected geometry survives.
+
+With the same deferred three-commit schedule as C and D, native took 524.57/524.83 ms on GCD and 35,786.54/34,117.29 ms on AES for one/four limits. Those complete totals include baseline and ten queried generations. They give deferral credit to both implementations. Per-run results are in lifetime.csv.

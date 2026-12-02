@@ -1,0 +1,33 @@
+[
+  {
+    "case": "final_branch",
+    "path": "refuse_update",
+    "reason": "lost retained edge"
+  },
+  {
+    "case": "almost_floating",
+    "path": "bounded",
+    "error": 0.12499998579733074,
+    "bound": 34.78605937411762,
+    "near_boundary": 2
+  },
+  {
+    "case": "disconnected",
+    "path": "refuse_update",
+    "reason": "floating grid"
+  },
+  {
+    "case": "shared_port",
+    "path": "bounded",
+    "error": 2.220446049250313e-16,
+    "bound": 2.3999118664575017e-14,
+    "near_boundary": 2
+  },
+  {
+    "case": "mixed_sign",
+    "path": "bounded",
+    "error": 7.771561172376096e-16,
+    "bound": 2.497456408345775e-14,
+    "near_boundary": 2
+  }
+]

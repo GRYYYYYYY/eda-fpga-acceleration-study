@@ -1,0 +1,9 @@
+cmd,gen,mode,ms,newly_power_connected,nodes_added,nodes_removed,objects,pairs_changed,rhs_changes,status,workload
+initial,0,ports,6297.130036562681,0,0,0,0,0,0,solved,tool-aes
+repair_design -max_wire_length 100,3,rebuild,7422.982945080847,0,0,0,1573,0,18119,solved,tool-aes
+detailed_placement,5,rebuild,4648.544818740338,0,1683,1692,1806,5762,466,solved,tool-aes
+initial,0,ports,5963.718801420182,0,0,0,0,0,0,solved,tool-aes-connected
+repair_design -max_wire_length 100,3,rebuild,7391.499334067106,0,0,0,1573,0,18119,solved,tool-aes-connected
+detailed_placement,5,rebuild,4611.236557133496,0,1683,1692,1806,5762,466,solved,tool-aes-connected
+add_global_connection -net VDD -pin_pattern {^VDD$} -power,6,rebuild,5739.048700828105,1573,7737,851,1573,14393,1573,solved,tool-aes-connected
+add_global_connection -net VSS -pin_pattern {^VSS$} -ground,7,rebuild,5479.733186118305,0,0,0,1573,0,0,solved,tool-aes-connected
