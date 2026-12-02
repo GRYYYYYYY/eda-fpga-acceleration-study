@@ -1,0 +1,2 @@
+# Replacement and electrical separation stress
+On fresh GCD and AES choose the slot-1 via and replace its master with the lexicographically first differently named block or technology master spanning the same layer pair. Restore the original. Then remove all VDD vias on the highest occupied via interface as one committed edit, query and restore all of them. Compare the in-process fallback to the clean native solver including its no-solution outcome. Fix the sequence before evaluating it.
