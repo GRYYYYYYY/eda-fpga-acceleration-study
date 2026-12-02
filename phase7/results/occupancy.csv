@@ -1,0 +1,3 @@
+run,events,increase,decrease,edges,nets,multi_net_edges,max_nets_on_edge,cap_cross_up,cap_cross_down,discontinuities,bytes
+route-aes-native-1-events-.5,755711,377850,377861,52518,16175,30013,22,9,11,0,21159908
+route-gcd-native-1-events-.85,59830,30478,29352,1877,399,1355,12,3657,3778,0,1675240

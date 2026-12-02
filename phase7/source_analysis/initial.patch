@@ -1,0 +1,196 @@
+--- a/src/psm/src/ir_network.cpp
++++ b/src/psm/src/ir_network.cpp
+@@ -1,3 +1,4 @@
++#include "incidence.h"
+ // SPDX-License-Identifier: BSD-3-Clause
+ // Copyright (c) 2024-2025, The OpenROAD Authors
+ 
+@@ -101,6 +102,7 @@
+ 
+ void IRNetwork::construct()
+ {
++  p7::Scope incidence_scope;
+   const utl::DebugScopedTimer timer(
+       logger_, utl::PSM, "timer", 1, "Construct: {}");
+ 
+@@ -790,7 +792,26 @@
+   const utl::DebugScopedTimer timer(
+       logger_, utl::PSM, "timer", 1, "Merging nodes: {}");
+ 
+-  const auto shared_nodes = getSharedShapeNodes();
++  std::set<Node*> shared_nodes;
++  if (!p7::active) {
++    shared_nodes=getSharedShapeNodes();
++  } else {
++    const utl::DebugScopedTimer t(logger_,utl::PSM,"timer",1,"Build shared incidence: {}");
++    for (const auto& [layer, shapes] : shapes_) {
++      const auto tree=getNodeTree(layer);
++      std::vector<std::vector<Node*>> hits(shapes.size());
++      #pragma omp parallel for schedule(dynamic,16) num_threads(p7::workers()) if(p7::workers()>1)
++      for (size_t i=0;i<shapes.size();++i)
++        tree.query(boost::geometry::index::intersects(shapes[i]->getShape()),std::back_inserter(hits[i]));
++      std::unordered_set<Node*> seen;
++      for (size_t i=0;i<hits.size();++i) {
++        for (Node* n : hits[i]) if (!seen.insert(n).second) shared_nodes.insert(n);
++        p7::active->hits+=hits[i].size();
++        if (p7::mode()!="reverse")
++          p7::active->rows.try_emplace(shapes[i].get(),hits[i].begin(),hits[i].end());
++      }
++    }
++  }
+ 
+   const utl::Timer perform_timer;
+   std::set<Node*> removes;
+@@ -803,7 +824,7 @@
+                layer->getName(),
+                shapes.size());
+ 
+-    const auto node_trees = getNodeTree(layer);
++    const auto node_trees = (p7::active && p7::mode()!="reverse") ? NodeTree() : getNodeTree(layer);
+     for (const auto& shape : shapes) {
+       const int min_distance = floorplanning_
+                                    ? (2 * shape->getShape().maxDXDY())
+@@ -820,6 +841,11 @@
+   debugPrint(
+       logger_, utl::PSM, "timer", 1, "Perform merges: {}", perform_timer);
+ 
++  if(p7::active && !p7::active->rows.empty()) {
++    std::unordered_set<Node*> dead(removes.begin(),removes.end());
++    for(auto& [shape,row] : p7::active->rows)
++      p7::active->removed+=std::erase_if(row,[&](Node* n){return dead.contains(n);});
++  }
+   LayerMap<std::set<Node*>> remove_by_layer;
+   for (auto* node : removes) {
+     remove_by_layer[node->getLayer()].insert(node);
+@@ -1151,7 +1177,7 @@
+   const std::size_t start_connections = connections_.size();
+ 
+   for (const auto& [layer, layer_shapes] : shapes_) {
+-    const auto layer_nodes = getNodeTree(layer);
++    const auto layer_nodes = (p7::active && p7::mode()!="reverse") ? NodeTree() : getNodeTree(layer);
+     for (const auto& shape : layer_shapes) {
+       for (auto& conn : shape->connectNodes(layer_nodes)) {
+         connections_.push_back(std::move(conn));
+--- a/src/psm/src/shape.cpp
++++ b/src/psm/src/shape.cpp
+@@ -1,3 +1,4 @@
++#include "incidence.h"
+ // SPDX-License-Identifier: BSD-3-Clause
+ // Copyright (c) 2024-2025, The OpenROAD Authors
+ 
+@@ -39,20 +40,31 @@
+ 
+   Node::NodeSet used;
+ 
+-  const auto sorted_nodes = getNodes(layer_nodes);
+-  const auto tree = getNodeTree(sorted_nodes);
++  const bool cached=p7::active && p7::mode()!="reverse";
++  Node::NodeSet scratch;
++  if(!cached)scratch=getNodes(layer_nodes);
++  const auto& sorted_nodes=cached?p7::active->rows.at(this):scratch;
++  const bool line = p7::active && p7::mode()=="fused" && p7::orderedLine(sorted_nodes);
++  if(p7::active){if(line)++p7::active->straight;else ++p7::active->others;}
++  const auto tree = line ? IRNetwork::NodeTree() : getNodeTree(sorted_nodes);
++  auto next=sorted_nodes.begin();
+ 
+   for (auto* node : sorted_nodes) {
+     const auto& pt = node->getPoint();
+ 
+     std::vector<Node*> ordered_neighbors;
+ 
++    if(line) {
++      ++next;
++      if(next!=sorted_nodes.end())ordered_neighbors.push_back(*next);
++    } else {
+     used.insert(node);
+ 
+     tree.query(boost::geometry::index::satisfies([&](const auto value) {
+                  return used.find(value) == used.end();
+                }) && boost::geometry::index::nearest(pt, 1),
+                std::back_inserter(ordered_neighbors));
++    }
+ 
+     for (Node* other : ordered_neighbors) {
+       const int len_x
+@@ -139,7 +151,10 @@
+     const std::set<Node*>& shared_nodes)
+ {
+   // Process and filter nodes
+-  const Node::NodeSet sorted_nodes = getNodes(layer_nodes);
++  const bool cached=p7::active && p7::mode()!="reverse";
++  Node::NodeSet scratch;
++  if(!cached)scratch=getNodes(layer_nodes);
++  const auto& sorted_nodes=cached?p7::active->rows.at(this):scratch;
+   Node::NodeSet center_nodes;
+   Node::NodeSet non_center_nodes;
+   const odb::Point shape_center = shape_.center();
+--- a/src/grt/src/fastroute/src/graph2d.cpp
++++ b/src/grt/src/fastroute/src/graph2d.cpp
+@@ -1,3 +1,7 @@
++#include <cstdio>
++#include <cstdlib>
++#include <chrono>
++#include <string_view>
+ // SPDX-License-Identifier: BSD-3-Clause
+ // Copyright (c) 2019-2025, The OpenROAD Authors
+ 
+@@ -451,8 +455,10 @@
+     stop_decreasing = max_adj < ahth;
+   }
+ 
+-  auto updateEdges = [&](const auto& grid, auto& edges) {
+-    for (const auto& [x, y] : grid) {
++  const auto started=std::chrono::steady_clock::now();
++  size_t visited=0, active=0;
++  auto updateEdges = [&](const auto& grid,auto& edges) {
++    auto transition=[&](int x,int y) {
+       const int overflow = edges[x][y].usage - edges[x][y].cap;
+       if (overflow > 0) {
+         edges[x][y].congCNT++;
+@@ -468,7 +474,23 @@
+               = std::max<int>(edges[x][y].last_usage + overflow, 0);
+         }
+       }
+-      maxlimit = std::max<int>(maxlimit, edges[x][y].last_usage);
++      return int(edges[x][y].last_usage);
++    };
++    visited+=grid.size();
++    static const bool packed=std::string_view(std::getenv("P7_MODE")?std::getenv("P7_MODE"):"")=="packed";
++    static const int workers=std::max(1,std::atoi(std::getenv("P7_WORKERS")?std::getenv("P7_WORKERS"):"1"));
++    if(packed){
++      std::vector<std::pair<int,int>> work;
++      work.reserve(grid.size());
++      for(auto [x,y]:grid) {
++        const auto& e=edges[x][y];
++        if(e.usage>e.cap || e.congCNT || e.last_usage)work.emplace_back(x,y);
++      }
++      active+=work.size();
++      #pragma omp parallel for reduction(max:maxlimit) num_threads(workers) if(workers>1)
++      for(size_t k=0;k<work.size();++k)maxlimit=std::max(maxlimit,transition(work[k].first,work[k].second));
++    }else{
++      for(auto [x,y]:grid)maxlimit=std::max(maxlimit,transition(x,y));
+     }
+   };
+ 
+@@ -476,6 +498,21 @@
+   updateEdges(v_used_ggrid_, v_edges_);
+ 
+   max_adj = maxlimit;
++  std::fprintf(stderr,"P7_HISTORY %zu %zu %d %lld\n",visited,active,maxlimit,(long long)std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::steady_clock::now()-started).count());
++  if(std::getenv("P7_HISTORY_DUMP")){
++    FILE* f=std::fopen("history.bin","ab");
++    for(int h: {1,0}){
++      auto& grids=h?h_used_ggrid_:v_used_ggrid_;
++      auto& es=h?h_edges_:v_edges_;
++      int header[]={h,(int)grids.size(),up_type,stop_decreasing,maxlimit};
++      std::fwrite(header,sizeof(header),1,f);
++      for(auto [x,y]:grids){
++        auto& e=es[x][y];int data[]={x,y,(int)e.usage,(int)e.cap,(int)e.congCNT,(int)e.last_usage};
++        std::fwrite(data,sizeof(data),1,f);
++      }
++    }
++    std::fclose(f);
++  }
+ }
+ 
+ // Accumulates stress on edges based on congestion.

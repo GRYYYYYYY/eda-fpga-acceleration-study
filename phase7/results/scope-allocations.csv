@@ -1,0 +1,94 @@
+run,scope,calls,requested_bytes
+pdn-aes-flatline-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-flatline-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-flatline-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-flatline-1-scopes-0,Generate shapes from ITerms: {},582358,27570448
+pdn-aes-flatline-1-scopes-0,Generate shapes from BTerms: {},0,0
+pdn-aes-flatline-1-scopes-0,Construct terminal node rtree: {},4169,2767120
+pdn-aes-flatline-1-scopes-0,Sorting shapes: {},14,1072288
+pdn-aes-flatline-1-scopes-0,Generate shapes: {},3445144,248747028
+pdn-aes-flatline-1-scopes-0,Generate cut nodes and connections: {},160553,21568608
+pdn-aes-flatline-1-scopes-0,Generate top layer filler nodes: {},1593,143720
+pdn-aes-flatline-1-scopes-0,Sorting nodes: {},7,1130296
+pdn-aes-flatline-1-scopes-0,Build node -> connection mapping: {},301719,10469832
+pdn-aes-flatline-1-scopes-0,Cleanup overlapping nodes: {},435238,13530529
+pdn-aes-flatline-1-scopes-0,Build shared incidence: {},652401,40606512
+pdn-aes-flatline-1-scopes-0,Merging nodes: {},2925980,178919870
+pdn-aes-flatline-1-scopes-0,Cleanup nodes: {},3662948,202920697
+pdn-aes-flatline-1-scopes-0,Cleanup invalid connections: {},0,0
+pdn-aes-flatline-1-scopes-0,Remove connections: {},85263,2046312
+pdn-aes-flatline-1-scopes-0,Cleanup duplicate connections: {},255793,12719795
+pdn-aes-flatline-1-scopes-0,Cleanup connections: {},255802,13270517
+pdn-aes-flatline-1-scopes-0,Connect nodes: {},320883,11518680
+pdn-aes-flatline-1-scopes-0,Sorting connections: {},1,660416
+pdn-aes-flatline-1-scopes-0,Cleanup invalid connections: {},0,0
+pdn-aes-flatline-1-scopes-0,Remove connections: {},165104,3962496
+pdn-aes-flatline-1-scopes-0,Cleanup duplicate connections: {},495316,26240779
+pdn-aes-flatline-1-scopes-0,Cleanup connections: {},495325,27536861
+pdn-aes-flatline-1-scopes-0,Sorting connections: {},1,647848
+pdn-aes-flatline-1-scopes-0,Construct: {},8342294,528146051
+pdn-aes-flatline-1-scopes-0,Build node -> connection mapping: {},502229,14754888
+pdn-aes-flatline-1-scopes-0,Check open: {},504768,16052113
+pdn-aes-flatline-1-scopes-0,Check short: {},0,0
+pdn-aes-flatline-1-scopes-0,Check: {},504770,16052175
+pdn-aes-flatline-1-scopes-0,Generate source nodes from voltage source file: {},158,95356
+pdn-aes-flatline-1-scopes-0,Generate source nodes: {},162,95643
+pdn-aes-flatline-1-scopes-0,Generate conductance map: {},161983,7775184
+pdn-aes-flatline-1-scopes-0,Build node/connection mapping: {},445371,23644392
+pdn-aes-flatline-1-scopes-0,Generate instance node map: {},39670,2538880
+pdn-aes-flatline-1-scopes-0,Power calculation: {},5339235,300781680
+pdn-aes-flatline-1-scopes-0,Build node/current map: {},5418583,305225049
+pdn-aes-flatline-1-scopes-0,Build G and J: {},30,30381056
+pdn-aes-flatline-1-scopes-0,Solve: {},6512080,700978064
+pdn-aes-flatline-1-scopes-0,Generate conductance map: {},161983,7775184
+pdn-aes-flatline-1-scopes-0,EM solution: {},265890,12762705
+pdn-aes-flatline-1-scopes-0,Generate conductance map: {},161983,7775184
+pdn-aes-native-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-native-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-native-1-scopes-0,Generate shapes from SWire: {},138727,10208432
+pdn-aes-native-1-scopes-0,Generate shapes from ITerms: {},582358,27570448
+pdn-aes-native-1-scopes-0,Generate shapes from BTerms: {},0,0
+pdn-aes-native-1-scopes-0,Construct terminal node rtree: {},4169,2767120
+pdn-aes-native-1-scopes-0,Sorting shapes: {},14,1072288
+pdn-aes-native-1-scopes-0,Generate shapes: {},3445144,248747028
+pdn-aes-native-1-scopes-0,Generate cut nodes and connections: {},160553,21568608
+pdn-aes-native-1-scopes-0,Generate top layer filler nodes: {},1593,143720
+pdn-aes-native-1-scopes-0,Sorting nodes: {},7,1130296
+pdn-aes-native-1-scopes-0,Build node -> connection mapping: {},301719,10469832
+pdn-aes-native-1-scopes-0,Cleanup overlapping nodes: {},435238,13530529
+pdn-aes-native-1-scopes-0,Build node -> shape count: {},1491622,109852480
+pdn-aes-native-1-scopes-0,Merging nodes: {},4584611,314227669
+pdn-aes-native-1-scopes-0,Cleanup nodes: {},5321579,338228496
+pdn-aes-native-1-scopes-0,Cleanup invalid connections: {},0,0
+pdn-aes-native-1-scopes-0,Remove connections: {},85263,2046312
+pdn-aes-native-1-scopes-0,Cleanup duplicate connections: {},255793,12719795
+pdn-aes-native-1-scopes-0,Cleanup connections: {},255802,13270517
+pdn-aes-native-1-scopes-0,Connect nodes: {},1645333,118901360
+pdn-aes-native-1-scopes-0,Sorting connections: {},1,660416
+pdn-aes-native-1-scopes-0,Cleanup invalid connections: {},0,0
+pdn-aes-native-1-scopes-0,Remove connections: {},165104,3962496
+pdn-aes-native-1-scopes-0,Cleanup duplicate connections: {},495316,26240779
+pdn-aes-native-1-scopes-0,Cleanup connections: {},495325,27536861
+pdn-aes-native-1-scopes-0,Sorting connections: {},1,647848
+pdn-aes-native-1-scopes-0,Construct: {},11325375,770836530
+pdn-aes-native-1-scopes-0,Build node -> connection mapping: {},502229,14754888
+pdn-aes-native-1-scopes-0,Check open: {},504768,16052113
+pdn-aes-native-1-scopes-0,Check short: {},0,0
+pdn-aes-native-1-scopes-0,Check: {},504770,16052175
+pdn-aes-native-1-scopes-0,Generate source nodes from voltage source file: {},158,95356
+pdn-aes-native-1-scopes-0,Generate source nodes: {},162,95643
+pdn-aes-native-1-scopes-0,Generate conductance map: {},161983,7775184
+pdn-aes-native-1-scopes-0,Build node/connection mapping: {},445371,23644392
+pdn-aes-native-1-scopes-0,Generate instance node map: {},39670,2538880
+pdn-aes-native-1-scopes-0,Power calculation: {},5339235,300781680
+pdn-aes-native-1-scopes-0,Build node/current map: {},5418583,305225049
+pdn-aes-native-1-scopes-0,Build G and J: {},30,30381056
+pdn-aes-native-1-scopes-0,Solve: {},6512080,700978064
+pdn-aes-native-1-scopes-0,Generate conductance map: {},161983,7775184
+pdn-aes-native-1-scopes-0,EM solution: {},265890,12762705
+pdn-aes-native-1-scopes-0,Generate conductance map: {},161983,7775184
+pdngen-scopes,makeVias,1558,125688
+pdngen-scopes,makeVias,1611,135864
+pdngen-scopes,makeShapes,5397,465888
+pdngen-scopes,buildGrids,6735,615944
+pdngen-scopes,writeToDb,14348,5538316

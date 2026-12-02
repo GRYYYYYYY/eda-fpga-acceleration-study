@@ -1,0 +1,14 @@
+phase7/results/additional-parity.csv: OK
+phase7/results/allocations.csv: OK
+phase7/results/arrival-pairs.csv: OK
+phase7/results/holdout.csv: OK
+phase7/results/medians.csv: OK
+phase7/results/occupancy.csv: OK
+phase7/results/paired.csv: OK
+phase7/results/parity.csv: OK
+phase7/results/scope-allocations.csv: OK
+phase7/results/si-decisions.csv: OK
+phase7/results/stage-timers.csv: OK
+phase7/results/timestep-check.csv: OK
+phase7/results/transactions.csv: OK
+phase7/fpga/traffic.csv: OK

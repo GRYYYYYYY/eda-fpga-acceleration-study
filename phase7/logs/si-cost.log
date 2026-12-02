@@ -1,0 +1,62 @@
+	Command being timed: "taskset -c 68-71 python3 phase7/profiling/refine.py"
+	User time (seconds): 106.21
+	System time (seconds): 8.53
+	Percent of CPU this job got: 383%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 128352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2856207
+	Voluntary context switches: 5086
+	Involuntary context switches: 4197
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 61128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Python traced current and peak live bytes (253887, 17597601)
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:62: size=50.3 KiB, count=666, average=77 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:45: size=32.2 KiB, count=516, average=64 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:30: size=26.9 KiB, count=880, average=31 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:58: size=22.0 KiB, count=316, average=71 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:10: size=20.6 KiB, count=379, average=56 B
+/tmp/phase5-py/pkg/numpy/core/fromnumeric.py:86: size=19.1 KiB, count=377, average=52 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:59: size=18.4 KiB, count=294, average=64 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:50: size=10.0 KiB, count=183, average=56 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:60: size=9728 B, count=151, average=64 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:32: size=7368 B, count=307, average=24 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:27: size=7008 B, count=292, average=24 B
+/tmp/phase5-py/pkg/numpy/core/_ufunc_config.py:436: size=6720 B, count=40, average=168 B
+/tmp/phase5-py/pkg/numpy/core/_ufunc_config.py:431: size=6720 B, count=40, average=168 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:54: size=4160 B, count=36, average=116 B
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase7/benchmarks/spef.py:63: size=3000 B, count=18, average=167 B
+	Command being timed: "taskset -c 68-71 python3 phase7/profiling/linear_cost.py"
+	User time (seconds): 6.30
+	System time (seconds): 0.42
+	Percent of CPU this job got: 123%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 70312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 215422
+	Voluntary context switches: 1192
+	Involuntary context switches: 132
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

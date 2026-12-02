@@ -1,0 +1,218 @@
+[
+  {
+    "key": "pdnsim",
+    "title": "OpenROAD PDNSim documentation",
+    "url": "https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "srampg",
+    "title": "SRAM-PG: Power Delivery Network Benchmarks from SRAM Circuits",
+    "url": "https://numbda.cs.tsinghua.edu.cn/papers/isqed24_1.pdf",
+    "metadata_score": 1.0,
+    "doi": "10.1109/isqed60706.2024.10528743",
+    "authors": "Shan Shen; Zhiqiang Liu; Wenjian Yu",
+    "year": 2024,
+    "venue": "2024 25th International Symposium on Quality Electronic Design (ISQED)",
+    "final_url": "https://numbda.cs.tsinghua.edu.cn/papers/isqed24_1.pdf",
+    "sha256": "46a8139c9d9fffddd388120d105588facf83bd8a0db3f9080ede6545b31c0858",
+    "bytes": 782588,
+    "access": "full PDF"
+  },
+  {
+    "key": "petsc",
+    "title": "PETSc/TAO Developments for GPU-Based Exascale Systems",
+    "url": "https://escholarship.org/content/qt21m1z5j1/qt21m1z5j1_noSplash_f7c6068fc84de587d667c473b6fd4ace.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "swift",
+    "title": "SwiftSpatial: Spatial Joins on Modern Hardware",
+    "url": "https://arxiv.org/pdf/2309.16520",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://arxiv.org/pdf/2309.16520",
+    "sha256": "1a03d67f9b04863d2e1c2c4cde83266ed0beddcb8d9ff5f0a4a5e011f7da5368",
+    "bytes": 3273618,
+    "access": "full PDF"
+  },
+  {
+    "key": "switch",
+    "title": "Switching Window Computation for Static Timing Analysis in Presence of Crosstalk Noise",
+    "url": "https://www.cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/08a_1.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1007)>"
+  },
+  {
+    "key": "align",
+    "title": "Determination of Worst-Case Aggressor Alignment for Delay Calculation",
+    "url": "https://www.cecs.uci.edu/~papers/compendium94-03/papers/1998/iccad98/pdffiles/05a_1.pdf",
+    "metadata_score": 1.0,
+    "doi": "10.1145/288548.288616",
+    "authors": "Paul D. Gross; Ravishankar Arunachalam; Karthik Rajagopal; Lawrence T. Pileggi",
+    "year": 1998,
+    "venue": "Proceedings of the 1998 IEEE/ACM international conference on Computer-aided design  - ICCAD '98",
+    "access": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1007)>"
+  },
+  {
+    "key": "graphcad",
+    "title": "GraphCAD: Leveraging Graph Neural Networks for Accuracy Prediction Handling Crosstalk-affected Delays",
+    "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C253-ISPD2025-GraphCAD.pdf",
+    "metadata_score": 1.0,
+    "doi": "10.1145/3698364.3705345",
+    "authors": "Fangzhou Liu; Guannan Guo; Yuyang Ye; Ziyi Wang; Wenjie Fu; Weihua Sheng; Bei Yu",
+    "year": 2025,
+    "venue": "Proceedings of the 2025 International Symposium on Physical Design",
+    "final_url": "https://www.cse.cuhk.edu.hk/~byu/papers/C253-ISPD2025-GraphCAD.pdf",
+    "sha256": "aaf55c6059375126cffa4f401d04cbb6b376fb1bc7210153ac22ab3b5b9f8149",
+    "bytes": 1734937,
+    "access": "full PDF"
+  },
+  {
+    "key": "xt",
+    "title": "XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning",
+    "url": "https://doi.org/10.1145/3551901.3556483",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "paradro",
+    "title": "ParaDRo: A Parallel Deterministic Router Based on Spatial Partitioning and Scheduling",
+    "url": "https://esim-project.eu/files/Images/people/chair-pd/Papers/ParaDRo_FPGA_18.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://esim-project.eu/files/Images/people/chair-pd/Papers/ParaDRo_FPGA_18.pdf",
+    "sha256": "d4c6d26afc1e11a4bb317270ee697b88bd9c4677b75962712899b03f7219c06d",
+    "bytes": 2421307,
+    "access": "full PDF"
+  },
+  {
+    "key": "gangr",
+    "title": "GANGR: GAN-Assisted Scalable and Efficient Global Routing Parallelization",
+    "url": "https://arxiv.org/pdf/2511.17665",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://arxiv.org/pdf/2511.17665",
+    "sha256": "2404e35fa2ce55a917bb7257d04e0f93d35edd8ebe68989256af06dfe309bac3",
+    "bytes": 417614,
+    "access": "full PDF"
+  },
+  {
+    "key": "gapla",
+    "title": "GAP-LA: GPU-Accelerated Performance-Driven Layer Assignment",
+    "url": "https://arxiv.org/pdf/2507.13375",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://arxiv.org/pdf/2507.13375",
+    "sha256": "c63dcae6a9ecd8fb4d9bcd1ff55c3a01e142baf21a55d0238ff0e8f8aab7f73c",
+    "bytes": 1644049,
+    "access": "full PDF"
+  },
+  {
+    "key": "timinggr",
+    "title": "GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11420639",
+    "metadata_score": 1.0,
+    "doi": "10.1109/asp-dac66049.2026.11420639",
+    "authors": "Jinghui Zhou; Fuxing Huang; Lixin Chen; Xinglin Zheng; Ziran Zhu",
+    "year": 2026,
+    "venue": "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "final_url": "https://ieeexplore.ieee.org/abstract/document/11420639",
+    "sha256": "01150df50bdcf454d65fa5c0f2f6d17a29ffde602e009dfb281baa528a023931",
+    "bytes": 51772,
+    "access": "HTML; manuscript not established"
+  },
+  {
+    "key": "cugr",
+    "title": "CUGR: Detailed-Routability-Driven 3D Global Routing with Probabilistic Resource Model",
+    "url": "https://github.com/cuhk-eda/cu-gr",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://github.com/cuhk-eda/cu-gr",
+    "sha256": "e6a51be80e5b282732e4b81c193b7971f959389c6e5b3c4a85d8df7b309e10a2",
+    "bytes": 265057,
+    "access": "HTML; manuscript not established"
+  },
+  {
+    "key": "prima",
+    "title": "PRIMA: Passive reduced-order interconnect macromodeling algorithm",
+    "url": "https://doi.org/10.1109/43.712097",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://ieeexplore.ieee.org/document/712097/",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "access": "HTML; manuscript not established"
+  },
+  {
+    "key": "fastgr",
+    "title": "FastGR: Global Routing on CPU-GPU with Heterogeneous Task Graph Scheduler",
+    "url": "https://doi.org/10.1145/3489517.3530402",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "powerRush",
+    "title": "PowerRush: An Efficient Simulator for Static Power Grid Analysis",
+    "url": "https://www.ci-lab.net/uploads/paper/tvlsi14_rush.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "serpens",
+    "title": "Serpens: A High Bandwidth Memory Based Accelerator for General-Purpose Sparse Matrix-Vector Multiplication",
+    "url": "https://arxiv.org/pdf/2111.12555",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://arxiv.org/pdf/2111.12555",
+    "sha256": "0fbf98ecd2e896a8f6bc4899409048f48ae022658f4e00e0f2cde249d1b4ddcf",
+    "bytes": 1077664,
+    "access": "full PDF"
+  },
+  {
+    "key": "gta",
+    "title": "GTA: GPU-Accelerated Track Assignment with Lightweight Lookup Table for Conflict Detection",
+    "url": "https://chunyuanzhao.me/pdf/GTA.pdf",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://chunyuanzhao.me/pdf/GTA.pdf",
+    "sha256": "e4e9c0d8ff283387a92a286d4b53f0da0f76ea31176ab856b76f2c36b0c500d4",
+    "bytes": 989060,
+    "access": "full PDF"
+  },
+  {
+    "key": "instant",
+    "title": "InstantGR: Scalable GPU Parallelization for Global Routing",
+    "url": "https://shijulin.github.io/files/1239_Final_Manuscript.pdf",
+    "metadata_score": 1.0,
+    "doi": "10.1145/3676536.3676787",
+    "authors": "Shiju Lin; Liang Xiao; Jinwei Liu; Evangeline F. Y. Young",
+    "year": 2024,
+    "venue": "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design",
+    "final_url": "https://shijulin.github.io/files/1239_Final_Manuscript.pdf",
+    "sha256": "7a3bcfd88c294e6bbf4d52d1260c0e491f2161852b26cdd0051a07da6385413c",
+    "bytes": 1152081,
+    "access": "full PDF"
+  },
+  {
+    "key": "signal",
+    "title": "Using Temporal and Functional Information in Crosstalk Aware Static Timing Analysis",
+    "url": "https://doi.org/10.1080/1065514021000012264",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "access": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "speed",
+    "title": "SPEED: A Path-Aware Structure-Pruning Sparse Direct Solver for Efficient ECO-Driven Power Grid Analysis",
+    "url": "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf",
+    "metadata_score": 0.4971751412429379,
+    "final_url": "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf",
+    "sha256": "257f1e313c48e4b1302b2b36d0db89445ab979e7b6aaf4326a0aab34d7c74cf6",
+    "bytes": 9042251,
+    "access": "full PDF"
+  },
+  {
+    "key": "interval",
+    "title": "In-Memory Interval Joins",
+    "url": "https://doi.org/10.1007/s00778-020-00639-0",
+    "metadata_error": "HTTP Error 429: Too Many Requests",
+    "final_url": "https://link.springer.com/10.1007/s00778-020-00639-0",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038,
+    "access": "HTML; manuscript not established"
+  }
+]

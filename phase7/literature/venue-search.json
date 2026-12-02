@@ -1,0 +1,586 @@
+[
+  {
+    "venue": "Design Automation Conference",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "hits": [
+      {
+        "title": [
+          "Sparse Matrix Factorization Using Diagonal Pivoting for Power Distribution Network Applications"
+        ],
+        "doi": "10.1109/ieeegcc.2017.8448230",
+        "venue": [
+          "2017 9th IEEE-GCC Conference and Exhibition (GCCCE)"
+        ],
+        "date": [
+          [
+            2017,
+            5
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Fault Detection Algorithm for Power Distribution Network Based on Sparse Self-Encoding Neural Network"
+        ],
+        "doi": "10.1109/icsgea.2017.19",
+        "venue": [
+          "2017 International Conference on Smart Grid and Electrical Automation (ICSGEA)"
+        ],
+        "date": [
+          [
+            2017,
+            5
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Recovery Optimization of a Power Distribution Network Considering a Coupling With Transportation Network for Dispatching Resources"
+        ],
+        "doi": "10.1115/detc2025-169524",
+        "venue": [
+          "Volume 3A: 51st Design Automation Conference (DAC)"
+        ],
+        "date": [
+          [
+            2025,
+            8,
+            17
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Vision to join the world"
+        ],
+        "doi": "10.1108/aa.2001.03321cab.014",
+        "venue": [
+          "Assembly Automation"
+        ],
+        "date": [
+          [
+            2001,
+            9,
+            1
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Construction mode for Intelligent Distribution Network"
+        ],
+        "doi": "10.1109/apap.2011.6180627",
+        "venue": [
+          "2011 International Conference on Advanced Power System Automation and Protection"
+        ],
+        "date": [
+          [
+            2011,
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "Design Automation Conference",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "hits": [
+      {
+        "title": [
+          "Effects of FPGA Architecture on FPGA Routing"
+        ],
+        "doi": "10.1109/dac.1995.250012",
+        "venue": [
+          "32nd Design Automation Conference"
+        ],
+        "date": [
+          [
+            1995,
+            12
+          ]
+        ]
+      },
+      {
+        "title": [
+          "New Performance-Driven FPGA Routing Algorithms"
+        ],
+        "doi": "10.1109/dac.1995.250010",
+        "venue": [
+          "32nd Design Automation Conference"
+        ],
+        "date": [
+          [
+            1995,
+            12
+          ]
+        ]
+      },
+      {
+        "title": [
+          "GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization"
+        ],
+        "doi": "10.1109/asp-dac66049.2026.11420639",
+        "venue": [
+          "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)"
+        ],
+        "date": [
+          [
+            2026,
+            1,
+            19
+          ]
+        ]
+      },
+      {
+        "title": [
+          "On Optimal Board-Level Routing for FPGA-based Logic Emulation"
+        ],
+        "doi": "10.1109/dac.1995.250008",
+        "venue": [
+          "32nd Design Automation Conference"
+        ],
+        "date": [
+          [
+            1995,
+            12
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Machine Learning Based Routing Congestion Prediction in FPGA High-Level Synthesis"
+        ],
+        "doi": "10.23919/date.2019.8714724",
+        "venue": [
+          "2019 Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE)"
+        ],
+        "date": [
+          [
+            2019,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "Design Automation Conference",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Conference on Computer-Aided Design",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "hits": [
+      {
+        "title": [
+          "Hybrid sparse-matrix methods"
+        ],
+        "doi": "10.1016/0010-4485(76)90180-9",
+        "venue": [
+          "Computer-Aided Design"
+        ],
+        "date": [
+          [
+            1976,
+            10
+          ]
+        ]
+      },
+      {
+        "title": [
+          "SCAP - a sparse matrix circuit analysis program"
+        ],
+        "doi": "10.1016/0010-4485(76)90073-7",
+        "venue": [
+          "Computer-Aided Design"
+        ],
+        "date": [
+          [
+            1976,
+            7
+          ]
+        ]
+      },
+      {
+        "title": [
+          "dCSR: A Memory-Efficient Sparse Matrix Representation for Parallel Neural Network Inference"
+        ],
+        "doi": "10.1109/iccad51958.2021.9643506",
+        "venue": [
+          "2021 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+        ],
+        "date": [
+          [
+            2021,
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Facts about spatial form geometry"
+        ],
+        "doi": "10.1016/0010-4485(84)90012-5",
+        "venue": [
+          "Computer-Aided Design"
+        ],
+        "date": [
+          [
+            1984,
+            7
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Geometry Design Using Function Representation on a Sparse Hierarchical Data Structure"
+        ],
+        "doi": "10.1016/j.cad.2020.102989",
+        "venue": [
+          "Computer-Aided Design"
+        ],
+        "date": [
+          [
+            2021,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "International Conference on Computer-Aided Design",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Conference on Computer-Aided Design",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Design, Automation and Test in Europe",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Design, Automation and Test in Europe",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Design, Automation and Test in Europe",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Asia and South Pacific Design Automation Conference",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Asia and South Pacific Design Automation Conference",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Asia and South Pacific Design Automation Conference",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Physical Design",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Physical Design",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Physical Design",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Field-Programmable Gate Arrays",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Field-Programmable Gate Arrays",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "International Symposium on Field-Programmable Gate Arrays",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field-Programmable Custom Computing Machines",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field-Programmable Custom Computing Machines",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field-Programmable Custom Computing Machines",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field Programmable Logic and Applications",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field Programmable Logic and Applications",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Field Programmable Logic and Applications",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "IEEE Transactions on Computer-Aided Design",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "IEEE Transactions on Computer-Aided Design",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "IEEE Transactions on Computer-Aided Design",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "hits": [
+      {
+        "title": [
+          "Optimizing FPGA Routing with Explainable Co-Learning of Congestion and Wirelength"
+        ],
+        "doi": "10.1145/3728467",
+        "venue": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ],
+        "date": [
+          [
+            2025,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "title": [
+          "FPGA Routing Congestion Prediction via Graph Learning-Aided Conditional GAN"
+        ],
+        "doi": "10.1145/3773770",
+        "venue": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ],
+        "date": [
+          [
+            2025,
+            12,
+            17
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Destination-based congestion awareness for adaptive routing in 2D mesh networks"
+        ],
+        "doi": "10.1145/2505055",
+        "venue": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ],
+        "date": [
+          [
+            2013,
+            10
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Board-level multiterminal net routing for FPGA-based logic emulation"
+        ],
+        "doi": "10.1145/253052.253136",
+        "venue": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ],
+        "date": [
+          [
+            1997,
+            4
+          ]
+        ]
+      },
+      {
+        "title": [
+          "TopoGeoNet: A Heterogeneous Model for End-to-End Congestion Prediction and Optimization in FPGA Placement"
+        ],
+        "doi": "10.1145/3808232",
+        "venue": [
+          "ACM Transactions on Design Automation of Electronic Systems"
+        ],
+        "date": [
+          [
+            2026,
+            6,
+            15
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM SIGMOD",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "ACM SIGMOD",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "hits": [
+      {
+        "title": [
+          "Real-time database \u2014 similarity and resource scheduling"
+        ],
+        "doi": "10.1145/381854.381873",
+        "venue": [
+          "ACM SIGMOD Record"
+        ],
+        "date": [
+          [
+            1996,
+            3
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Real-time transaction scheduling"
+        ],
+        "doi": "10.1145/170036.170071",
+        "venue": [
+          "ACM SIGMOD Record"
+        ],
+        "date": [
+          [
+            1993,
+            6
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Multi-dimensional resource scheduling for parallel queries"
+        ],
+        "doi": "10.1145/235968.233352",
+        "venue": [
+          "ACM SIGMOD Record"
+        ],
+        "date": [
+          [
+            1996,
+            6
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Corolla"
+        ],
+        "doi": "10.1145/3020078.3021732",
+        "venue": [
+          "Proceedings of the 2017 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays"
+        ],
+        "date": [
+          [
+            2017,
+            2,
+            22
+          ]
+        ]
+      },
+      {
+        "title": [
+          "Implications of Emerging 3D GPU Architecture on the Scan Primitive"
+        ],
+        "doi": "10.1145/2783888.2783896",
+        "venue": [
+          "ACM SIGMOD Record"
+        ],
+        "date": [
+          [
+            2015,
+            5,
+            21
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "venue": "ACM SIGMOD",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Scientific Computing",
+    "term": "power distribution network geometry construction spatial join sparse matrix assembly",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Scientific Computing",
+    "term": "routing resource congestion cost conflict scheduling GPU FPGA",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "venue": "Scientific Computing",
+    "term": "timing window crosstalk aggressor waveform noise delay acceleration",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

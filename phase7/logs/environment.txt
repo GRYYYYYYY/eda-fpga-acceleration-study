@@ -1,0 +1,62 @@
+Wed Dec  2 18:31:05 UTC 2026
+Linux fpgaacc-1--5e8de292dbd1-mfvkfirjde 5.15.0-119-generic #129-Ubuntu SMP Fri Aug 2 19:25:20 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               128
+On-line CPU(s) list:                  0-127
+Model name:                           INTEL(R) XEON(R) GOLD 6530
+Socket(s):                            2
+NUMA node(s):                         2
+NUMA node0 CPU(s):                    0-31,64-95
+NUMA node1 CPU(s):                    32-63,96-127
+5400000 100000
+cat: /proc/sys/kernel/perf_event_paranoid: Cannot allocate memory
+perf unavailable on PATH
+vtune unavailable on PATH
+nsys unavailable on PATH
+nvidia-smi unavailable on PATH
+rocminfo unavailable on PATH
+xbutil unavailable on PATH
+ls: cannot access '/dev/dri/render*': No such file or directory
+ls: cannot access '/dev/nvidia[0-9]*': No such file or directory
+ls: cannot access '/dev/kfd': No such file or directory
+ls: cannot access '/dev/xclmgmt*': No such file or directory
+System Configuration
+  OS Name              : Linux
+  Release              : 5.15.0-119-generic
+  Version              : #129-Ubuntu SMP Fri Aug 2 19:25:20 UTC 2024
+  Machine              : x86_64
+  CPU Cores            : 128
+  Memory               : 1547490 MB
+  Distribution         : Ubuntu 22.04.4 LTS
+  GLIBC                : 2.35
+  Model                : SA5212-M7-A0-R0-00
+
+XRT
+  Version              : 2.14.354
+  Branch               : 2022.2
+  Hash                 : 43926231f7183688add2dccfd391b36a1f000bea
+  Hash Date            : 2022-10-08 09:49:53
+  XOCL                 : unknown, unknown
+  XCLMGMT              : unknown, unknown
+WARNING: xclmgmt version is unknown. Is xclmgmt driver loaded? Or is MSD/MPD running?
+
+Devices present
+  0 devices found
+BDF  :  Shell  Platform UUID  Device ID  Device Ready*  
+--------------------------------------------------------
+
+
+* Devices that are not ready will have reduced functionality when using XRT tools
+26Q3-1860-g0b54bb3203 
+VPR FPGA Placement and Routing.
+Version: 9.0.0-dev+8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07
+Revision: 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07
+Compiled: 2026-08-31T14:57:12
+Compiler: GNU 11.4.0 on Linux-5.15.0-119-generic x86_64
+Build Info: Release VTR_ASSERT_LEVEL=2
+
+University of Toronto
+verilogtorouting.org
+vtr-users@googlegroups.com
+This is free open source code under MIT license.
+
+

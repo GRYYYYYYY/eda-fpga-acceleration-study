@@ -1,0 +1,4 @@
+# Exact tool output and unified-diff context lines preserve their original whitespace.
+logs/*.log -whitespace
+logs/environment.txt -whitespace
+source_analysis/*.patch -whitespace

@@ -1,0 +1,214 @@
+topic	title	url
+PDN	<visual_element id="e1">	https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf#page=5
+PDN	3. PDN connectivity reports which indicate floating PDN stripes and instances and unconnected instances	https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf#page=4
+PDN	SRAM-PG: Power Delivery Network Benchmarks from SRAM Circuits	https://numbda.cs.tsinghua.edu.cn/papers/isqed24_1.pdf#page=3
+PDN	Parasitics Extraction — OpenROAD documentation	https://openroad.readthedocs.io/en/latest/main/openroad/rcx/README.html
+PDN	IR Drop Analysis — OpenROAD documentation	https://openroad.readthedocs.io/en/latest/main/openroad/psm/README.html
+PDN	Figure 11.1: PDN analysis: (a) Floorplan of a 14nm RISC-V core; (b) multi-layer power grid that carries voltage from the C4 bumps down to the logic cells; (c) PDN modeled as a RC circuit with voltage sources and current sources.	https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf#page=2
+PDN	and capacitances. PDN analysis involves finding the voltage at every node ($V_{\mathrm{cell}}$) on the network and finding the current through every resistor ($J_{\mathrm{wire}}$) in the network.	https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf#page=3
+PDN	Power Grid Analysis Benchmarks	https://citeseerx.ist.psu.edu/document?doi=eb392109a6c1e365375649e6cd8e0012c6420059&repid=rep1&type=pdf#page=2
+PDN	Power Planning and the Power Grid | Physical Design with Open-Source Tools	https://www.skillsurf.org/physical-design/chapters/07-power-planning/
+PDN	Design of the Power Grid Model core — power-grid-model documentation	https://power-grid-model.readthedocs.io/en/v1.13.147/advanced_documentation/core-design.html
+PDN	Power Distribution Network Generator — OpenROAD documentation	https://openroad.readthedocs.io/en/latest/main/openroad/pdn/README.html
+PDN	extract/README.md at main · vyges-tools/extract · GitHub	https://ithub.global.ssl.fastly.net/vyges-tools/extract/blob/main/README.md
+PDN	Power Grid Analysis	https://semiengineering.com/power-grid-analysis-2/
+PDN	OpenROAD/src/pdn/README.md at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/pdn/README.md
+PDN	Extraction and Sign-off Analysis | Physical Design with Open-Source Tools	https://www.skillsurf.org/physical-design/chapters/14-extraction-and-signoff-analysis/
+PDN	IR Drop Analysis - OpenROAD Docs - SiliconSpace	https://siliconspace.org/docs/openroad/main/src/psm/README
+PDN	OpenROAD-pdn — OpenROAD documentation	https://openroad-test.readthedocs.io/en/latest/main/src/pdn/doc/README.html
+PDN	PDNSim — OpenROAD documentation	https://openroad-test.readthedocs.io/en/latest/main/src/psm/README.html
+PDN	OpenROAD Project	https://en.wikipedia.org/wiki/OpenROAD_Project
+routing	Global Routing — OpenROAD documentation	https://openroad.readthedocs.io/en/latest/main/openroad/grt/README.html
+routing	InstantGR: Scalable GPU Parallelization for 3-D Global Routing | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11015529
+routing	InstantGR: Scalable GPU Parallelization for 3-D Global Routing | IEEE Journals & Magazine | IEEE Xplore	https://xplorestaging.ieee.org/document/11015529
+routing	OpenROAD/src/grt/src/GlobalRouter.cpp at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/grt/src/GlobalRouter.cpp
+routing	OpenROAD/src/grt/README.md at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/grt/README.md
+routing	OpenROAD/src/grt/README.md at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/grt/README.md?plain=1
+routing	OpenROAD/src/grt/include/grt/GlobalRouter.h at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/grt/include/grt/GlobalRouter.h
+routing	OpenROAD-flow-scripts/docs/tutorials/FlowTutorial.md at master · anthropics/OpenROAD-flow-scripts · GitHub	https://github.com/anthropics/OpenROAD-flow-scripts/blob/master/docs/tutorials/FlowTutorial.md
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=2
+routing	Global Routing - OpenROAD Docs - SiliconSpace	https://siliconspace.org/docs/openroad/main/src/grt/README
+routing	Differentiable-Global-Router/CUGR-comment.md at main · NVlabs/Differentiable-Global-Router · GitHub	https://github.com/NVlabs/Differentiable-Global-Router/blob/main/CUGR-comment.md
+routing	OpenROAD/src/grt/src/GlobalRouter.tcl at master · The-OpenROAD-Project/OpenROAD · GitHub	https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/grt/src/GlobalRouter.tcl
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=1
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=7
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=3
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://research.cuhk.edu.hk/en/publications/instantgr-scalable-gpu-parallelization-for-global-routing/
+routing	D2_00_0 Morning	https://opensource.siemens.com/events/2025cn/slides/workshop/01_OpenROAD_ZhiangWang.pdf#page=16
+routing	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=5
+si	Switching Window Computation for Static Timing Analysis in Presence of Crosstalk Noise	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/08a_1.pdf#page=1
+si	GraphCAD: Leveraging Graph Neural Networks for Accuracy Prediction Handling Crosstalk-affected Delays	https://www.cse.cuhk.edu.hk/~byu/papers/C253-ISPD2025-GraphCAD.pdf#page=1
+si	Switching Window Computation for Static Timing Analysis in Presence of Crosstalk Noise	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/08a_1.pdf#page=2
+si	D:\IEEE_FINAL\15-1-2010\29TCAD02-Final\tcad-rgandiknota-2035484\tcad-rgandiknota-2035484-proof	https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2017/11/397.pdf#page=1
+si	Determination of Worst-Case Aggressor Alignment for Delay Calculation	https://www.cecs.uci.edu/~papers/compendium94-03/papers/1998/iccad98/pdffiles/05a_1.pdf#page=1
+si	Variable Frequency Crosstalk Noise Analysis:	https://picture.iczhiku.com/resource/ieee/wHIEaGSAuhGRAXMX.pdf#page=1
+si	SSTA-SI: Signal Integrity Effects Aware Statistical Static Timing Analysis	https://escholarship.org/uc/item/3wf002wp
+si	US7363605B1: Eliminating false positives in crosstalk noise analysis	https://patents.searchlight.law/doc/US7363605
+si	Switching window computation for static timing analysis in presenceof crosstalk noise	https://www.researchgate.net/publication/3883007_Switching_window_computation_for_static_timing_analysis_in_presenceof_crosstalk_noise
+si	Victim alignment in crosstalk aware timing analysis | Sciweavers	https://www.sciweavers.org/publications/victim-alignment-crosstalk-aware-timing-analysis
+si	System, method and computer program product for handling small aggressors in signal integrity analysis	https://patents.google.com/patent/US7562323B1/en
+si	Aggressor alignment for worst-case crosstalk noise	https://www.academia.edu/15166897/Aggressor_alignment_for_worst_case_crosstalk_noise
+si	Multi-aggressor relative window method for timing analysis including crosstalk delay degradation	https://www.researchgate.net/publication/3852749_Multi-aggressor_relative_window_method_for_timing_analysis_including_crosstalk_delay_degradation
+si	PrimeTime SI: Crosstalk Delay and Noise | pdVerse	https://pdverse.net/primetime-guide/chapter-12
+si	Crosstalk Noise Analysis for Nano-Meter VLSI Circuits.	https://www.researchgate.net/publication/265455058_Crosstalk_Noise_Analysis_for_Nano-Meter_VLSI_Circuits
+si	US6405348B1: Deep sub-micron static timing analysis in the presence of crosstalk	https://patents.searchlight.law/doc/US6405348
+si	US6499131B1: Method for verification of crosstalk noise in a CMOS design	https://patents.searchlight.law/doc/US6499131
+si	Crosstalk-aware timing analysis	https://patents.google.com/patent/US20060080627A1/en
+si	A Crosstalk-Aware Timing Prediction Method in Routing	https://arxiv.org/abs/2403.04145
+si	Basic Static Timing Analysis: Setting Timing Constraints - YouTube	https://www.youtube.com/watch?v=uIojGqfIShM
+si	Signal Integrity Crosstalk Analysis in MATLAB - YouTube	https://www.youtube.com/watch?v=cQMlBkLs5aM
+si	Static timing analysis	https://en.wikipedia.org/wiki/Static_timing_analysis
+si	Statistical static timing analysis	https://en.wikipedia.org/wiki/Statistical_static_timing_analysis
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware	https://arxiv.org/abs/2309.16520
+transfer		https://2025.sigmod.org/toc-3-3.html
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware	https://www.research-collection.ethz.ch/entities/publication/13f168c8-ef9f-4660-9135-75f0cff591d8
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/f5f4f428-5d62-438a-b007-188f280b5d27/content#page=2
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/5e45d39d-9f0c-4c6f-82c3-353bcbce51f6/content#page=2
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware	https://bishtref.com/articles/10.1145/3725361
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/f5f4f428-5d62-438a-b007-188f280b5d27/content#page=24
+transfer	GitHub - fpgasystems/Spatial-join-SwiftSpatial · GitHub	https://tvwatch.su/fpgasystems/Spatial-join-SwiftSpatial
+transfer	Publications | HACC Resources	https://www.amd-haccs.io/publications.html
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/f5f4f428-5d62-438a-b007-188f280b5d27/content#page=18
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/5e45d39d-9f0c-4c6f-82c3-353bcbce51f6/content#page=13
+transfer	ETH Library	https://www.research-collection.ethz.ch/server/api/core/bitstreams/f5f4f428-5d62-438a-b007-188f280b5d27/content#page=3
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware | Paper	https://rmarcus.info/dbscholar/papers/h104a9d5d098dd25a
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware - arXiv.gg	https://arxiv.gg/abs/2309.16520
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware	https://www.researchgate.net/publication/392802168_SwiftSpatial_Spatial_Joins_on_Modern_Hardware?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJzY2llbnRpZmljQ29udHJpYnV0aW9ucyIsInByZXZpb3VzUGFnZSI6bnVsbCwic3ViUGFnZSI6bnVsbH19
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware — Lacuna	https://lacuna.tiptreesystems.com/work/swiftspatial-spatial-joins-on-modern-hardware
+transfer	SwiftSpatial: Spatial Joins on Modern Hardware | alphaXiv	https://www.alphaxiv.org/te/abs/2309.16520
+transfer	"Hierarchical Filter and Refinement System Over Large Polygonal Dataset" by Yiming Liu, Jie Yang et al.	https://epublications.marquette.edu/comp_fac/17/
+transfer	Configurable sparse matrix - matrix multiplication accelerator on FPGA: A systematic design space exploration approach with quantization effects	https://doi.org/10.1016/j.aej.2024.01.075
+transfer	Flexible Communication Avoiding Matrix Multiplication on FPGA with High-Level Synthesis - YouTube	https://www.youtube.com/watch?v=nzan1gMxLGY
+transfer	AdaptiveHierarchicalRegularBinning | Antonis Skourtis | JuliaCon 2023 - YouTube	https://www.youtube.com/watch?v=j6h_YHxsE-M
+si2	Determination of Worst-Case Aggressor Alignment for Delay Calculation	https://www.cecs.uci.edu/~papers/compendium94-03/papers/1998/iccad98/pdffiles/05a_1.pdf#page=1
+si2	Driver modeling and alignment for worst-case delay noise | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/document/935600/
+si2	CROSSTALK NOISE ANALYSIS FOR	https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64663/gravkis_1.pdf?sequence=1#page=28
+si2	CROSSTALK NOISE ANALYSIS FOR	https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64663/gravkis_1.pdf?sequence=1#page=25
+si2	Driver modeling and alignment for worst-case delay noise - Very Large Scale Integration (VLSI) Systems, IEEE Transactions on	https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2017/11/42.pdf#page=2
+si2	Determination of worst-case crosstalk noise for non-switching victims in GHz+ buses | Proceedings of the 8th ACM/IEEE international workshop on Timing issues in the specification and synthesis of digital systems	https://doi.org/10.1145/589411.589430
+si2	Driver modeling and alignment for worst-case delay noise - Design Automation Conference, 2001. Proceedings	https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2017/11/141.pdf#page=4
+si2	Driver modeling and alignment for worst-case delay noise - Very Large Scale Integration (VLSI) Systems, IEEE Transactions on	https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2017/11/42.pdf#page=4
+si2	Aggressor alignment for worst-case crosstalk noise | VLSI CAD LAB	https://vlsicad.ece.ucsb.edu/?q=node%2F107
+si2	SSTA-SI: Signal Integrity Effects Aware Statistical Static Timing Analysis	https://escholarship.org/uc/item/3wf002wp
+si2	U.S. Patent for Reducing crosstalk pessimism using GPU-accelerated gate simulation and machine learning Patent (Patent # 12,373,622 issued July 29, 2025) - Justia Patents Search	https://patents.justia.com/patent/12373622
+si2	System, method and computer program product for handling small aggressors in signal integrity analysis	https://patents.google.com/patent/US7562323B1/en
+si2	Static timing analysis of integrated circuit designs with flexible noise and delay models of circuit stages	https://patents.google.com/patent/US9129078B1/en
+si2	Reducing crosstalk pessimism using gpu-accelerated gate simulation and machine learning	https://patents.google.com/patent/US20230089606A1/en
+si2	Signal Integrity Crosstalk Analysis in MATLAB - YouTube	https://www.youtube.com/watch?v=cQMlBkLs5aM
+si2	What Is Crosstalk in VLSI Design? (Causes, Impact & Timing Violations Explained) - YouTube	https://www.youtube.com/watch?v=et3XsklUZvY
+si2	"What the GPU offers for audio is an almost unbound level of processing": We investigate the claim that harnessing GPU can unlock limitless music production potential	https://www.musicradar.com/music-tech/software-apps/what-the-gpu-offers-for-audio-is-an-almost-unbound-level-of-processing-we-investigate-the-claim-that-harnessing-gpu-can-unlock-limitless-music-production-potential
+si2	"Think of the processes like cars on a motorway. Our CPU has one lane for traffic to flow; the GPU has thousands of lanes": Can GPU really unlock limitless music production potential?	https://www.musicradar.com/music-tech/software-apps/gpu-synths-repub
+si2	Researchers turn HBM on its side to tackle AI memory's heat wall - Korean V-Die and Japanese MOSAIC designs promise higher bandwidth, denser stacks, and cooler future GPUs	https://www.tomshardware.com/tech-industry/semiconductors/researchers-turn-hbm-on-its-side-to-tackle-ai-memorys-heat-wall-korean-v-die-and-japanese-mosaic-designs-promise-higher-bandwidth-denser-stacks-and-cooler-future-gpus
+r2	GAMER: GPU-Accelerated Maze Routing | IEEE Journals & Magazine | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/9799536/
+r2	GAMER: GPU Accelerated Maze Routing	https://research.cuhk.edu.hk/en/publications/gamer-gpu-accelerated-maze-routing-4/
+r2	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=1
+r2	GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11420639
+r2	GAP-LA: GPU-Accelerated Performance-Driven Layer Assignment | IEEE Journals & Magazine | IEEE Xplore	https://xplorestaging.ieee.org/document/11322566
+r2	GTA: GPU-Accelerated Track Assignment with Lightweight Lookup Table for Conflict Detection | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11240694
+r2	InstantGR: Scalable GPU Parallelization for 3-D Global Routing | IEEE Journals & Magazine | IEEE Xplore	https://xplorestaging.ieee.org/document/11015529
+r2	Optimizing detailed-routability for 3D global routing through dynamic resource model and routability-aware cost scheme	https://www.sciencedirect.com/science/article/abs/pii/S0167926025002731
+r2	2026 HPEC Proceedings 0917 – IEEE High Performance Extreme Computing	https://ieee-hpec.org/2026-hpec-proceedings-0917/
+r2	InstantGR: Scalable GPU Parallelization for Global Routing	https://shijulin.github.io/files/1239_Final_Manuscript.pdf#page=2
+r2	Statistical routing order optimization in global routing	https://www.sciencedirect.com/science/article/pii/S1879239126005345
+r2	DiffRouter: A Differentiable Routing Framework for UltraScale FPGAs	https://arxiv.org/abs/2610.33510
+r2	GitHub - cuhk-eda/InstantGR: GPU-Accelerated Global Router · GitHub	https://github.com/cuhk-eda/InstantGR
+r2	GigaRDL: A GPU-resident architecture for SI-proxy-aware RDL routing in chiplet packages	https://www.sciencedirect.com/science/article/abs/pii/S1383762126002870
+r2	Powering the AI revolution: Inside the grid, thermal, and interconnect challenges limiting data center growth	https://www.techradar.com/pro/powering-the-ai-revolution-inside-the-grid-thermal-and-interconnect-challenges-limiting-data-center-growth
+r2	Nvidia details Rubin architectural optimizations for inference - improvements target better performance and efficiency from the GPU to the rack	https://www.tomshardware.com/pc-components/gpus/nvidia-details-rubin-architectural-optimizations-for-inference-improvements-target-better-performance-and-efficiency-from-the-gpu-to-the-rack
+r2	Data movement is the new performance battleground in semiconductor design	https://www.techradar.com/pro/data-movement-is-the-new-performance-battleground-in-semiconductor-design
+r2	Uncovering the operational blind spots driving GPU overspend	https://www.techradar.com/pro/uncovering-the-operational-blind-spots-driving-gpu-overspend
+p2	PETSc/TAO Developments for	https://escholarship.org/content/qt21m1z5j1/qt21m1z5j1_noSplash_f7c6068fc84de587d667c473b6fd4ace.pdf?t=ssyepo#page=8
+p2	GitHub - UMN-EDA/BeGAN-benchmarks · GitHub	https://github.com/UMN-EDA/BeGAN-benchmarks
+p2	High-performance geodynamics on GPUs using  the PETSc CUDA backend (GAUZZ v1.0.0)	https://gmd.copernicus.org/articles/19/9781/2026/
+p2	Generation of large finite-element matrices on multiple graphics processors	https://onlinelibrary.wiley.com/doi/10.1002/nme.4452
+p2	Enabling End-to-End Accelerated Multiphysics	https://www.openearthscience.org/~rmills/talks/mills-Galileo-11-Barcelona-2023.pdf#page=44
+p2	IR Drop Analysis — OpenROAD documentation	https://openroad.readthedocs.io/en/latest/main/openroad/psm/README.html
+p2	SRAM-PG: Power Delivery Network Benchmarks from SRAM Circuits	https://numbda.cs.tsinghua.edu.cn/papers/isqed24_1.pdf#page=3
+p2	PETSc/TAO developments for GPU-based early exascale systems	https://journals.sagepub.com/doi/abs/10.1177/10943420241303710
+p2	Matrix assembly on GPUs	https://petsc.gitlab.io/annual-meetings/2023/slides/JunchaoZhang.pdf#page=11
+p2	QS-ATP: Quasi-Static Active-Transistor PDN Modeling and Partition Optimization for IR-Drop Mitigation in SRAM CIM Across Technology Nodes	https://www.computer.org/csdl/journal/si/5555/01/11743089/2kK5i3XEif6
+p2	Toward Performance-Portable PETSc for GPU-based Exascale Systems	https://www.iue.tuwien.ac.at/pdf/ib_2021/hashed_links/ep4P4Cr3w__rCY_us.pdf#page=7
+p2	GPU-based Polynomial Finite Element Matrix Assembly for Simplex Meshes	https://onlinelibrary.wiley.com/doi/10.1111/cgf.13581
+p2	FINITE ELEMENT MATRIX GENERATION ON A GPU	https://www.researchgate.net/publication/236658407_FINITE_ELEMENT_MATRIX_GENERATION_ON_A_GPU
+p2	BeGAN: Power Grid Benchmark Generation Using a	https://www.ece.umn.edu/users/sachin/conf/iccad21kkvacmz.pdf#page=7
+p2	Sparse Linear Algebra on AMD and NVIDIA GPUs -- The Race is on - YouTube	https://www.youtube.com/watch?v=5alJeZQ_Mjk
+p2	Porting PETSc-based application codes to GPU-accelerated architectures - YouTube	https://www.youtube.com/watch?v=VFxhRzmvNgY
+p2	Powering the AI revolution: Inside the grid, thermal, and interconnect challenges limiting data center growth	https://www.techradar.com/pro/powering-the-ai-revolution-inside-the-grid-thermal-and-interconnect-challenges-limiting-data-center-growth
+hw	High Spatial Resolution Detector System Based on Reconfigurable Dual-FPGA Approach for Coincidence Measurements	https://pmc.ncbi.nlm.nih.gov/articles/PMC11359025/
+hw	Time-Mode analysis of Crosstalk interference in a FPGA-based TDC implementation	https://re.public.polimi.it/handle/11311/1145815
+hw	Guaranteeing Silicon Performance with FPGA Timing Models	https://cdrdv2-public.intel.com/650314/wp-01139-timing-model.pdf#page=3
+hw	Crosstalk Noise in FPGAs	https://cecs.uci.edu/~papers/compendium94-03/papers/2003/dac03/pdffiles/54_2.pdf#page=1
+hw	A Crosstalk-Aware Timing-Driven Router for FPGAs	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2001/fpga01/pdffiles/p021_wilton.pdf#page=1
+hw	IEEE TRANSACTIONS ON COMPUTER-AIDED DESIGN OF INTEGRATED CIRCUITS AND SYSTEMS, VOL. 22, NO. 9, SEPTEMBER 2003	https://citeseerx.ist.psu.edu/document?doi=b1e9c57577fdb4626547cffa485881fab9eea515&repid=rep1&type=pdf#page=1
+hw	Static timing analysis for level-clocked circuits in the presence of crosstalk - Computer-Aided Design of Integrated Circuits and Systems, IEEE Transactions on	https://www.cs.tufts.edu/~soha/paperArchive/2003%20Static%20timing%20analysis%20for%20level-clocked%20circuits%20in%20the%20presence%20of%20crosstalk.pdf#page=1
+hw	Guaranteeing Silicon Performance with FPGA Timing Models	https://cdrdv2-public.intel.com/650314/wp-01139-timing-model.pdf#page=2
+hw	High Spatial Resolution Detector System Based on Reconfigurable Dual-FPGA Approach for Coincidence Measurements	https://www.mdpi.com/1424-8220/24/16/5233
+hw	Statistical Timing Analysis in the Presence of Signal-Integrity Effects	https://www.researchgate.net/publication/3226189_Statistical_Timing_Analysis_in_the_Presence_of_Signal-Integrity_Effects
+hw	A Scalable Correlator Architecture Based on Modular FPGA Hardware, Reuseable Gateware, and Data Packetization	https://www.researchgate.net/publication/1774529_A_Scalable_Correlator_Architecture_Based_on_Modular_FPGA_Hardware_Reuseable_Gateware_and_Data_Packetization
+hw	Automated method for analyzing a board having a plurality of fpga components	https://patents.google.com/patent/EP3025161B1/en
+hw	Simultaneous switching noise in FPGA and structure ASIC devices, methodologies for analysis, modeling, and validation	https://scispace.com/papers/simultaneous-switching-noise-in-fpga-and-structure-asic-5cslay51n1
+hw	Circuit timing performance prediction under crosstalk noise interference in interconnect lines based on parameterized physics-based learning	https://www.sciencedirect.com/science/article/pii/S0167926026001501
+hw	FLINT+: A runtime-configurable emulation-based stochastic timing analysis framework	https://www.sciencedirect.com/science/article/pii/S0167926017307794
+hw	TCLink: A Fully Integrated Open Core for Timing Compensation in FPGA-Based High-Speed Links	https://doi.org/10.1109/TNS.2023.3240539
+hw	Using Temporal and Functional Information in Crosstalk Aware Static Timing Analysis	https://www.researchgate.net/publication/27366974_Using_Temporal_and_Functional_Information_in_Crosstalk_Aware_Static_Timing_Analysis
+hw	Spatial Timing Analysis With Exact Propagation of Delay and Application to FPGA Performance - YouTube	https://www.youtube.com/watch?v=v7mBrtuvlKI
+hw	Understanding Timing Analysis in FPGAs - YouTube	https://www.youtube.com/watch?v=6D-w8mOttnE
+si3	White Paper: Xilinx FPGAs	https://www.upmediagroup.net/publications/WhitePapers/Xilinx_Methodologies_for_Efficient_FPGA_Integration_into_PCBs.pdf#page=9
+si3	SSTA-SI: Signal Integrity Effects Aware Statistical Static Timing Analysis	https://escholarship.org/uc/item/3wf002wp
+si3	Crosstalk Noise in FPGAs	https://cecs.uci.edu/~papers/compendium94-03/papers/2003/dac03/pdffiles/54_2.pdf#page=1
+si3	# Signal Integrity Solution Guide	https://china.xilinx.com/publications/archives/solution_guides/signal_integrity.pdf#page=40
+si3	Practical Considerations in RLCK Crosstalk Analysis for Digital Integrated Circuits	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2001/iccad01/pdffiles/09d_3.pdf#page=2
+si3	Guaranteeing Silicon Performance with FPGA Timing Models	https://cdrdv2-public.intel.com/650314/wp-01139-timing-model.pdf#page=2
+si3	An analytical approach to dynamic crosstalk in coupled interconnects	https://www.sciencedirect.com/science/article/pii/S0026269209002328
+si3	AN 315: Guidelines for Designing High-Speed FPGA PCBs	https://cdrdv2-public.intel.com/655015/an315.pdf#page=33
+si3	XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning	https://asu.elsevierpure.com/en/publications/xt-praggma-crosstalk-pessimism-reduction-achieved-with-gpu-gate-l/
+si3	Crosstalk Analysis and Simulation in High-Speed PCB Design	https://resources.system-analysis.cadence.com/signal-integrity/msa2021-crosstalk-analysis-and-simulation-in-high-speed-pcb-design
+si3	U.S. Patent for Reducing crosstalk pessimism using GPU-accelerated gate simulation and machine learning Patent (Patent # 12,373,622 issued July 29, 2025) - Justia Patents Search	https://patents.justia.com/patent/12373622
+si3	Awesome AI for EDA	https://ai4eda.github.io/
+si3	System, method and computer program product for handling small aggressors in signal integrity analysis Patent Grant Bai , et al. July 14, 2 [Cadence Design Systems, Inc.]	https://uspto.report/patent/grant/7%2C562%2C323
+si3	Logical and Physical Design: A Flow Perspective	https://www.researchgate.net/publication/225891221_Logical_and_Physical_Design_A_Flow_Perspective
+si3	Learn - Signal Integrity Basics | Altera	https://www.altera.com/developers/signal-integrity-introduction
+si3	Method of simulation for gate oxide integrity check on an entire IC	https://patents.glgoo.top/patent/US6378109B1/en
+si3	__Crosstalk-Aware Routing in FPGAs__	https://people.ece.ubc.ca/~stevew/crosstalk.html
+si3	Signal Integrity Tips Ensure FPGA Designers Meet Critical Market Windows | Electronic Design	https://www.electronicdesign.com/technologies/industrial/boards/article/21772933/signal-integrity-tips-ensure-fpga-designers-meet-critical-market-windows
+si3	What Is Signal Integrity Toolbox? - YouTube	https://www.youtube.com/watch?v=x39Cxkqm7P8
+si3	Signal Integrity Crosstalk Analysis in MATLAB - YouTube	https://www.youtube.com/watch?v=cQMlBkLs5aM
+si3	A Crosstalk-Aware Timing Prediction Method in Routing	https://arxiv.org/abs/2403.04145
+si3	Improved Analytical Delay Models for RC-Coupled Interconnects	https://arxiv.org/abs/1304.0835
+si3	Signal integrity	https://en.wikipedia.org/wiki/Signal_integrity
+si3	Delay calculation	https://en.wikipedia.org/wiki/Delay_calculation
+si3	Standard Parasitic Exchange Format	https://en.wikipedia.org/wiki/Standard_Parasitic_Exchange_Format
+si3	Parasitic extraction	https://en.wikipedia.org/wiki/Parasitic_extraction
+si3	Timing closure	https://en.wikipedia.org/wiki/Timing_closure
+si3	Semiconductor device modeling	https://en.wikipedia.org/wiki/Semiconductor_device_modeling
+details	XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning - Arizona State University	https://asu.elsevierpure.com/en/publications/xt-praggma-crosstalk-pessimism-reduction-achieved-with-gpu-gate-l/
+details	 GraphCAD: Leveraging Graph Neural Networks for Accuracy Prediction Handling Crosstalk-affected Delays 	https://www.cse.cuhk.edu.hk/~byu/papers/C253-ISPD2025-GraphCAD.pdf
+details	Tempus Timing Signoff Solution | Cadence	https://www.cadence.com/en_US/home/tools/digital-design-and-signoff/silicon-signoff/tempus-timing-signoff-solution.html
+refs	PrimeTime: Static Timing Analysis | Synopsys	https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html
+refs	GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization | IEEE Conference Publication | IEEE Xplore	https://ieeexplore.ieee.org/abstract/document/11420639
+refs	Deterministic parallel routing for FPGAs based on galois parallel execution model	https://research.ibm.com/publications/deterministic-parallel-routing-for-fpgas-based-on-galois-parallel-execution-model
+refs	PathFinder: a negotiation-based performance-driven router for FPGAs	https://6d19f65a-441e-4e03-8a47-22aa161e7e3d.eurekamag.com/research/112/152/112152174.php
+refs	Parallel Routing for FPGAs with Sparse Intra-Cluster Routing Crossbars	https://escholarship.org/uc/item/53x3x96f
+refs	Deterministic Parallel Routing for FPGAs based on	https://infoscience.epfl.ch/bitstreams/76527363-19d6-49de-bb45-5bf2ce7a6236/download#page=1
+refs	Signof	https://origin-www.synopsys.com/content/dam/synopsys/implementation%26signoff/datasheets/primetime-ds.pdf#page=3
+refs	ParaDRo: A Parallel Deterministic Router Based on Spatial Partitioning and Scheduling	https://esim-project.eu/files/Images/people/chair-pd/Papers/ParaDRo_FPGA_18.pdf#page=2
+refs	paper.dvi	https://janders.eecg.toronto.edu/pdfs/gort_fpl2011.pdf#page=1
+refs	Invited: Post-Placement Buffering and Sizing Contest	https://vlsicad.ucsd.edu/Publications/Conferences/421/c421.pdf#page=1
+refs	## B. Parallel FPGA Routing	https://www.alex-singer.com/assets/publications/conference-papers/2024-FPT-parallel-fpga-router.pdf#page=3
+refs	VPR-Evolve/inspiration/papers/router/pathfinder-negotiation-router.md at main · ASU-VDA-Lab/VPR-Evolve · GitHub	https://github.com/ASU-VDA-Lab/VPR-Evolve/blob/main/inspiration/papers/router/pathfinder-negotiation-router.md
+refs	ParaLarPD: Parallel FPGA Router Using Primal-Dual Sub-Gradient Method	https://www.mdpi.com/2079-9292/8/12/1439
+refs	NanoTime: Transistor-level Static Signoff Analysis | Synopsys	https://www.synopsys.com/implementation-and-signoff/signoff/nanotime.html
+refs	XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning	https://asu.elsevierpure.com/en/publications/xt-praggma-crosstalk-pessimism-reduction-achieved-with-gpu-gate-l/
+refs	Static Timing Signoff and Model Generation for Complex Analog Mixed-Signal Designs Webinar	https://qacf-www.synopsys.com/implementation-and-signoff/resources/webinars/static-timing-signoff-webinar.html
+refs	Statistical routing order optimization in global routing	https://www.sciencedirect.com/science/article/pii/S1879239126005345
+refs	SAT based solutions for detailed routing of island style FPGA architectures	https://www.sciencedirect.com/science/article/pii/S0026269215001184
+refs	ParaLarH: Parallel FPGA Router based upon Lagrange Heuristics	https://arxiv.org/abs/2010.11893
+refs	GAP-LA: GPU-Accelerated Performance-Driven Layer Assignment	https://arxiv.org/abs/2507.13375
+refs	An Open-Source Fast Parallel Routing Approach for Commercial FPGAs	https://arxiv.org/abs/2407.00009
+refs	GANGR: GAN-Assisted Scalable and Efficient Global Routing Parallelization	https://arxiv.org/abs/2511.17665
+refs	Signoff (electronic design automation)	https://en.wikipedia.org/wiki/Signoff_%28electronic_design_automation%29
+refs	[FPGA 2022] Revisiting PathFinder Routing Algorithm - YouTube	https://www.youtube.com/watch?v=_0T7JOIftc0
+refs	Reducing FPGA Router Run-Time Though Algorithm and Archiecture - YouTube	https://www.youtube.com/watch?v=el1xYZTDWqg
+refs	Static timing analysis	https://en.wikipedia.org/wiki/Static_timing_analysis
+refs	Synopsys validates a PCIe 6.0 PHY inside a face-to-face 3D stack at 64 GT/s - says it got there by pulling apart an existing 2D test chip	https://www.tomshardware.com/tech-industry/semiconductors/synopsys-validates-a-pcie-6-phy-inside-a-face-to-face-3d-stack
+refs	Researchers turn HBM on its side to tackle AI memory's heat wall - Korean V-Die and Japanese MOSAIC designs promise higher bandwidth, denser stacks, and cooler future GPUs	https://www.tomshardware.com/tech-industry/semiconductors/researchers-turn-hbm-on-its-side-to-tackle-ai-memorys-heat-wall-korean-v-die-and-japanese-mosaic-designs-promise-higher-bandwidth-denser-stacks-and-cooler-future-gpus

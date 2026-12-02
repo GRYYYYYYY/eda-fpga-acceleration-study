@@ -1,0 +1,16 @@
+key	title	url
+pdnsim	OpenROAD PDNSim documentation	https://openroad.readthedocs.io/en/latest/_downloads/86b37e131fb3a938455f51249d86af88/PDNSim-documentation.pdf
+srampg	SRAM-PG: Power Delivery Network Benchmarks from SRAM Circuits	https://numbda.cs.tsinghua.edu.cn/papers/isqed24_1.pdf
+petsc	PETSc/TAO Developments for GPU-Based Exascale Systems	https://escholarship.org/content/qt21m1z5j1/qt21m1z5j1_noSplash_f7c6068fc84de587d667c473b6fd4ace.pdf
+swift	SwiftSpatial: Spatial Joins on Modern Hardware	https://arxiv.org/pdf/2309.16520
+switch	Switching Window Computation for Static Timing Analysis in Presence of Crosstalk Noise	https://www.cecs.uci.edu/~papers/compendium94-03/papers/2000/iccad00/pdffiles/08a_1.pdf
+align	Determination of Worst-Case Aggressor Alignment for Delay Calculation	https://www.cecs.uci.edu/~papers/compendium94-03/papers/1998/iccad98/pdffiles/05a_1.pdf
+graphcad	GraphCAD: Leveraging Graph Neural Networks for Accuracy Prediction Handling Crosstalk-affected Delays	https://www.cse.cuhk.edu.hk/~byu/papers/C253-ISPD2025-GraphCAD.pdf
+xt	XT-PRAGGMA: Crosstalk Pessimism Reduction Achieved with GPU Gate-level Simulations and Machine Learning	https://doi.org/10.1145/3551901.3556483
+paradro	ParaDRo: A Parallel Deterministic Router Based on Spatial Partitioning and Scheduling	https://esim-project.eu/files/Images/people/chair-pd/Papers/ParaDRo_FPGA_18.pdf
+gangr	GANGR: GAN-Assisted Scalable and Efficient Global Routing Parallelization	https://arxiv.org/pdf/2511.17665
+gapla	GAP-LA: GPU-Accelerated Performance-Driven Layer Assignment	https://arxiv.org/pdf/2507.13375
+timinggr	GPU-Accelerated Global Routing with Balanced Timing and Congestion Optimization	https://ieeexplore.ieee.org/abstract/document/11420639
+cugr	CUGR: Detailed-Routability-Driven 3D Global Routing with Probabilistic Resource Model	https://github.com/cuhk-eda/cu-gr
+prima	PRIMA: Passive reduced-order interconnect macromodeling algorithm	https://doi.org/10.1109/43.712097
+fastgr	FastGR: Global Routing on CPU-GPU with Heterogeneous Task Graph Scheduler	https://doi.org/10.1145/3489517.3530402

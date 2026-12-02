@@ -1,0 +1,10 @@
+# One next experiment
+
+Freeze an independently acquired macro-heavy power-grid corpus with physical geometry, terminal ownership, via definitions, sources and loads before inspecting timings. Include long tapped rails, dense local vias, touching conductors, multi-terminal macros, crossings and a disconnected case. Preserve the unedited input and a real sequence of grid generation or repair commands. Record row degree distributions, retired membership fraction and the runtime share of each consumer.
+
+1. Run the stock executable, a packed stateless per-consumer join, dense shared rows and guarded connection emission. Compare the best thread count for each algorithm. Add a compact CSR/range implementation as a competitor, charging construction and compaction. Record all original source revisions.
+2. Compare exact named node/branch identities and directions, high-precision coefficients and RHS, source constraints, current conservation, voltage and EM output, including native failures. Use an independent stock rebuild after each topology change.
+3. Counterbalance process runs on the same CPU group. Include cold DB load, publication, peak live and cumulative allocated memory, identical IR/EM queries, and complete time to the next usable design state. Report paired ratios and dispersion by layout. Distinguish repeated static solves from fresh physical reconstructions.
+4. Continue toward an algorithm paper only if the invariants, improved scaling and transaction gains survive both stateless and shared CPU controls across unfamiliar grids. Stop if the gain is confined to known shape distributions, cleanup breaks native equivalence, or the strongest CPU baseline accounts for the result. Reconsider hardware only after measuring host producer/commit cost and a residual stage with a credible device break-even.
+
+SI stays on the watch list. A future nonlinear exclusion proposal would need proof or conservative fallback and a real cell/slew/corner corpus; the existing false-negative cases should be its first regression. No concurrent SI or routing hardware project is selected.
