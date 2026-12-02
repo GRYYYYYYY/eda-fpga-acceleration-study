@@ -49,7 +49,10 @@ def targets():
 if __name__=='__main__':
     name=sys.argv[1]
     with gzip.open(sys.argv[2],'xt') as f:
-        if name=='directed':
+        if name=='minimal-chain':
+            for c in json.loads((Path(__file__).resolve().parents[2]/'phase3/fixtures/minimal-chain.json').read_text()):
+                cfg,seq=dataset(c);run(cfg,[seq],f,c['name'])
+        elif name=='directed':
             for c in targets():
                 cfg,seq=dataset(c);run(cfg,[seq],f,c['name'])
         else:

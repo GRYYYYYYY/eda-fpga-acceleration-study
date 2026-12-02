@@ -61,7 +61,10 @@ class Model:
         if self.arm=='full':return public(r,self.d)
         self.machine=ledger.Ledger(self.d,self.arm=='dependency',self.pitch);self.ids.clear()
         _,items=self.components({}, {str(p):p for p in r.each()})
-        b,_,_=self.machine.apply([],items)
+        try:b,_,_=self.machine.apply([],items)
+        except ledger.OrderTie:
+            self.machine=None
+            return public(r,self.d)
         return set(map(tuple,b))
     def components(self,left,right):
         gone=[self.ids.pop(s) for s in left.keys()-right.keys()]
@@ -74,7 +77,7 @@ class Model:
         t=clock();updates={key:shape(v) if v is not None else None for key,v in ops}
         values=[p for key,v in updates.items() for p in (self.raw.get(key),v) if p is not None]
         closure=set();left={};t1=clock()
-        fallback=self.arm!='full' and len(updates)>max(16,len(self.raw)//20)
+        fallback=self.arm!='full' and (self.machine is None or len(updates)>max(16,len(self.raw)//20))
         if self.arm!='full' and not fallback:
             queue=[p.bbox() for p in values]
             if self.backend=="compiled":
@@ -107,7 +110,8 @@ class Model:
             scope=closure|updates.keys()
             right={str(p):p for p in mask(self.raw[i] for i in scope if i in self.raw).each()}
             gone,added=self.components(left,right);t3=clock()
-            nb,nr,st=self.machine.apply(gone,added)
+            try:nb,nr,st=self.machine.apply(gone,added)
+            except ledger.OrderTie:st={'scope_fallback':1,'order_tie':1}
             if st.get('scope_fallback'):
                 fallback=True
                 candidate=self.build();current=public(mask(self.raw.values()),self.d)

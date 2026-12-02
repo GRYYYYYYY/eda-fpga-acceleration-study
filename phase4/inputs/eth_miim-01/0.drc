@@ -1,0 +1,393 @@
+violation type: Short
+	srcs: net:Divider[7] net:_233_
+	bbox = (3.6700, 25.9000) - (3.7400, 26.0400) on Layer metal2
+violation type: Short
+	srcs: net:Divider[7] net:_233_
+	bbox = (3.6700, 25.9350) - (3.7400, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:Mdi net:_239_
+	bbox = (3.8600, 25.9000) - (3.9300, 26.0400) on Layer metal2
+violation type: Short
+	srcs: net:Mdi net:_233_
+	bbox = (3.8600, 25.9350) - (3.9300, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:Mdi net:_239_
+	bbox = (3.8600, 25.9350) - (3.9300, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_233_ net:_239_
+	bbox = (3.8600, 25.9350) - (3.9300, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_233_ net:_239_
+	bbox = (3.8600, 25.9350) - (4.3100, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_199_ net:_233_
+	bbox = (4.0500, 25.9350) - (4.1200, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_199_ net:_239_
+	bbox = (4.0500, 25.9350) - (4.1200, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_233_ net:_239_
+	bbox = (4.2400, 25.9350) - (4.3100, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:CtrlData[8] net:_198_
+	bbox = (4.6200, 23.1000) - (4.6900, 23.2400) on Layer metal2
+violation type: Short
+	srcs: net:CtrlData[8] net:_198_
+	bbox = (4.6200, 23.1350) - (4.6900, 23.2050) on Layer metal2
+violation type: Short
+	srcs: net:Rgad[4] net:_198_
+	bbox = (4.8100, 23.1350) - (4.8800, 23.2050) on Layer metal2
+violation type: Short
+	srcs: net:Rgad[4] net:_198_
+	bbox = (4.8100, 23.1350) - (4.8800, 23.2400) on Layer metal2
+violation type: Short
+	srcs: net:Fiad[3] net:_256_
+	bbox = (5.0000, 26.4950) - (5.0700, 26.5650) on Layer metal2
+violation type: Short
+	srcs: net:Rgad[1] net:_275_
+	bbox = (5.3800, 28.7000) - (5.4500, 28.8400) on Layer metal2
+violation type: Short
+	srcs: net:Rgad[1] net:_275_
+	bbox = (5.3800, 28.7350) - (5.4500, 28.8050) on Layer metal2
+violation type: Short
+	srcs: net:_233_ net:_266_
+	bbox = (6.5200, 20.6150) - (6.5900, 20.6850) on Layer metal2
+violation type: Short
+	srcs: net:_198_ net:_239_
+	bbox = (7.2800, 25.6550) - (7.3500, 25.7250) on Layer metal2
+violation type: Short
+	srcs: net:_259_ net:_260_
+	bbox = (9.5600, 25.9350) - (9.6300, 26.0050) on Layer metal2
+violation type: Short
+	srcs: net:_259_ net:_260_
+	bbox = (9.5600, 25.9350) - (9.6300, 26.0400) on Layer metal2
+violation type: Short
+	srcs: net:_153_ net:shftrg.Prsd\[2\]
+	bbox = (10.3200, 27.7200) - (10.3900, 27.8600) on Layer metal2
+violation type: Short
+	srcs: net:_153_ net:shftrg.Prsd\[2\]
+	bbox = (10.3200, 27.7550) - (10.3900, 27.8250) on Layer metal2
+violation type: Short
+	srcs: net:WCtrlDataStart net:_190_
+	bbox = (13.3600, 39.9350) - (13.4300, 40.0050) on Layer metal2
+violation type: Short
+	srcs: net:ScanStat_q1 net:_269_
+	bbox = (14.8800, 21.5600) - (14.9500, 21.9450) on Layer metal2
+violation type: Short
+	srcs: net:ScanStat_q1 net:_269_
+	bbox = (14.8800, 21.8750) - (14.9500, 21.9450) on Layer metal2
+violation type: Short
+	srcs: net:_135_ net:_155_
+	bbox = (16.2100, 39.8650) - (16.2800, 39.9350) on Layer metal2
+violation type: Short
+	srcs: net:_135_ net:_155_
+	bbox = (16.2100, 39.8650) - (16.2800, 39.9700) on Layer metal2
+violation type: Short
+	srcs: net:_206_ net:shftrg.ShiftReg\[4\]
+	bbox = (16.4000, 21.5600) - (16.4700, 21.7000) on Layer metal2
+violation type: Short
+	srcs: net:_206_ net:shftrg.ShiftReg\[4\]
+	bbox = (16.4000, 21.5950) - (16.4700, 21.6650) on Layer metal2
+violation type: Short
+	srcs: net:_270_ net:clkgen.Mdc
+	bbox = (16.9700, 21.4550) - (17.0400, 21.5250) on Layer metal2
+violation type: Short
+	srcs: net:_270_ net:clkgen.Mdc
+	bbox = (16.9700, 21.4550) - (17.0400, 21.8050) on Layer metal2
+violation type: Short
+	srcs: net:_270_ net:clkgen.Mdc
+	bbox = (16.9700, 21.7350) - (17.0400, 21.8050) on Layer metal2
+violation type: Short
+	srcs: net:_131_ net:_155_
+	bbox = (16.9700, 39.8650) - (17.0400, 39.9350) on Layer metal2
+violation type: Short
+	srcs: net:_131_ net:_155_
+	bbox = (16.9700, 39.8650) - (17.0400, 39.9700) on Layer metal2
+violation type: Short
+	srcs: net:shftrg.ShiftReg\[3\] net:shftrg.ShiftReg\[6\]
+	bbox = (18.8700, 23.1000) - (18.9400, 23.2400) on Layer metal2
+violation type: Short
+	srcs: net:shftrg.ShiftReg\[3\] net:shftrg.ShiftReg\[6\]
+	bbox = (18.8700, 23.1350) - (18.9400, 23.2050) on Layer metal2
+violation type: Short
+	srcs: net:_211_ net:_271_
+	bbox = (20.5800, 25.6550) - (20.6500, 25.7250) on Layer metal2
+violation type: Short
+	srcs: net:RStatStart_q1 net:WCtrlDataStart_q1
+	bbox = (25.3300, 39.9000) - (25.4000, 39.9350) on Layer metal2
+violation type: Short
+	srcs: net:WCtrlDataStart_q1 net:_160_
+	bbox = (26.4700, 39.8650) - (26.5400, 39.9350) on Layer metal2
+violation type: Short
+	srcs: net:WCtrlDataStart_q1 net:_160_
+	bbox = (26.4700, 39.8650) - (26.5400, 39.9700) on Layer metal2
+violation type: Short
+	srcs: net:_203_ net:_278_
+	bbox = (27.2300, 20.4750) - (27.3000, 20.5450) on Layer metal2
+violation type: Short
+	srcs: net:_143_ net:_218_
+	bbox = (31.6000, 31.2550) - (31.6700, 31.3250) on Layer metal2
+violation type: Short
+	srcs: net:_143_ net:_218_
+	bbox = (31.6000, 31.2550) - (31.6700, 31.6400) on Layer metal2
+violation type: Short
+	srcs: net:_138_ net:_227_
+	bbox = (31.7900, 19.9150) - (31.8600, 19.9850) on Layer metal2
+violation type: Short
+	srcs: net:BitCounter\[0\] net:_223_
+	bbox = (32.1700, 25.9000) - (32.2400, 26.0400) on Layer metal2
+violation type: Short
+	srcs: net:CtrlData[3] net:_268_
+	bbox = (4.2400, 22.7150) - (4.3100, 22.7850) on Layer metal3
+violation type: Short
+	srcs: net:_198_ net:_236_
+	bbox = (20.2000, 23.8350) - (20.2700, 23.9050) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (7.2800, 39.8650) - (7.3500, 40.0050) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (7.2800, 39.8650) - (7.5400, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (7.2800, 39.9000) - (7.3500, 40.0400) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (7.4700, 37.1350) - (7.5400, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (7.4700, 38.5000) - (7.5400, 38.6400) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (8.2300, 39.7600) - (8.3000, 39.9000) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (8.2300, 39.7950) - (8.3000, 40.1450) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (9.9400, 39.7600) - (10.0100, 39.9000) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (10.8900, 11.9000) - (10.9600, 12.0400) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (12.2200, 37.2750) - (12.2900, 40.1450) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (12.2200, 39.7600) - (12.2900, 39.9000) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (12.2200, 40.0400) - (12.2900, 40.1800) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (13.7400, 38.3950) - (13.8100, 42.6650) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (13.7400, 42.5600) - (13.8100, 42.7000) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (14.5000, 11.9000) - (14.5700, 12.0400) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (14.5000, 11.9350) - (14.5700, 16.0650) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (14.5000, 15.9950) - (14.7600, 16.0650) on Layer metal2
+violation type: Recheck
+	srcs: net:_211_
+	bbox = (14.5000, 19.9150) - (14.9500, 19.9850) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (15.2600, 39.7600) - (15.3300, 39.9000) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (15.2600, 39.7950) - (15.3300, 40.1450) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (15.2600, 40.0400) - (15.3300, 40.1800) on Layer metal2
+violation type: Recheck
+	srcs: net:_214_
+	bbox = (15.8300, 19.7400) - (15.9000, 19.8800) on Layer metal2
+violation type: Recheck
+	srcs: net:_214_
+	bbox = (15.8300, 19.7750) - (15.9000, 20.1250) on Layer metal2
+violation type: Recheck
+	srcs: net:_214_
+	bbox = (15.8300, 20.0200) - (15.9000, 20.1600) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (17.5400, 39.7600) - (17.6100, 39.9000) on Layer metal2
+violation type: Recheck
+	srcs: net:_214_
+	bbox = (17.7300, 20.0200) - (17.8000, 20.1600) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (18.8700, 41.1950) - (18.9400, 42.6650) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (18.8700, 42.5600) - (18.9400, 42.7000) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (20.2000, 25.4800) - (20.2700, 25.6200) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (20.2000, 25.5150) - (20.2700, 28.9450) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (20.2000, 28.8400) - (20.2700, 28.9800) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (21.1500, 32.7950) - (21.2200, 35.5250) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (21.1500, 35.4200) - (21.2200, 35.5600) on Layer metal2
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.1500, 37.5200) - (21.2200, 37.6600) on Layer metal2
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.1500, 37.5550) - (21.2200, 38.6050) on Layer metal2
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.1500, 38.5000) - (21.2200, 38.6400) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (21.1500, 39.8650) - (21.2200, 40.1450) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (21.1500, 39.8650) - (21.4100, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (21.1500, 40.0400) - (21.2200, 40.1800) on Layer metal2
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (21.3400, 25.4800) - (21.4100, 25.6200) on Layer metal2
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (21.3400, 38.2550) - (21.4100, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.5300, 38.5000) - (21.6000, 38.6400) on Layer metal2
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.5300, 38.5350) - (21.6000, 40.0050) on Layer metal2
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (26.2800, 39.6200) - (26.3500, 39.7600) on Layer metal2
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (26.2800, 39.6550) - (26.3500, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (26.2800, 39.8650) - (26.5400, 39.9350) on Layer metal2
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (26.4700, 39.8650) - (26.5400, 40.2850) on Layer metal2
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (26.4700, 40.1800) - (26.5400, 40.3200) on Layer metal2
+violation type: Recheck
+	srcs: net:_232_
+	bbox = (31.2200, 19.8800) - (31.2900, 20.0200) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (31.7900, 19.9150) - (32.0500, 19.9850) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (31.9800, 19.6350) - (32.0500, 19.9850) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (31.9800, 19.9150) - (32.0500, 20.1250) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (31.9800, 20.0550) - (33.0000, 20.1250) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (32.9300, 20.0550) - (33.0000, 22.0850) on Layer metal2
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (32.9300, 21.9800) - (33.0000, 22.1200) on Layer metal2
+violation type: Recheck
+	srcs: net:_272_
+	bbox = (5.6650, 19.9150) - (5.7350, 20.4050) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (5.9500, 38.5350) - (7.5400, 38.6050) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (8.2300, 39.7950) - (10.0100, 39.8650) on Layer metal3
+violation type: Recheck
+	srcs: net:_272_
+	bbox = (8.5150, 19.9150) - (8.5850, 20.1250) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (9.9400, 39.7950) - (12.2900, 39.8650) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (10.8900, 11.9350) - (12.4800, 12.0050) on Layer metal3
+violation type: Recheck
+	srcs: net:_272_
+	bbox = (11.3650, 19.9150) - (11.4350, 20.1250) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (11.4600, 40.0750) - (12.2900, 40.1450) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (12.2200, 39.7950) - (15.3300, 39.8650) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (12.2200, 40.0750) - (14.5700, 40.1450) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (13.7400, 42.5950) - (13.8500, 42.6650) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (13.7800, 42.5950) - (13.8500, 42.8050) on Layer metal3
+violation type: Recheck
+	srcs: net:_272_
+	bbox = (14.2150, 19.9150) - (14.2850, 20.2650) on Layer metal3
+violation type: Recheck
+	srcs: net:Clk
+	bbox = (15.2600, 39.7950) - (17.6100, 39.8650) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (15.6400, 42.7350) - (18.8900, 42.8050) on Layer metal3
+violation type: Recheck
+	srcs: net:_214_
+	bbox = (15.8300, 20.0550) - (17.8000, 20.1250) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (18.8200, 42.5950) - (18.8900, 42.8050) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (18.8200, 42.5950) - (18.9400, 42.6650) on Layer metal3
+violation type: Recheck
+	srcs: net:_236_
+	bbox = (19.9150, 23.8350) - (19.9850, 24.0450) on Layer metal3
+violation type: Recheck
+	srcs: net:Reset
+	bbox = (20.2000, 25.5150) - (21.4100, 25.5850) on Layer metal3
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.1500, 37.4150) - (21.2200, 37.6250) on Layer metal3
+violation type: Recheck
+	srcs: net:_216_
+	bbox = (21.1500, 38.5350) - (21.6000, 38.6050) on Layer metal3
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (25.1400, 40.2150) - (26.5400, 40.2850) on Layer metal3
+violation type: Recheck
+	srcs: net:WCtrlDataStart_q1
+	bbox = (25.3300, 39.6550) - (26.3500, 39.7250) on Layer metal3
+violation type: Recheck
+	srcs: net:_232_
+	bbox = (31.2200, 19.9150) - (31.3850, 19.9850) on Layer metal3
+violation type: Recheck
+	srcs: net:_227_
+	bbox = (32.3600, 22.0150) - (33.0000, 22.0850) on Layer metal3
+violation type: Metal Spacing
+	srcs: net:_174_ net:_298_
+	bbox = (8.4200, 10.0800) - (8.4900, 10.1150) on Layer metal2
+violation type: Metal Spacing
+	srcs: net:_027_ net:_211_
+	bbox = (14.8800, 15.6800) - (14.9500, 15.7150) on Layer metal2

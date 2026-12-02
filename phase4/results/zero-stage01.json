@@ -1,0 +1,22 @@
+{
+ "tech-fifo1": {
+  "cpu_ms": 3.570483,
+  "zero_stage_ms": 2.950784,
+  "ratio": 1.2100116443629896
+ },
+ "tech-eth_miim": {
+  "cpu_ms": 2.364318,
+  "zero_stage_ms": 1.992859,
+  "ratio": 1.1863950234311609
+ },
+ "stress-fifo1": {
+  "cpu_ms": 7.517855,
+  "zero_stage_ms": 2.948777,
+  "ratio": 2.5494823786268
+ },
+ "stress-eth_miim": {
+  "cpu_ms": 8.530895,
+  "zero_stage_ms": 3.067031,
+  "ratio": 2.781483134666718
+ }
+}

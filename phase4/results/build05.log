@@ -1,0 +1,3 @@
+phase4/src/ledger.cpp:77:8: warning: ‘Ledger’ declared with greater visibility than the type of its field ‘Ledger::rows’ [-Wattributes]
+   77 | struct Ledger {
+      |        ^~~~~~

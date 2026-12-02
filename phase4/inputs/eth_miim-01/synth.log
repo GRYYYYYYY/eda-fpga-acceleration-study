@@ -1,0 +1,1115 @@
+
+-- Running command `read_verilog -I/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v; synth -top eth_miim -flatten; dfflibmap -liberty /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib; abc -liberty /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib; splitnets; clean; write_verilog -noattr -noexpr -nohex cells.v' --
+
+1. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v' to AST representation.
+Generating RTLIL representation for module `\eth_miim'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v' to AST representation.
+Generating RTLIL representation for module `\eth_shiftreg'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v' to AST representation.
+Generating RTLIL representation for module `\eth_clockgen'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v' to AST representation.
+Generating RTLIL representation for module `\eth_outputcontrol'.
+Successfully finished Verilog frontend.
+
+5. Executing SYNTH pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \eth_miim
+Used module:     \eth_outputcontrol
+Used module:     \eth_shiftreg
+Used module:     \eth_clockgen
+
+5.1.2. Analyzing design hierarchy..
+Top module:  \eth_miim
+Used module:     \eth_outputcontrol
+Used module:     \eth_shiftreg
+Used module:     \eth_clockgen
+Removed 0 unused modules.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106 in module eth_outputcontrol.
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102 in module eth_outputcontrol.
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80 in module eth_clockgen.
+Marked 2 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78 in module eth_clockgen.
+Marked 3 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69 in module eth_shiftreg.
+Marked 3 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41 in module eth_miim.
+Marked 2 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39 in module eth_miim.
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18 in module eth_miim.
+Marked 2 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13 in module eth_miim.
+Marked 2 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8 in module eth_miim.
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7 in module eth_miim.
+Marked 2 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4 in module eth_miim.
+Marked 1 switch rules as full_case in process $proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1 in module eth_miim.
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 12 redundant assignments.
+Promoted 0 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \Reset in `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+Found async reset \Reset in `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+Found async reset \Reset in `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80'.
+Found async reset \Reset in `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78'.
+Found async reset \Reset in `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4'.
+Found async reset \Reset in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1'.
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~25 debug messages>
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+     1/3: $0\Mdo_d[0:0]
+     2/3: $0\Mdo_2d[0:0]
+     3/3: $0\Mdo[0:0]
+Creating decoders for process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+     1/3: $0\MdoEn_d[0:0]
+     2/3: $0\MdoEn_2d[0:0]
+     3/3: $0\MdoEn[0:0]
+Creating decoders for process `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80'.
+     1/1: $0\Mdc[0:0]
+Creating decoders for process `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78'.
+     1/1: $0\Counter[7:0]
+Creating decoders for process `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+     1/4: $0\Prsd[15:0] [15:8]
+     2/4: $0\Prsd[15:0] [7:0]
+     3/4: $0\ShiftReg[7:0]
+     4/4: $0\LinkFail[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41'.
+     1/1: $0\BitCounter[6:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+     1/2: $0\WriteOp[0:0]
+     2/2: $0\InProgress[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+     1/11: $0\LatchByte[1:0] [1]
+     2/11: $0\LatchByte[1:0] [0]
+     3/11: $0\LatchByte0_d[0:0]
+     4/11: $0\LatchByte1_d[0:0]
+     5/11: $0\InProgress_q3[0:0]
+     6/11: $0\InProgress_q2[0:0]
+     7/11: $0\InProgress_q1[0:0]
+     8/11: $0\RStatStart_q2[0:0]
+     9/11: $0\RStatStart_q1[0:0]
+    10/11: $0\WCtrlDataStart_q2[0:0]
+    11/11: $0\WCtrlDataStart_q1[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13'.
+     1/1: $0\Nvalid[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+     1/3: $0\WCtrlDataStart_q[0:0]
+     2/3: $0\RStatStart[0:0]
+     3/3: $0\WCtrlDataStart[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+     1/9: $0\ScanStat_q2[0:0]
+     2/9: $0\ScanStat_q1[0:0]
+     3/9: $0\RStat_q3[0:0]
+     4/9: $0\RStat_q2[0:0]
+     5/9: $0\RStat_q1[0:0]
+     6/9: $0\WCtrlData_q3[0:0]
+     7/9: $0\WCtrlData_q2[0:0]
+     8/9: $0\WCtrlData_q1[0:0]
+     9/9: $0\SyncStatMdcEn[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4'.
+     1/1: $0\UpdateMIIRX_DATAReg[0:0]
+Creating decoders for process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1'.
+     1/2: $0\EndBusy[0:0]
+     2/2: $0\EndBusy_d[0:0]
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\eth_outputcontrol.\Mdo' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+  created $adff cell `$procdff$237' with positive edge clock and positive level reset.
+Creating register for signal `\eth_outputcontrol.\Mdo_2d' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+  created $adff cell `$procdff$240' with positive edge clock and positive level reset.
+Creating register for signal `\eth_outputcontrol.\Mdo_d' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+  created $adff cell `$procdff$243' with positive edge clock and positive level reset.
+Creating register for signal `\eth_outputcontrol.\MdoEn' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+  created $adff cell `$procdff$246' with positive edge clock and positive level reset.
+Creating register for signal `\eth_outputcontrol.\MdoEn_2d' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+  created $adff cell `$procdff$249' with positive edge clock and positive level reset.
+Creating register for signal `\eth_outputcontrol.\MdoEn_d' using process `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+  created $adff cell `$procdff$252' with positive edge clock and positive level reset.
+Creating register for signal `\eth_clockgen.\Mdc' using process `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80'.
+  created $adff cell `$procdff$255' with positive edge clock and positive level reset.
+Creating register for signal `\eth_clockgen.\Counter' using process `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78'.
+  created $adff cell `$procdff$258' with positive edge clock and positive level reset.
+Creating register for signal `\eth_shiftreg.\LinkFail' using process `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+  created $adff cell `$procdff$261' with positive edge clock and positive level reset.
+Creating register for signal `\eth_shiftreg.\Prsd' using process `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+  created $adff cell `$procdff$264' with positive edge clock and positive level reset.
+Creating register for signal `\eth_shiftreg.\ShiftReg' using process `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+  created $adff cell `$procdff$267' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\BitCounter' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41'.
+  created $adff cell `$procdff$270' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\InProgress' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+  created $adff cell `$procdff$273' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WriteOp' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+  created $adff cell `$procdff$276' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlDataStart_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$279' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlDataStart_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$282' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStatStart_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$285' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStatStart_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$288' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\InProgress_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$291' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\InProgress_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$294' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\InProgress_q3' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$297' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\LatchByte1_d' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$300' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\LatchByte0_d' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$303' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\LatchByte' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+  created $adff cell `$procdff$306' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\Nvalid' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13'.
+  created $adff cell `$procdff$309' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlDataStart' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+  created $adff cell `$procdff$312' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStatStart' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+  created $adff cell `$procdff$315' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlDataStart_q' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+  created $adff cell `$procdff$318' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlData_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$321' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlData_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$324' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\WCtrlData_q3' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$327' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStat_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$330' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStat_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$333' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\RStat_q3' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$336' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\ScanStat_q1' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$339' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\ScanStat_q2' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$342' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\SyncStatMdcEn' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+  created $adff cell `$procdff$345' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\UpdateMIIRX_DATAReg' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4'.
+  created $adff cell `$procdff$348' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\EndBusy_d' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1'.
+  created $adff cell `$procdff$351' with positive edge clock and positive level reset.
+Creating register for signal `\eth_miim.\EndBusy' using process `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1'.
+  created $adff cell `$procdff$354' with positive edge clock and positive level reset.
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+Removing empty process `eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:124$106'.
+Found and cleaned up 1 empty switch in `\eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+Removing empty process `eth_outputcontrol.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:103$102'.
+Found and cleaned up 1 empty switch in `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80'.
+Removing empty process `eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:111$80'.
+Found and cleaned up 1 empty switch in `\eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78'.
+Removing empty process `eth_clockgen.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:94$78'.
+Found and cleaned up 6 empty switches in `\eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+Removing empty process `eth_shiftreg.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:105$69'.
+Found and cleaned up 3 empty switches in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:394$41'.
+Found and cleaned up 4 empty switches in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:362$39'.
+Found and cleaned up 1 empty switch in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:307$18'.
+Found and cleaned up 2 empty switches in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:288$13'.
+Found and cleaned up 3 empty switches in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:260$8'.
+Found and cleaned up 1 empty switch in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:225$7'.
+Found and cleaned up 1 empty switch in `\eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:211$4'.
+Removing empty process `eth_miim.$proc$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:195$1'.
+Cleaned up 25 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_outputcontrol.
+<suppressed ~8 debug messages>
+Optimizing module eth_clockgen.
+<suppressed ~4 debug messages>
+Optimizing module eth_shiftreg.
+<suppressed ~3 debug messages>
+Optimizing module eth_miim.
+<suppressed ~32 debug messages>
+
+5.3. Executing CHECK pass (checking for obvious problems).
+Checking module eth_outputcontrol...
+Checking module eth_clockgen...
+Checking module eth_shiftreg...
+Checking module eth_miim...
+Found and reported 0 problems.
+
+5.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module eth_outputcontrol.
+Deleting now unused module eth_clockgen.
+Deleting now unused module eth_shiftreg.
+<suppressed ~3 debug messages>
+
+5.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 1 unused cells and 153 unused wires.
+<suppressed ~2 debug messages>
+
+5.7. Executing CHECK pass (checking for obvious problems).
+Checking module eth_miim...
+Found and reported 0 problems.
+
+5.8. Executing OPT pass (performing simple optimizations).
+
+5.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 194 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 180 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 174 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+<suppressed ~60 debug messages>
+Removed a total of 20 cells.
+
+5.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+5.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 174 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 20 unused wires.
+<suppressed ~1 debug messages>
+
+5.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+5.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 174 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5.9. Executing FSM pass (extract and optimize FSM).
+
+5.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+5.10. Executing OPT pass (performing simple optimizations).
+
+5.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 174 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+5.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 174 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$312 ($adff) from module eth_miim (D = $0\WCtrlDataStart[0:0], Q = \WCtrlDataStart).
+Adding EN signal on $procdff$270 ($adff) from module eth_miim (D = $procmux$170_Y, Q = \BitCounter).
+Adding EN signal on $procdff$345 ($adff) from module eth_miim (D = \ScanStat_q2, Q = \SyncStatMdcEn).
+Adding EN signal on $procdff$273 ($adff) from module eth_miim (D = $procmux$186_Y, Q = \InProgress).
+Adding EN signal on $procdff$315 ($adff) from module eth_miim (D = $0\RStatStart[0:0], Q = \RStatStart).
+Adding EN signal on $procdff$276 ($adff) from module eth_miim (D = $procmux$179_Y, Q = \WriteOp).
+Adding EN signal on $procdff$279 ($adff) from module eth_miim (D = \WCtrlDataStart, Q = \WCtrlDataStart_q1).
+Adding EN signal on $procdff$318 ($adff) from module eth_miim (D = \WCtrlDataStart, Q = \WCtrlDataStart_q).
+Adding EN signal on $procdff$282 ($adff) from module eth_miim (D = \WCtrlDataStart_q1, Q = \WCtrlDataStart_q2).
+Adding EN signal on $procdff$285 ($adff) from module eth_miim (D = \RStatStart, Q = \RStatStart_q1).
+Adding EN signal on $procdff$288 ($adff) from module eth_miim (D = \RStatStart_q1, Q = \RStatStart_q2).
+Adding EN signal on $procdff$291 ($adff) from module eth_miim (D = \InProgress, Q = \InProgress_q1).
+Adding EN signal on $procdff$294 ($adff) from module eth_miim (D = \InProgress_q1, Q = \InProgress_q2).
+Adding EN signal on $procdff$297 ($adff) from module eth_miim (D = \InProgress_q2, Q = \InProgress_q3).
+Adding EN signal on $procdff$300 ($adff) from module eth_miim (D = \LatchByte1_d2, Q = \LatchByte1_d).
+Adding EN signal on $procdff$303 ($adff) from module eth_miim (D = \LatchByte0_d2, Q = \LatchByte0_d).
+Adding EN signal on $procdff$306 ($adff) from module eth_miim (D = { \LatchByte1_d \LatchByte0_d }, Q = \LatchByte).
+Adding EN signal on $procdff$309 ($adff) from module eth_miim (D = $0\Nvalid[0:0], Q = \Nvalid).
+Adding EN signal on $flatten\clkgen.$procdff$255 ($adff) from module eth_miim (D = $flatten\clkgen.$not$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:118$81_Y, Q = \clkgen.Mdc).
+Adding EN signal on $flatten\shftrg.$procdff$267 ($adff) from module eth_miim (D = $flatten\shftrg.$procmux$152_Y, Q = \shftrg.ShiftReg).
+Adding EN signal on $flatten\shftrg.$procdff$261 ($adff) from module eth_miim (D = $flatten\shftrg.$not$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:136$73_Y, Q = \shftrg.LinkFail).
+Adding EN signal on $flatten\shftrg.$procdff$264 ($adff) from module eth_miim (D = { \shftrg.ShiftReg [6:0] \Mdi }, Q = \shftrg.Prsd [15:8]).
+Adding EN signal on $flatten\shftrg.$procdff$264 ($adff) from module eth_miim (D = { \shftrg.ShiftReg [6:0] \Mdi }, Q = \shftrg.Prsd [7:0]).
+Adding EN signal on $flatten\outctrl.$procdff$243 ($adff) from module eth_miim (D = $flatten\outctrl.$or$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:137$110_Y, Q = \outctrl.Mdo_d).
+Adding EN signal on $flatten\outctrl.$procdff$252 ($adff) from module eth_miim (D = \outctrl.MdoEn_2d, Q = \outctrl.MdoEn_d).
+Adding EN signal on $flatten\outctrl.$procdff$240 ($adff) from module eth_miim (D = $flatten\outctrl.$and$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:136$109_Y, Q = \outctrl.Mdo_2d).
+Adding EN signal on $flatten\outctrl.$procdff$246 ($adff) from module eth_miim (D = \outctrl.MdoEn_d, Q = \outctrl.MdoEn).
+Adding EN signal on $flatten\outctrl.$procdff$237 ($adff) from module eth_miim (D = \outctrl.Mdo_d, Q = \outctrl.Mdo).
+Adding EN signal on $flatten\outctrl.$procdff$249 ($adff) from module eth_miim (D = $flatten\outctrl.$or$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:115$105_Y, Q = \outctrl.MdoEn_2d).
+
+5.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 35 unused cells and 33 unused wires.
+<suppressed ~36 debug messages>
+
+5.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~5 debug messages>
+
+5.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~28 debug messages>
+
+5.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 157 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 153 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+5.10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+5.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 153 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.10.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 32) from port B of cell eth_miim.$add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44 ($add).
+Removed top 25 bits (of 32) from port Y of cell eth_miim.$add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44 ($add).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:419$49 ($eq).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:420$53 ($eq).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:421$56 ($eq).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:422$59 ($eq).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:426$63 ($eq).
+Removed top 1 bits (of 7) from port B of cell eth_miim.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:427$67 ($eq).
+Removed top 7 bits (of 8) from port B of cell eth_miim.$flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:105$79 ($sub).
+Removed top 1 bits (of 8) from port A of cell eth_miim.$flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:90$77 ($sub).
+Removed top 7 bits (of 8) from port B of cell eth_miim.$flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:90$77 ($sub).
+Removed top 30 bits (of 32) from port B of cell eth_miim.$flatten\clkgen.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:89$74 ($lt).
+Removed top 3 bits (of 4) from port B of cell eth_miim.$flatten\shftrg.$procmux$151_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell eth_miim.$flatten\shftrg.$procmux$150_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell eth_miim.$flatten\shftrg.$procmux$149_CMP0 ($eq).
+Removed top 4 bits (of 5) from port B of cell eth_miim.$flatten\shftrg.$eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_shiftreg.v:135$72 ($eq).
+Removed top 26 bits (of 32) from port B of cell eth_miim.$flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:115$103 ($lt).
+Removed top 26 bits (of 32) from port B of cell eth_miim.$flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:99$95 ($lt).
+Removed top 27 bits (of 32) from port B of cell eth_miim.$flatten\outctrl.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:98$87 ($gt).
+Removed top 25 bits (of 32) from wire eth_miim.$add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44_Y.
+
+5.12. Executing PEEPOPT pass (run peephole optimizers).
+
+5.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module eth_miim:
+  creating $macc model for $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:90$77 ($sub).
+  creating $macc model for $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:105$79 ($sub).
+  creating $macc model for $add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44 ($add).
+  creating $alu model for $macc $add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44.
+  creating $alu model for $macc $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:105$79.
+  creating $alu model for $macc $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:90$77.
+  creating $alu model for $flatten\clkgen.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:89$74 ($lt): new $alu
+  creating $alu model for $flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:115$103 ($lt): new $alu
+  creating $alu model for $flatten\outctrl.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:98$87 ($gt): new $alu
+  creating $alu model for $flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:99$95 ($lt): new $alu
+  creating $alu model for $eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:419$49 ($eq): merged with $flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:115$103.
+  creating $alu cell for $flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:99$95: $auto$alumacc.cc:548:replace_alu$426
+  creating $alu cell for $flatten\outctrl.$gt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:98$87: $auto$alumacc.cc:548:replace_alu$431
+  creating $alu cell for $flatten\outctrl.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_outputcontrol.v:115$103, $eq$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:419$49: $auto$alumacc.cc:548:replace_alu$442
+  creating $alu cell for $flatten\clkgen.$lt$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:89$74: $auto$alumacc.cc:548:replace_alu$449
+  creating $alu cell for $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:90$77: $auto$alumacc.cc:548:replace_alu$454
+  creating $alu cell for $flatten\clkgen.$sub$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_clockgen.v:105$79: $auto$alumacc.cc:548:replace_alu$457
+  creating $alu cell for $add$/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/designs/src/ethmac/eth_miim.v:407$44: $auto$alumacc.cc:548:replace_alu$460
+  created 7 $alu and 0 $macc cells.
+
+5.15. Executing SHARE pass (SAT-based resource sharing).
+
+5.16. Executing OPT pass (performing simple optimizations).
+
+5.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~1 debug messages>
+
+5.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 160 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+5.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 160 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 1 unused cells and 6 unused wires.
+<suppressed ~2 debug messages>
+
+5.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+5.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 159 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5.17. Executing MEMORY pass.
+
+5.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.19. Executing OPT pass (performing simple optimizations).
+
+5.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~12 debug messages>
+
+5.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 159 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 157 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+5.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 1 unused cells and 15 unused wires.
+<suppressed ~2 debug messages>
+
+5.19.5. Finished fast OPT passes.
+
+5.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+5.21. Executing OPT pass (performing simple optimizations).
+
+5.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~3 debug messages>
+
+5.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 156 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+5.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 156 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.21.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $flatten\clkgen.$procmux$126 in front of them:
+        $auto$alumacc.cc:548:replace_alu$454
+        $auto$alumacc.cc:548:replace_alu$457
+
+5.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~2 debug messages>
+
+5.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~1 debug messages>
+
+5.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+5.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 155 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.21.14. Executing OPT_SHARE pass.
+
+5.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.21.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.21.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eth_miim..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+5.21.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eth_miim.
+Performed a total of 0 changes.
+
+5.21.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 155 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Removed a total of 0 cells.
+
+5.21.22. Executing OPT_SHARE pass.
+
+5.21.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+
+5.21.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.21.26. Finished fast OPT passes. (There is nothing left to do.)
+
+5.22. Executing TECHMAP pass (map to technology primitives).
+
+5.22.1. Executing Verilog-2005 frontend: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/yosys-install-20260909/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+5.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$403a3c2fa431a154c52a6a5429d7a6260b5d144f\_90_alu for cells of type $alu.
+Using template $paramod$10ed987432f06055e5279101f9ec60a49861b43c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$5042debdcb1fbd120a67f55dfe5b3afe2a9f08e5\_90_alu for cells of type $alu.
+Using template $paramod$a40b3a69ab2154dca9743e30e1e84efb03b892b4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1020 debug messages>
+
+5.23. Executing OPT pass (performing simple optimizations).
+
+5.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+<suppressed ~375 debug messages>
+
+5.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 504 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 453 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 442 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 435 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+<suppressed ~207 debug messages>
+Removed a total of 69 cells.
+
+5.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 31 unused cells and 372 unused wires.
+<suppressed ~32 debug messages>
+
+5.23.5. Finished fast OPT passes.
+
+5.24. Executing ABC pass (technology mapping using ABC).
+
+5.24.1. Extracting gate netlist of module `\eth_miim' to `<abc-temp-dir>/input.blif'..
+
+5.24.1.1. Executed ABC.
+Extracted 325 gates and 411 wires to a netlist network with 84 inputs and 49 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  9 2026 12:16:19)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.24.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       61
+ABC RESULTS:            ANDNOT cells:       33
+ABC RESULTS:               MUX cells:        8
+ABC RESULTS:              NAND cells:       54
+ABC RESULTS:               NOR cells:       21
+ABC RESULTS:               NOT cells:        5
+ABC RESULTS:                OR cells:        8
+ABC RESULTS:             ORNOT cells:        8
+ABC RESULTS:              XNOR cells:        7
+ABC RESULTS:               XOR cells:        1
+ABC RESULTS:        internal signals:      278
+ABC RESULTS:           input signals:       84
+ABC RESULTS:          output signals:       49
+Removing temp directory.
+Removing global temp directory.
+
+5.25. Executing OPT pass (performing simple optimizations).
+
+5.25.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eth_miim.
+
+5.25.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eth_miim'.
+Computing hashes of 285 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+Computing hashes of 284 cells of `\eth_miim'.
+Finding duplicate cells in `\eth_miim'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+5.25.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.25.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eth_miim..
+Removed 0 unused cells and 315 unused wires.
+<suppressed ~9 debug messages>
+
+5.25.5. Finished fast OPT passes.
+
+5.26. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `eth_miim'. Setting top module to eth_miim.
+
+5.26.1. Analyzing design hierarchy..
+Top module:  \eth_miim
+
+5.26.2. Analyzing design hierarchy..
+Top module:  \eth_miim
+Removed 0 unused modules.
+
+5.27. Printing statistics.
+
+=== eth_miim ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      278 wires
+      403 wire bits
+       87 public wires
+      205 public wire bits
+       21 ports
+       66 port bits
+      284 cells
+       33   $_ANDNOT_
+       60   $_AND_
+        1   $_DFFE_PP0N_
+       56   $_DFFE_PP0P_
+       18   $_DFF_PP0_
+        1   $_DFF_PP1_
+        8   $_MUX_
+       54   $_NAND_
+       21   $_NOR_
+        5   $_NOT_
+        8   $_ORNOT_
+        8   $_OR_
+        7   $_XNOR_
+        1   $_XOR_
+        3   $scopeinfo
+
+5.28. Executing CHECK pass (checking for obvious problems).
+Checking module eth_miim...
+Found and reported 0 problems.
+
+6. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+6.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\eth_miim':
+  mapped 75 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 1 $_DFF_PN1_ cells to \DFFS_X1 cells.
+
+7. Executing ABC pass (technology mapping using ABC).
+
+7.1. Extracting gate netlist of module `\eth_miim' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache/yosys_merged_4f3c7f04.scl (1 files)
+
+7.1.1. Executed ABC.
+Extracted 338 gates and 450 wires to a netlist network with 112 inputs and 144 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  9 2026 12:16:19)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_4f3c7f04.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+7.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        9
+ABC RESULTS:           AND3_X1 cells:        7
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:        2
+ABC RESULTS:          AOI21_X1 cells:       13
+ABC RESULTS:         AOI221_X1 cells:        7
+ABC RESULTS:         AOI222_X1 cells:        5
+ABC RESULTS:          AOI22_X1 cells:        2
+ABC RESULTS:            INV_X1 cells:      124
+ABC RESULTS:           MUX2_X1 cells:       33
+ABC RESULTS:          NAND2_X1 cells:       19
+ABC RESULTS:          NAND3_X1 cells:        7
+ABC RESULTS:          NAND4_X1 cells:        3
+ABC RESULTS:           NOR2_X1 cells:       15
+ABC RESULTS:           NOR3_X1 cells:        4
+ABC RESULTS:           NOR4_X1 cells:       12
+ABC RESULTS:         OAI211_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:       16
+ABC RESULTS:          OAI22_X1 cells:       10
+ABC RESULTS:            OR2_X1 cells:        2
+ABC RESULTS:            OR3_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:        7
+ABC RESULTS:           XOR2_X1 cells:        2
+ABC RESULTS:        internal signals:      194
+ABC RESULTS:           input signals:      112
+ABC RESULTS:          output signals:      144
+Removing temp directory.
+Removing global temp directory.
+
+8. Executing SPLITNETS pass (splitting up multi-bit signals).
+Removed 0 unused cells and 457 unused wires.
+
+9. Executing Verilog backend.
+Dumping module `\eth_miim'.
+
+End of script. Logfile hash: 05a79b04e0, time: 0.44s, user: 0.17s, system: 0.02s, MEM: 31.69 MB peak
+Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /usr/bin/c++ 11.4.0) [github.com/The-OpenROAD-Project/yosys at HEAD]
+Time spent: 56% 2x abc (0 sec), 9% 1x dfflibmap (0 sec), ...

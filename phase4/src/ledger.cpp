@@ -70,6 +70,7 @@ struct RawIndex {
     return found;
   }
 };
+struct OrderTie : std::runtime_error { using std::runtime_error::runtime_error; };
 struct Edge {db::Edge geom;int owner;};
 struct Record {int id;Pair parents;Mark key;bool visible;};
 struct Result {Mark key;db::Box box;bool visible;};
@@ -128,7 +129,9 @@ struct Ledger {
       if(v<u)std::swap(u,v);
       Mark m{rule,u[0],u[1],u[2],u[3],v[0],v[1],v[2],v[3]};
       db::Box box=ep.first().bbox()+ep.second().bbox();
-      const auto normalized=ep.normalized();IDs hits;edges.query(box,hits);
+      const auto normalized=ep.normalized();
+      const auto reversed=db::EdgePair(ep.second(),ep.first()).normalized();
+      IDs hits;edges.query(box,hits);
       bool blocked_a=false,blocked_b=false;
       std::vector<int> blockers;
       for(int id:hits){
@@ -138,7 +141,9 @@ struct Ledger {
         auto qb=q.geom.bbox();
         if(!db::bs_boxes_overlap(qb,a.geom.bbox(),d) && !db::bs_boxes_overlap(qb,b.geom.bbox(),d))continue;
         ++stats["shield_tests"];
-        if(!shields(normalized,q.geom))continue;
+        const bool blocked=shields(normalized,q.geom);
+        if(blocked!=shields(reversed,q.geom))throw OrderTie("shield depends on native parent visitation order");
+        if(!blocked)continue;
         const bool ca=rule==1 || member(q,a.owner),cb=rule==1 || member(q,b.owner);
         if(auditing && (ca||cb))blockers.push_back(id);
         blocked_a|=ca;blocked_b|=cb;
@@ -233,6 +238,7 @@ struct Ledger {
   }
 };
 PYBIND11_MODULE(ledger,m){
+  py::register_exception<OrderTie>(m,"OrderTie");
   py::class_<RawIndex>(m,"RawIndex").def(py::init<int>()).def("put",&RawIndex::put)
     .def("erase",&RawIndex::erase).def("closure",&RawIndex::closure);
   py::class_<Ledger>(m,"Ledger").def(py::init<int,bool,int>())

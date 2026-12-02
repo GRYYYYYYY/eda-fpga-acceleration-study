@@ -1,0 +1,29 @@
+==1954828== Callgrind, a call-graph generating cache profiler
+==1954828== Copyright (C) 2002-2017, and GNU GPL'd, by Josef Weidendorfer et al.
+==1954828== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
+==1954828== Command: python3 phase4/src/profile.py phase3/fixtures/spi.json /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase4/results/cache01/frontier.gz frontier grid 512 /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase4/results/cache01/control.so
+==1954828== 
+--1954828-- warning: L3 cache found, using its data for the LL simulation.
+==1954828== For interactive control, run 'callgrind_control -h'.
+==1954828== brk segment overflow in thread #1: can't grow to 0x51e6000
+==1954828== (see section Limitations in user manual)
+==1954828== NOTE: further instances of this message will not be shown
+==1954828== 
+==1954828== Events    : Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw
+==1954828== Collected : 746247500 216165920 111182981 4906775 2691972 588514 641450 582352 206913
+==1954828== 
+==1954828== I   refs:      746,247,500
+==1954828== I1  misses:      4,906,775
+==1954828== LLi misses:        641,450
+==1954828== I1  miss rate:        0.66%
+==1954828== LLi miss rate:        0.09%
+==1954828== 
+==1954828== D   refs:      327,348,901  (216,165,920 rd + 111,182,981 wr)
+==1954828== D1  misses:      3,280,486  (  2,691,972 rd +     588,514 wr)
+==1954828== LLd misses:        789,265  (    582,352 rd +     206,913 wr)
+==1954828== D1  miss rate:         1.0% (        1.2%   +         0.5%  )
+==1954828== LLd miss rate:         0.2% (        0.3%   +         0.2%  )
+==1954828== 
+==1954828== LL refs:         8,187,261  (  7,598,747 rd +     588,514 wr)
+==1954828== LL misses:       1,430,715  (  1,223,802 rd +     206,913 wr)
+==1954828== LL miss rate:          0.1% (        0.1%   +         0.2%  )

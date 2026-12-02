@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v0.30.5",
+  "node_id": "MDM6UmVmODE3MjI0NTQ6cmVmcy90YWdzL3YwLjMwLjU=",
+  "url": "https://api.github.com/repos/KLayout/klayout/git/refs/tags/v0.30.5",
+  "object": {
+    "sha": "dacb3230d5b4780d2c28c9c185383486dcbc8edf",
+    "type": "commit",
+    "url": "https://api.github.com/repos/KLayout/klayout/git/commits/dacb3230d5b4780d2c28c9c185383486dcbc8edf"
+  }
+}

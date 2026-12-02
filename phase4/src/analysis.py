@@ -26,7 +26,7 @@ def analyze(root,d):
 def stratify(root,d,stress):
     ds=d+('-stress' if stress else '')
     stats=list(rows(root/'records02'/f'{ds}.gz'));models=stats[:4];info={v['index']:v for v in stats[4:]}
-    logs=root/('final-stress01' if stress else 'final-tech01')
+    logs=root/('final-stress02' if stress else 'final-tech02')
     truth=root/('stress01' if stress else 'paired01')
     gold={v['index']:v for v in rows(truth/f'{d}-oracle-1.gz') if v.get('inverse')==0}
     cfg=json.load(open(f'phase4/inputs/{ds}.json'));groups=defaultdict(list)

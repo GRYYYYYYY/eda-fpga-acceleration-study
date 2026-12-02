@@ -1,0 +1,546 @@
+{
+ "fifo1": {
+  "active": 105,
+  "total": 120,
+  "by_kind": {
+   "native-net": 42,
+   "native-batch": 5,
+   "narrow": 6,
+   "insert": 9,
+   "move": 9,
+   "extra-narrow": 34
+  },
+  "arm": {
+   "dependency": {
+    "active_ms": [
+     1.066293,
+     6.823699,
+     13.966177
+    ],
+    "quiet_ms": [
+     0.589915,
+     1.177093,
+     1.177093
+    ],
+    "inverse_active_ms": [
+     1.03032,
+     6.729318,
+     13.853429
+    ],
+    "grouped": {
+     "native-net": [
+      1.14753,
+      5.75749,
+      23.245616
+     ],
+     "native-batch": [
+      8.899537,
+      13.966177,
+      13.966177
+     ],
+     "narrow": [
+      1.009746,
+      2.017243,
+      2.017243
+     ],
+     "insert": [
+      0.779574,
+      2.59676,
+      2.59676
+     ],
+     "move": [
+      1.066079,
+      2.820446,
+      2.820446
+     ],
+     "extra-narrow": [
+      0.939177,
+      3.037023,
+      3.838325
+     ]
+    },
+    "tails_ms": [
+     7.047962,
+     6.823699,
+     6.608355
+    ],
+    "cold_ms": 244.000124,
+    "rss_kib": 123884,
+    "mismatches": [],
+    "epochs": 720,
+    "fallback_active": 0,
+    "stages_p50_p95": {
+     "bucket_lookups": [
+      662,
+      8543
+     ],
+     "edge_count": [
+      10426,
+      10434
+     ],
+     "grid_id_reads": [
+      2284,
+      25484
+     ],
+     "pairs_after": [
+      189,
+      2168
+     ],
+     "ref_commit_ns": [
+      13645,
+      152290
+     ],
+     "relation_tests": [
+      227,
+      2695
+     ],
+     "retained": [
+      14836,
+      14859
+     ],
+     "shield_tests": [
+      156,
+      1724
+     ],
+     "span_invalidation": [
+      32,
+      397
+     ],
+     "updated_edges": [
+      22,
+      262
+     ],
+     "convert_ns": [
+      8309,
+      43027
+     ],
+     "closure_ns": [
+      117115,
+      978759
+     ],
+     "material_ns": [
+      106732,
+      1068158
+     ],
+     "edge_commit_ns": [
+      373631,
+      4250632
+     ],
+     "fallback": [
+      0,
+      0
+     ],
+     "raw_closure": [
+      6,
+      89
+     ],
+     "edited": [
+      1,
+      59
+     ]
+    }
+   },
+   "frontier": {
+    "active_ms": [
+     2.229033,
+     18.709138,
+     30.052109
+    ],
+    "quiet_ms": [
+     0.579419,
+     1.160523,
+     1.160523
+    ],
+    "inverse_active_ms": [
+     2.24457,
+     18.439698,
+     30.660033
+    ],
+    "grouped": {
+     "native-net": [
+      2.888308,
+      15.760645,
+      70.336537
+     ],
+     "native-batch": [
+      20.060512,
+      30.052109,
+      30.052109
+     ],
+     "narrow": [
+      1.942571,
+      4.093857,
+      4.093857
+     ],
+     "insert": [
+      1.565333,
+      5.650986,
+      5.650986
+     ],
+     "move": [
+      1.698705,
+      7.058905,
+      7.058905
+     ],
+     "extra-narrow": [
+      1.685341,
+      8.897187,
+      9.138539
+     ]
+    },
+    "tails_ms": [
+     18.718946,
+     18.709138,
+     17.997955
+    ],
+    "cold_ms": 217.201596,
+    "rss_kib": 109360,
+    "mismatches": [],
+    "epochs": 720,
+    "fallback_active": 0,
+    "stages_p50_p95": {
+     "bucket_lookups": [
+      8556,
+      82340
+     ],
+     "edge_count": [
+      10426,
+      10434
+     ],
+     "grid_id_reads": [
+      17622,
+      204606
+     ],
+     "pairs_after": [
+      905,
+      7349
+     ],
+     "ref_commit_ns": [
+      14980,
+      150114
+     ],
+     "relation_tests": [
+      2136,
+      19063
+     ],
+     "retained": [
+      0,
+      0
+     ],
+     "shield_tests": [
+      1151,
+      10361
+     ],
+     "span_invalidation": [
+      0,
+      0
+     ],
+     "updated_edges": [
+      22,
+      262
+     ],
+     "convert_ns": [
+      8321,
+      42440
+     ],
+     "closure_ns": [
+      119846,
+      940503
+     ],
+     "material_ns": [
+      109401,
+      1037755
+     ],
+     "edge_commit_ns": [
+      1550885,
+      15834402
+     ],
+     "fallback": [
+      0,
+      0
+     ],
+     "raw_closure": [
+      6,
+      89
+     ],
+     "edited": [
+      1,
+      59
+     ]
+    }
+   }
+  }
+ },
+ "eth_miim": {
+  "active": 100,
+  "total": 120,
+  "by_kind": {
+   "native-net": 38,
+   "native-batch": 6,
+   "move": 13,
+   "narrow": 9,
+   "insert": 7,
+   "extra-narrow": 27
+  },
+  "arm": {
+   "dependency": {
+    "active_ms": [
+     0.833482,
+     7.406187,
+     17.744007
+    ],
+    "quiet_ms": [
+     0.437047,
+     0.568442,
+     0.710979
+    ],
+    "inverse_active_ms": [
+     0.806092,
+     7.662631,
+     17.02784
+    ],
+    "grouped": {
+     "native-net": [
+      1.415567,
+      7.278675,
+      17.744007
+     ],
+     "native-batch": [
+      8.161079,
+      360.952133,
+      360.952133
+     ],
+     "move": [
+      0.624007,
+      1.160074,
+      1.160074
+     ],
+     "narrow": [
+      0.704577,
+      1.284273,
+      1.284273
+     ],
+     "insert": [
+      0.851215,
+      1.66903,
+      1.66903
+     ],
+     "extra-narrow": [
+      0.711663,
+      1.125422,
+      1.352854
+     ]
+    },
+    "tails_ms": [
+     8.109412,
+     7.406187,
+     7.697144
+    ],
+    "cold_ms": 145.575292,
+    "rss_kib": 115444,
+    "mismatches": [],
+    "epochs": 720,
+    "fallback_active": 1,
+    "stages_p50_p95": {
+     "bucket_lookups": [
+      628,
+      9992
+     ],
+     "edge_count": [
+      6576,
+      6578
+     ],
+     "grid_id_reads": [
+      2049,
+      30304
+     ],
+     "pairs_after": [
+      202,
+      2625
+     ],
+     "ref_commit_ns": [
+      12024,
+      151163
+     ],
+     "relation_tests": [
+      226,
+      3252
+     ],
+     "retained": [
+      9989,
+      10028
+     ],
+     "shield_tests": [
+      158,
+      2045
+     ],
+     "span_invalidation": [
+      27,
+      437
+     ],
+     "updated_edges": [
+      20,
+      298
+     ],
+     "convert_ns": [
+      7850,
+      62852
+     ],
+     "closure_ns": [
+      110537,
+      1013793
+     ],
+     "material_ns": [
+      102976,
+      1196737
+     ],
+     "edge_commit_ns": [
+      337173,
+      4577899
+     ],
+     "fallback": [
+      0,
+      0
+     ],
+     "raw_closure": [
+      5,
+      94
+     ],
+     "edited": [
+      1,
+      84
+     ]
+    }
+   },
+   "frontier": {
+    "active_ms": [
+     2.123709,
+     19.598391,
+     45.847515
+    ],
+    "quiet_ms": [
+     0.446028,
+     0.596282,
+     0.699042
+    ],
+    "inverse_active_ms": [
+     2.117252,
+     20.048538,
+     44.488894
+    ],
+    "grouped": {
+     "native-net": [
+      3.3494,
+      19.359362,
+      45.847515
+     ],
+     "native-batch": [
+      20.097775,
+      334.475325,
+      334.475325
+     ],
+     "move": [
+      1.102464,
+      3.489181,
+      3.489181
+     ],
+     "narrow": [
+      1.396547,
+      2.22618,
+      2.22618
+     ],
+     "insert": [
+      1.887131,
+      4.401972,
+      4.401972
+     ],
+     "extra-narrow": [
+      1.635793,
+      2.635598,
+      3.259888
+     ]
+    },
+    "tails_ms": [
+     19.598391,
+     19.97347,
+     19.922555
+    ],
+    "cold_ms": 131.938456,
+    "rss_kib": 105912,
+    "mismatches": [],
+    "epochs": 720,
+    "fallback_active": 1,
+    "stages_p50_p95": {
+     "bucket_lookups": [
+      7308,
+      87229
+     ],
+     "edge_count": [
+      6576,
+      6578
+     ],
+     "grid_id_reads": [
+      18680,
+      201080
+     ],
+     "pairs_after": [
+      820,
+      8739
+     ],
+     "ref_commit_ns": [
+      13364,
+      170339
+     ],
+     "relation_tests": [
+      2004,
+      22060
+     ],
+     "retained": [
+      0,
+      0
+     ],
+     "shield_tests": [
+      1032,
+      11229
+     ],
+     "span_invalidation": [
+      0,
+      0
+     ],
+     "updated_edges": [
+      20,
+      298
+     ],
+     "convert_ns": [
+      8139,
+      61376
+     ],
+     "closure_ns": [
+      110548,
+      998937
+     ],
+     "material_ns": [
+      104033,
+      1179489
+     ],
+     "edge_commit_ns": [
+      1462059,
+      16584576
+     ],
+     "fallback": [
+      0,
+      0
+     ],
+     "raw_closure": [
+      5,
+      94
+     ],
+     "edited": [
+      1,
+      84
+     ]
+    }
+   }
+  }
+ }
+}
