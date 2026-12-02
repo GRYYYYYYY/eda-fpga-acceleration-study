@@ -108,8 +108,14 @@ class Model:
             right={str(p):p for p in mask(self.raw[i] for i in scope if i in self.raw).each()}
             gone,added=self.components(left,right);t3=clock()
             nb,nr,st=self.machine.apply(gone,added)
-            b=set(map(tuple,nb));r=set(map(tuple,nr))
-            self.keys.difference_update(r);self.keys.update(b)
+            if st.get('scope_fallback'):
+                fallback=True
+                candidate=self.build();current=public(mask(self.raw.values()),self.d)
+                if candidate!=current:raise RuntimeError('scope rebuild differs from native')
+                b=current-self.keys;r=self.keys-current;self.keys=current
+            else:
+                b=set(map(tuple,nb));r=set(map(tuple,nr))
+                self.keys.difference_update(r);self.keys.update(b)
         end=clock()
         st.update(convert_ns=t1-t,closure_ns=t2-t1,material_ns=t3-t2,edge_commit_ns=end-t3,
                   fallback=int(fallback),raw_closure=len(closure),edited=len(updates))

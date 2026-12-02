@@ -185,12 +185,20 @@ struct Ledger {
     }
     for(const auto &p:added)for(const auto &e:p.second)changed.push_back(edge(e).bbox());
     bool cold=records.empty();
+    size_t pair_limit=std::max<size_t>(2048,12*records.size());
+    auto fallback=[&](){
+      stats["scope_fallback"]=1;
+      return py::make_tuple(std::vector<Mark>{},std::vector<Mark>{},stats);
+    };
     if(maintain){
       for(const auto &b:changed)spans.query(b,affected);
+      if(!cold && affected.size()>std::max<size_t>(1024,records.size()/2))return fallback();
       for(int n:affected)dirty.insert(positives.at(n).parents);
       for(auto p:dirty)drop_pair(p,delta);
     }else if(!cold){
-      for(auto p:frontier(changed))for(auto r:evaluate(p))if(r.visible)--delta[r.key];
+      auto previous=frontier(changed);
+      if(previous.size()>pair_limit)return fallback();
+      for(auto p:previous)for(auto r:evaluate(p))if(r.visible)--delta[r.key];
     }
     for(int id:dead){edges.erase(id);records.erase(id);}
     for(int k:gone){owners.erase(k);bounds.erase(k);}
@@ -200,6 +208,7 @@ struct Ledger {
       for(int id:born)adjacent(id,fresh);
       for(auto p:dirty)if(!dead.count(p.first) && !dead.count(p.second))fresh.insert(p);
     }else fresh=frontier(changed);
+    if(!cold && fresh.size()>pair_limit)return fallback();
     for(auto p:fresh)add_pair(p,delta);
     auto start=Clock::now();std::vector<Mark> births,retirements;
     for(auto [m,inc]:delta){

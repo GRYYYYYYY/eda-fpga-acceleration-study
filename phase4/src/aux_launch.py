@@ -1,6 +1,6 @@
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-import subprocess,sys
+import subprocess,sys,os
 out=Path(sys.argv[1]);out.mkdir()
 jobs=[]
 for d in ('fifo1','eth_miim'):
@@ -13,7 +13,7 @@ for d in ('fifo1','eth_miim'):
 def run(item):
     i,(name,args)=item
     with (out/(name+'.log')).open('x') as f:
-        rc=subprocess.run(['taskset','-c',str(64+i),sys.executable,*args],stdout=f,stderr=f).returncode
+        rc=subprocess.run(['taskset','-c',str(sorted(os.sched_getaffinity(0))[(64+i)%len(os.sched_getaffinity(0))]),sys.executable,*args],stdout=f,stderr=f).returncode
     return name,rc
 with ThreadPoolExecutor(24) as ex:
     for row in ex.map(run,enumerate(jobs)):print(*row,flush=True)

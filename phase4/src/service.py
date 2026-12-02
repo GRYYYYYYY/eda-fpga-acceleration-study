@@ -3,6 +3,7 @@ from threading import RLock
 from model import Model,shape
 class Service:
     def __init__(self,raw,d,arm,pitch=512,backend='compiled'):
+        if arm not in ('dependency','frontier') or type(d) is not int or not 0<d<=1000000:raise ValueError('unsupported predicate configuration')
         self.lock=RLock();self.arguments=(d,arm,pitch,backend)
         for v in raw.values():self.validate(v)
         self.state=Model(raw,*self.arguments);self.epoch=0

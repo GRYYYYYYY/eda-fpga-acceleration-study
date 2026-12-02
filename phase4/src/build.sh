@@ -5,7 +5,7 @@ src=$(realpath "$1")/src
 binding=$(realpath "$2")/pybind11/include
 dst=$(realpath -m "$3")
 mkdir "$dst"
-lib=$(realpath source_analysis/repos/klayout-python/klayout)
+lib=$(realpath "${KLAYOUT_LIB:-source_analysis/repos/klayout-python/klayout}")
 python3 - "$src/db/db/dbRegionCheckUtils.cc" "$dst/shield.inc" <<'PY'
 from pathlib import Path
 import sys

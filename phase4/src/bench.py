@@ -15,7 +15,7 @@ def apply(raw,ops):
         else:raw[key]=v
 
 def pack(markers):
-    return {(1 if m[0]=='width140' else 2,*m[1],*m[2]) for m in markers}
+    return {(1 if m[0].startswith('width') else 2,*m[1],*m[2]) for m in markers}
 
 def legacy(ops):
     return [('route',key,'',['met1',str(k.Polygon(shape(v)))] if v else None) for key,v in ops]
@@ -25,7 +25,11 @@ def run(src,dest,arm,seed,pitch=512,backend='grid'):
     ids=list(range(len(cfg['transactions'])));random.Random(seed).shuffle(ids)
     grid=Grid({k:tuple(v) for k,v in raw.items()})
     oldarm=arm in ('certified','empirical','collar')
-    if oldarm:configure('m2');parameters=real_cfg(src)
+    if oldarm:
+        from native import g
+        import engine
+        configure('m2');g.WIDTH=g.SPACE=g.RADIUS=engine.RADIUS=d
+        parameters=real_cfg(src)
     t=clock()
     if oldarm:model=NativeBoundary(parameters) if arm=='collar' else Engine(parameters,'delta' if arm=='empirical' else arm,1)
     elif arm!='oracle':model=(Service if backend=='published' else Model)(raw,d,arm,pitch,'compiled' if backend=='published' else backend)
