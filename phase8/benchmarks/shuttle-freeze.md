@@ -1,0 +1,3 @@
+# Supplemental routed holdouts
+
+Reserve Tiny Tapeout 02 and 03 from their published wrapper DEFs and all instantiated macro LEFs. Each has 501 blocks. The original three selection workloads are unchanged. Use vccd1 and one native BTerm, the Sky130HD platform setRC and 1 mW per macro. Rebuild fresh from the frozen wrapper ODB and run every existing representation at 1/2/4/8/16 workers using the existing protocol. Collect the same edited output oracles and twenty quiet four-worker cycles. Make no change to either join algorithm, eligibility predicate or layer selection threshold based on these holdouts. [Input seal](shuttle.sha256)
