@@ -1,5 +1,6 @@
 from pathlib import Path
 import sys
+from statistics import median
 from time import perf_counter_ns as clock
 import klayout.db as k
 import ledger
@@ -27,12 +28,31 @@ def shape(value):
     if isinstance(value,str):return k.Polygon.from_s(value)
     return k.Box(*value)
 
+def coordinates(b):
+    return b.left,b.bottom,b.right,b.top
+
+class CompiledIndex:
+    def __init__(self,pitch):
+        self.grid=ledger.RawIndex(pitch);self.next=0;self.ids={};self.keys={}
+    def add(self,key,b):
+        self.next+=1;self.keys[self.next]=key;self.ids[key]=self.next
+        self.grid.put(self.next,coordinates(b))
+    def remove(self,key):
+        i=self.ids.pop(key);del self.keys[i];self.grid.erase(i)
+    def closure(self,boxes,limit):
+        return {self.keys[i] for i in self.grid.closure([coordinates(b) for b in boxes],limit)}
+    def commit(self):pass
+
 class Model:
     def __init__(self,data,d,arm,pitch=512,backend='grid'):
         self.d,self.arm,self.pitch=d,arm,pitch
         self.backend=backend
         self.raw={key:shape(v) for key,v in data.items()}
-        self.idx=Index(backend);self.ids={};self.serial=0
+        self.ids={};self.serial=0
+        if backend=="compiled":
+            scale=median([min(p.bbox().width(),p.bbox().height()) for p in self.raw.values()] or [d])
+            self.idx=CompiledIndex(int(max(2*d,min(16*d,4*scale))))
+        else:self.idx=Index(backend)
         if arm!="full":
             for key,p in self.raw.items():self.idx.add(key,p.bbox())
         self.keys=self.build()
@@ -57,6 +77,9 @@ class Model:
         fallback=self.arm!='full' and len(updates)>max(16,len(self.raw)//20)
         if self.arm!='full' and not fallback:
             queue=[p.bbox() for p in values]
+            if self.backend=="compiled":
+                closure=self.idx.closure(queue,max(64,len(self.raw)//3))
+                fallback=len(closure)>max(64,len(self.raw)//3);queue=[]
             while queue:
                 found=self.idx.query(queue.pop())-closure;closure.update(found)
                 if len(closure)>max(64,len(self.raw)//3):

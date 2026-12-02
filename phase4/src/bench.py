@@ -1,6 +1,7 @@
 import argparse,gzip,hashlib,json,random,resource,sys
 from pathlib import Path
 from time import perf_counter_ns as clock
+from service import Service
 from model import Model,clean,shape,k
 from native import configure,real_cfg,Engine,NativeBoundary
 from engines import Grid,nearby
@@ -27,7 +28,7 @@ def run(src,dest,arm,seed,pitch=512,backend='grid'):
     if oldarm:configure('m2');parameters=real_cfg(src)
     t=clock()
     if oldarm:model=NativeBoundary(parameters) if arm=='collar' else Engine(parameters,'delta' if arm=='empirical' else arm,1)
-    elif arm!='oracle':model=Model(raw,d,arm,pitch,backend)
+    elif arm!='oracle':model=(Service if backend=='published' else Model)(raw,d,arm,pitch,'compiled' if backend=='published' else backend)
     cold=clock()-t
     ref=clean(raw,d)
     with gzip.open(dest,'xt') as f:

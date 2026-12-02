@@ -19,8 +19,16 @@ class Probe(Model):
         self.newedges=[e for key in right.keys()-left.keys() for e in edges(right[key])]
         return super().components(left,right)
 
+def resident(obj,seen):
+    if id(obj) in seen:return 0
+    seen.add(id(obj));n=sys.getsizeof(obj)
+    if isinstance(obj,dict):return n+sum(resident(k,seen)+resident(v,seen) for k,v in obj.items())
+    if isinstance(obj,(set,tuple,list)):return n+sum(resident(v,seen) for v in obj)
+    if hasattr(obj,'__dict__'):return n+resident(obj.__dict__,seen)
+    return n
+
 def run(src,dest):
-    cfg=json.loads(src.read_text());raw=cfg['rectangles'];model=Probe(raw,140,'dependency')
+    cfg=json.loads(src.read_text());raw=cfg['rectangles'];model=Probe(raw,cfg['distance'],'dependency')
     data,coords=model.machine.audit();by_coord={tuple(v):i for i,v in coords.items()}
     assert len(coords)==len(by_coord)
     tables={};potential=Counter(); blockers={};pieces={}
@@ -54,7 +62,7 @@ def run(src,dest):
             write(dict(model=name,records=len(offset)-1,bytes=sum(a.buffer_info()[1]*a.itemsize for a in table),
                        allocated_python_arrays=sum(sys.getsizeof(a) for a in table),links=len(postings),duplicate_links=duplicates,
                        repeated_edge_refs=len(postings)-sum(v>0 for v in fan),fanout=[q(fan,x) for x in (.5,.95,.99,1)],
-                       build_ns=clock()-start,states=reasons,guard_boxes=len(guards)))
+                       build_ns=clock()-start,states=reasons,guard_boxes=len(guards),resident_bytes=resident(tables[name],set())))
         def invalid(table,ids,boxes):
             rows,off,posts,ptr,grid=table
             hit=set()

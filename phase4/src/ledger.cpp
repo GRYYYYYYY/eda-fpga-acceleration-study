@@ -47,6 +47,29 @@ struct Grid {
   }
 };
 
+
+struct RawIndex {
+  Grid fine,coarse;
+  std::unordered_map<int,bool> large;
+  RawIndex(int pitch):fine(pitch),coarse(pitch*8){}
+  static db::Box box(const XY &p){return db::Box(p[0],p[1],p[2],p[3]);}
+  void put(int id,const XY &p){
+    auto b=box(p);bool wide=std::max(b.width(),b.height())>8*fine.pitch;
+    large.emplace(id,wide);(wide?coarse:fine).add(id,b);
+  }
+  void erase(int id){(large.at(id)?coarse:fine).erase(id);large.erase(id);}
+  IDs closure(const std::vector<XY> &seeds,size_t limit){
+    std::vector<db::Box> queue;for(const auto &p:seeds)queue.push_back(box(p));
+    IDs found;
+    while(!queue.empty() && found.size()<=limit){
+      auto b=queue.back();queue.pop_back();IDs hits;
+      fine.query(b,hits);coarse.query(b,hits);
+      for(int id:hits)if(found.insert(id).second)
+        queue.push_back((large.at(id)?coarse:fine).boxes.at(id));
+    }
+    return found;
+  }
+};
 struct Edge {db::Edge geom;int owner;};
 struct Record {int id;Pair parents;Mark key;bool visible;};
 struct Result {Mark key;db::Box box;bool visible;};
@@ -201,6 +224,8 @@ struct Ledger {
   }
 };
 PYBIND11_MODULE(ledger,m){
+  py::class_<RawIndex>(m,"RawIndex").def(py::init<int>()).def("put",&RawIndex::put)
+    .def("erase",&RawIndex::erase).def("closure",&RawIndex::closure);
   py::class_<Ledger>(m,"Ledger").def(py::init<int,bool,int>())
     .def("apply",&Ledger::apply).def("audit",&Ledger::audit);
 }

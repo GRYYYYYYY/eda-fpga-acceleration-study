@@ -13,14 +13,14 @@ def pct(a,v):return sorted(a)[max(0,ceil(len(a)*v)-1)] if a else None
 def qs(a):return [pct(a,i) for i in (.5,.95,.99)]
 def keys(values):return set(map(tuple,values))
 def digest(s):return sha256(repr(sorted(s)).encode()).hexdigest()
-def run(root,out):
+def run(root,out,oracle_root=None,arms=None):
     summary={}
     for d in ('fifo1','eth_miim'):
-        g=list(rows(root/f'{d}-oracle-1.gz'));base=keys(g[0]['initial'])
+        g=list(rows((oracle_root or root)/f'{d}-oracle-1.gz'));base=keys(g[0]['initial'])
         truth={(r['index'],r['inverse']):r for r in g[1:-1]}
         active={j for (j,inv),r in truth.items() if not inv and (r['born'] or r['retired'])}
         summary[d]=dict(active=len(active),total=len(truth)//2,by_kind=dict(Counter(truth[j,0]['kind'] for j in active)),arm={})
-        for arm in ('dependency','frontier','full','certified','empirical','collar'):
+        for arm in (arms or ('dependency','frontier','full','certified','empirical','collar')):
             times=defaultdict(list);fails=[];cold=[];rss=[];fbs=[];stages=defaultdict(list);epochs=0;tails=[]
             for seed in (1,7,23):
                 src=iter(rows(root/f'{d}-{arm}-{seed}.gz'));header=next(src);live=keys(header['initial'])
@@ -48,4 +48,4 @@ def run(root,out):
                 tails_ms=tails,cold_ms=median(cold),rss_kib=max(rss),mismatches=fails,epochs=epochs,fallback_active=sum(fbs)//3,
                 stages_p50_p95={k:[pct(v,.5),pct(v,.95)] for k,v in stages.items()})
     with out.open('x') as f:json.dump(summary,f,indent=1)
-if __name__=='__main__':run(*map(Path,sys.argv[1:]))
+if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None,sys.argv[4:] or None)
