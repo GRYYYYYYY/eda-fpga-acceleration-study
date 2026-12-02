@@ -1,0 +1,30 @@
+{
+  "design": "ariane",
+  "dbu": 2000,
+  "masters": {
+    "fakeram45_256x16": {
+      "width": 115140,
+      "height": 266000,
+      "count": 133,
+      "type": "BLOCK"
+    }
+  },
+  "pg_pin_shapes": {
+    "GROUND|VSS|metal4": 2128,
+    "POWER|VDD|metal4": 2128
+  },
+  "vdd_iterms": 133,
+  "vdd_bterms": 1,
+  "metal_shapes": {
+    "metal6": 34,
+    "metal5": 56
+  },
+  "max_dimension_dbu": {
+    "metal6": 2693600,
+    "metal5": 2668320
+  },
+  "vias": {
+    "metal4/metal5": 11536,
+    "metal5/metal6": 1904
+  }
+}

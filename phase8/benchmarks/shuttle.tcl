@@ -30,4 +30,3 @@ analyze_power_grid -net vccd1 -source_type FULL -enable_em -em_outfile em.rpt -e
 set t2 [clock microseconds]
 if {[info commands alloc_snapshot] ne ""} {lassign [alloc_snapshot] n b;puts "ALLOC [expr {$n-$n0}] [expr {$b-$b0}]"}
 puts "TIMES [expr {$t1-$t0}] [expr {$t2-$t1}] [expr {$t2-$t0}]"
-

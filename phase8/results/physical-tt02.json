@@ -1,0 +1,1031 @@
+{
+  "design": "tt02",
+  "dbu": 1000,
+  "masters": {
+    "AidanMedcalf_pid_controller": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "Asma_Mohsin_conv_enc_core": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "adamgreig_tt02_adc_dac": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "adamgreig_tt02_gps_ca_prn": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "afoote_w5s8_tt02_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "aidan_McCoy": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "alu_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "aramsey118_freq_counter": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "asic_multiplier_wrapper": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "asinghani_beepboop": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "azdle_binary_clock": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "browndeer_rv8u": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "c_tt2_mrcs_test": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "cchan_fp8_multiplier": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "chase_the_beat": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "chrisruk_matrix": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "cpldcpu_MCPU5plus": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "cpldcpu_TrainLED2top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "davidsiaw_stackcalc": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "ericsmi_speed_test": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "femto_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "flygoat_tt02_play_tune": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "fraserbc_simon": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "frog": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "gatecat_fpga_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "github_com_proppy_tt02_xls_counter": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "github_com_proppy_tt02_xls_popcount": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "gregdavill_clock_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "gregdavill_serv_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "hex_sr": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "jar_pi": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "jar_sram_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "jglim_7seg": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "jleightcap_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "jonpaolo02_async_fifo": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "klei22_ra": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "krasin_3_bit_8_channel_pwm_driver": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "krasin_tt02_verilog_spi_7_channel_pwm_driver": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "logisim_demo": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "loxodes_sequencer": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "luthor2k_top_tto": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "mbikovitsky_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "meriac_tt02_play_tune": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "migcorre_pwm": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "mm21_LEDMatrixTop": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "moonbase_cpu_4bit": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "moonbase_cpu_8bit": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "moyes0_top_module": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "msaghir_top_level": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "navray_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "noahgaertner_cpu": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "option22": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "option23": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "option23ser": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "phasenoisepon_seven_segment_seconds": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "poisonninja_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "prog_melody_gen": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "pwm_gen": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "razhas_top_level": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "rc5_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "recepsaid_euclidean_algorithm": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "regymm_funnyblinky": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "regymm_mcpi": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "rglenn_hex_to_7_seg": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "rolfmobile99_alu_fsm_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "rotary_encoder": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "s4ga": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "scan_controller": {
+      "width": 230000,
+      "height": 100000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "scanchain": {
+      "width": 30000,
+      "height": 120000,
+      "count": 250,
+      "type": "BLOCK"
+    },
+    "secretFile": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "seven_segment_seconds": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "shan1293_2bitalu": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "sophialiCMU_math": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "stevenmburns_toplevel": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "swalense_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "thezoq2_yafpga": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tholin_avalonsemi_5401": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tholin_avalonsemi_tbb1143": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "thunderbird_taillight_ctrl": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tiny_fft": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tiny_kinda_pic": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tomkeddie_top_tto": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tomkeddie_top_tto_a": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tt2_tholin_diceroll": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tt2_tholin_multiplexed_counter": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tt2_tholin_multiplier": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tt2_tholin_namebadge": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "tucanae47_gray_ctr6": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "udxs_sqrt_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_339688086163161683": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_340318610245288530": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_340805072482992722": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341164910646919762": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341178154799333971": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341178481588044372": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341277789473735250": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341279123277087315": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341353928049295956": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341423712597181012": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341432030163108435": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341438392303616596": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341490465660469844": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341516949939814994": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341535056611770964": {
+      "width": 150000,
+      "height": 170000,
+      "count": 85,
+      "type": "BLOCK"
+    },
+    "user_module_341541108650607187": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341546888233747026": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341557831870186068": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341571228858843732": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341589685194195540": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341608574336631379": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341609034095264340": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341613097060926036": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341614346808328788": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341614374571475540": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341620484740219475": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341628725785264722": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341631511790879314": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341631644820570706": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_341678527574180436": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_342981109408072274": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_346553315158393428": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_346916357828248146": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347140425276981843": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347144898258928211": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347417602591556180": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347497504164545108": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347592305412145748": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347594509754827347": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347619669052490324": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347688030570545747": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347690870424732244": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347787021138264660": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_347894637149553236": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348121131386929746": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348195845106041428": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348242239268323922": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348255968419643987": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348260124451668562": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348381622440034899": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348540666182107731": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_348787952842703444": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349011320806310484": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349047610915422802": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349228308755382868": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349255310782759507": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349519263900369490": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349546262775726676": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349729432862196307": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349790606404354643": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349803790984020562": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349813388252021330": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349833797657690706": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349886696875098706": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349901899339661908": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349934460979905106": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349952820323025491": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_349953952950780498": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_nickoe": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "user_module_skylersaleh": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "vaishnavachath_rotary_toplevel": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "wren6991_whisk_tt2_io_wrapper": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "xor_shift32_evango": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "xor_shift32_quantamhd": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "xyz_peppergray_Potato1_top": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "yubex_egg_timer": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "yupferris_bitslam": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "zoechip": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    },
+    "zymason_tinytop": {
+      "width": 150000,
+      "height": 170000,
+      "count": 1,
+      "type": "BLOCK"
+    }
+  },
+  "pg_pin_shapes": {
+    "POWER|vccd1|met4": 2004,
+    "GROUND|vssd1|met4": 1504
+  },
+  "vdd_iterms": 501,
+  "vdd_bterms": 1,
+  "metal_shapes": {
+    "met5": 21,
+    "met4": 23
+  },
+  "max_dimension_dbu": {
+    "met5": 3006880,
+    "met4": 3596220
+  },
+  "vias": {
+    "met4/met5": 2107
+  }
+}

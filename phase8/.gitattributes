@@ -1,0 +1,5 @@
+# Keep raw native diagnostics and unified patches byte-preserving across Git clients.
+logs/** -text -whitespace
+*.patch -text -whitespace
+*.csv -text whitespace=cr-at-eol
+results/raw/** binary

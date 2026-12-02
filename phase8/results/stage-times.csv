@@ -1,0 +1,2748 @@
+design,mode,workers,stage,n,median_s
+ariane,stock,4,Generate shapes from SWire,3,0.0133757
+ariane,stock,4,Generate shapes from ITerms,3,0.0011661999999999998
+ariane,stock,4,Generate shapes from BTerms,3,2.9783e-05
+ariane,stock,4,Construct terminal node rtree,3,0.000159978
+ariane,stock,4,Shape reduction on metal4,3,0.0083845
+ariane,stock,4,Convert shapes to polygons shapes on metal4,3,0.00877977
+ariane,stock,4,Shape reduction on metal5,3,0.00776555
+ariane,stock,4,Convert shapes to polygons shapes on metal5,3,0.0077775
+ariane,stock,4,Shape reduction on metal6,3,0.00071473
+ariane,stock,4,Convert shapes to polygons shapes on metal6,3,0.0007214439999999999
+ariane,stock,4,Shape generation,3,0.0026657000000000004
+ariane,stock,4,Sorting shapes,3,6.4364e-05
+ariane,stock,4,Generate shapes,3,0.0359708
+ariane,stock,4,Generate cut nodes and connections,3,0.00625124
+ariane,stock,4,Generate top layer filler nodes,3,0.0013595999999999999
+ariane,stock,4,Sorting nodes,3,0.0015747500000000002
+ariane,stock,4,Build node -> connection mapping,3,0.01996826
+ariane,stock,4,Remove nodes on metal4,3,0.002593779
+ariane,stock,4,Remove nodes on metal6,3,0.002515899
+ariane,stock,4,Cleanup overlapping nodes,3,0.00380844
+ariane,stock,4,Build node -> shape count,3,0.008026130000000001
+ariane,stock,4,Perform merges,3,0.0307667
+ariane,stock,4,Remove nodes on metal5,3,0.000921497
+ariane,stock,4,Merging nodes,3,0.0432635
+ariane,stock,4,Cleanup nodes,3,0.0529113
+ariane,stock,4,Cleanup invalid connections,3,0.000253745
+ariane,stock,4,Cleanup duplicate connections,3,0.0186585
+ariane,stock,4,Cleanup connections,3,0.02159842
+ariane,stock,4,Connect nodes,3,0.051568300000000004
+ariane,stock,4,Sorting connections,3,0.007830130000000001
+ariane,stock,4,Construct,3,0.179808
+ariane,stock,4,Check open,3,0.025523700000000003
+ariane,stock,4,Check short,3,7.77e-07
+ariane,stock,4,Check,3,0.0255519
+ariane,stock,4,Generate source nodes from bterms,3,0.00740175
+ariane,stock,4,Generate source nodes,3,0.00742573
+ariane,stock,4,Generate conductance map,3,0.03038559
+ariane,stock,4,Build node/connection mapping,3,0.018897300000000002
+ariane,stock,4,Generate instance node map,3,2.6898e-05
+ariane,stock,4,Power calculation,3,0.0267956
+ariane,stock,4,Build node/current map,3,0.0273644
+ariane,stock,4,Build G and J,3,0.0473368
+ariane,stock,4,Solve,3,0.23286099999999998
+ariane,stock,4,EM solution,3,0.0364111
+ariane,direct,4,Generate shapes from SWire,3,0.012954
+ariane,direct,4,Generate shapes from ITerms,3,0.00113297
+ariane,direct,4,Generate shapes from BTerms,3,2.7582999999999997e-05
+ariane,direct,4,Construct terminal node rtree,3,0.00015824199999999998
+ariane,direct,4,Shape reduction on metal4,3,0.00832636
+ariane,direct,4,Convert shapes to polygons shapes on metal4,3,0.00872007
+ariane,direct,4,Shape reduction on metal5,3,0.0077535600000000005
+ariane,direct,4,Convert shapes to polygons shapes on metal5,3,0.007765729999999999
+ariane,direct,4,Shape reduction on metal6,3,0.0007162269999999999
+ariane,direct,4,Convert shapes to polygons shapes on metal6,3,0.0007230489999999999
+ariane,direct,4,Shape generation,3,0.00263666
+ariane,direct,4,Sorting shapes,3,6.273599999999999e-05
+ariane,direct,4,Generate shapes,3,0.0354542
+ariane,direct,4,Generate cut nodes and connections,3,0.0063387700000000005
+ariane,direct,4,Generate top layer filler nodes,3,0.00134405
+ariane,direct,4,Sorting nodes,3,0.00154787
+ariane,direct,4,Build node -> connection mapping,3,0.01977505
+ariane,direct,4,Remove nodes on metal4,3,0.002627199
+ariane,direct,4,Remove nodes on metal6,3,0.0024842709999999997
+ariane,direct,4,Cleanup overlapping nodes,3,0.00386117
+ariane,direct,4,Build node -> shape count,3,0.00807491
+ariane,direct,4,Perform merges,3,0.025365500000000003
+ariane,direct,4,Remove nodes on metal5,3,0.000918487
+ariane,direct,4,Merging nodes,3,0.0378775
+ariane,direct,4,Cleanup nodes,3,0.0477201
+ariane,direct,4,Cleanup invalid connections,3,0.00023416999999999996
+ariane,direct,4,Cleanup duplicate connections,3,0.018839
+ariane,direct,4,Cleanup connections,3,0.021656770000000002
+ariane,direct,4,Connect nodes,3,0.010998200000000001
+ariane,direct,4,Sorting connections,3,0.007468830000000001
+ariane,direct,4,Construct,3,0.132405
+ariane,direct,4,Check open,3,0.025020399999999998
+ariane,direct,4,Check short,3,6.94e-07
+ariane,direct,4,Check,3,0.0250426
+ariane,direct,4,Generate source nodes from bterms,3,0.00732513
+ariane,direct,4,Generate source nodes,3,0.007342660000000001
+ariane,direct,4,Generate conductance map,3,0.0307597
+ariane,direct,4,Build node/connection mapping,3,0.0188511
+ariane,direct,4,Generate instance node map,3,2.5844e-05
+ariane,direct,4,Power calculation,3,0.0269912
+ariane,direct,4,Build node/current map,3,0.0272986
+ariane,direct,4,Build G and J,3,0.0480006
+ariane,direct,4,Solve,3,0.23172700000000002
+ariane,direct,4,EM solution,3,0.0361265
+ariane,stateless,4,Generate shapes from SWire,3,0.013283300000000001
+ariane,stateless,4,Generate shapes from ITerms,3,0.00112689
+ariane,stateless,4,Generate shapes from BTerms,3,2.7218e-05
+ariane,stateless,4,Construct terminal node rtree,3,0.00015373899999999999
+ariane,stateless,4,Shape reduction on metal4,3,0.008358180000000002
+ariane,stateless,4,Convert shapes to polygons shapes on metal4,3,0.00875826
+ariane,stateless,4,Shape reduction on metal5,3,0.00779852
+ariane,stateless,4,Convert shapes to polygons shapes on metal5,3,0.0078115699999999995
+ariane,stateless,4,Shape reduction on metal6,3,0.0007213699999999999
+ariane,stateless,4,Convert shapes to polygons shapes on metal6,3,0.000727984
+ariane,stateless,4,Shape generation,3,0.00264683
+ariane,stateless,4,Sorting shapes,3,6.2784e-05
+ariane,stateless,4,Generate shapes,3,0.0358571
+ariane,stateless,4,Generate cut nodes and connections,3,0.0063095600000000005
+ariane,stateless,4,Generate top layer filler nodes,3,0.00134564
+ariane,stateless,4,Sorting nodes,3,0.00154569
+ariane,stateless,4,Build node -> connection mapping,3,0.01971082
+ariane,stateless,4,Remove nodes on metal4,3,0.0027059600000000003
+ariane,stateless,4,Remove nodes on metal6,3,0.0027108699999999998
+ariane,stateless,4,Cleanup overlapping nodes,3,0.0038418199999999997
+ariane,stateless,4,Perform merges,3,0.027455100000000003
+ariane,stateless,4,Remove nodes on metal5,3,0.000954879
+ariane,stateless,4,Merging nodes,3,0.0380327
+ariane,stateless,4,Cleanup nodes,3,0.0476952
+ariane,stateless,4,Cleanup invalid connections,3,0.000219477
+ariane,stateless,4,Cleanup duplicate connections,3,0.01888776
+ariane,stateless,4,Cleanup connections,3,0.021650759999999998
+ariane,stateless,4,Connect nodes,3,0.008563570000000001
+ariane,stateless,4,Sorting connections,3,0.0072959900000000005
+ariane,stateless,4,Construct,3,0.129537
+ariane,stateless,4,Check open,3,0.0250625
+ariane,stateless,4,Check short,3,7.95e-07
+ariane,stateless,4,Check,3,0.02509
+ariane,stateless,4,Generate source nodes from bterms,3,0.00728426
+ariane,stateless,4,Generate source nodes,3,0.0073064
+ariane,stateless,4,Generate conductance map,3,0.030728030000000003
+ariane,stateless,4,Build node/connection mapping,3,0.0241632
+ariane,stateless,4,Generate instance node map,3,3.9048e-05
+ariane,stateless,4,Power calculation,3,0.0295339
+ariane,stateless,4,Build node/current map,3,0.0297365
+ariane,stateless,4,Build G and J,3,0.0478188
+ariane,stateless,4,Solve,3,0.251616
+ariane,stateless,4,EM solution,3,0.035855
+ariane,shared,4,Generate shapes from SWire,3,0.012948900000000001
+ariane,shared,4,Generate shapes from ITerms,3,0.00112962
+ariane,shared,4,Generate shapes from BTerms,3,2.8027e-05
+ariane,shared,4,Construct terminal node rtree,3,0.00015377799999999998
+ariane,shared,4,Shape reduction on metal4,3,0.00834647
+ariane,shared,4,Convert shapes to polygons shapes on metal4,3,0.00874254
+ariane,shared,4,Shape reduction on metal5,3,0.0077977
+ariane,shared,4,Convert shapes to polygons shapes on metal5,3,0.0078115
+ariane,shared,4,Shape reduction on metal6,3,0.0007165170000000001
+ariane,shared,4,Convert shapes to polygons shapes on metal6,3,0.000723421
+ariane,shared,4,Shape generation,3,0.00262706
+ariane,shared,4,Sorting shapes,3,6.2988e-05
+ariane,shared,4,Generate shapes,3,0.0354302
+ariane,shared,4,Generate cut nodes and connections,3,0.00633271
+ariane,shared,4,Generate top layer filler nodes,3,0.00134692
+ariane,shared,4,Sorting nodes,3,0.0015439400000000002
+ariane,shared,4,Build node -> connection mapping,3,0.020902320000000002
+ariane,shared,4,Remove nodes on metal4,3,0.002709602
+ariane,shared,4,Remove nodes on metal6,3,0.002639741
+ariane,shared,4,Cleanup overlapping nodes,3,0.00386937
+ariane,shared,4,Build shared incidence,3,0.0254605
+ariane,shared,4,Perform merges,3,0.0186499
+ariane,shared,4,Remove nodes on metal5,3,0.000986813
+ariane,shared,4,Merging nodes,3,0.0509352
+ariane,shared,4,Cleanup nodes,3,0.06082220000000001
+ariane,shared,4,Cleanup invalid connections,3,0.00025405299999999996
+ariane,shared,4,Cleanup duplicate connections,3,0.01898847
+ariane,shared,4,Cleanup connections,3,0.02180294
+ariane,shared,4,Connect nodes,3,0.0396742
+ariane,shared,4,Sorting connections,3,0.00781815
+ariane,shared,4,Construct,3,0.180501
+ariane,shared,4,Check open,3,0.026300300000000002
+ariane,shared,4,Check short,3,7.580000000000001e-07
+ariane,shared,4,Check,3,0.0263204
+ariane,shared,4,Generate source nodes from bterms,3,0.00859267
+ariane,shared,4,Generate source nodes,3,0.00861057
+ariane,shared,4,Generate conductance map,3,0.02894066
+ariane,shared,4,Build node/connection mapping,3,0.0184724
+ariane,shared,4,Generate instance node map,3,2.551e-05
+ariane,shared,4,Power calculation,3,0.0269097
+ariane,shared,4,Build node/current map,3,0.0282974
+ariane,shared,4,Build G and J,3,0.0487086
+ariane,shared,4,Solve,3,0.238732
+ariane,shared,4,EM solution,3,0.0361664
+ariane,flatline,4,Generate shapes from SWire,3,0.013015200000000001
+ariane,flatline,4,Generate shapes from ITerms,3,0.00113082
+ariane,flatline,4,Generate shapes from BTerms,3,2.8347e-05
+ariane,flatline,4,Construct terminal node rtree,3,0.000156323
+ariane,flatline,4,Shape reduction on metal4,3,0.00838572
+ariane,flatline,4,Convert shapes to polygons shapes on metal4,3,0.00878005
+ariane,flatline,4,Shape reduction on metal5,3,0.00781709
+ariane,flatline,4,Convert shapes to polygons shapes on metal5,3,0.00783128
+ariane,flatline,4,Shape reduction on metal6,3,0.0007177910000000001
+ariane,flatline,4,Convert shapes to polygons shapes on metal6,3,0.000724486
+ariane,flatline,4,Shape generation,3,0.00267708
+ariane,flatline,4,Sorting shapes,3,6.2678e-05
+ariane,flatline,4,Generate shapes,3,0.0356809
+ariane,flatline,4,Generate cut nodes and connections,3,0.00633108
+ariane,flatline,4,Generate top layer filler nodes,3,0.00135777
+ariane,flatline,4,Sorting nodes,3,0.00155202
+ariane,flatline,4,Build node -> connection mapping,3,0.019762460000000003
+ariane,flatline,4,Remove nodes on metal4,3,0.0026959139999999998
+ariane,flatline,4,Remove nodes on metal6,3,0.002510329
+ariane,flatline,4,Cleanup overlapping nodes,3,0.0039005800000000003
+ariane,flatline,4,Build shared incidence,3,0.034992300000000004
+ariane,flatline,4,Perform merges,3,0.016981800000000002
+ariane,flatline,4,Remove nodes on metal5,3,0.000930279
+ariane,flatline,4,Merging nodes,3,0.057871200000000005
+ariane,flatline,4,Cleanup nodes,3,0.0675649
+ariane,flatline,4,Cleanup invalid connections,3,0.00022272199999999999
+ariane,flatline,4,Cleanup duplicate connections,3,0.01842602
+ariane,flatline,4,Cleanup connections,3,0.02117993
+ariane,flatline,4,Connect nodes,3,0.00362997
+ariane,flatline,4,Sorting connections,3,0.00723772
+ariane,flatline,4,Construct,3,0.144869
+ariane,flatline,4,Check open,3,0.0249737
+ariane,flatline,4,Check short,3,7.92e-07
+ariane,flatline,4,Check,3,0.0249943
+ariane,flatline,4,Generate source nodes from bterms,3,0.007253860000000001
+ariane,flatline,4,Generate source nodes,3,0.00727682
+ariane,flatline,4,Generate conductance map,3,0.02995345
+ariane,flatline,4,Build node/connection mapping,3,0.0187225
+ariane,flatline,4,Generate instance node map,3,2.7465e-05
+ariane,flatline,4,Power calculation,3,0.0266771
+ariane,flatline,4,Build node/current map,3,0.0268578
+ariane,flatline,4,Build G and J,3,0.0478505
+ariane,flatline,4,Solve,3,0.234136
+ariane,flatline,4,EM solution,3,0.036246
+ariane,csr,4,Generate shapes from SWire,3,0.0129683
+ariane,csr,4,Generate shapes from ITerms,3,0.0011213800000000002
+ariane,csr,4,Generate shapes from BTerms,3,2.8120999999999997e-05
+ariane,csr,4,Construct terminal node rtree,3,0.00015408099999999998
+ariane,csr,4,Shape reduction on metal4,3,0.008390980000000001
+ariane,csr,4,Convert shapes to polygons shapes on metal4,3,0.008796670000000001
+ariane,csr,4,Shape reduction on metal5,3,0.0077657
+ariane,csr,4,Convert shapes to polygons shapes on metal5,3,0.007779080000000001
+ariane,csr,4,Shape reduction on metal6,3,0.0007235639999999999
+ariane,csr,4,Convert shapes to polygons shapes on metal6,3,0.000730614
+ariane,csr,4,Shape generation,3,0.00261819
+ariane,csr,4,Sorting shapes,3,6.2772e-05
+ariane,csr,4,Generate shapes,3,0.0355355
+ariane,csr,4,Generate cut nodes and connections,3,0.0063353
+ariane,csr,4,Generate top layer filler nodes,3,0.00134432
+ariane,csr,4,Sorting nodes,3,0.00155738
+ariane,csr,4,Build node -> connection mapping,3,0.01987696
+ariane,csr,4,Remove nodes on metal4,3,0.00282184
+ariane,csr,4,Remove nodes on metal6,3,0.002686062
+ariane,csr,4,Cleanup overlapping nodes,3,0.0038854000000000002
+ariane,csr,4,Perform merges,3,0.0169062
+ariane,csr,4,Remove nodes on metal5,3,0.0010608599999999998
+ariane,csr,4,Merging nodes,3,0.0290826
+ariane,csr,4,Cleanup nodes,3,0.038916200000000005
+ariane,csr,4,Cleanup invalid connections,3,0.00022387199999999996
+ariane,csr,4,Cleanup duplicate connections,3,0.01882954
+ariane,csr,4,Cleanup connections,3,0.02168798
+ariane,csr,4,Connect nodes,3,0.00369244
+ariane,csr,4,Sorting connections,3,0.0073307500000000005
+ariane,csr,4,Construct,3,0.11714400000000001
+ariane,csr,4,Check open,3,0.0251226
+ariane,csr,4,Check short,3,7.270000000000001e-07
+ariane,csr,4,Check,3,0.0251482
+ariane,csr,4,Generate source nodes from bterms,3,0.00730941
+ariane,csr,4,Generate source nodes,3,0.0073294
+ariane,csr,4,Generate conductance map,3,0.02989092
+ariane,csr,4,Build node/connection mapping,3,0.0186212
+ariane,csr,4,Generate instance node map,3,2.6460999999999996e-05
+ariane,csr,4,Power calculation,3,0.0266133
+ariane,csr,4,Build node/current map,3,0.0267763
+ariane,csr,4,Build G and J,3,0.0475889
+ariane,csr,4,Solve,3,0.22918700000000003
+ariane,csr,4,EM solution,3,0.0358762
+ariane,projected,4,Generate shapes from SWire,3,0.0128629
+ariane,projected,4,Generate shapes from ITerms,3,0.0011461099999999999
+ariane,projected,4,Generate shapes from BTerms,3,2.7737999999999998e-05
+ariane,projected,4,Construct terminal node rtree,3,0.00015509
+ariane,projected,4,Shape reduction on metal4,3,0.00834879
+ariane,projected,4,Convert shapes to polygons shapes on metal4,3,0.008745020000000001
+ariane,projected,4,Shape reduction on metal5,3,0.00775728
+ariane,projected,4,Convert shapes to polygons shapes on metal5,3,0.007769110000000001
+ariane,projected,4,Shape reduction on metal6,3,0.0007179809999999999
+ariane,projected,4,Convert shapes to polygons shapes on metal6,3,0.000724368
+ariane,projected,4,Shape generation,3,0.00263992
+ariane,projected,4,Sorting shapes,3,6.313199999999999e-05
+ariane,projected,4,Generate shapes,3,0.0353818
+ariane,projected,4,Generate cut nodes and connections,3,0.0063023
+ariane,projected,4,Generate top layer filler nodes,3,0.0013465
+ariane,projected,4,Sorting nodes,3,0.0015709
+ariane,projected,4,Build node -> connection mapping,3,0.0198412
+ariane,projected,4,Remove nodes on metal4,3,0.00280241
+ariane,projected,4,Remove nodes on metal6,3,0.002662111
+ariane,projected,4,Cleanup overlapping nodes,3,0.00388774
+ariane,projected,4,Perform merges,3,0.016626000000000002
+ariane,projected,4,Remove nodes on metal5,3,0.0010646
+ariane,projected,4,Merging nodes,3,0.028741
+ariane,projected,4,Cleanup nodes,3,0.0383762
+ariane,projected,4,Cleanup invalid connections,3,0.000227235
+ariane,projected,4,Cleanup duplicate connections,3,0.01856905
+ariane,projected,4,Cleanup connections,3,0.02147226
+ariane,projected,4,Connect nodes,3,0.0037310200000000003
+ariane,projected,4,Sorting connections,3,0.007380880000000001
+ariane,projected,4,Construct,3,0.11614400000000001
+ariane,projected,4,Check open,3,0.025208400000000002
+ariane,projected,4,Check short,3,6.3e-07
+ariane,projected,4,Check,3,0.025235
+ariane,projected,4,Generate source nodes from bterms,3,0.007407110000000001
+ariane,projected,4,Generate source nodes,3,0.007425
+ariane,projected,4,Generate conductance map,3,0.03050733
+ariane,projected,4,Build node/connection mapping,3,0.0186143
+ariane,projected,4,Generate instance node map,3,2.6085e-05
+ariane,projected,4,Power calculation,3,0.0266026
+ariane,projected,4,Build node/current map,3,0.026756699999999998
+ariane,projected,4,Build G and J,3,0.0481276
+ariane,projected,4,Solve,3,0.230718
+ariane,projected,4,EM solution,3,0.0360273
+ariane,adaptive,4,Generate shapes from SWire,3,0.0130381
+ariane,adaptive,4,Generate shapes from ITerms,3,0.00112505
+ariane,adaptive,4,Generate shapes from BTerms,3,2.7184e-05
+ariane,adaptive,4,Construct terminal node rtree,3,0.000158211
+ariane,adaptive,4,Shape reduction on metal4,3,0.00843942
+ariane,adaptive,4,Convert shapes to polygons shapes on metal4,3,0.00884675
+ariane,adaptive,4,Shape reduction on metal5,3,0.00776571
+ariane,adaptive,4,Convert shapes to polygons shapes on metal5,3,0.00778297
+ariane,adaptive,4,Shape reduction on metal6,3,0.0007279329999999999
+ariane,adaptive,4,Convert shapes to polygons shapes on metal6,3,0.000735668
+ariane,adaptive,4,Shape generation,3,0.00262526
+ariane,adaptive,4,Sorting shapes,3,6.3179e-05
+ariane,adaptive,4,Generate shapes,3,0.035835
+ariane,adaptive,4,Generate cut nodes and connections,3,0.0063606999999999995
+ariane,adaptive,4,Generate top layer filler nodes,3,0.00135314
+ariane,adaptive,4,Sorting nodes,3,0.00154458
+ariane,adaptive,4,Build node -> connection mapping,3,0.01982358
+ariane,adaptive,4,Remove nodes on metal4,3,0.0028025000000000003
+ariane,adaptive,4,Remove nodes on metal6,3,0.002666198
+ariane,adaptive,4,Cleanup overlapping nodes,3,0.00387755
+ariane,adaptive,4,Perform merges,3,0.016630199999999998
+ariane,adaptive,4,Remove nodes on metal5,3,0.0010542700000000002
+ariane,adaptive,4,Merging nodes,3,0.0287408
+ariane,adaptive,4,Cleanup nodes,3,0.0385807
+ariane,adaptive,4,Cleanup invalid connections,3,0.00022258599999999999
+ariane,adaptive,4,Cleanup duplicate connections,3,0.01955824
+ariane,adaptive,4,Cleanup connections,3,0.022348960000000005
+ariane,adaptive,4,Connect nodes,3,0.00367102
+ariane,adaptive,4,Sorting connections,3,0.0072567199999999995
+ariane,adaptive,4,Construct,3,0.118821
+ariane,adaptive,4,Check open,3,0.0249499
+ariane,adaptive,4,Check short,3,7.070000000000001e-07
+ariane,adaptive,4,Check,3,0.024972400000000002
+ariane,adaptive,4,Generate source nodes from bterms,3,0.00731578
+ariane,adaptive,4,Generate source nodes,3,0.00733491
+ariane,adaptive,4,Generate conductance map,3,0.030599959999999995
+ariane,adaptive,4,Build node/connection mapping,3,0.018566
+ariane,adaptive,4,Generate instance node map,3,2.6324e-05
+ariane,adaptive,4,Power calculation,3,0.0263901
+ariane,adaptive,4,Build node/current map,3,0.0265484
+ariane,adaptive,4,Build G and J,3,0.04754440000000001
+ariane,adaptive,4,Solve,3,0.23095300000000002
+ariane,adaptive,4,EM solution,3,0.0363834
+ariane,direct-cert,4,Generate shapes from SWire,3,0.0130904
+ariane,direct-cert,4,Generate shapes from ITerms,3,0.00114529
+ariane,direct-cert,4,Generate shapes from BTerms,3,2.6591e-05
+ariane,direct-cert,4,Construct terminal node rtree,3,0.000154321
+ariane,direct-cert,4,Shape reduction on metal4,3,0.008225300000000001
+ariane,direct-cert,4,Convert shapes to polygons shapes on metal4,3,0.00862443
+ariane,direct-cert,4,Shape reduction on metal5,3,0.00761557
+ariane,direct-cert,4,Convert shapes to polygons shapes on metal5,3,0.00762747
+ariane,direct-cert,4,Shape reduction on metal6,3,0.0007088250000000001
+ariane,direct-cert,4,Convert shapes to polygons shapes on metal6,3,0.00071508
+ariane,direct-cert,4,Shape generation,3,0.0026510699999999997
+ariane,direct-cert,4,Sorting shapes,3,6.148199999999999e-05
+ariane,direct-cert,4,Generate shapes,3,0.035384099999999995
+ariane,direct-cert,4,Generate cut nodes and connections,3,0.00619064
+ariane,direct-cert,4,Generate top layer filler nodes,3,0.0013392
+ariane,direct-cert,4,Sorting nodes,3,0.0015401100000000001
+ariane,direct-cert,4,Build node -> connection mapping,3,0.01998764
+ariane,direct-cert,4,Remove nodes on metal4,3,0.0026783090000000002
+ariane,direct-cert,4,Remove nodes on metal6,3,0.002549148
+ariane,direct-cert,4,Cleanup overlapping nodes,3,0.00394982
+ariane,direct-cert,4,Build node -> shape count,3,0.008073219999999999
+ariane,direct-cert,4,Perform merges,3,0.023470400000000002
+ariane,direct-cert,4,Remove nodes on metal5,3,0.000919472
+ariane,direct-cert,4,Merging nodes,3,0.0360684
+ariane,direct-cert,4,Cleanup nodes,3,0.0460339
+ariane,direct-cert,4,Cleanup invalid connections,3,0.00023436300000000002
+ariane,direct-cert,4,Cleanup duplicate connections,3,0.019140370000000004
+ariane,direct-cert,4,Cleanup connections,3,0.02195703
+ariane,direct-cert,4,Connect nodes,3,0.0110509
+ariane,direct-cert,4,Sorting connections,3,0.0073515
+ariane,direct-cert,4,Construct,3,0.130835
+ariane,direct-cert,4,Check open,3,0.0253092
+ariane,direct-cert,4,Check short,3,7.54e-07
+ariane,direct-cert,4,Check,3,0.0253295
+ariane,direct-cert,4,Generate source nodes from bterms,3,0.00740196
+ariane,direct-cert,4,Generate source nodes,3,0.00742064
+ariane,direct-cert,4,Generate conductance map,3,0.030368270000000003
+ariane,direct-cert,4,Build node/connection mapping,3,0.0185839
+ariane,direct-cert,4,Generate instance node map,3,2.4972999999999996e-05
+ariane,direct-cert,4,Power calculation,3,0.027014600000000003
+ariane,direct-cert,4,Build node/current map,3,0.027176
+ariane,direct-cert,4,Build G and J,3,0.0459991
+ariane,direct-cert,4,Solve,3,0.226699
+ariane,direct-cert,4,EM solution,3,0.0361598
+ariane,stateless-cert,4,Generate shapes from SWire,3,0.0128286
+ariane,stateless-cert,4,Generate shapes from ITerms,3,0.00113228
+ariane,stateless-cert,4,Generate shapes from BTerms,3,2.5767999999999998e-05
+ariane,stateless-cert,4,Construct terminal node rtree,3,0.000155194
+ariane,stateless-cert,4,Shape reduction on metal4,3,0.00821307
+ariane,stateless-cert,4,Convert shapes to polygons shapes on metal4,3,0.00861168
+ariane,stateless-cert,4,Shape reduction on metal5,3,0.007640450000000001
+ariane,stateless-cert,4,Convert shapes to polygons shapes on metal5,3,0.00765324
+ariane,stateless-cert,4,Shape reduction on metal6,3,0.0007038659999999999
+ariane,stateless-cert,4,Convert shapes to polygons shapes on metal6,3,0.000710673
+ariane,stateless-cert,4,Shape generation,3,0.00270038
+ariane,stateless-cert,4,Sorting shapes,3,6.149999999999999e-05
+ariane,stateless-cert,4,Generate shapes,3,0.0349504
+ariane,stateless-cert,4,Generate cut nodes and connections,3,0.00608131
+ariane,stateless-cert,4,Generate top layer filler nodes,3,0.00133774
+ariane,stateless-cert,4,Sorting nodes,3,0.00154766
+ariane,stateless-cert,4,Build node -> connection mapping,3,0.01991615
+ariane,stateless-cert,4,Remove nodes on metal4,3,0.00270028
+ariane,stateless-cert,4,Remove nodes on metal6,3,0.002787858
+ariane,stateless-cert,4,Cleanup overlapping nodes,3,0.0037974199999999997
+ariane,stateless-cert,4,Perform merges,3,0.0203705
+ariane,stateless-cert,4,Remove nodes on metal5,3,0.000955702
+ariane,stateless-cert,4,Merging nodes,3,0.0357823
+ariane,stateless-cert,4,Cleanup nodes,3,0.0451219
+ariane,stateless-cert,4,Cleanup invalid connections,3,0.00021658899999999997
+ariane,stateless-cert,4,Cleanup duplicate connections,3,0.0191007
+ariane,stateless-cert,4,Cleanup connections,3,0.02189719
+ariane,stateless-cert,4,Connect nodes,3,0.008574960000000001
+ariane,stateless-cert,4,Sorting connections,3,0.00714786
+ariane,stateless-cert,4,Construct,3,0.12669
+ariane,stateless-cert,4,Check open,3,0.0253845
+ariane,stateless-cert,4,Check short,3,7.39e-07
+ariane,stateless-cert,4,Check,3,0.025405200000000003
+ariane,stateless-cert,4,Generate source nodes from bterms,3,0.007400680000000001
+ariane,stateless-cert,4,Generate source nodes,3,0.007419800000000001
+ariane,stateless-cert,4,Generate conductance map,3,0.03018594
+ariane,stateless-cert,4,Build node/connection mapping,3,0.0189012
+ariane,stateless-cert,4,Generate instance node map,3,2.5678e-05
+ariane,stateless-cert,4,Power calculation,3,0.026377300000000003
+ariane,stateless-cert,4,Build node/current map,3,0.027834800000000003
+ariane,stateless-cert,4,Build G and J,3,0.0454231
+ariane,stateless-cert,4,Solve,3,0.22821100000000002
+ariane,stateless-cert,4,EM solution,3,0.0355187
+ariane,csr-cert,4,Generate shapes from SWire,3,0.0132169
+ariane,csr-cert,4,Generate shapes from ITerms,3,0.00115814
+ariane,csr-cert,4,Generate shapes from BTerms,3,2.6907e-05
+ariane,csr-cert,4,Construct terminal node rtree,3,0.00015927699999999999
+ariane,csr-cert,4,Shape reduction on metal4,3,0.00821885
+ariane,csr-cert,4,Convert shapes to polygons shapes on metal4,3,0.008612980000000001
+ariane,csr-cert,4,Shape reduction on metal5,3,0.00764806
+ariane,csr-cert,4,Convert shapes to polygons shapes on metal5,3,0.00766022
+ariane,csr-cert,4,Shape reduction on metal6,3,0.000704716
+ariane,csr-cert,4,Convert shapes to polygons shapes on metal6,3,0.0007111779999999999
+ariane,csr-cert,4,Shape generation,3,0.00266972
+ariane,csr-cert,4,Sorting shapes,3,6.2097e-05
+ariane,csr-cert,4,Generate shapes,3,0.0354797
+ariane,csr-cert,4,Generate cut nodes and connections,3,0.0061708
+ariane,csr-cert,4,Generate top layer filler nodes,3,0.0013361400000000002
+ariane,csr-cert,4,Sorting nodes,3,0.00156302
+ariane,csr-cert,4,Build node -> connection mapping,3,0.0199268
+ariane,csr-cert,4,Remove nodes on metal4,3,0.00286372
+ariane,csr-cert,4,Remove nodes on metal6,3,0.002766279
+ariane,csr-cert,4,Cleanup overlapping nodes,3,0.0039396399999999995
+ariane,csr-cert,4,Perform merges,3,0.014989200000000001
+ariane,csr-cert,4,Remove nodes on metal5,3,0.00106575
+ariane,csr-cert,4,Merging nodes,3,0.0272397
+ariane,csr-cert,4,Cleanup nodes,3,0.0371441
+ariane,csr-cert,4,Cleanup invalid connections,3,0.00024032
+ariane,csr-cert,4,Cleanup duplicate connections,3,0.01936895
+ariane,csr-cert,4,Cleanup connections,3,0.02231114
+ariane,csr-cert,4,Connect nodes,3,0.00374514
+ariane,csr-cert,4,Sorting connections,3,0.00741207
+ariane,csr-cert,4,Construct,3,0.11609699999999999
+ariane,csr-cert,4,Check open,3,0.0254476
+ariane,csr-cert,4,Check short,3,7.33e-07
+ariane,csr-cert,4,Check,3,0.025468800000000003
+ariane,csr-cert,4,Generate source nodes from bterms,3,0.00735369
+ariane,csr-cert,4,Generate source nodes,3,0.00737315
+ariane,csr-cert,4,Generate conductance map,3,0.030507819999999998
+ariane,csr-cert,4,Build node/connection mapping,3,0.0182761
+ariane,csr-cert,4,Generate instance node map,3,2.3155e-05
+ariane,csr-cert,4,Power calculation,3,0.0263341
+ariane,csr-cert,4,Build node/current map,3,0.026490200000000002
+ariane,csr-cert,4,Build G and J,3,0.0450939
+ariane,csr-cert,4,Solve,3,0.225721
+ariane,csr-cert,4,EM solution,3,0.036293
+ariane,flatline-cert,4,Generate shapes from SWire,3,0.0129369
+ariane,flatline-cert,4,Generate shapes from ITerms,3,0.00115036
+ariane,flatline-cert,4,Generate shapes from BTerms,3,2.6810999999999998e-05
+ariane,flatline-cert,4,Construct terminal node rtree,3,0.00015261999999999999
+ariane,flatline-cert,4,Shape reduction on metal4,3,0.008220050000000001
+ariane,flatline-cert,4,Convert shapes to polygons shapes on metal4,3,0.008618520000000001
+ariane,flatline-cert,4,Shape reduction on metal5,3,0.00761958
+ariane,flatline-cert,4,Convert shapes to polygons shapes on metal5,3,0.007631509999999999
+ariane,flatline-cert,4,Shape reduction on metal6,3,0.0007027649999999999
+ariane,flatline-cert,4,Convert shapes to polygons shapes on metal6,3,0.000709425
+ariane,flatline-cert,4,Shape generation,3,0.00268133
+ariane,flatline-cert,4,Sorting shapes,3,6.2159e-05
+ariane,flatline-cert,4,Generate shapes,3,0.0351473
+ariane,flatline-cert,4,Generate cut nodes and connections,3,0.00612294
+ariane,flatline-cert,4,Generate top layer filler nodes,3,0.0013506100000000001
+ariane,flatline-cert,4,Sorting nodes,3,0.0015568200000000002
+ariane,flatline-cert,4,Build node -> connection mapping,3,0.0199427
+ariane,flatline-cert,4,Remove nodes on metal4,3,0.002687918
+ariane,flatline-cert,4,Remove nodes on metal6,3,0.002556269
+ariane,flatline-cert,4,Cleanup overlapping nodes,3,0.00386603
+ariane,flatline-cert,4,Build shared incidence,3,0.0112313
+ariane,flatline-cert,4,Perform merges,3,0.0152401
+ariane,flatline-cert,4,Remove nodes on metal5,3,0.0009429439999999999
+ariane,flatline-cert,4,Merging nodes,3,0.0322318
+ariane,flatline-cert,4,Cleanup nodes,3,0.04193910000000001
+ariane,flatline-cert,4,Cleanup invalid connections,3,0.00022254699999999997
+ariane,flatline-cert,4,Cleanup duplicate connections,3,0.01861151
+ariane,flatline-cert,4,Cleanup connections,3,0.021522519999999996
+ariane,flatline-cert,4,Connect nodes,3,0.00370447
+ariane,flatline-cert,4,Sorting connections,3,0.0072994800000000006
+ariane,flatline-cert,4,Construct,3,0.118601
+ariane,flatline-cert,4,Check open,3,0.025408000000000003
+ariane,flatline-cert,4,Check short,3,7.67e-07
+ariane,flatline-cert,4,Check,3,0.025435
+ariane,flatline-cert,4,Generate source nodes from bterms,3,0.00738933
+ariane,flatline-cert,4,Generate source nodes,3,0.0074070099999999995
+ariane,flatline-cert,4,Generate conductance map,3,0.029385230000000002
+ariane,flatline-cert,4,Build node/connection mapping,3,0.0188144
+ariane,flatline-cert,4,Generate instance node map,3,3.3843999999999996e-05
+ariane,flatline-cert,4,Power calculation,3,0.026583100000000002
+ariane,flatline-cert,4,Build node/current map,3,0.026729600000000003
+ariane,flatline-cert,4,Build G and J,3,0.0463597
+ariane,flatline-cert,4,Solve,3,0.228855
+ariane,flatline-cert,4,EM solution,3,0.0361959
+ariane,projected-cert,4,Generate shapes from SWire,3,0.0128149
+ariane,projected-cert,4,Generate shapes from ITerms,3,0.00113568
+ariane,projected-cert,4,Generate shapes from BTerms,3,2.6822e-05
+ariane,projected-cert,4,Construct terminal node rtree,3,0.00015780000000000001
+ariane,projected-cert,4,Shape reduction on metal4,3,0.00820649
+ariane,projected-cert,4,Convert shapes to polygons shapes on metal4,3,0.00859808
+ariane,projected-cert,4,Shape reduction on metal5,3,0.00764801
+ariane,projected-cert,4,Convert shapes to polygons shapes on metal5,3,0.00766125
+ariane,projected-cert,4,Shape reduction on metal6,3,0.000705051
+ariane,projected-cert,4,Convert shapes to polygons shapes on metal6,3,0.000711183
+ariane,projected-cert,4,Shape generation,3,0.00264553
+ariane,projected-cert,4,Sorting shapes,3,6.2215e-05
+ariane,projected-cert,4,Generate shapes,3,0.034960500000000005
+ariane,projected-cert,4,Generate cut nodes and connections,3,0.0060545600000000005
+ariane,projected-cert,4,Generate top layer filler nodes,3,0.00134087
+ariane,projected-cert,4,Sorting nodes,3,0.00155885
+ariane,projected-cert,4,Build node -> connection mapping,3,0.01988128
+ariane,projected-cert,4,Remove nodes on metal4,3,0.00279626
+ariane,projected-cert,4,Remove nodes on metal6,3,0.0027075399999999996
+ariane,projected-cert,4,Cleanup overlapping nodes,3,0.00383616
+ariane,projected-cert,4,Perform merges,3,0.0150147
+ariane,projected-cert,4,Remove nodes on metal5,3,0.00105761
+ariane,projected-cert,4,Merging nodes,3,0.0269988
+ariane,projected-cert,4,Cleanup nodes,3,0.0362131
+ariane,projected-cert,4,Cleanup invalid connections,3,0.00022656499999999997
+ariane,projected-cert,4,Cleanup duplicate connections,3,0.018692780000000003
+ariane,projected-cert,4,Cleanup connections,3,0.02152646
+ariane,projected-cert,4,Connect nodes,3,0.00378894
+ariane,projected-cert,4,Sorting connections,3,0.00729037
+ariane,projected-cert,4,Construct,3,0.11304800000000001
+ariane,projected-cert,4,Check open,3,0.0255545
+ariane,projected-cert,4,Check short,3,7.350000000000001e-07
+ariane,projected-cert,4,Check,3,0.025576
+ariane,projected-cert,4,Generate source nodes from bterms,3,0.00745493
+ariane,projected-cert,4,Generate source nodes,3,0.00747415
+ariane,projected-cert,4,Generate conductance map,3,0.030329599999999998
+ariane,projected-cert,4,Build node/connection mapping,3,0.018526800000000003
+ariane,projected-cert,4,Generate instance node map,3,2.8916e-05
+ariane,projected-cert,4,Power calculation,3,0.026522
+ariane,projected-cert,4,Build node/current map,3,0.027028700000000003
+ariane,projected-cert,4,Build G and J,3,0.046140099999999996
+ariane,projected-cert,4,Solve,3,0.22900600000000002
+ariane,projected-cert,4,EM solution,3,0.036021000000000004
+nvdla,stock,4,Generate shapes from SWire,3,0.023691900000000002
+nvdla,stock,4,Generate shapes from ITerms,3,0.00286435
+nvdla,stock,4,Generate shapes from BTerms,3,5.9019e-05
+nvdla,stock,4,Construct terminal node rtree,3,0.000360297
+nvdla,stock,4,Shape reduction on M4,3,0.0148406
+nvdla,stock,4,Convert shapes to polygons shapes on M4,3,0.0156702
+nvdla,stock,4,Shape reduction on M5,3,0.009117720000000001
+nvdla,stock,4,Convert shapes to polygons shapes on M5,3,0.00913395
+nvdla,stock,4,Shape reduction on M6,3,0.00357049
+nvdla,stock,4,Convert shapes to polygons shapes on M6,3,0.0035842900000000004
+nvdla,stock,4,Shape generation,3,0.00763163
+nvdla,stock,4,Sorting shapes,3,0.00030766
+nvdla,stock,4,Generate shapes,3,0.06588379999999999
+nvdla,stock,4,Generate cut nodes and connections,3,0.0117556
+nvdla,stock,4,Generate top layer filler nodes,3,0.005158299999999999
+nvdla,stock,4,Sorting nodes,3,0.00481438
+nvdla,stock,4,Build node -> connection mapping,3,0.04488688
+nvdla,stock,4,Remove nodes on M4,3,0.00520961
+nvdla,stock,4,Remove nodes on M5,3,0.00325516
+nvdla,stock,4,Remove nodes on M6,3,0.01045523
+nvdla,stock,4,Cleanup overlapping nodes,3,0.0125015
+nvdla,stock,4,Build node -> shape count,3,0.0226563
+nvdla,stock,4,Perform merges,3,0.0788749
+nvdla,stock,4,Merging nodes,3,0.114526
+nvdla,stock,4,Cleanup nodes,3,0.137452
+nvdla,stock,4,Cleanup invalid connections,3,0.000614147
+nvdla,stock,4,Cleanup duplicate connections,3,0.05035614000000001
+nvdla,stock,4,Cleanup connections,3,0.05596893
+nvdla,stock,4,Connect nodes,3,0.136242
+nvdla,stock,4,Sorting connections,3,0.0232395
+nvdla,stock,4,Construct,3,0.44077
+nvdla,stock,4,Check open,3,0.0607536
+nvdla,stock,4,Check short,3,7.22e-07
+nvdla,stock,4,Check,3,0.060782600000000006
+nvdla,stock,4,Generate source nodes from bterms,3,0.0251402
+nvdla,stock,4,Generate source nodes,3,0.025165600000000003
+nvdla,stock,4,Generate conductance map,3,0.07628480000000001
+nvdla,stock,4,Build node/connection mapping,3,0.0467673
+nvdla,stock,4,Generate instance node map,3,2.8082e-05
+nvdla,stock,4,Power calculation,3,0.0653267
+nvdla,stock,4,Build node/current map,3,0.065973
+nvdla,stock,4,Build G and J,3,0.146422
+nvdla,stock,4,Solve,3,0.636943
+nvdla,stock,4,EM solution,3,0.0976914
+nvdla,direct,4,Generate shapes from SWire,3,0.0228719
+nvdla,direct,4,Generate shapes from ITerms,3,0.00279498
+nvdla,direct,4,Generate shapes from BTerms,3,5.1617e-05
+nvdla,direct,4,Construct terminal node rtree,3,0.000350736
+nvdla,direct,4,Shape reduction on M4,3,0.0147537
+nvdla,direct,4,Convert shapes to polygons shapes on M4,3,0.0155767
+nvdla,direct,4,Shape reduction on M5,3,0.00923599
+nvdla,direct,4,Convert shapes to polygons shapes on M5,3,0.00925232
+nvdla,direct,4,Shape reduction on M6,3,0.00358786
+nvdla,direct,4,Convert shapes to polygons shapes on M6,3,0.00359937
+nvdla,direct,4,Shape generation,3,0.00753872
+nvdla,direct,4,Sorting shapes,3,0.000304259
+nvdla,direct,4,Generate shapes,3,0.0657927
+nvdla,direct,4,Generate cut nodes and connections,3,0.011812900000000001
+nvdla,direct,4,Generate top layer filler nodes,3,0.0050736900000000005
+nvdla,direct,4,Sorting nodes,3,0.00456344
+nvdla,direct,4,Build node -> connection mapping,3,0.04452823
+nvdla,direct,4,Remove nodes on M4,3,0.00518007
+nvdla,direct,4,Remove nodes on M5,3,0.00334686
+nvdla,direct,4,Remove nodes on M6,3,0.010358530000000001
+nvdla,direct,4,Cleanup overlapping nodes,3,0.012727
+nvdla,direct,4,Build node -> shape count,3,0.0221498
+nvdla,direct,4,Perform merges,3,0.06576309999999999
+nvdla,direct,4,Merging nodes,3,0.101039
+nvdla,direct,4,Cleanup nodes,3,0.124946
+nvdla,direct,4,Cleanup invalid connections,3,0.00058688
+nvdla,direct,4,Cleanup duplicate connections,3,0.04857776
+nvdla,direct,4,Cleanup connections,3,0.053444780000000004
+nvdla,direct,4,Connect nodes,3,0.0250488
+nvdla,direct,4,Sorting connections,3,0.022521600000000003
+nvdla,direct,4,Construct,3,0.31337000000000004
+nvdla,direct,4,Check open,3,0.0597204
+nvdla,direct,4,Check short,3,7.29e-07
+nvdla,direct,4,Check,3,0.0597417
+nvdla,direct,4,Generate source nodes from bterms,3,0.0249341
+nvdla,direct,4,Generate source nodes,3,0.0249534
+nvdla,direct,4,Generate conductance map,3,0.07597129999999999
+nvdla,direct,4,Build node/connection mapping,3,0.0469354
+nvdla,direct,4,Generate instance node map,3,2.9313999999999998e-05
+nvdla,direct,4,Power calculation,3,0.06698319999999999
+nvdla,direct,4,Build node/current map,3,0.0671709
+nvdla,direct,4,Build G and J,3,0.143627
+nvdla,direct,4,Solve,3,0.639809
+nvdla,direct,4,EM solution,3,0.0963827
+nvdla,stateless,4,Generate shapes from SWire,3,0.0236982
+nvdla,stateless,4,Generate shapes from ITerms,3,0.00280939
+nvdla,stateless,4,Generate shapes from BTerms,3,5.380299999999999e-05
+nvdla,stateless,4,Construct terminal node rtree,3,0.000354765
+nvdla,stateless,4,Shape reduction on M4,3,0.014738
+nvdla,stateless,4,Convert shapes to polygons shapes on M4,3,0.0155635
+nvdla,stateless,4,Shape reduction on M5,3,0.009359560000000001
+nvdla,stateless,4,Convert shapes to polygons shapes on M5,3,0.009374710000000001
+nvdla,stateless,4,Shape reduction on M6,3,0.0035764100000000004
+nvdla,stateless,4,Convert shapes to polygons shapes on M6,3,0.00358932
+nvdla,stateless,4,Shape generation,3,0.0076269
+nvdla,stateless,4,Sorting shapes,3,0.00029878099999999997
+nvdla,stateless,4,Generate shapes,3,0.06572270000000001
+nvdla,stateless,4,Generate cut nodes and connections,3,0.011929
+nvdla,stateless,4,Generate top layer filler nodes,3,0.00504547
+nvdla,stateless,4,Sorting nodes,3,0.004588910000000001
+nvdla,stateless,4,Build node -> connection mapping,3,0.0445517
+nvdla,stateless,4,Remove nodes on M4,3,0.00528625
+nvdla,stateless,4,Remove nodes on M5,3,0.0033621400000000004
+nvdla,stateless,4,Remove nodes on M6,3,0.012027630000000001
+nvdla,stateless,4,Cleanup overlapping nodes,3,0.0126932
+nvdla,stateless,4,Perform merges,3,0.057682899999999995
+nvdla,stateless,4,Merging nodes,3,0.0908092
+nvdla,stateless,4,Cleanup nodes,3,0.114459
+nvdla,stateless,4,Cleanup invalid connections,3,0.000599278
+nvdla,stateless,4,Cleanup duplicate connections,3,0.050596730000000006
+nvdla,stateless,4,Cleanup connections,3,0.056571199999999995
+nvdla,stateless,4,Connect nodes,3,0.0201133
+nvdla,stateless,4,Sorting connections,3,0.022200199999999996
+nvdla,stateless,4,Construct,3,0.305287
+nvdla,stateless,4,Check open,3,0.0602834
+nvdla,stateless,4,Check short,3,7.22e-07
+nvdla,stateless,4,Check,3,0.06031280000000001
+nvdla,stateless,4,Generate source nodes from bterms,3,0.0251908
+nvdla,stateless,4,Generate source nodes,3,0.0252091
+nvdla,stateless,4,Generate conductance map,3,0.0765183
+nvdla,stateless,4,Build node/connection mapping,3,0.0467457
+nvdla,stateless,4,Generate instance node map,3,3.0457e-05
+nvdla,stateless,4,Power calculation,3,0.0676073
+nvdla,stateless,4,Build node/current map,3,0.0677633
+nvdla,stateless,4,Build G and J,3,0.14684200000000003
+nvdla,stateless,4,Solve,3,0.643813
+nvdla,stateless,4,EM solution,3,0.09732729999999999
+nvdla,shared,4,Generate shapes from SWire,3,0.022885000000000003
+nvdla,shared,4,Generate shapes from ITerms,3,0.0028101500000000004
+nvdla,shared,4,Generate shapes from BTerms,3,5.1462e-05
+nvdla,shared,4,Construct terminal node rtree,3,0.00035345
+nvdla,shared,4,Shape reduction on M4,3,0.0147279
+nvdla,shared,4,Convert shapes to polygons shapes on M4,3,0.0155733
+nvdla,shared,4,Shape reduction on M5,3,0.00914631
+nvdla,shared,4,Convert shapes to polygons shapes on M5,3,0.00916168
+nvdla,shared,4,Shape reduction on M6,3,0.00358133
+nvdla,shared,4,Convert shapes to polygons shapes on M6,3,0.0035942400000000003
+nvdla,shared,4,Shape generation,3,0.00761022
+nvdla,shared,4,Sorting shapes,3,0.000306295
+nvdla,shared,4,Generate shapes,3,0.0644812
+nvdla,shared,4,Generate cut nodes and connections,3,0.011804700000000001
+nvdla,shared,4,Generate top layer filler nodes,3,0.0049962
+nvdla,shared,4,Sorting nodes,3,0.00459072
+nvdla,shared,4,Build node -> connection mapping,3,0.04890605
+nvdla,shared,4,Remove nodes on M4,3,0.005730839999999999
+nvdla,shared,4,Remove nodes on M5,3,0.00375306
+nvdla,shared,4,Remove nodes on M6,3,0.01147581
+nvdla,shared,4,Cleanup overlapping nodes,3,0.0125885
+nvdla,shared,4,Build shared incidence,3,0.0388863
+nvdla,shared,4,Perform merges,3,0.049747700000000006
+nvdla,shared,4,Merging nodes,3,0.110242
+nvdla,shared,4,Cleanup nodes,3,0.13408099999999998
+nvdla,shared,4,Cleanup invalid connections,3,0.000647047
+nvdla,shared,4,Cleanup duplicate connections,3,0.04703847
+nvdla,shared,4,Cleanup connections,3,0.05246282000000001
+nvdla,shared,4,Connect nodes,3,0.109789
+nvdla,shared,4,Sorting connections,3,0.023479899999999998
+nvdla,shared,4,Construct,3,0.406157
+nvdla,shared,4,Check open,3,0.0663968
+nvdla,shared,4,Check short,3,8.08e-07
+nvdla,shared,4,Check,3,0.0664194
+nvdla,shared,4,Generate source nodes from bterms,3,0.028850200000000003
+nvdla,shared,4,Generate source nodes,3,0.028871400000000002
+nvdla,shared,4,Generate conductance map,3,0.0726422
+nvdla,shared,4,Build node/connection mapping,3,0.044992700000000004
+nvdla,shared,4,Generate instance node map,3,2.7873999999999998e-05
+nvdla,shared,4,Power calculation,3,0.0663796
+nvdla,shared,4,Build node/current map,3,0.0683753
+nvdla,shared,4,Build G and J,3,0.138182
+nvdla,shared,4,Solve,3,0.640514
+nvdla,shared,4,EM solution,3,0.0975372
+nvdla,flatline,4,Generate shapes from SWire,3,0.022956499999999998
+nvdla,flatline,4,Generate shapes from ITerms,3,0.00285396
+nvdla,flatline,4,Generate shapes from BTerms,3,5.2273e-05
+nvdla,flatline,4,Construct terminal node rtree,3,0.00035450599999999993
+nvdla,flatline,4,Shape reduction on M4,3,0.0147683
+nvdla,flatline,4,Convert shapes to polygons shapes on M4,3,0.0155978
+nvdla,flatline,4,Shape reduction on M5,3,0.00906738
+nvdla,flatline,4,Convert shapes to polygons shapes on M5,3,0.00908269
+nvdla,flatline,4,Shape reduction on M6,3,0.00356271
+nvdla,flatline,4,Convert shapes to polygons shapes on M6,3,0.00357441
+nvdla,flatline,4,Shape generation,3,0.0075949
+nvdla,flatline,4,Sorting shapes,3,0.000298613
+nvdla,flatline,4,Generate shapes,3,0.0645976
+nvdla,flatline,4,Generate cut nodes and connections,3,0.011817399999999999
+nvdla,flatline,4,Generate top layer filler nodes,3,0.00505887
+nvdla,flatline,4,Sorting nodes,3,0.00449507
+nvdla,flatline,4,Build node -> connection mapping,3,0.044357440000000005
+nvdla,flatline,4,Remove nodes on M4,3,0.00522648
+nvdla,flatline,4,Remove nodes on M5,3,0.00327499
+nvdla,flatline,4,Remove nodes on M6,3,0.01019275
+nvdla,flatline,4,Cleanup overlapping nodes,3,0.012579000000000002
+nvdla,flatline,4,Build shared incidence,3,0.0305976
+nvdla,flatline,4,Perform merges,3,0.0440658
+nvdla,flatline,4,Merging nodes,3,0.0906735
+nvdla,flatline,4,Cleanup nodes,3,0.114527
+nvdla,flatline,4,Cleanup invalid connections,3,0.000570428
+nvdla,flatline,4,Cleanup duplicate connections,3,0.04686469
+nvdla,flatline,4,Cleanup connections,3,0.052056889999999995
+nvdla,flatline,4,Connect nodes,3,0.00840287
+nvdla,flatline,4,Sorting connections,3,0.0219491
+nvdla,flatline,4,Construct,3,0.283281
+nvdla,flatline,4,Check open,3,0.0596179
+nvdla,flatline,4,Check short,3,8.440000000000001e-07
+nvdla,flatline,4,Check,3,0.0596384
+nvdla,flatline,4,Generate source nodes from bterms,3,0.025153300000000003
+nvdla,flatline,4,Generate source nodes,3,0.0251725
+nvdla,flatline,4,Generate conductance map,3,0.07765620000000001
+nvdla,flatline,4,Build node/connection mapping,3,0.0462093
+nvdla,flatline,4,Generate instance node map,3,3.141e-05
+nvdla,flatline,4,Power calculation,3,0.06594950000000001
+nvdla,flatline,4,Build node/current map,3,0.0661062
+nvdla,flatline,4,Build G and J,3,0.140377
+nvdla,flatline,4,Solve,3,0.627919
+nvdla,flatline,4,EM solution,3,0.0961133
+nvdla,csr,4,Generate shapes from SWire,3,0.0228911
+nvdla,csr,4,Generate shapes from ITerms,3,0.00281622
+nvdla,csr,4,Generate shapes from BTerms,3,5.2561e-05
+nvdla,csr,4,Construct terminal node rtree,3,0.000351694
+nvdla,csr,4,Shape reduction on M4,3,0.0146348
+nvdla,csr,4,Convert shapes to polygons shapes on M4,3,0.015459500000000001
+nvdla,csr,4,Shape reduction on M5,3,0.00927179
+nvdla,csr,4,Convert shapes to polygons shapes on M5,3,0.009289170000000001
+nvdla,csr,4,Shape reduction on M6,3,0.0035840900000000003
+nvdla,csr,4,Convert shapes to polygons shapes on M6,3,0.00359549
+nvdla,csr,4,Shape generation,3,0.007645900000000001
+nvdla,csr,4,Sorting shapes,3,0.00029915499999999995
+nvdla,csr,4,Generate shapes,3,0.0647881
+nvdla,csr,4,Generate cut nodes and connections,3,0.011828900000000002
+nvdla,csr,4,Generate top layer filler nodes,3,0.0051087400000000005
+nvdla,csr,4,Sorting nodes,3,0.0045216300000000004
+nvdla,csr,4,Build node -> connection mapping,3,0.04602721
+nvdla,csr,4,Remove nodes on M4,3,0.00583294
+nvdla,csr,4,Remove nodes on M5,3,0.00408121
+nvdla,csr,4,Remove nodes on M6,3,0.012034679999999999
+nvdla,csr,4,Cleanup overlapping nodes,3,0.0127494
+nvdla,csr,4,Perform merges,3,0.043466700000000004
+nvdla,csr,4,Merging nodes,3,0.07905419999999999
+nvdla,csr,4,Cleanup nodes,3,0.102634
+nvdla,csr,4,Cleanup invalid connections,3,0.000578248
+nvdla,csr,4,Cleanup duplicate connections,3,0.05068813999999999
+nvdla,csr,4,Cleanup connections,3,0.0574315
+nvdla,csr,4,Connect nodes,3,0.0071971299999999995
+nvdla,csr,4,Sorting connections,3,0.022092
+nvdla,csr,4,Construct,3,0.275505
+nvdla,csr,4,Check open,3,0.061183999999999995
+nvdla,csr,4,Check short,3,8.08e-07
+nvdla,csr,4,Check,3,0.0612122
+nvdla,csr,4,Generate source nodes from bterms,3,0.024738
+nvdla,csr,4,Generate source nodes,3,0.024767
+nvdla,csr,4,Generate conductance map,3,0.0762219
+nvdla,csr,4,Build node/connection mapping,3,0.0457842
+nvdla,csr,4,Generate instance node map,3,3.322399999999999e-05
+nvdla,csr,4,Power calculation,3,0.065733
+nvdla,csr,4,Build node/current map,3,0.0659024
+nvdla,csr,4,Build G and J,3,0.138327
+nvdla,csr,4,Solve,3,0.629675
+nvdla,csr,4,EM solution,3,0.0958214
+nvdla,projected,4,Generate shapes from SWire,3,0.0228465
+nvdla,projected,4,Generate shapes from ITerms,3,0.00280781
+nvdla,projected,4,Generate shapes from BTerms,3,5.219899999999999e-05
+nvdla,projected,4,Construct terminal node rtree,3,0.000355329
+nvdla,projected,4,Shape reduction on M4,3,0.014631600000000002
+nvdla,projected,4,Convert shapes to polygons shapes on M4,3,0.0154712
+nvdla,projected,4,Shape reduction on M5,3,0.009133210000000001
+nvdla,projected,4,Convert shapes to polygons shapes on M5,3,0.00914821
+nvdla,projected,4,Shape reduction on M6,3,0.00359482
+nvdla,projected,4,Convert shapes to polygons shapes on M6,3,0.0036075200000000003
+nvdla,projected,4,Shape generation,3,0.0076000500000000006
+nvdla,projected,4,Sorting shapes,3,0.00030156
+nvdla,projected,4,Generate shapes,3,0.0645655
+nvdla,projected,4,Generate cut nodes and connections,3,0.0119127
+nvdla,projected,4,Generate top layer filler nodes,3,0.00507236
+nvdla,projected,4,Sorting nodes,3,0.00459835
+nvdla,projected,4,Build node -> connection mapping,3,0.04463984
+nvdla,projected,4,Remove nodes on M4,3,0.005786609999999999
+nvdla,projected,4,Remove nodes on M5,3,0.00404027
+nvdla,projected,4,Remove nodes on M6,3,0.01179742
+nvdla,projected,4,Cleanup overlapping nodes,3,0.012773099999999999
+nvdla,projected,4,Perform merges,3,0.0437639
+nvdla,projected,4,Merging nodes,3,0.0781183
+nvdla,projected,4,Cleanup nodes,3,0.10198
+nvdla,projected,4,Cleanup invalid connections,3,0.0005761189999999999
+nvdla,projected,4,Cleanup duplicate connections,3,0.051230670000000006
+nvdla,projected,4,Cleanup connections,3,0.05758933
+nvdla,projected,4,Connect nodes,3,0.0071959400000000005
+nvdla,projected,4,Sorting connections,3,0.021916699999999997
+nvdla,projected,4,Construct,3,0.274403
+nvdla,projected,4,Check open,3,0.0599638
+nvdla,projected,4,Check short,3,7.890000000000001e-07
+nvdla,projected,4,Check,3,0.0599885
+nvdla,projected,4,Generate source nodes from bterms,3,0.025205400000000003
+nvdla,projected,4,Generate source nodes,3,0.025233000000000002
+nvdla,projected,4,Generate conductance map,3,0.0780217
+nvdla,projected,4,Build node/connection mapping,3,0.046086100000000005
+nvdla,projected,4,Generate instance node map,3,3.0147999999999997e-05
+nvdla,projected,4,Power calculation,3,0.0648373
+nvdla,projected,4,Build node/current map,3,0.06499490000000001
+nvdla,projected,4,Build G and J,3,0.149384
+nvdla,projected,4,Solve,3,0.642192
+nvdla,projected,4,EM solution,3,0.0986673
+nvdla,adaptive,4,Generate shapes from SWire,3,0.0228948
+nvdla,adaptive,4,Generate shapes from ITerms,3,0.00281436
+nvdla,adaptive,4,Generate shapes from BTerms,3,5.085799999999999e-05
+nvdla,adaptive,4,Construct terminal node rtree,3,0.000351798
+nvdla,adaptive,4,Shape reduction on M4,3,0.0148818
+nvdla,adaptive,4,Convert shapes to polygons shapes on M4,3,0.015709
+nvdla,adaptive,4,Shape reduction on M5,3,0.00936012
+nvdla,adaptive,4,Convert shapes to polygons shapes on M5,3,0.009376830000000001
+nvdla,adaptive,4,Shape reduction on M6,3,0.0035919500000000004
+nvdla,adaptive,4,Convert shapes to polygons shapes on M6,3,0.0036041
+nvdla,adaptive,4,Shape generation,3,0.00758872
+nvdla,adaptive,4,Sorting shapes,3,0.000298601
+nvdla,adaptive,4,Generate shapes,3,0.06498820000000001
+nvdla,adaptive,4,Generate cut nodes and connections,3,0.0118423
+nvdla,adaptive,4,Generate top layer filler nodes,3,0.0050424300000000005
+nvdla,adaptive,4,Sorting nodes,3,0.00452832
+nvdla,adaptive,4,Build node -> connection mapping,3,0.04450092
+nvdla,adaptive,4,Remove nodes on M4,3,0.00587527
+nvdla,adaptive,4,Remove nodes on M5,3,0.00400741
+nvdla,adaptive,4,Remove nodes on M6,3,0.011972670000000001
+nvdla,adaptive,4,Cleanup overlapping nodes,3,0.0127221
+nvdla,adaptive,4,Perform merges,3,0.0434167
+nvdla,adaptive,4,Merging nodes,3,0.07764109999999999
+nvdla,adaptive,4,Cleanup nodes,3,0.10129300000000001
+nvdla,adaptive,4,Cleanup invalid connections,3,0.000566511
+nvdla,adaptive,4,Cleanup duplicate connections,3,0.050631119999999995
+nvdla,adaptive,4,Cleanup connections,3,0.0571294
+nvdla,adaptive,4,Connect nodes,3,0.007125650000000001
+nvdla,adaptive,4,Sorting connections,3,0.0224056
+nvdla,adaptive,4,Construct,3,0.27424200000000004
+nvdla,adaptive,4,Check open,3,0.059865
+nvdla,adaptive,4,Check short,3,8.15e-07
+nvdla,adaptive,4,Check,3,0.0598856
+nvdla,adaptive,4,Generate source nodes from bterms,3,0.0249043
+nvdla,adaptive,4,Generate source nodes,3,0.0249255
+nvdla,adaptive,4,Generate conductance map,3,0.0763591
+nvdla,adaptive,4,Build node/connection mapping,3,0.0458005
+nvdla,adaptive,4,Generate instance node map,3,3.2893e-05
+nvdla,adaptive,4,Power calculation,3,0.067626
+nvdla,adaptive,4,Build node/current map,3,0.0677981
+nvdla,adaptive,4,Build G and J,3,0.14473
+nvdla,adaptive,4,Solve,3,0.64467
+nvdla,adaptive,4,EM solution,3,0.09608280000000001
+nvdla,direct-cert,4,Generate shapes from SWire,3,0.0228704
+nvdla,direct-cert,4,Generate shapes from ITerms,3,0.00289272
+nvdla,direct-cert,4,Generate shapes from BTerms,3,5.1113e-05
+nvdla,direct-cert,4,Construct terminal node rtree,3,0.00035333999999999995
+nvdla,direct-cert,4,Shape reduction on M4,3,0.014254200000000002
+nvdla,direct-cert,4,Convert shapes to polygons shapes on M4,3,0.0150763
+nvdla,direct-cert,4,Shape reduction on M5,3,0.00888935
+nvdla,direct-cert,4,Convert shapes to polygons shapes on M5,3,0.00890414
+nvdla,direct-cert,4,Shape reduction on M6,3,0.0034977100000000002
+nvdla,direct-cert,4,Convert shapes to polygons shapes on M6,3,0.00350901
+nvdla,direct-cert,4,Shape generation,3,0.00760412
+nvdla,direct-cert,4,Sorting shapes,3,0.000305781
+nvdla,direct-cert,4,Generate shapes,3,0.0639535
+nvdla,direct-cert,4,Generate cut nodes and connections,3,0.0117021
+nvdla,direct-cert,4,Generate top layer filler nodes,3,0.00503412
+nvdla,direct-cert,4,Sorting nodes,3,0.00460051
+nvdla,direct-cert,4,Build node -> connection mapping,3,0.044500340000000006
+nvdla,direct-cert,4,Remove nodes on M4,3,0.00525667
+nvdla,direct-cert,4,Remove nodes on M5,3,0.0033036399999999996
+nvdla,direct-cert,4,Remove nodes on M6,3,0.01054072
+nvdla,direct-cert,4,Cleanup overlapping nodes,3,0.0127205
+nvdla,direct-cert,4,Build node -> shape count,3,0.023754
+nvdla,direct-cert,4,Perform merges,3,0.0627798
+nvdla,direct-cert,4,Merging nodes,3,0.09971
+nvdla,direct-cert,4,Cleanup nodes,3,0.123533
+nvdla,direct-cert,4,Cleanup invalid connections,3,0.000586938
+nvdla,direct-cert,4,Cleanup duplicate connections,3,0.050173270000000006
+nvdla,direct-cert,4,Cleanup connections,3,0.05591103
+nvdla,direct-cert,4,Connect nodes,3,0.025007500000000002
+nvdla,direct-cert,4,Sorting connections,3,0.0222836
+nvdla,direct-cert,4,Construct,3,0.314698
+nvdla,direct-cert,4,Check open,3,0.0599023
+nvdla,direct-cert,4,Check short,3,7.140000000000001e-07
+nvdla,direct-cert,4,Check,3,0.0599216
+nvdla,direct-cert,4,Generate source nodes from bterms,3,0.0250233
+nvdla,direct-cert,4,Generate source nodes,3,0.0250409
+nvdla,direct-cert,4,Generate conductance map,3,0.07464900000000001
+nvdla,direct-cert,4,Build node/connection mapping,3,0.0455257
+nvdla,direct-cert,4,Generate instance node map,3,2.9132e-05
+nvdla,direct-cert,4,Power calculation,3,0.0676076
+nvdla,direct-cert,4,Build node/current map,3,0.0677619
+nvdla,direct-cert,4,Build G and J,3,0.138497
+nvdla,direct-cert,4,Solve,3,0.618044
+nvdla,direct-cert,4,EM solution,3,0.0944236
+nvdla,stateless-cert,4,Generate shapes from SWire,3,0.0226985
+nvdla,stateless-cert,4,Generate shapes from ITerms,3,0.00285785
+nvdla,stateless-cert,4,Generate shapes from BTerms,3,5.1865e-05
+nvdla,stateless-cert,4,Construct terminal node rtree,3,0.000356786
+nvdla,stateless-cert,4,Shape reduction on M4,3,0.0143611
+nvdla,stateless-cert,4,Convert shapes to polygons shapes on M4,3,0.015191000000000001
+nvdla,stateless-cert,4,Shape reduction on M5,3,0.00892359
+nvdla,stateless-cert,4,Convert shapes to polygons shapes on M5,3,0.008938789999999999
+nvdla,stateless-cert,4,Shape reduction on M6,3,0.0035102600000000003
+nvdla,stateless-cert,4,Convert shapes to polygons shapes on M6,3,0.00352047
+nvdla,stateless-cert,4,Shape generation,3,0.0075426
+nvdla,stateless-cert,4,Sorting shapes,3,0.00030567899999999994
+nvdla,stateless-cert,4,Generate shapes,3,0.0637048
+nvdla,stateless-cert,4,Generate cut nodes and connections,3,0.011683500000000001
+nvdla,stateless-cert,4,Generate top layer filler nodes,3,0.005035230000000001
+nvdla,stateless-cert,4,Sorting nodes,3,0.00462353
+nvdla,stateless-cert,4,Build node -> connection mapping,3,0.04469489
+nvdla,stateless-cert,4,Remove nodes on M4,3,0.00533601
+nvdla,stateless-cert,4,Remove nodes on M5,3,0.00332244
+nvdla,stateless-cert,4,Remove nodes on M6,3,0.01208729
+nvdla,stateless-cert,4,Cleanup overlapping nodes,3,0.012876799999999999
+nvdla,stateless-cert,4,Perform merges,3,0.054371800000000005
+nvdla,stateless-cert,4,Merging nodes,3,0.0842295
+nvdla,stateless-cert,4,Cleanup nodes,3,0.107851
+nvdla,stateless-cert,4,Cleanup invalid connections,3,0.0005912049999999999
+nvdla,stateless-cert,4,Cleanup duplicate connections,3,0.050752939999999996
+nvdla,stateless-cert,4,Cleanup connections,3,0.056623389999999996
+nvdla,stateless-cert,4,Connect nodes,3,0.0201634
+nvdla,stateless-cert,4,Sorting connections,3,0.021892599999999998
+nvdla,stateless-cert,4,Construct,3,0.29159300000000005
+nvdla,stateless-cert,4,Check open,3,0.0601707
+nvdla,stateless-cert,4,Check short,3,7.22e-07
+nvdla,stateless-cert,4,Check,3,0.06019
+nvdla,stateless-cert,4,Generate source nodes from bterms,3,0.025040500000000004
+nvdla,stateless-cert,4,Generate source nodes,3,0.0250592
+nvdla,stateless-cert,4,Generate conductance map,3,0.0763476
+nvdla,stateless-cert,4,Build node/connection mapping,3,0.0452421
+nvdla,stateless-cert,4,Generate instance node map,3,2.7202e-05
+nvdla,stateless-cert,4,Power calculation,3,0.0661601
+nvdla,stateless-cert,4,Build node/current map,3,0.0663039
+nvdla,stateless-cert,4,Build G and J,3,0.135951
+nvdla,stateless-cert,4,Solve,3,0.622691
+nvdla,stateless-cert,4,EM solution,3,0.0953327
+nvdla,csr-cert,4,Generate shapes from SWire,3,0.022846900000000003
+nvdla,csr-cert,4,Generate shapes from ITerms,3,0.00285932
+nvdla,csr-cert,4,Generate shapes from BTerms,3,5.2177e-05
+nvdla,csr-cert,4,Construct terminal node rtree,3,0.00035167799999999996
+nvdla,csr-cert,4,Shape reduction on M4,3,0.014351200000000001
+nvdla,csr-cert,4,Convert shapes to polygons shapes on M4,3,0.015178200000000001
+nvdla,csr-cert,4,Shape reduction on M5,3,0.008905950000000001
+nvdla,csr-cert,4,Convert shapes to polygons shapes on M5,3,0.00892113
+nvdla,csr-cert,4,Shape reduction on M6,3,0.00348539
+nvdla,csr-cert,4,Convert shapes to polygons shapes on M6,3,0.00349651
+nvdla,csr-cert,4,Shape generation,3,0.00754518
+nvdla,csr-cert,4,Sorting shapes,3,0.00030198899999999996
+nvdla,csr-cert,4,Generate shapes,3,0.06383760000000001
+nvdla,csr-cert,4,Generate cut nodes and connections,3,0.0118531
+nvdla,csr-cert,4,Generate top layer filler nodes,3,0.005102789999999999
+nvdla,csr-cert,4,Sorting nodes,3,0.00453892
+nvdla,csr-cert,4,Build node -> connection mapping,3,0.04513413000000001
+nvdla,csr-cert,4,Remove nodes on M4,3,0.00588253
+nvdla,csr-cert,4,Remove nodes on M5,3,0.00401789
+nvdla,csr-cert,4,Remove nodes on M6,3,0.012301989999999999
+nvdla,csr-cert,4,Cleanup overlapping nodes,3,0.013087999999999999
+nvdla,csr-cert,4,Perform merges,3,0.040846
+nvdla,csr-cert,4,Merging nodes,3,0.075565
+nvdla,csr-cert,4,Cleanup nodes,3,0.102273
+nvdla,csr-cert,4,Cleanup invalid connections,3,0.0005750989999999999
+nvdla,csr-cert,4,Cleanup duplicate connections,3,0.049840260000000004
+nvdla,csr-cert,4,Cleanup connections,3,0.05488141
+nvdla,csr-cert,4,Connect nodes,3,0.0073351300000000005
+nvdla,csr-cert,4,Sorting connections,3,0.021965600000000002
+nvdla,csr-cert,4,Construct,3,0.275428
+nvdla,csr-cert,4,Check open,3,0.059935
+nvdla,csr-cert,4,Check short,3,7.67e-07
+nvdla,csr-cert,4,Check,3,0.059954600000000004
+nvdla,csr-cert,4,Generate source nodes from bterms,3,0.0249499
+nvdla,csr-cert,4,Generate source nodes,3,0.024969
+nvdla,csr-cert,4,Generate conductance map,3,0.0761685
+nvdla,csr-cert,4,Build node/connection mapping,3,0.044928800000000005
+nvdla,csr-cert,4,Generate instance node map,3,3.3179e-05
+nvdla,csr-cert,4,Power calculation,3,0.0729408
+nvdla,csr-cert,4,Build node/current map,3,0.07309910000000001
+nvdla,csr-cert,4,Build G and J,3,0.135816
+nvdla,csr-cert,4,Solve,3,0.635664
+nvdla,csr-cert,4,EM solution,3,0.0958296
+nvdla,flatline-cert,4,Generate shapes from SWire,3,0.0227254
+nvdla,flatline-cert,4,Generate shapes from ITerms,3,0.00285942
+nvdla,flatline-cert,4,Generate shapes from BTerms,3,5.3328e-05
+nvdla,flatline-cert,4,Construct terminal node rtree,3,0.000357092
+nvdla,flatline-cert,4,Shape reduction on M4,3,0.0143535
+nvdla,flatline-cert,4,Convert shapes to polygons shapes on M4,3,0.0151909
+nvdla,flatline-cert,4,Shape reduction on M5,3,0.008895730000000001
+nvdla,flatline-cert,4,Convert shapes to polygons shapes on M5,3,0.00891066
+nvdla,flatline-cert,4,Shape reduction on M6,3,0.0035187499999999997
+nvdla,flatline-cert,4,Convert shapes to polygons shapes on M6,3,0.0035310800000000002
+nvdla,flatline-cert,4,Shape generation,3,0.00765712
+nvdla,flatline-cert,4,Sorting shapes,3,0.00031039100000000003
+nvdla,flatline-cert,4,Generate shapes,3,0.0637182
+nvdla,flatline-cert,4,Generate cut nodes and connections,3,0.011776300000000002
+nvdla,flatline-cert,4,Generate top layer filler nodes,3,0.0050530900000000005
+nvdla,flatline-cert,4,Sorting nodes,3,0.00453948
+nvdla,flatline-cert,4,Build node -> connection mapping,3,0.04465656
+nvdla,flatline-cert,4,Remove nodes on M4,3,0.005071760000000001
+nvdla,flatline-cert,4,Remove nodes on M5,3,0.0032744000000000002
+nvdla,flatline-cert,4,Remove nodes on M6,3,0.01034252
+nvdla,flatline-cert,4,Cleanup overlapping nodes,3,0.0126533
+nvdla,flatline-cert,4,Build shared incidence,3,0.0309043
+nvdla,flatline-cert,4,Perform merges,3,0.0415099
+nvdla,flatline-cert,4,Merging nodes,3,0.08871040000000001
+nvdla,flatline-cert,4,Cleanup nodes,3,0.112691
+nvdla,flatline-cert,4,Cleanup invalid connections,3,0.000580376
+nvdla,flatline-cert,4,Cleanup duplicate connections,3,0.04731657
+nvdla,flatline-cert,4,Cleanup connections,3,0.05299811
+nvdla,flatline-cert,4,Connect nodes,3,0.0085916
+nvdla,flatline-cert,4,Sorting connections,3,0.0218837
+nvdla,flatline-cert,4,Construct,3,0.28269900000000003
+nvdla,flatline-cert,4,Check open,3,0.0601548
+nvdla,flatline-cert,4,Check short,3,8.08e-07
+nvdla,flatline-cert,4,Check,3,0.0601833
+nvdla,flatline-cert,4,Generate source nodes from bterms,3,0.0253629
+nvdla,flatline-cert,4,Generate source nodes,3,0.025380299999999998
+nvdla,flatline-cert,4,Generate conductance map,3,0.0776401
+nvdla,flatline-cert,4,Build node/connection mapping,3,0.0454105
+nvdla,flatline-cert,4,Generate instance node map,3,3.1664999999999996e-05
+nvdla,flatline-cert,4,Power calculation,3,0.06661
+nvdla,flatline-cert,4,Build node/current map,3,0.066761
+nvdla,flatline-cert,4,Build G and J,3,0.13893
+nvdla,flatline-cert,4,Solve,3,0.639105
+nvdla,flatline-cert,4,EM solution,3,0.0958095
+nvdla,projected-cert,4,Generate shapes from SWire,3,0.023584800000000003
+nvdla,projected-cert,4,Generate shapes from ITerms,3,0.00288624
+nvdla,projected-cert,4,Generate shapes from BTerms,3,5.2255999999999996e-05
+nvdla,projected-cert,4,Construct terminal node rtree,3,0.000349656
+nvdla,projected-cert,4,Shape reduction on M4,3,0.0143364
+nvdla,projected-cert,4,Convert shapes to polygons shapes on M4,3,0.0151651
+nvdla,projected-cert,4,Shape reduction on M5,3,0.008852180000000001
+nvdla,projected-cert,4,Convert shapes to polygons shapes on M5,3,0.00886695
+nvdla,projected-cert,4,Shape reduction on M6,3,0.0035380900000000002
+nvdla,projected-cert,4,Convert shapes to polygons shapes on M6,3,0.00355067
+nvdla,projected-cert,4,Shape generation,3,0.00753785
+nvdla,projected-cert,4,Sorting shapes,3,0.00030314499999999994
+nvdla,projected-cert,4,Generate shapes,3,0.0646051
+nvdla,projected-cert,4,Generate cut nodes and connections,3,0.0117816
+nvdla,projected-cert,4,Generate top layer filler nodes,3,0.004983120000000001
+nvdla,projected-cert,4,Sorting nodes,3,0.00465903
+nvdla,projected-cert,4,Build node -> connection mapping,3,0.044761630000000004
+nvdla,projected-cert,4,Remove nodes on M4,3,0.00579275
+nvdla,projected-cert,4,Remove nodes on M5,3,0.00395943
+nvdla,projected-cert,4,Remove nodes on M6,3,0.01184291
+nvdla,projected-cert,4,Cleanup overlapping nodes,3,0.0125777
+nvdla,projected-cert,4,Perform merges,3,0.0405509
+nvdla,projected-cert,4,Merging nodes,3,0.074738
+nvdla,projected-cert,4,Cleanup nodes,3,0.0985757
+nvdla,projected-cert,4,Cleanup invalid connections,3,0.000563809
+nvdla,projected-cert,4,Cleanup duplicate connections,3,0.048985320000000006
+nvdla,projected-cert,4,Cleanup connections,3,0.05384692
+nvdla,projected-cert,4,Connect nodes,3,0.00740151
+nvdla,projected-cert,4,Sorting connections,3,0.02144546
+nvdla,projected-cert,4,Construct,3,0.270681
+nvdla,projected-cert,4,Check open,3,0.0602315
+nvdla,projected-cert,4,Check short,3,8.32e-07
+nvdla,projected-cert,4,Check,3,0.0602523
+nvdla,projected-cert,4,Generate source nodes from bterms,3,0.0253944
+nvdla,projected-cert,4,Generate source nodes,3,0.0254127
+nvdla,projected-cert,4,Generate conductance map,3,0.0764676
+nvdla,projected-cert,4,Build node/connection mapping,3,0.04491320000000001
+nvdla,projected-cert,4,Generate instance node map,3,2.7335999999999997e-05
+nvdla,projected-cert,4,Power calculation,3,0.0651106
+nvdla,projected-cert,4,Build node/current map,3,0.0652657
+nvdla,projected-cert,4,Build G and J,3,0.13728
+nvdla,projected-cert,4,Solve,3,0.62063
+nvdla,projected-cert,4,EM solution,3,0.0957209
+group,stock,4,Generate shapes from SWire,3,0.047730600000000005
+group,stock,4,Generate shapes from ITerms,3,0.0028759000000000002
+group,stock,4,Generate shapes from BTerms,3,5.9264999999999996e-05
+group,stock,4,Construct terminal node rtree,3,0.000402818
+group,stock,4,Shape reduction on metal4,3,0.026435
+group,stock,4,Convert shapes to polygons shapes on metal4,3,0.0273516
+group,stock,4,Shape reduction on metal5,3,0.0279313
+group,stock,4,Convert shapes to polygons shapes on metal5,3,0.0279525
+group,stock,4,Shape reduction on metal6,3,0.00459838
+group,stock,4,Convert shapes to polygons shapes on metal6,3,0.00461445
+group,stock,4,Shape generation,3,0.00736296
+group,stock,4,Sorting shapes,3,0.000215974
+group,stock,4,Generate shapes,3,0.12242
+group,stock,4,Generate cut nodes and connections,3,0.0229326
+group,stock,4,Generate top layer filler nodes,3,0.009039720000000001
+group,stock,4,Sorting nodes,3,0.009132300000000001
+group,stock,4,Build node -> connection mapping,3,0.08273620000000001
+group,stock,4,Remove nodes on metal4,3,0.00805788
+group,stock,4,Remove nodes on metal6,3,0.018424470000000002
+group,stock,4,Cleanup overlapping nodes,3,0.016508400000000003
+group,stock,4,Build node -> shape count,3,0.0400131
+group,stock,4,Perform merges,3,0.15089
+group,stock,4,Remove nodes on metal5,3,0.0037774700000000002
+group,stock,4,Merging nodes,3,0.214813
+group,stock,4,Cleanup nodes,3,0.25371
+group,stock,4,Cleanup invalid connections,3,0.0011350969999999998
+group,stock,4,Cleanup duplicate connections,3,0.07838470000000002
+group,stock,4,Cleanup connections,3,0.0902356
+group,stock,4,Connect nodes,3,0.26359699999999997
+group,stock,4,Sorting connections,3,0.042529700000000004
+group,stock,4,Construct,3,0.8151430000000001
+group,stock,4,Check open,3,0.117675
+group,stock,4,Check short,3,8.77e-07
+group,stock,4,Check,3,0.11770699999999999
+group,stock,4,Generate source nodes from bterms,3,0.041473100000000006
+group,stock,4,Generate source nodes,3,0.041503200000000004
+group,stock,4,Generate conductance map,3,0.1631391
+group,stock,4,Build node/connection mapping,3,0.0816445
+group,stock,4,Generate instance node map,3,8.9962e-05
+group,stock,4,Power calculation,3,0.191018
+group,stock,4,Build node/current map,3,0.19137600000000002
+group,stock,4,Build G and J,3,0.23181100000000002
+group,stock,4,Solve,3,1.28418
+group,stock,4,EM solution,3,0.195654
+group,direct,4,Generate shapes from SWire,3,0.0460126
+group,direct,4,Generate shapes from ITerms,3,0.0028274
+group,direct,4,Generate shapes from BTerms,3,5.3834e-05
+group,direct,4,Construct terminal node rtree,3,0.00039421199999999996
+group,direct,4,Shape reduction on metal4,3,0.026471
+group,direct,4,Convert shapes to polygons shapes on metal4,3,0.0273984
+group,direct,4,Shape reduction on metal5,3,0.027843800000000002
+group,direct,4,Convert shapes to polygons shapes on metal5,3,0.0278744
+group,direct,4,Shape reduction on metal6,3,0.00464374
+group,direct,4,Convert shapes to polygons shapes on metal6,3,0.00466089
+group,direct,4,Shape generation,3,0.00725602
+group,direct,4,Sorting shapes,3,0.000213002
+group,direct,4,Generate shapes,3,0.12039
+group,direct,4,Generate cut nodes and connections,3,0.022756000000000002
+group,direct,4,Generate top layer filler nodes,3,0.00911548
+group,direct,4,Sorting nodes,3,0.0090814
+group,direct,4,Build node -> connection mapping,3,0.081894
+group,direct,4,Remove nodes on metal4,3,0.00805129
+group,direct,4,Remove nodes on metal6,3,0.017941600000000002
+group,direct,4,Cleanup overlapping nodes,3,0.0162199
+group,direct,4,Build node -> shape count,3,0.0395471
+group,direct,4,Perform merges,3,0.122796
+group,direct,4,Remove nodes on metal5,3,0.0036787800000000004
+group,direct,4,Merging nodes,3,0.18548599999999998
+group,direct,4,Cleanup nodes,3,0.22388
+group,direct,4,Cleanup invalid connections,3,0.001086501
+group,direct,4,Cleanup duplicate connections,3,0.0777545
+group,direct,4,Cleanup connections,3,0.08977950000000001
+group,direct,4,Connect nodes,3,0.046218800000000004
+group,direct,4,Sorting connections,3,0.0395655
+group,direct,4,Construct,3,0.561154
+group,direct,4,Check open,3,0.115199
+group,direct,4,Check short,3,8.12e-07
+group,direct,4,Check,3,0.115225
+group,direct,4,Generate source nodes from bterms,3,0.040837200000000004
+group,direct,4,Generate source nodes,3,0.0408568
+group,direct,4,Generate conductance map,3,0.16264889999999999
+group,direct,4,Build node/connection mapping,3,0.0816137
+group,direct,4,Generate instance node map,3,9.020999999999999e-05
+group,direct,4,Power calculation,3,0.191536
+group,direct,4,Build node/current map,3,0.191892
+group,direct,4,Build G and J,3,0.236546
+group,direct,4,Solve,3,1.27968
+group,direct,4,EM solution,3,0.195309
+group,stateless,4,Generate shapes from SWire,3,0.0462732
+group,stateless,4,Generate shapes from ITerms,3,0.0028660800000000005
+group,stateless,4,Generate shapes from BTerms,3,5.3463e-05
+group,stateless,4,Construct terminal node rtree,3,0.000393723
+group,stateless,4,Shape reduction on metal4,3,0.0264951
+group,stateless,4,Convert shapes to polygons shapes on metal4,3,0.027415500000000002
+group,stateless,4,Shape reduction on metal5,3,0.0278381
+group,stateless,4,Convert shapes to polygons shapes on metal5,3,0.027859400000000003
+group,stateless,4,Shape reduction on metal6,3,0.00467402
+group,stateless,4,Convert shapes to polygons shapes on metal6,3,0.0046901700000000004
+group,stateless,4,Shape generation,3,0.0073135100000000005
+group,stateless,4,Sorting shapes,3,0.000213937
+group,stateless,4,Generate shapes,3,0.12074700000000001
+group,stateless,4,Generate cut nodes and connections,3,0.0227754
+group,stateless,4,Generate top layer filler nodes,3,0.009203659999999999
+group,stateless,4,Sorting nodes,3,0.0090107
+group,stateless,4,Build node -> connection mapping,3,0.0816059
+group,stateless,4,Remove nodes on metal4,3,0.00824028
+group,stateless,4,Remove nodes on metal6,3,0.020365590000000003
+group,stateless,4,Cleanup overlapping nodes,3,0.0164118
+group,stateless,4,Perform merges,3,0.110076
+group,stateless,4,Remove nodes on metal5,3,0.00446171
+group,stateless,4,Merging nodes,3,0.164614
+group,stateless,4,Cleanup nodes,3,0.20321799999999998
+group,stateless,4,Cleanup invalid connections,3,0.000998157
+group,stateless,4,Cleanup duplicate connections,3,0.0784314
+group,stateless,4,Cleanup connections,3,0.0895664
+group,stateless,4,Connect nodes,3,0.045928800000000006
+group,stateless,4,Sorting connections,3,0.0381955
+group,stateless,4,Construct,3,0.5370990000000001
+group,stateless,4,Check open,3,0.115857
+group,stateless,4,Check short,3,7.74e-07
+group,stateless,4,Check,3,0.11588
+group,stateless,4,Generate source nodes from bterms,3,0.0409003
+group,stateless,4,Generate source nodes,3,0.0409204
+group,stateless,4,Generate conductance map,3,0.16301880000000002
+group,stateless,4,Build node/connection mapping,3,0.0797042
+group,stateless,4,Generate instance node map,3,7.9515e-05
+group,stateless,4,Power calculation,3,0.19020900000000002
+group,stateless,4,Build node/current map,3,0.190553
+group,stateless,4,Build G and J,3,0.24051499999999998
+group,stateless,4,Solve,3,1.28385
+group,stateless,4,EM solution,3,0.19666
+group,shared,4,Generate shapes from SWire,3,0.0462486
+group,shared,4,Generate shapes from ITerms,3,0.00283798
+group,shared,4,Generate shapes from BTerms,3,5.441199999999999e-05
+group,shared,4,Construct terminal node rtree,3,0.000400931
+group,shared,4,Shape reduction on metal4,3,0.0265119
+group,shared,4,Convert shapes to polygons shapes on metal4,3,0.0274282
+group,shared,4,Shape reduction on metal5,3,0.027896300000000002
+group,shared,4,Convert shapes to polygons shapes on metal5,3,0.027917300000000003
+group,shared,4,Shape reduction on metal6,3,0.004613760000000001
+group,shared,4,Convert shapes to polygons shapes on metal6,3,0.004630250000000001
+group,shared,4,Shape generation,3,0.007288299999999999
+group,shared,4,Sorting shapes,3,0.000213644
+group,shared,4,Generate shapes,3,0.12092
+group,shared,4,Generate cut nodes and connections,3,0.0227489
+group,shared,4,Generate top layer filler nodes,3,0.009068099999999999
+group,shared,4,Sorting nodes,3,0.00901569
+group,shared,4,Build node -> connection mapping,3,0.09019440000000001
+group,shared,4,Remove nodes on metal4,3,0.008256220000000002
+group,shared,4,Remove nodes on metal6,3,0.01936778
+group,shared,4,Cleanup overlapping nodes,3,0.0162865
+group,shared,4,Build shared incidence,3,0.0734128
+group,shared,4,Perform merges,3,0.09677160000000001
+group,shared,4,Remove nodes on metal5,3,0.004192840000000001
+group,shared,4,Merging nodes,3,0.20599
+group,shared,4,Cleanup nodes,3,0.244627
+group,shared,4,Cleanup invalid connections,3,0.001225266
+group,shared,4,Cleanup duplicate connections,3,0.07445318000000001
+group,shared,4,Cleanup connections,3,0.08610213
+group,shared,4,Connect nodes,3,0.21556999999999998
+group,shared,4,Sorting connections,3,0.0433828
+group,shared,4,Construct,3,0.751267
+group,shared,4,Check open,3,0.127372
+group,shared,4,Check short,3,7.650000000000001e-07
+group,shared,4,Check,3,0.127396
+group,shared,4,Generate source nodes from bterms,3,0.0490413
+group,shared,4,Generate source nodes,3,0.0490625
+group,shared,4,Generate conductance map,3,0.1562634
+group,shared,4,Build node/connection mapping,3,0.08212900000000001
+group,shared,4,Generate instance node map,3,8.696299999999999e-05
+group,shared,4,Power calculation,3,0.191031
+group,shared,4,Build node/current map,3,0.191378
+group,shared,4,Build G and J,3,0.24059
+group,shared,4,Solve,3,1.32927
+group,shared,4,EM solution,3,0.197327
+group,flatline,4,Generate shapes from SWire,3,0.0463677
+group,flatline,4,Generate shapes from ITerms,3,0.00283605
+group,flatline,4,Generate shapes from BTerms,3,5.3247999999999996e-05
+group,flatline,4,Construct terminal node rtree,3,0.0003948
+group,flatline,4,Shape reduction on metal4,3,0.0264675
+group,flatline,4,Convert shapes to polygons shapes on metal4,3,0.027392
+group,flatline,4,Shape reduction on metal5,3,0.028006
+group,flatline,4,Convert shapes to polygons shapes on metal5,3,0.0280269
+group,flatline,4,Shape reduction on metal6,3,0.0046102
+group,flatline,4,Convert shapes to polygons shapes on metal6,3,0.00462698
+group,flatline,4,Shape generation,3,0.00727724
+group,flatline,4,Sorting shapes,3,0.000214769
+group,flatline,4,Generate shapes,3,0.120737
+group,flatline,4,Generate cut nodes and connections,3,0.022702200000000002
+group,flatline,4,Generate top layer filler nodes,3,0.00904449
+group,flatline,4,Sorting nodes,3,0.00893807
+group,flatline,4,Build node -> connection mapping,3,0.0852738
+group,flatline,4,Remove nodes on metal4,3,0.00814311
+group,flatline,4,Remove nodes on metal6,3,0.01831441
+group,flatline,4,Cleanup overlapping nodes,3,0.0163599
+group,flatline,4,Build shared incidence,3,0.0544294
+group,flatline,4,Perform merges,3,0.08615300000000001
+group,flatline,4,Remove nodes on metal5,3,0.0037554
+group,flatline,4,Merging nodes,3,0.17172
+group,flatline,4,Cleanup nodes,3,0.210695
+group,flatline,4,Cleanup invalid connections,3,0.001051919
+group,flatline,4,Cleanup duplicate connections,3,0.07681468
+group,flatline,4,Cleanup connections,3,0.0895291
+group,flatline,4,Connect nodes,3,0.018576799999999997
+group,flatline,4,Sorting connections,3,0.0393317
+group,flatline,4,Construct,3,0.5211509999999999
+group,flatline,4,Check open,3,0.123356
+group,flatline,4,Check short,3,9.370000000000001e-07
+group,flatline,4,Check,3,0.123387
+group,flatline,4,Generate source nodes from bterms,3,0.0417871
+group,flatline,4,Generate source nodes,3,0.0418088
+group,flatline,4,Generate conductance map,3,0.1645738
+group,flatline,4,Build node/connection mapping,3,0.08173730000000001
+group,flatline,4,Generate instance node map,3,9.0941e-05
+group,flatline,4,Power calculation,3,0.191083
+group,flatline,4,Build node/current map,3,0.191423
+group,flatline,4,Build G and J,3,0.23671
+group,flatline,4,Solve,3,1.28592
+group,flatline,4,EM solution,3,0.196364
+group,csr,4,Generate shapes from SWire,3,0.045996800000000004
+group,csr,4,Generate shapes from ITerms,3,0.00283532
+group,csr,4,Generate shapes from BTerms,3,5.3874e-05
+group,csr,4,Construct terminal node rtree,3,0.000394117
+group,csr,4,Shape reduction on metal4,3,0.0265476
+group,csr,4,Convert shapes to polygons shapes on metal4,3,0.0274619
+group,csr,4,Shape reduction on metal5,3,0.027892
+group,csr,4,Convert shapes to polygons shapes on metal5,3,0.027916200000000002
+group,csr,4,Shape reduction on metal6,3,0.00461769
+group,csr,4,Convert shapes to polygons shapes on metal6,3,0.0046338
+group,csr,4,Shape generation,3,0.00727674
+group,csr,4,Sorting shapes,3,0.000211395
+group,csr,4,Generate shapes,3,0.12046
+group,csr,4,Generate cut nodes and connections,3,0.022844100000000003
+group,csr,4,Generate top layer filler nodes,3,0.00905118
+group,csr,4,Sorting nodes,3,0.008987869999999998
+group,csr,4,Build node -> connection mapping,3,0.0825818
+group,csr,4,Remove nodes on metal4,3,0.01000448
+group,csr,4,Remove nodes on metal6,3,0.021193299999999998
+group,csr,4,Cleanup overlapping nodes,3,0.0164132
+group,csr,4,Perform merges,3,0.0847972
+group,csr,4,Remove nodes on metal5,3,0.0057144100000000005
+group,csr,4,Merging nodes,3,0.154536
+group,csr,4,Cleanup nodes,3,0.193174
+group,csr,4,Cleanup invalid connections,3,0.000985577
+group,csr,4,Cleanup duplicate connections,3,0.0774557
+group,csr,4,Cleanup connections,3,0.0890869
+group,csr,4,Connect nodes,3,0.0160842
+group,csr,4,Sorting connections,3,0.0387941
+group,csr,4,Construct,3,0.498528
+group,csr,4,Check open,3,0.118184
+group,csr,4,Check short,3,7.92e-07
+group,csr,4,Check,3,0.118211
+group,csr,4,Generate source nodes from bterms,3,0.0410709
+group,csr,4,Generate source nodes,3,0.0410919
+group,csr,4,Generate conductance map,3,0.1626274
+group,csr,4,Build node/connection mapping,3,0.0797702
+group,csr,4,Generate instance node map,3,8.5221e-05
+group,csr,4,Power calculation,3,0.191205
+group,csr,4,Build node/current map,3,0.191695
+group,csr,4,Build G and J,3,0.23849199999999998
+group,csr,4,Solve,3,1.26699
+group,csr,4,EM solution,3,0.19931700000000002
+group,projected,4,Generate shapes from SWire,3,0.045972700000000005
+group,projected,4,Generate shapes from ITerms,3,0.00283935
+group,projected,4,Generate shapes from BTerms,3,5.4023999999999996e-05
+group,projected,4,Construct terminal node rtree,3,0.000391632
+group,projected,4,Shape reduction on metal4,3,0.026603400000000003
+group,projected,4,Convert shapes to polygons shapes on metal4,3,0.0275309
+group,projected,4,Shape reduction on metal5,3,0.0280064
+group,projected,4,Convert shapes to polygons shapes on metal5,3,0.028027100000000003
+group,projected,4,Shape reduction on metal6,3,0.0046508700000000005
+group,projected,4,Convert shapes to polygons shapes on metal6,3,0.00466681
+group,projected,4,Shape generation,3,0.0073536
+group,projected,4,Sorting shapes,3,0.000211709
+group,projected,4,Generate shapes,3,0.120758
+group,projected,4,Generate cut nodes and connections,3,0.0227772
+group,projected,4,Generate top layer filler nodes,3,0.00902047
+group,projected,4,Sorting nodes,3,0.009044330000000001
+group,projected,4,Build node -> connection mapping,3,0.08194450000000002
+group,projected,4,Remove nodes on metal4,3,0.00994681
+group,projected,4,Remove nodes on metal6,3,0.02106847
+group,projected,4,Cleanup overlapping nodes,3,0.0163395
+group,projected,4,Perform merges,3,0.0848127
+group,projected,4,Remove nodes on metal5,3,0.00562834
+group,projected,4,Merging nodes,3,0.14866900000000002
+group,projected,4,Cleanup nodes,3,0.186827
+group,projected,4,Cleanup invalid connections,3,0.001024658
+group,projected,4,Cleanup duplicate connections,3,0.0765995
+group,projected,4,Cleanup connections,3,0.0881107
+group,projected,4,Connect nodes,3,0.0158866
+group,projected,4,Sorting connections,3,0.039227899999999996
+group,projected,4,Construct,3,0.492531
+group,projected,4,Check open,3,0.11525700000000001
+group,projected,4,Check short,3,8.35e-07
+group,projected,4,Check,3,0.11527899999999999
+group,projected,4,Generate source nodes from bterms,3,0.0410386
+group,projected,4,Generate source nodes,3,0.0410589
+group,projected,4,Generate conductance map,3,0.1631639
+group,projected,4,Build node/connection mapping,3,0.0806221
+group,projected,4,Generate instance node map,3,8.580899999999999e-05
+group,projected,4,Power calculation,3,0.189356
+group,projected,4,Build node/current map,3,0.190411
+group,projected,4,Build G and J,3,0.232492
+group,projected,4,Solve,3,1.25479
+group,projected,4,EM solution,3,0.199242
+group,adaptive,4,Generate shapes from SWire,3,0.0466798
+group,adaptive,4,Generate shapes from ITerms,3,0.00282999
+group,adaptive,4,Generate shapes from BTerms,3,5.5203999999999995e-05
+group,adaptive,4,Construct terminal node rtree,3,0.00039758999999999997
+group,adaptive,4,Shape reduction on metal4,3,0.0264626
+group,adaptive,4,Convert shapes to polygons shapes on metal4,3,0.027386800000000003
+group,adaptive,4,Shape reduction on metal5,3,0.0278981
+group,adaptive,4,Convert shapes to polygons shapes on metal5,3,0.027919100000000002
+group,adaptive,4,Shape reduction on metal6,3,0.00465964
+group,adaptive,4,Convert shapes to polygons shapes on metal6,3,0.00467582
+group,adaptive,4,Shape generation,3,0.00727965
+group,adaptive,4,Sorting shapes,3,0.00021191099999999998
+group,adaptive,4,Generate shapes,3,0.121097
+group,adaptive,4,Generate cut nodes and connections,3,0.022793800000000003
+group,adaptive,4,Generate top layer filler nodes,3,0.00902747
+group,adaptive,4,Sorting nodes,3,0.0089526
+group,adaptive,4,Build node -> connection mapping,3,0.0825168
+group,adaptive,4,Remove nodes on metal4,3,0.0099857
+group,adaptive,4,Remove nodes on metal6,3,0.021179089999999998
+group,adaptive,4,Cleanup overlapping nodes,3,0.0164327
+group,adaptive,4,Perform merges,3,0.0850368
+group,adaptive,4,Remove nodes on metal5,3,0.00564761
+group,adaptive,4,Merging nodes,3,0.154065
+group,adaptive,4,Cleanup nodes,3,0.192808
+group,adaptive,4,Cleanup invalid connections,3,0.001003369
+group,adaptive,4,Cleanup duplicate connections,3,0.0772939
+group,adaptive,4,Cleanup connections,3,0.0894533
+group,adaptive,4,Connect nodes,3,0.0157848
+group,adaptive,4,Sorting connections,3,0.03931
+group,adaptive,4,Construct,3,0.49994099999999997
+group,adaptive,4,Check open,3,0.11676
+group,adaptive,4,Check short,3,9.400000000000001e-07
+group,adaptive,4,Check,3,0.116787
+group,adaptive,4,Generate source nodes from bterms,3,0.040960500000000004
+group,adaptive,4,Generate source nodes,3,0.0409802
+group,adaptive,4,Generate conductance map,3,0.16461220000000001
+group,adaptive,4,Build node/connection mapping,3,0.0802267
+group,adaptive,4,Generate instance node map,3,8.5775e-05
+group,adaptive,4,Power calculation,3,0.191629
+group,adaptive,4,Build node/current map,3,0.19197
+group,adaptive,4,Build G and J,3,0.23761600000000002
+group,adaptive,4,Solve,3,1.28087
+group,adaptive,4,EM solution,3,0.199363
+group,direct-cert,4,Generate shapes from SWire,3,0.046520200000000005
+group,direct-cert,4,Generate shapes from ITerms,3,0.0028671000000000005
+group,direct-cert,4,Generate shapes from BTerms,3,5.2792999999999994e-05
+group,direct-cert,4,Construct terminal node rtree,3,0.00039101100000000003
+group,direct-cert,4,Shape reduction on metal4,3,0.0260551
+group,direct-cert,4,Convert shapes to polygons shapes on metal4,3,0.0269695
+group,direct-cert,4,Shape reduction on metal5,3,0.0271906
+group,direct-cert,4,Convert shapes to polygons shapes on metal5,3,0.0272112
+group,direct-cert,4,Shape reduction on metal6,3,0.00451556
+group,direct-cert,4,Convert shapes to polygons shapes on metal6,3,0.0045314199999999995
+group,direct-cert,4,Shape generation,3,0.00735115
+group,direct-cert,4,Sorting shapes,3,0.00021080199999999998
+group,direct-cert,4,Generate shapes,3,0.11998
+group,direct-cert,4,Generate cut nodes and connections,3,0.0224923
+group,direct-cert,4,Generate top layer filler nodes,3,0.00908499
+group,direct-cert,4,Sorting nodes,3,0.009419269999999999
+group,direct-cert,4,Build node -> connection mapping,3,0.08156749999999999
+group,direct-cert,4,Remove nodes on metal4,3,0.00801645
+group,direct-cert,4,Remove nodes on metal6,3,0.01820023
+group,direct-cert,4,Cleanup overlapping nodes,3,0.016302499999999998
+group,direct-cert,4,Build node -> shape count,3,0.0400266
+group,direct-cert,4,Perform merges,3,0.11712600000000001
+group,direct-cert,4,Remove nodes on metal5,3,0.00368205
+group,direct-cert,4,Merging nodes,3,0.18057900000000002
+group,direct-cert,4,Cleanup nodes,3,0.21732400000000002
+group,direct-cert,4,Cleanup invalid connections,3,0.000990051
+group,direct-cert,4,Cleanup duplicate connections,3,0.07638310000000001
+group,direct-cert,4,Cleanup connections,3,0.0876589
+group,direct-cert,4,Connect nodes,3,0.0463676
+group,direct-cert,4,Sorting connections,3,0.038506700000000005
+group,direct-cert,4,Construct,3,0.550597
+group,direct-cert,4,Check open,3,0.114543
+group,direct-cert,4,Check short,3,9.29e-07
+group,direct-cert,4,Check,3,0.11457200000000001
+group,direct-cert,4,Generate source nodes from bterms,3,0.0409701
+group,direct-cert,4,Generate source nodes,3,0.0409897
+group,direct-cert,4,Generate conductance map,3,0.1588371
+group,direct-cert,4,Build node/connection mapping,3,0.07923569999999999
+group,direct-cert,4,Generate instance node map,3,6.957599999999999e-05
+group,direct-cert,4,Power calculation,3,0.193089
+group,direct-cert,4,Build node/current map,3,0.193412
+group,direct-cert,4,Build G and J,3,0.224341
+group,direct-cert,4,Solve,3,1.27125
+group,direct-cert,4,EM solution,3,0.192052
+group,stateless-cert,4,Generate shapes from SWire,3,0.0463106
+group,stateless-cert,4,Generate shapes from ITerms,3,0.0028558900000000003
+group,stateless-cert,4,Generate shapes from BTerms,3,5.5088999999999994e-05
+group,stateless-cert,4,Construct terminal node rtree,3,0.00039904299999999997
+group,stateless-cert,4,Shape reduction on metal4,3,0.0260033
+group,stateless-cert,4,Convert shapes to polygons shapes on metal4,3,0.026909500000000003
+group,stateless-cert,4,Shape reduction on metal5,3,0.027382899999999998
+group,stateless-cert,4,Convert shapes to polygons shapes on metal5,3,0.027403300000000002
+group,stateless-cert,4,Shape reduction on metal6,3,0.00452243
+group,stateless-cert,4,Convert shapes to polygons shapes on metal6,3,0.004538090000000001
+group,stateless-cert,4,Shape generation,3,0.00741478
+group,stateless-cert,4,Sorting shapes,3,0.000210091
+group,stateless-cert,4,Generate shapes,3,0.119631
+group,stateless-cert,4,Generate cut nodes and connections,3,0.0225274
+group,stateless-cert,4,Generate top layer filler nodes,3,0.009090170000000002
+group,stateless-cert,4,Sorting nodes,3,0.00917625
+group,stateless-cert,4,Build node -> connection mapping,3,0.0817118
+group,stateless-cert,4,Remove nodes on metal4,3,0.008150000000000001
+group,stateless-cert,4,Remove nodes on metal6,3,0.02029071
+group,stateless-cert,4,Cleanup overlapping nodes,3,0.0165896
+group,stateless-cert,4,Perform merges,3,0.103706
+group,stateless-cert,4,Remove nodes on metal5,3,0.00440039
+group,stateless-cert,4,Merging nodes,3,0.15693500000000002
+group,stateless-cert,4,Cleanup nodes,3,0.19441999999999998
+group,stateless-cert,4,Cleanup invalid connections,3,0.000940497
+group,stateless-cert,4,Cleanup duplicate connections,3,0.0746476
+group,stateless-cert,4,Cleanup connections,3,0.08555
+group,stateless-cert,4,Connect nodes,3,0.0392522
+group,stateless-cert,4,Sorting connections,3,0.0369958
+group,stateless-cert,4,Construct,3,0.51816
+group,stateless-cert,4,Check open,3,0.114109
+group,stateless-cert,4,Check short,3,8.04e-07
+group,stateless-cert,4,Check,3,0.11414300000000001
+group,stateless-cert,4,Generate source nodes from bterms,3,0.04079120000000001
+group,stateless-cert,4,Generate source nodes,3,0.040810200000000005
+group,stateless-cert,4,Generate conductance map,3,0.1676209
+group,stateless-cert,4,Build node/connection mapping,3,0.0781892
+group,stateless-cert,4,Generate instance node map,3,6.3975e-05
+group,stateless-cert,4,Power calculation,3,0.19015
+group,stateless-cert,4,Build node/current map,3,0.19048400000000001
+group,stateless-cert,4,Build G and J,3,0.22440600000000002
+group,stateless-cert,4,Solve,3,1.2204
+group,stateless-cert,4,EM solution,3,0.19734600000000002
+group,csr-cert,4,Generate shapes from SWire,3,0.046373199999999996
+group,csr-cert,4,Generate shapes from ITerms,3,0.00287454
+group,csr-cert,4,Generate shapes from BTerms,3,5.4567999999999997e-05
+group,csr-cert,4,Construct terminal node rtree,3,0.000396612
+group,csr-cert,4,Shape reduction on metal4,3,0.0259861
+group,csr-cert,4,Convert shapes to polygons shapes on metal4,3,0.026895099999999998
+group,csr-cert,4,Shape reduction on metal5,3,0.027261399999999998
+group,csr-cert,4,Convert shapes to polygons shapes on metal5,3,0.0272831
+group,csr-cert,4,Shape reduction on metal6,3,0.00454949
+group,csr-cert,4,Convert shapes to polygons shapes on metal6,3,0.00456509
+group,csr-cert,4,Shape generation,3,0.007443480000000001
+group,csr-cert,4,Sorting shapes,3,0.00020961099999999998
+group,csr-cert,4,Generate shapes,3,0.11967
+group,csr-cert,4,Generate cut nodes and connections,3,0.022268100000000002
+group,csr-cert,4,Generate top layer filler nodes,3,0.00894131
+group,csr-cert,4,Sorting nodes,3,0.0090848
+group,csr-cert,4,Build node -> connection mapping,3,0.0816357
+group,csr-cert,4,Remove nodes on metal4,3,0.0099725
+group,csr-cert,4,Remove nodes on metal6,3,0.02136518
+group,csr-cert,4,Cleanup overlapping nodes,3,0.0165705
+group,csr-cert,4,Perform merges,3,0.0792307
+group,csr-cert,4,Remove nodes on metal5,3,0.00559387
+group,csr-cert,4,Merging nodes,3,0.14466700000000002
+group,csr-cert,4,Cleanup nodes,3,0.183418
+group,csr-cert,4,Cleanup invalid connections,3,0.0009607329999999999
+group,csr-cert,4,Cleanup duplicate connections,3,0.07488760000000001
+group,csr-cert,4,Cleanup connections,3,0.08595080000000001
+group,csr-cert,4,Connect nodes,3,0.0158059
+group,csr-cert,4,Sorting connections,3,0.0377179
+group,csr-cert,4,Construct,3,0.483722
+group,csr-cert,4,Check open,3,0.114051
+group,csr-cert,4,Check short,3,7.590000000000001e-07
+group,csr-cert,4,Check,3,0.114074
+group,csr-cert,4,Generate source nodes from bterms,3,0.0408752
+group,csr-cert,4,Generate source nodes,3,0.040893900000000004
+group,csr-cert,4,Generate conductance map,3,0.1633578
+group,csr-cert,4,Build node/connection mapping,3,0.0783243
+group,csr-cert,4,Generate instance node map,3,6.8805e-05
+group,csr-cert,4,Power calculation,3,0.193282
+group,csr-cert,4,Build node/current map,3,0.193595
+group,csr-cert,4,Build G and J,3,0.215891
+group,csr-cert,4,Solve,3,1.22168
+group,csr-cert,4,EM solution,3,0.199678
+group,flatline-cert,4,Generate shapes from SWire,3,0.0461946
+group,flatline-cert,4,Generate shapes from ITerms,3,0.00285694
+group,flatline-cert,4,Generate shapes from BTerms,3,5.5156e-05
+group,flatline-cert,4,Construct terminal node rtree,3,0.00039385799999999997
+group,flatline-cert,4,Shape reduction on metal4,3,0.0259857
+group,flatline-cert,4,Convert shapes to polygons shapes on metal4,3,0.026889299999999998
+group,flatline-cert,4,Shape reduction on metal5,3,0.027188800000000003
+group,flatline-cert,4,Convert shapes to polygons shapes on metal5,3,0.0272114
+group,flatline-cert,4,Shape reduction on metal6,3,0.0045461
+group,flatline-cert,4,Convert shapes to polygons shapes on metal6,3,0.00456156
+group,flatline-cert,4,Shape generation,3,0.007399510000000001
+group,flatline-cert,4,Sorting shapes,3,0.000211237
+group,flatline-cert,4,Generate shapes,3,0.119922
+group,flatline-cert,4,Generate cut nodes and connections,3,0.022581399999999998
+group,flatline-cert,4,Generate top layer filler nodes,3,0.009008190000000001
+group,flatline-cert,4,Sorting nodes,3,0.00908533
+group,flatline-cert,4,Build node -> connection mapping,3,0.0808722
+group,flatline-cert,4,Remove nodes on metal4,3,0.00816486
+group,flatline-cert,4,Remove nodes on metal6,3,0.0183999
+group,flatline-cert,4,Cleanup overlapping nodes,3,0.016516
+group,flatline-cert,4,Build shared incidence,3,0.054263900000000004
+group,flatline-cert,4,Perform merges,3,0.0802581
+group,flatline-cert,4,Remove nodes on metal5,3,0.00368851
+group,flatline-cert,4,Merging nodes,3,0.164006
+group,flatline-cert,4,Cleanup nodes,3,0.200775
+group,flatline-cert,4,Cleanup invalid connections,3,0.0009063459999999999
+group,flatline-cert,4,Cleanup duplicate connections,3,0.07193138
+group,flatline-cert,4,Cleanup connections,3,0.08248287000000001
+group,flatline-cert,4,Connect nodes,3,0.017802
+group,flatline-cert,4,Sorting connections,3,0.0368169
+group,flatline-cert,4,Construct,3,0.49757
+group,flatline-cert,4,Check open,3,0.11352500000000001
+group,flatline-cert,4,Check short,3,7.94e-07
+group,flatline-cert,4,Check,3,0.11354600000000001
+group,flatline-cert,4,Generate source nodes from bterms,3,0.040878
+group,flatline-cert,4,Generate source nodes,3,0.040896
+group,flatline-cert,4,Generate conductance map,3,0.1656393
+group,flatline-cert,4,Build node/connection mapping,3,0.07852450000000001
+group,flatline-cert,4,Generate instance node map,3,7.2837e-05
+group,flatline-cert,4,Power calculation,3,0.191608
+group,flatline-cert,4,Build node/current map,3,0.19192599999999999
+group,flatline-cert,4,Build G and J,3,0.220559
+group,flatline-cert,4,Solve,3,1.22812
+group,flatline-cert,4,EM solution,3,0.199941
+group,projected-cert,4,Generate shapes from SWire,3,0.046273
+group,projected-cert,4,Generate shapes from ITerms,3,0.00287468
+group,projected-cert,4,Generate shapes from BTerms,3,5.5112e-05
+group,projected-cert,4,Construct terminal node rtree,3,0.000392913
+group,projected-cert,4,Shape reduction on metal4,3,0.0259804
+group,projected-cert,4,Convert shapes to polygons shapes on metal4,3,0.0268903
+group,projected-cert,4,Shape reduction on metal5,3,0.0273299
+group,projected-cert,4,Convert shapes to polygons shapes on metal5,3,0.027351
+group,projected-cert,4,Shape reduction on metal6,3,0.00457858
+group,projected-cert,4,Convert shapes to polygons shapes on metal6,3,0.00459486
+group,projected-cert,4,Shape generation,3,0.007342380000000001
+group,projected-cert,4,Sorting shapes,3,0.00021057699999999999
+group,projected-cert,4,Generate shapes,3,0.119764
+group,projected-cert,4,Generate cut nodes and connections,3,0.0227123
+group,projected-cert,4,Generate top layer filler nodes,3,0.00902988
+group,projected-cert,4,Sorting nodes,3,0.00977009
+group,projected-cert,4,Build node -> connection mapping,3,0.0819497
+group,projected-cert,4,Remove nodes on metal4,3,0.010211399999999999
+group,projected-cert,4,Remove nodes on metal6,3,0.021429649999999998
+group,projected-cert,4,Cleanup overlapping nodes,3,0.0165124
+group,projected-cert,4,Perform merges,3,0.0792037
+group,projected-cert,4,Remove nodes on metal5,3,0.00561266
+group,projected-cert,4,Merging nodes,3,0.14350800000000002
+group,projected-cert,4,Cleanup nodes,3,0.182023
+group,projected-cert,4,Cleanup invalid connections,3,0.000961816
+group,projected-cert,4,Cleanup duplicate connections,3,0.0766143
+group,projected-cert,4,Cleanup connections,3,0.0878749
+group,projected-cert,4,Connect nodes,3,0.016046
+group,projected-cert,4,Sorting connections,3,0.0381638
+group,projected-cert,4,Construct,3,0.485788
+group,projected-cert,4,Check open,3,0.11481100000000001
+group,projected-cert,4,Check short,3,8.49e-07
+group,projected-cert,4,Check,3,0.114844
+group,projected-cert,4,Generate source nodes from bterms,3,0.0411577
+group,projected-cert,4,Generate source nodes,3,0.0411772
+group,projected-cert,4,Generate conductance map,3,0.1627456
+group,projected-cert,4,Build node/connection mapping,3,0.0780871
+group,projected-cert,4,Generate instance node map,3,7.0682e-05
+group,projected-cert,4,Power calculation,3,0.19581600000000002
+group,projected-cert,4,Build node/current map,3,0.196654
+group,projected-cert,4,Build G and J,3,0.219244
+group,projected-cert,4,Solve,3,1.23671
+group,projected-cert,4,EM solution,3,0.199343
+tt02,stock,4,Generate shapes from SWire,3,0.0022053600000000004
+tt02,stock,4,Generate shapes from ITerms,3,0.0016179
+tt02,stock,4,Generate shapes from BTerms,3,3.2014e-05
+tt02,stock,4,Construct terminal node rtree,3,0.00014831899999999997
+tt02,stock,4,Shape reduction on met4,3,0.0030941700000000003
+tt02,stock,4,Convert shapes to polygons shapes on met4,3,0.00337832
+tt02,stock,4,Shape reduction on met5,3,0.00103412
+tt02,stock,4,Convert shapes to polygons shapes on met5,3,0.00103958
+tt02,stock,4,Shape generation,3,0.0024845500000000003
+tt02,stock,4,Sorting shapes,3,6.1818e-05
+tt02,stock,4,Generate shapes,3,0.0114608
+tt02,stock,4,Generate cut nodes and connections,3,0.0008955479999999999
+tt02,stock,4,Generate top layer filler nodes,3,0.000929996
+tt02,stock,4,Sorting nodes,3,0.000600519
+tt02,stock,4,Build node -> connection mapping,3,0.005104310000000001
+tt02,stock,4,Remove nodes on met4,3,0.000977899
+tt02,stock,4,Remove nodes on met5,3,0.001667076
+tt02,stock,4,Cleanup overlapping nodes,3,0.00244792
+tt02,stock,4,Build node -> shape count,3,0.00303652
+tt02,stock,4,Perform merges,3,0.009727959999999999
+tt02,stock,4,Merging nodes,3,0.0144235
+tt02,stock,4,Cleanup nodes,3,0.0184288
+tt02,stock,4,Cleanup invalid connections,3,4.9996e-05
+tt02,stock,4,Cleanup duplicate connections,3,0.004236817
+tt02,stock,4,Cleanup connections,3,0.004696728
+tt02,stock,4,Connect nodes,3,0.012254600000000001
+tt02,stock,4,Sorting connections,3,0.0014269109999999999
+tt02,stock,4,Construct,3,0.0508016
+tt02,stock,4,Check open,3,0.00644823
+tt02,stock,4,Check short,3,8.240000000000001e-07
+tt02,stock,4,Check,3,0.0064696
+tt02,stock,4,Generate source nodes from bterms,3,0.0031111900000000002
+tt02,stock,4,Generate source nodes,3,0.0031304699999999998
+tt02,stock,4,Generate conductance map,3,0.00573677
+tt02,stock,4,Build node/connection mapping,3,0.00538415
+tt02,stock,4,Generate instance node map,3,8.417e-05
+tt02,stock,4,Power calculation,3,5.7523e-05
+tt02,stock,4,Build node/current map,3,0.000352596
+tt02,stock,4,Build G and J,3,0.0129101
+tt02,stock,4,Solve,3,0.051837100000000004
+tt02,stock,4,EM solution,3,0.0072418100000000004
+tt02,direct,4,Generate shapes from SWire,3,0.00213735
+tt02,direct,4,Generate shapes from ITerms,3,0.00150125
+tt02,direct,4,Generate shapes from BTerms,3,3.019e-05
+tt02,direct,4,Construct terminal node rtree,3,0.00014426199999999998
+tt02,direct,4,Shape reduction on met4,3,0.0030572200000000002
+tt02,direct,4,Convert shapes to polygons shapes on met4,3,0.0033447
+tt02,direct,4,Shape reduction on met5,3,0.00103528
+tt02,direct,4,Convert shapes to polygons shapes on met5,3,0.00104067
+tt02,direct,4,Shape generation,3,0.00247071
+tt02,direct,4,Sorting shapes,3,5.8558e-05
+tt02,direct,4,Generate shapes,3,0.0112289
+tt02,direct,4,Generate cut nodes and connections,3,0.000879458
+tt02,direct,4,Generate top layer filler nodes,3,0.0009309569999999999
+tt02,direct,4,Sorting nodes,3,0.000606818
+tt02,direct,4,Build node -> connection mapping,3,0.00508615
+tt02,direct,4,Remove nodes on met4,3,0.0010076400000000002
+tt02,direct,4,Remove nodes on met5,3,0.001678678
+tt02,direct,4,Cleanup overlapping nodes,3,0.00251675
+tt02,direct,4,Build node -> shape count,3,0.0030066000000000003
+tt02,direct,4,Perform merges,3,0.008152350000000001
+tt02,direct,4,Merging nodes,3,0.0128136
+tt02,direct,4,Cleanup nodes,3,0.016793
+tt02,direct,4,Cleanup invalid connections,3,4.7354e-05
+tt02,direct,4,Cleanup duplicate connections,3,0.004280628
+tt02,direct,4,Cleanup connections,3,0.004736725999999999
+tt02,direct,4,Connect nodes,3,0.00317261
+tt02,direct,4,Sorting connections,3,0.001377536
+tt02,direct,4,Construct,3,0.0399143
+tt02,direct,4,Check open,3,0.00634837
+tt02,direct,4,Check short,3,7.43e-07
+tt02,direct,4,Check,3,0.00636713
+tt02,direct,4,Generate source nodes from bterms,3,0.003108
+tt02,direct,4,Generate source nodes,3,0.00312035
+tt02,direct,4,Generate conductance map,3,0.005702690000000001
+tt02,direct,4,Build node/connection mapping,3,0.00528954
+tt02,direct,4,Generate instance node map,3,8.2104e-05
+tt02,direct,4,Power calculation,3,4.3874e-05
+tt02,direct,4,Build node/current map,3,0.00033737299999999997
+tt02,direct,4,Build G and J,3,0.0129652
+tt02,direct,4,Solve,3,0.0510275
+tt02,direct,4,EM solution,3,0.00692557
+tt02,stateless,4,Generate shapes from SWire,3,0.0021081900000000002
+tt02,stateless,4,Generate shapes from ITerms,3,0.00146903
+tt02,stateless,4,Generate shapes from BTerms,3,2.9739e-05
+tt02,stateless,4,Construct terminal node rtree,3,0.000142293
+tt02,stateless,4,Shape reduction on met4,3,0.00303884
+tt02,stateless,4,Convert shapes to polygons shapes on met4,3,0.00332343
+tt02,stateless,4,Shape reduction on met5,3,0.0010331600000000002
+tt02,stateless,4,Convert shapes to polygons shapes on met5,3,0.00103856
+tt02,stateless,4,Shape generation,3,0.0024555500000000004
+tt02,stateless,4,Sorting shapes,3,5.8674999999999996e-05
+tt02,stateless,4,Generate shapes,3,0.011071899999999999
+tt02,stateless,4,Generate cut nodes and connections,3,0.000882527
+tt02,stateless,4,Generate top layer filler nodes,3,0.0009228289999999999
+tt02,stateless,4,Sorting nodes,3,0.000590973
+tt02,stateless,4,Build node -> connection mapping,3,0.00499945
+tt02,stateless,4,Remove nodes on met4,3,0.000998983
+tt02,stateless,4,Remove nodes on met5,3,0.0017127050000000001
+tt02,stateless,4,Cleanup overlapping nodes,3,0.00246623
+tt02,stateless,4,Perform merges,3,0.00692232
+tt02,stateless,4,Merging nodes,3,0.0106972
+tt02,stateless,4,Cleanup nodes,3,0.0145851
+tt02,stateless,4,Cleanup invalid connections,3,4.5306e-05
+tt02,stateless,4,Cleanup duplicate connections,3,0.00451248
+tt02,stateless,4,Cleanup connections,3,0.004972922
+tt02,stateless,4,Connect nodes,3,0.00225013
+tt02,stateless,4,Sorting connections,3,0.001386582
+tt02,stateless,4,Construct,3,0.036748600000000006
+tt02,stateless,4,Check open,3,0.00623478
+tt02,stateless,4,Check short,3,6.84e-07
+tt02,stateless,4,Check,3,0.00624796
+tt02,stateless,4,Generate source nodes from bterms,3,0.0030552
+tt02,stateless,4,Generate source nodes,3,0.00307322
+tt02,stateless,4,Generate conductance map,3,0.0056110299999999995
+tt02,stateless,4,Build node/connection mapping,3,0.005264840000000001
+tt02,stateless,4,Generate instance node map,3,8.613800000000001e-05
+tt02,stateless,4,Power calculation,3,4.8426e-05
+tt02,stateless,4,Build node/current map,3,0.00033852499999999995
+tt02,stateless,4,Build G and J,3,0.0127814
+tt02,stateless,4,Solve,3,0.0504374
+tt02,stateless,4,EM solution,3,0.00699122
+tt02,shared,4,Generate shapes from SWire,3,0.0020860500000000003
+tt02,shared,4,Generate shapes from ITerms,3,0.0014475800000000002
+tt02,shared,4,Generate shapes from BTerms,3,2.9508e-05
+tt02,shared,4,Construct terminal node rtree,3,0.00014252
+tt02,shared,4,Shape reduction on met4,3,0.00305497
+tt02,shared,4,Convert shapes to polygons shapes on met4,3,0.00333654
+tt02,shared,4,Shape reduction on met5,3,0.00102981
+tt02,shared,4,Convert shapes to polygons shapes on met5,3,0.0010349600000000001
+tt02,shared,4,Shape generation,3,0.00246859
+tt02,shared,4,Sorting shapes,3,5.8067e-05
+tt02,shared,4,Generate shapes,3,0.0111199
+tt02,shared,4,Generate cut nodes and connections,3,0.0008856249999999999
+tt02,shared,4,Generate top layer filler nodes,3,0.0009249059999999999
+tt02,shared,4,Sorting nodes,3,0.000596078
+tt02,shared,4,Build node -> connection mapping,3,0.00517282
+tt02,shared,4,Remove nodes on met4,3,0.000979361
+tt02,shared,4,Remove nodes on met5,3,0.001721854
+tt02,shared,4,Cleanup overlapping nodes,3,0.0024429599999999997
+tt02,shared,4,Build shared incidence,3,0.00491885
+tt02,shared,4,Perform merges,3,0.00585863
+tt02,shared,4,Merging nodes,3,0.0132531
+tt02,shared,4,Cleanup nodes,3,0.0171509
+tt02,shared,4,Cleanup invalid connections,3,5.5217e-05
+tt02,shared,4,Cleanup duplicate connections,3,0.004363496
+tt02,shared,4,Cleanup connections,3,0.004891785000000001
+tt02,shared,4,Connect nodes,3,0.00879406
+tt02,shared,4,Sorting connections,3,0.001408098
+tt02,shared,4,Construct,3,0.0458669
+tt02,shared,4,Check open,3,0.0065796000000000006
+tt02,shared,4,Check short,3,7.310000000000001e-07
+tt02,shared,4,Check,3,0.00659355
+tt02,shared,4,Generate source nodes from bterms,3,0.00364284
+tt02,shared,4,Generate source nodes,3,0.00365943
+tt02,shared,4,Generate conductance map,3,0.00585712
+tt02,shared,4,Build node/connection mapping,3,0.0050913899999999995
+tt02,shared,4,Generate instance node map,3,8.215e-05
+tt02,shared,4,Power calculation,3,4.6259999999999994e-05
+tt02,shared,4,Build node/current map,3,0.00033400099999999995
+tt02,shared,4,Build G and J,3,0.0128184
+tt02,shared,4,Solve,3,0.0514694
+tt02,shared,4,EM solution,3,0.007346910000000001
+tt02,flatline,4,Generate shapes from SWire,3,0.00216243
+tt02,flatline,4,Generate shapes from ITerms,3,0.0014802900000000002
+tt02,flatline,4,Generate shapes from BTerms,3,3.0368999999999997e-05
+tt02,flatline,4,Construct terminal node rtree,3,0.00014426699999999998
+tt02,flatline,4,Shape reduction on met4,3,0.00307245
+tt02,flatline,4,Convert shapes to polygons shapes on met4,3,0.0033627500000000003
+tt02,flatline,4,Shape reduction on met5,3,0.00103054
+tt02,flatline,4,Convert shapes to polygons shapes on met5,3,0.00103556
+tt02,flatline,4,Shape generation,3,0.00251822
+tt02,flatline,4,Sorting shapes,3,5.8249e-05
+tt02,flatline,4,Generate shapes,3,0.011255800000000002
+tt02,flatline,4,Generate cut nodes and connections,3,0.000884099
+tt02,flatline,4,Generate top layer filler nodes,3,0.000933825
+tt02,flatline,4,Sorting nodes,3,0.000624163
+tt02,flatline,4,Build node -> connection mapping,3,0.00507086
+tt02,flatline,4,Remove nodes on met4,3,0.00101308
+tt02,flatline,4,Remove nodes on met5,3,0.001707957
+tt02,flatline,4,Cleanup overlapping nodes,3,0.0024679899999999998
+tt02,flatline,4,Build shared incidence,3,0.00438546
+tt02,flatline,4,Perform merges,3,0.00542808
+tt02,flatline,4,Merging nodes,3,0.0121945
+tt02,flatline,4,Cleanup nodes,3,0.0162249
+tt02,flatline,4,Cleanup invalid connections,3,4.5854e-05
+tt02,flatline,4,Cleanup duplicate connections,3,0.004279848
+tt02,flatline,4,Cleanup connections,3,0.0047258579999999994
+tt02,flatline,4,Connect nodes,3,0.000889114
+tt02,flatline,4,Sorting connections,3,0.001387862
+tt02,flatline,4,Construct,3,0.0370231
+tt02,flatline,4,Check open,3,0.00632276
+tt02,flatline,4,Check short,3,6.930000000000001e-07
+tt02,flatline,4,Check,3,0.006340480000000001
+tt02,flatline,4,Generate source nodes from bterms,3,0.0030823200000000004
+tt02,flatline,4,Generate source nodes,3,0.00309666
+tt02,flatline,4,Generate conductance map,3,0.00565798
+tt02,flatline,4,Build node/connection mapping,3,0.00527995
+tt02,flatline,4,Generate instance node map,3,8.366299999999999e-05
+tt02,flatline,4,Power calculation,3,5.2909e-05
+tt02,flatline,4,Build node/current map,3,0.000337516
+tt02,flatline,4,Build G and J,3,0.0128383
+tt02,flatline,4,Solve,3,0.050901800000000004
+tt02,flatline,4,EM solution,3,0.00709942
+tt02,csr,4,Generate shapes from SWire,3,0.00214152
+tt02,csr,4,Generate shapes from ITerms,3,0.0014865
+tt02,csr,4,Generate shapes from BTerms,3,2.9518999999999996e-05
+tt02,csr,4,Construct terminal node rtree,3,0.000147157
+tt02,csr,4,Shape reduction on met4,3,0.00311434
+tt02,csr,4,Convert shapes to polygons shapes on met4,3,0.00340507
+tt02,csr,4,Shape reduction on met5,3,0.0010419799999999999
+tt02,csr,4,Convert shapes to polygons shapes on met5,3,0.00104739
+tt02,csr,4,Shape generation,3,0.00252615
+tt02,csr,4,Sorting shapes,3,5.8896999999999995e-05
+tt02,csr,4,Generate shapes,3,0.0113367
+tt02,csr,4,Generate cut nodes and connections,3,0.0008930349999999999
+tt02,csr,4,Generate top layer filler nodes,3,0.0009292609999999999
+tt02,csr,4,Sorting nodes,3,0.000598611
+tt02,csr,4,Build node -> connection mapping,3,0.00515883
+tt02,csr,4,Remove nodes on met4,3,0.0010012
+tt02,csr,4,Remove nodes on met5,3,0.0018149390000000002
+tt02,csr,4,Cleanup overlapping nodes,3,0.0024607
+tt02,csr,4,Perform merges,3,0.0053920800000000005
+tt02,csr,4,Merging nodes,3,0.00979521
+tt02,csr,4,Cleanup nodes,3,0.013735200000000001
+tt02,csr,4,Cleanup invalid connections,3,4.7041999999999994e-05
+tt02,csr,4,Cleanup duplicate connections,3,0.004588133
+tt02,csr,4,Cleanup connections,3,0.005007795
+tt02,csr,4,Connect nodes,3,0.000683152
+tt02,csr,4,Sorting connections,3,0.001366174
+tt02,csr,4,Construct,3,0.0351517
+tt02,csr,4,Check open,3,0.0064951
+tt02,csr,4,Check short,3,8.920000000000001e-07
+tt02,csr,4,Check,3,0.00651851
+tt02,csr,4,Generate source nodes from bterms,3,0.0030926900000000004
+tt02,csr,4,Generate source nodes,3,0.00310555
+tt02,csr,4,Generate conductance map,3,0.00564337
+tt02,csr,4,Build node/connection mapping,3,0.005219420000000001
+tt02,csr,4,Generate instance node map,3,9.669e-05
+tt02,csr,4,Power calculation,3,5.1551e-05
+tt02,csr,4,Build node/current map,3,0.00036025099999999996
+tt02,csr,4,Build G and J,3,0.0127536
+tt02,csr,4,Solve,3,0.0515581
+tt02,csr,4,EM solution,3,0.00713281
+tt02,projected,4,Generate shapes from SWire,3,0.0021126499999999998
+tt02,projected,4,Generate shapes from ITerms,3,0.00152422
+tt02,projected,4,Generate shapes from BTerms,3,3.1468e-05
+tt02,projected,4,Construct terminal node rtree,3,0.000143449
+tt02,projected,4,Shape reduction on met4,3,0.0030349400000000003
+tt02,projected,4,Convert shapes to polygons shapes on met4,3,0.0033186
+tt02,projected,4,Shape reduction on met5,3,0.0010344599999999999
+tt02,projected,4,Convert shapes to polygons shapes on met5,3,0.00103972
+tt02,projected,4,Shape generation,3,0.00247568
+tt02,projected,4,Sorting shapes,3,5.9473e-05
+tt02,projected,4,Generate shapes,3,0.0113123
+tt02,projected,4,Generate cut nodes and connections,3,0.000897603
+tt02,projected,4,Generate top layer filler nodes,3,0.000926358
+tt02,projected,4,Sorting nodes,3,0.000593878
+tt02,projected,4,Build node -> connection mapping,3,0.005121250000000001
+tt02,projected,4,Remove nodes on met4,3,0.0009954629999999998
+tt02,projected,4,Remove nodes on met5,3,0.001816304
+tt02,projected,4,Cleanup overlapping nodes,3,0.00252935
+tt02,projected,4,Perform merges,3,0.005483170000000001
+tt02,projected,4,Merging nodes,3,0.00983526
+tt02,projected,4,Cleanup nodes,3,0.0138081
+tt02,projected,4,Cleanup invalid connections,3,4.7619999999999995e-05
+tt02,projected,4,Cleanup duplicate connections,3,0.004348803
+tt02,projected,4,Cleanup connections,3,0.004783681999999999
+tt02,projected,4,Connect nodes,3,0.000895403
+tt02,projected,4,Sorting connections,3,0.0013771579999999999
+tt02,projected,4,Construct,3,0.034854100000000006
+tt02,projected,4,Check open,3,0.00647215
+tt02,projected,4,Check short,3,7.110000000000001e-07
+tt02,projected,4,Check,3,0.00648767
+tt02,projected,4,Generate source nodes from bterms,3,0.00322127
+tt02,projected,4,Generate source nodes,3,0.0032353399999999997
+tt02,projected,4,Generate conductance map,3,0.00555139
+tt02,projected,4,Build node/connection mapping,3,0.00520484
+tt02,projected,4,Generate instance node map,3,8.1569e-05
+tt02,projected,4,Power calculation,3,4.6982999999999994e-05
+tt02,projected,4,Build node/current map,3,0.000347899
+tt02,projected,4,Build G and J,3,0.0128676
+tt02,projected,4,Solve,3,0.0515515
+tt02,projected,4,EM solution,3,0.0070772100000000004
+tt02,adaptive,4,Generate shapes from SWire,3,0.0020799300000000002
+tt02,adaptive,4,Generate shapes from ITerms,3,0.00149607
+tt02,adaptive,4,Generate shapes from BTerms,3,3.0277999999999997e-05
+tt02,adaptive,4,Construct terminal node rtree,3,0.000147133
+tt02,adaptive,4,Shape reduction on met4,3,0.003077
+tt02,adaptive,4,Convert shapes to polygons shapes on met4,3,0.00336423
+tt02,adaptive,4,Shape reduction on met5,3,0.0010321400000000002
+tt02,adaptive,4,Convert shapes to polygons shapes on met5,3,0.0010375200000000001
+tt02,adaptive,4,Shape generation,3,0.00244739
+tt02,adaptive,4,Sorting shapes,3,5.7406e-05
+tt02,adaptive,4,Generate shapes,3,0.0111604
+tt02,adaptive,4,Generate cut nodes and connections,3,0.000889236
+tt02,adaptive,4,Generate top layer filler nodes,3,0.000939291
+tt02,adaptive,4,Sorting nodes,3,0.000598255
+tt02,adaptive,4,Build node -> connection mapping,3,0.00503844
+tt02,adaptive,4,Remove nodes on met4,3,0.0010028300000000001
+tt02,adaptive,4,Remove nodes on met5,3,0.0018031330000000002
+tt02,adaptive,4,Cleanup overlapping nodes,3,0.0024541
+tt02,adaptive,4,Perform merges,3,0.005442890000000001
+tt02,adaptive,4,Merging nodes,3,0.0252884
+tt02,adaptive,4,Cleanup nodes,3,0.029162700000000003
+tt02,adaptive,4,Cleanup invalid connections,3,4.6351e-05
+tt02,adaptive,4,Cleanup duplicate connections,3,0.004466279
+tt02,adaptive,4,Cleanup connections,3,0.004924449
+tt02,adaptive,4,Connect nodes,3,0.00065532
+tt02,adaptive,4,Sorting connections,3,0.001374036
+tt02,adaptive,4,Construct,3,0.0497719
+tt02,adaptive,4,Check open,3,0.00626438
+tt02,adaptive,4,Check short,3,7.440000000000001e-07
+tt02,adaptive,4,Check,3,0.00627856
+tt02,adaptive,4,Generate source nodes from bterms,3,0.00315941
+tt02,adaptive,4,Generate source nodes,3,0.00317277
+tt02,adaptive,4,Generate conductance map,3,0.005524289999999999
+tt02,adaptive,4,Build node/connection mapping,3,0.00516916
+tt02,adaptive,4,Generate instance node map,3,8.410999999999999e-05
+tt02,adaptive,4,Power calculation,3,4.6256e-05
+tt02,adaptive,4,Build node/current map,3,0.000330274
+tt02,adaptive,4,Build G and J,3,0.0128416
+tt02,adaptive,4,Solve,3,0.051970300000000004
+tt02,adaptive,4,EM solution,3,0.00695235
+tt02,direct-cert,4,Generate shapes from SWire,3,0.00208252
+tt02,direct-cert,4,Generate shapes from ITerms,3,0.0015401800000000002
+tt02,direct-cert,4,Generate shapes from BTerms,3,3.0013e-05
+tt02,direct-cert,4,Construct terminal node rtree,3,0.000141202
+tt02,direct-cert,4,Shape reduction on met4,3,0.00299571
+tt02,direct-cert,4,Convert shapes to polygons shapes on met4,3,0.00328978
+tt02,direct-cert,4,Shape reduction on met5,3,0.0010222100000000002
+tt02,direct-cert,4,Convert shapes to polygons shapes on met5,3,0.00102756
+tt02,direct-cert,4,Shape generation,3,0.0024998100000000003
+tt02,direct-cert,4,Sorting shapes,3,5.8729e-05
+tt02,direct-cert,4,Generate shapes,3,0.0111347
+tt02,direct-cert,4,Generate cut nodes and connections,3,0.0008801559999999999
+tt02,direct-cert,4,Generate top layer filler nodes,3,0.000922123
+tt02,direct-cert,4,Sorting nodes,3,0.0005853799999999999
+tt02,direct-cert,4,Build node -> connection mapping,3,0.005054280000000001
+tt02,direct-cert,4,Remove nodes on met4,3,0.00101712
+tt02,direct-cert,4,Remove nodes on met5,3,0.0016674980000000001
+tt02,direct-cert,4,Cleanup overlapping nodes,3,0.0025065400000000002
+tt02,direct-cert,4,Build node -> shape count,3,0.0030201
+tt02,direct-cert,4,Perform merges,3,0.007339000000000001
+tt02,direct-cert,4,Merging nodes,3,0.011973800000000001
+tt02,direct-cert,4,Cleanup nodes,3,0.0159285
+tt02,direct-cert,4,Cleanup invalid connections,3,4.8202e-05
+tt02,direct-cert,4,Cleanup duplicate connections,3,0.0041775269999999995
+tt02,direct-cert,4,Cleanup connections,3,0.004611671
+tt02,direct-cert,4,Connect nodes,3,0.00313752
+tt02,direct-cert,4,Sorting connections,3,0.0013254819999999998
+tt02,direct-cert,4,Construct,3,0.0385889
+tt02,direct-cert,4,Check open,3,0.0062770099999999995
+tt02,direct-cert,4,Check short,3,7.350000000000001e-07
+tt02,direct-cert,4,Check,3,0.00629245
+tt02,direct-cert,4,Generate source nodes from bterms,3,0.00312703
+tt02,direct-cert,4,Generate source nodes,3,0.00314201
+tt02,direct-cert,4,Generate conductance map,3,0.00594308
+tt02,direct-cert,4,Build node/connection mapping,3,0.00524292
+tt02,direct-cert,4,Generate instance node map,3,8.7346e-05
+tt02,direct-cert,4,Power calculation,3,4.8874e-05
+tt02,direct-cert,4,Build node/current map,3,0.00034058499999999997
+tt02,direct-cert,4,Build G and J,3,0.0127504
+tt02,direct-cert,4,Solve,3,0.0515989
+tt02,direct-cert,4,EM solution,3,0.00702642
+tt02,stateless-cert,4,Generate shapes from SWire,3,0.00209962
+tt02,stateless-cert,4,Generate shapes from ITerms,3,0.00157872
+tt02,stateless-cert,4,Generate shapes from BTerms,3,3.0978999999999996e-05
+tt02,stateless-cert,4,Construct terminal node rtree,3,0.000143054
+tt02,stateless-cert,4,Shape reduction on met4,3,0.00300264
+tt02,stateless-cert,4,Convert shapes to polygons shapes on met4,3,0.0033238300000000003
+tt02,stateless-cert,4,Shape reduction on met5,3,0.0010144899999999998
+tt02,stateless-cert,4,Convert shapes to polygons shapes on met5,3,0.00101993
+tt02,stateless-cert,4,Shape generation,3,0.00248408
+tt02,stateless-cert,4,Sorting shapes,3,6.0084e-05
+tt02,stateless-cert,4,Generate shapes,3,0.0112329
+tt02,stateless-cert,4,Generate cut nodes and connections,3,0.0008774179999999999
+tt02,stateless-cert,4,Generate top layer filler nodes,3,0.000932109
+tt02,stateless-cert,4,Sorting nodes,3,0.00058547
+tt02,stateless-cert,4,Build node -> connection mapping,3,0.00512913
+tt02,stateless-cert,4,Remove nodes on met4,3,0.0010153200000000001
+tt02,stateless-cert,4,Remove nodes on met5,3,0.00186217
+tt02,stateless-cert,4,Cleanup overlapping nodes,3,0.0025613100000000002
+tt02,stateless-cert,4,Perform merges,3,0.00871875
+tt02,stateless-cert,4,Merging nodes,3,0.029304
+tt02,stateless-cert,4,Cleanup nodes,3,0.03358
+tt02,stateless-cert,4,Cleanup invalid connections,3,4.950999999999999e-05
+tt02,stateless-cert,4,Cleanup duplicate connections,3,0.004532666
+tt02,stateless-cert,4,Cleanup connections,3,0.004953704000000001
+tt02,stateless-cert,4,Connect nodes,3,0.00327825
+tt02,stateless-cert,4,Sorting connections,3,0.001369927
+tt02,stateless-cert,4,Construct,3,0.0600085
+tt02,stateless-cert,4,Check open,3,0.00644777
+tt02,stateless-cert,4,Check short,3,7.61e-07
+tt02,stateless-cert,4,Check,3,0.0064669
+tt02,stateless-cert,4,Generate source nodes from bterms,3,0.00311985
+tt02,stateless-cert,4,Generate source nodes,3,0.00313543
+tt02,stateless-cert,4,Generate conductance map,3,0.00551305
+tt02,stateless-cert,4,Build node/connection mapping,3,0.0052163800000000005
+tt02,stateless-cert,4,Generate instance node map,3,8.5424e-05
+tt02,stateless-cert,4,Power calculation,3,6.3931e-05
+tt02,stateless-cert,4,Build node/current map,3,0.000370801
+tt02,stateless-cert,4,Build G and J,3,0.0123345
+tt02,stateless-cert,4,Solve,3,0.05113430000000001
+tt02,stateless-cert,4,EM solution,3,0.00706588
+tt02,csr-cert,4,Generate shapes from SWire,3,0.00209478
+tt02,csr-cert,4,Generate shapes from ITerms,3,0.0015466100000000001
+tt02,csr-cert,4,Generate shapes from BTerms,3,3.1556e-05
+tt02,csr-cert,4,Construct terminal node rtree,3,0.00014333199999999998
+tt02,csr-cert,4,Shape reduction on met4,3,0.0030402700000000003
+tt02,csr-cert,4,Convert shapes to polygons shapes on met4,3,0.00334656
+tt02,csr-cert,4,Shape reduction on met5,3,0.00101211
+tt02,csr-cert,4,Convert shapes to polygons shapes on met5,3,0.0010174700000000001
+tt02,csr-cert,4,Shape generation,3,0.00250735
+tt02,csr-cert,4,Sorting shapes,3,5.8391e-05
+tt02,csr-cert,4,Generate shapes,3,0.011210800000000002
+tt02,csr-cert,4,Generate cut nodes and connections,3,0.0008900389999999999
+tt02,csr-cert,4,Generate top layer filler nodes,3,0.0009298669999999999
+tt02,csr-cert,4,Sorting nodes,3,0.00058763
+tt02,csr-cert,4,Build node -> connection mapping,3,0.00524875
+tt02,csr-cert,4,Remove nodes on met4,3,0.00101605
+tt02,csr-cert,4,Remove nodes on met5,3,0.001825232
+tt02,csr-cert,4,Cleanup overlapping nodes,3,0.00250581
+tt02,csr-cert,4,Perform merges,3,0.00478765
+tt02,csr-cert,4,Merging nodes,3,0.00928061
+tt02,csr-cert,4,Cleanup nodes,3,0.0132326
+tt02,csr-cert,4,Cleanup invalid connections,3,4.5526e-05
+tt02,csr-cert,4,Cleanup duplicate connections,3,0.004594162
+tt02,csr-cert,4,Cleanup connections,3,0.005045863
+tt02,csr-cert,4,Connect nodes,3,0.0006728099999999999
+tt02,csr-cert,4,Sorting connections,3,0.00135622
+tt02,csr-cert,4,Construct,3,0.0339251
+tt02,csr-cert,4,Check open,3,0.00651647
+tt02,csr-cert,4,Check short,3,7.480000000000001e-07
+tt02,csr-cert,4,Check,3,0.00653588
+tt02,csr-cert,4,Generate source nodes from bterms,3,0.00308262
+tt02,csr-cert,4,Generate source nodes,3,0.00309763
+tt02,csr-cert,4,Generate conductance map,3,0.00544544
+tt02,csr-cert,4,Build node/connection mapping,3,0.0052138900000000005
+tt02,csr-cert,4,Generate instance node map,3,8.609099999999999e-05
+tt02,csr-cert,4,Power calculation,3,5.9869999999999994e-05
+tt02,csr-cert,4,Build node/current map,3,0.000369183
+tt02,csr-cert,4,Build G and J,3,0.012405099999999999
+tt02,csr-cert,4,Solve,3,0.0506722
+tt02,csr-cert,4,EM solution,3,0.0070347000000000005
+tt02,flatline-cert,4,Generate shapes from SWire,3,0.00215785
+tt02,flatline-cert,4,Generate shapes from ITerms,3,0.00156113
+tt02,flatline-cert,4,Generate shapes from BTerms,3,3.0024999999999998e-05
+tt02,flatline-cert,4,Construct terminal node rtree,3,0.00014608799999999997
+tt02,flatline-cert,4,Shape reduction on met4,3,0.00302453
+tt02,flatline-cert,4,Convert shapes to polygons shapes on met4,3,0.0033182100000000003
+tt02,flatline-cert,4,Shape reduction on met5,3,0.0010411300000000001
+tt02,flatline-cert,4,Convert shapes to polygons shapes on met5,3,0.00104976
+tt02,flatline-cert,4,Shape generation,3,0.0025395400000000003
+tt02,flatline-cert,4,Sorting shapes,3,5.945199999999999e-05
+tt02,flatline-cert,4,Generate shapes,3,0.011263400000000002
+tt02,flatline-cert,4,Generate cut nodes and connections,3,0.0009314880000000001
+tt02,flatline-cert,4,Generate top layer filler nodes,3,0.000918451
+tt02,flatline-cert,4,Sorting nodes,3,0.000587724
+tt02,flatline-cert,4,Build node -> connection mapping,3,0.00637429
+tt02,flatline-cert,4,Remove nodes on met4,3,0.00101872
+tt02,flatline-cert,4,Remove nodes on met5,3,0.001872007
+tt02,flatline-cert,4,Cleanup overlapping nodes,3,0.00252012
+tt02,flatline-cert,4,Build shared incidence,3,0.0239995
+tt02,flatline-cert,4,Perform merges,3,0.00485263
+tt02,flatline-cert,4,Merging nodes,3,0.0310647
+tt02,flatline-cert,4,Cleanup nodes,3,0.0350563
+tt02,flatline-cert,4,Cleanup invalid connections,3,4.6868e-05
+tt02,flatline-cert,4,Cleanup duplicate connections,3,0.004375799
+tt02,flatline-cert,4,Cleanup connections,3,0.004802011
+tt02,flatline-cert,4,Connect nodes,3,0.00101733
+tt02,flatline-cert,4,Sorting connections,3,0.001367194
+tt02,flatline-cert,4,Construct,3,0.0558163
+tt02,flatline-cert,4,Check open,3,0.00663895
+tt02,flatline-cert,4,Check short,3,7.690000000000001e-07
+tt02,flatline-cert,4,Check,3,0.00665794
+tt02,flatline-cert,4,Generate source nodes from bterms,3,0.0031713600000000002
+tt02,flatline-cert,4,Generate source nodes,3,0.0031873
+tt02,flatline-cert,4,Generate conductance map,3,0.00562301
+tt02,flatline-cert,4,Build node/connection mapping,3,0.0052950900000000006
+tt02,flatline-cert,4,Generate instance node map,3,8.9532e-05
+tt02,flatline-cert,4,Power calculation,3,5.2752999999999995e-05
+tt02,flatline-cert,4,Build node/current map,3,0.000350471
+tt02,flatline-cert,4,Build G and J,3,0.0123332
+tt02,flatline-cert,4,Solve,3,0.0513709
+tt02,flatline-cert,4,EM solution,3,0.007036990000000001
+tt02,projected-cert,4,Generate shapes from SWire,3,0.002098
+tt02,projected-cert,4,Generate shapes from ITerms,3,0.001542
+tt02,projected-cert,4,Generate shapes from BTerms,3,3.0721e-05
+tt02,projected-cert,4,Construct terminal node rtree,3,0.000143707
+tt02,projected-cert,4,Shape reduction on met4,3,0.00302372
+tt02,projected-cert,4,Convert shapes to polygons shapes on met4,3,0.00331824
+tt02,projected-cert,4,Shape reduction on met5,3,0.0010452200000000001
+tt02,projected-cert,4,Convert shapes to polygons shapes on met5,3,0.0010515799999999999
+tt02,projected-cert,4,Shape generation,3,0.0024592800000000003
+tt02,projected-cert,4,Sorting shapes,3,5.8136e-05
+tt02,projected-cert,4,Generate shapes,3,0.011268700000000001
+tt02,projected-cert,4,Generate cut nodes and connections,3,0.000873901
+tt02,projected-cert,4,Generate top layer filler nodes,3,0.0009306559999999999
+tt02,projected-cert,4,Sorting nodes,3,0.0005838909999999999
+tt02,projected-cert,4,Build node -> connection mapping,3,0.00517921
+tt02,projected-cert,4,Remove nodes on met4,3,0.00101445
+tt02,projected-cert,4,Remove nodes on met5,3,0.0018008259999999997
+tt02,projected-cert,4,Cleanup overlapping nodes,3,0.00246473
+tt02,projected-cert,4,Perform merges,3,0.00471775
+tt02,projected-cert,4,Merging nodes,3,0.009087870000000001
+tt02,projected-cert,4,Cleanup nodes,3,0.013082100000000001
+tt02,projected-cert,4,Cleanup invalid connections,3,4.6519e-05
+tt02,projected-cert,4,Cleanup duplicate connections,3,0.004278619
+tt02,projected-cert,4,Cleanup connections,3,0.004737211
+tt02,projected-cert,4,Connect nodes,3,0.0009467619999999999
+tt02,projected-cert,4,Sorting connections,3,0.001327467
+tt02,projected-cert,4,Construct,3,0.0340004
+tt02,projected-cert,4,Check open,3,0.00654465
+tt02,projected-cert,4,Check short,3,6.830000000000001e-07
+tt02,projected-cert,4,Check,3,0.00656432
+tt02,projected-cert,4,Generate source nodes from bterms,3,0.00309721
+tt02,projected-cert,4,Generate source nodes,3,0.0031125600000000003
+tt02,projected-cert,4,Generate conductance map,3,0.0054681
+tt02,projected-cert,4,Build node/connection mapping,3,0.00517451
+tt02,projected-cert,4,Generate instance node map,3,8.1318e-05
+tt02,projected-cert,4,Power calculation,3,5.4471999999999996e-05
+tt02,projected-cert,4,Build node/current map,3,0.000346615
+tt02,projected-cert,4,Build G and J,3,0.012314199999999999
+tt02,projected-cert,4,Solve,3,0.0502163
+tt02,projected-cert,4,EM solution,3,0.00691005
+tt03,stock,4,Generate shapes from SWire,3,0.0020522300000000004
+tt03,stock,4,Generate shapes from ITerms,3,0.00177322
+tt03,stock,4,Generate shapes from BTerms,3,2.0289999999999997e-05
+tt03,stock,4,Construct terminal node rtree,3,0.000163976
+tt03,stock,4,Shape reduction on met4,3,0.0030434800000000003
+tt03,stock,4,Convert shapes to polygons shapes on met4,3,0.0032822
+tt03,stock,4,Shape reduction on met5,3,0.0010063200000000002
+tt03,stock,4,Convert shapes to polygons shapes on met5,3,0.0010117799999999999
+tt03,stock,4,Shape generation,3,0.00250657
+tt03,stock,4,Sorting shapes,3,5.8003e-05
+tt03,stock,4,Generate shapes,3,0.0113516
+tt03,stock,4,Generate cut nodes and connections,3,0.000867678
+tt03,stock,4,Generate top layer filler nodes,3,0.000895993
+tt03,stock,4,Sorting nodes,3,0.000605878
+tt03,stock,4,Build node -> connection mapping,3,0.00473905
+tt03,stock,4,Remove nodes on met4,3,0.00101285
+tt03,stock,4,Remove nodes on met5,3,0.00150418
+tt03,stock,4,Cleanup overlapping nodes,3,0.0023821500000000004
+tt03,stock,4,Build node -> shape count,3,0.0029492200000000002
+tt03,stock,4,Perform merges,3,0.00920479
+tt03,stock,4,Merging nodes,3,0.013677199999999999
+tt03,stock,4,Cleanup nodes,3,0.0173999
+tt03,stock,4,Cleanup invalid connections,3,4.8682999999999995e-05
+tt03,stock,4,Cleanup duplicate connections,3,0.004151844
+tt03,stock,4,Cleanup connections,3,0.0045815280000000005
+tt03,stock,4,Connect nodes,3,0.011455700000000001
+tt03,stock,4,Sorting connections,3,0.0013394549999999998
+tt03,stock,4,Construct,3,0.048602400000000004
+tt03,stock,4,Check open,3,0.00582201
+tt03,stock,4,Check short,3,7.01e-07
+tt03,stock,4,Check,3,0.00583855
+tt03,stock,4,Generate source nodes from bterms,3,0.00277867
+tt03,stock,4,Generate source nodes,3,0.0027965100000000003
+tt03,stock,4,Generate conductance map,3,0.00516864
+tt03,stock,4,Build node/connection mapping,3,0.00487917
+tt03,stock,4,Generate instance node map,3,8.9066e-05
+tt03,stock,4,Power calculation,3,6.6932e-05
+tt03,stock,4,Build node/current map,3,0.00036581499999999997
+tt03,stock,4,Build G and J,3,0.0117544
+tt03,stock,4,Solve,3,0.0470945
+tt03,stock,4,EM solution,3,0.006604280000000001
+tt03,direct,4,Generate shapes from SWire,3,0.00196501
+tt03,direct,4,Generate shapes from ITerms,3,0.00164763
+tt03,direct,4,Generate shapes from BTerms,3,1.9722000000000002e-05
+tt03,direct,4,Construct terminal node rtree,3,0.000161436
+tt03,direct,4,Shape reduction on met4,3,0.00302661
+tt03,direct,4,Convert shapes to polygons shapes on met4,3,0.0032699400000000003
+tt03,direct,4,Shape reduction on met5,3,0.00100223
+tt03,direct,4,Convert shapes to polygons shapes on met5,3,0.0010071300000000002
+tt03,direct,4,Shape generation,3,0.00245061
+tt03,direct,4,Sorting shapes,3,5.404099999999999e-05
+tt03,direct,4,Generate shapes,3,0.0110883
+tt03,direct,4,Generate cut nodes and connections,3,0.0008271749999999999
+tt03,direct,4,Generate top layer filler nodes,3,0.0008950949999999999
+tt03,direct,4,Sorting nodes,3,0.000592276
+tt03,direct,4,Build node -> connection mapping,3,0.00470932
+tt03,direct,4,Remove nodes on met4,3,0.00102616
+tt03,direct,4,Remove nodes on met5,3,0.001514012
+tt03,direct,4,Cleanup overlapping nodes,3,0.00236095
+tt03,direct,4,Build node -> shape count,3,0.00291822
+tt03,direct,4,Perform merges,3,0.00765342
+tt03,direct,4,Merging nodes,3,0.0121076
+tt03,direct,4,Cleanup nodes,3,0.0158173
+tt03,direct,4,Cleanup invalid connections,3,4.4785e-05
+tt03,direct,4,Cleanup duplicate connections,3,0.004148569
+tt03,direct,4,Cleanup connections,3,0.0045472229999999995
+tt03,direct,4,Connect nodes,3,0.0027191999999999997
+tt03,direct,4,Sorting connections,3,0.001300445
+tt03,direct,4,Construct,3,0.0378425
+tt03,direct,4,Check open,3,0.0057531200000000005
+tt03,direct,4,Check short,3,6.480000000000001e-07
+tt03,direct,4,Check,3,0.00576789
+tt03,direct,4,Generate source nodes from bterms,3,0.00278051
+tt03,direct,4,Generate source nodes,3,0.00279305
+tt03,direct,4,Generate conductance map,3,0.00513916
+tt03,direct,4,Build node/connection mapping,3,0.00484456
+tt03,direct,4,Generate instance node map,3,8.7867e-05
+tt03,direct,4,Power calculation,3,6.421299999999999e-05
+tt03,direct,4,Build node/current map,3,0.000358707
+tt03,direct,4,Build G and J,3,0.0117732
+tt03,direct,4,Solve,3,0.0468437
+tt03,direct,4,EM solution,3,0.00645306
+tt03,stateless,4,Generate shapes from SWire,3,0.0019746900000000003
+tt03,stateless,4,Generate shapes from ITerms,3,0.00161801
+tt03,stateless,4,Generate shapes from BTerms,3,2.0434999999999997e-05
+tt03,stateless,4,Construct terminal node rtree,3,0.00015864799999999998
+tt03,stateless,4,Shape reduction on met4,3,0.0030672100000000003
+tt03,stateless,4,Convert shapes to polygons shapes on met4,3,0.00331257
+tt03,stateless,4,Shape reduction on met5,3,0.00100818
+tt03,stateless,4,Convert shapes to polygons shapes on met5,3,0.00101335
+tt03,stateless,4,Shape generation,3,0.00246521
+tt03,stateless,4,Sorting shapes,3,5.5397e-05
+tt03,stateless,4,Generate shapes,3,0.0110642
+tt03,stateless,4,Generate cut nodes and connections,3,0.0008259919999999999
+tt03,stateless,4,Generate top layer filler nodes,3,0.000883241
+tt03,stateless,4,Sorting nodes,3,0.000601557
+tt03,stateless,4,Build node -> connection mapping,3,0.00467688
+tt03,stateless,4,Remove nodes on met4,3,0.00101212
+tt03,stateless,4,Remove nodes on met5,3,0.001608595
+tt03,stateless,4,Cleanup overlapping nodes,3,0.00233656
+tt03,stateless,4,Perform merges,3,0.00662473
+tt03,stateless,4,Merging nodes,3,0.0102267
+tt03,stateless,4,Cleanup nodes,3,0.013990800000000001
+tt03,stateless,4,Cleanup invalid connections,3,4.2796e-05
+tt03,stateless,4,Cleanup duplicate connections,3,0.004240956
+tt03,stateless,4,Cleanup connections,3,0.004639387
+tt03,stateless,4,Connect nodes,3,0.00207513
+tt03,stateless,4,Sorting connections,3,0.0012931829999999998
+tt03,stateless,4,Construct,3,0.0354467
+tt03,stateless,4,Check open,3,0.00577293
+tt03,stateless,4,Check short,3,7.64e-07
+tt03,stateless,4,Check,3,0.00578765
+tt03,stateless,4,Generate source nodes from bterms,3,0.0027255400000000003
+tt03,stateless,4,Generate source nodes,3,0.00273712
+tt03,stateless,4,Generate conductance map,3,0.005116
+tt03,stateless,4,Build node/connection mapping,3,0.00477154
+tt03,stateless,4,Generate instance node map,3,8.1013e-05
+tt03,stateless,4,Power calculation,3,5.5039999999999995e-05
+tt03,stateless,4,Build node/current map,3,0.00035165799999999997
+tt03,stateless,4,Build G and J,3,0.0118758
+tt03,stateless,4,Solve,3,0.0467834
+tt03,stateless,4,EM solution,3,0.0065157
+tt03,shared,4,Generate shapes from SWire,3,0.00198279
+tt03,shared,4,Generate shapes from ITerms,3,0.0016786000000000001
+tt03,shared,4,Generate shapes from BTerms,3,1.9679999999999998e-05
+tt03,shared,4,Construct terminal node rtree,3,0.00016014599999999998
+tt03,shared,4,Shape reduction on met4,3,0.00303734
+tt03,shared,4,Convert shapes to polygons shapes on met4,3,0.0032915
+tt03,shared,4,Shape reduction on met5,3,0.00101613
+tt03,shared,4,Convert shapes to polygons shapes on met5,3,0.00102132
+tt03,shared,4,Shape generation,3,0.0024743499999999997
+tt03,shared,4,Sorting shapes,3,5.503199999999999e-05
+tt03,shared,4,Generate shapes,3,0.0112148
+tt03,shared,4,Generate cut nodes and connections,3,0.000819394
+tt03,shared,4,Generate top layer filler nodes,3,0.000896937
+tt03,shared,4,Sorting nodes,3,0.000593087
+tt03,shared,4,Build node -> connection mapping,3,0.00486992
+tt03,shared,4,Remove nodes on met4,3,0.00100525
+tt03,shared,4,Remove nodes on met5,3,0.001579281
+tt03,shared,4,Cleanup overlapping nodes,3,0.0023458899999999998
+tt03,shared,4,Build shared incidence,3,0.014765
+tt03,shared,4,Perform merges,3,0.00575464
+tt03,shared,4,Merging nodes,3,0.0240222
+tt03,shared,4,Cleanup nodes,3,0.027829100000000002
+tt03,shared,4,Cleanup invalid connections,3,5.5035e-05
+tt03,shared,4,Cleanup duplicate connections,3,0.004276938
+tt03,shared,4,Cleanup connections,3,0.004703244
+tt03,shared,4,Connect nodes,3,0.00836295
+tt03,shared,4,Sorting connections,3,0.0013321449999999999
+tt03,shared,4,Construct,3,0.0557482
+tt03,shared,4,Check open,3,0.00603362
+tt03,shared,4,Check short,3,7.100000000000001e-07
+tt03,shared,4,Check,3,0.00604864
+tt03,shared,4,Generate source nodes from bterms,3,0.0032784
+tt03,shared,4,Generate source nodes,3,0.0032931400000000004
+tt03,shared,4,Generate conductance map,3,0.00545449
+tt03,shared,4,Build node/connection mapping,3,0.0046869
+tt03,shared,4,Generate instance node map,3,8.7483e-05
+tt03,shared,4,Power calculation,3,7.138399999999999e-05
+tt03,shared,4,Build node/current map,3,0.000375226
+tt03,shared,4,Build G and J,3,0.0121526
+tt03,shared,4,Solve,3,0.0487887
+tt03,shared,4,EM solution,3,0.00685376
+tt03,flatline,4,Generate shapes from SWire,3,0.00197235
+tt03,flatline,4,Generate shapes from ITerms,3,0.00160622
+tt03,flatline,4,Generate shapes from BTerms,3,1.8831e-05
+tt03,flatline,4,Construct terminal node rtree,3,0.000160417
+tt03,flatline,4,Shape reduction on met4,3,0.00299983
+tt03,flatline,4,Convert shapes to polygons shapes on met4,3,0.00324552
+tt03,flatline,4,Shape reduction on met5,3,0.00100308
+tt03,flatline,4,Convert shapes to polygons shapes on met5,3,0.00100848
+tt03,flatline,4,Shape generation,3,0.00243995
+tt03,flatline,4,Sorting shapes,3,5.4408999999999994e-05
+tt03,flatline,4,Generate shapes,3,0.0110226
+tt03,flatline,4,Generate cut nodes and connections,3,0.000826691
+tt03,flatline,4,Generate top layer filler nodes,3,0.000888224
+tt03,flatline,4,Sorting nodes,3,0.000596593
+tt03,flatline,4,Build node -> connection mapping,3,0.00472553
+tt03,flatline,4,Remove nodes on met4,3,0.0009877
+tt03,flatline,4,Remove nodes on met5,3,0.001571424
+tt03,flatline,4,Cleanup overlapping nodes,3,0.00232547
+tt03,flatline,4,Build shared incidence,3,0.00365321
+tt03,flatline,4,Perform merges,3,0.00506367
+tt03,flatline,4,Merging nodes,3,0.0108147
+tt03,flatline,4,Cleanup nodes,3,0.014514200000000001
+tt03,flatline,4,Cleanup invalid connections,3,4.4328e-05
+tt03,flatline,4,Cleanup duplicate connections,3,0.004178905
+tt03,flatline,4,Cleanup connections,3,0.004592747
+tt03,flatline,4,Connect nodes,3,0.0006246860000000001
+tt03,flatline,4,Sorting connections,3,0.00129638
+tt03,flatline,4,Construct,3,0.0343673
+tt03,flatline,4,Check open,3,0.0058135
+tt03,flatline,4,Check short,3,7.510000000000001e-07
+tt03,flatline,4,Check,3,0.0058284
+tt03,flatline,4,Generate source nodes from bterms,3,0.0028293800000000003
+tt03,flatline,4,Generate source nodes,3,0.00284212
+tt03,flatline,4,Generate conductance map,3,0.00514013
+tt03,flatline,4,Build node/connection mapping,3,0.00477114
+tt03,flatline,4,Generate instance node map,3,8.4399e-05
+tt03,flatline,4,Power calculation,3,5.3122e-05
+tt03,flatline,4,Build node/current map,3,0.00034270499999999995
+tt03,flatline,4,Build G and J,3,0.0116696
+tt03,flatline,4,Solve,3,0.0463039
+tt03,flatline,4,EM solution,3,0.00650652
+tt03,csr,4,Generate shapes from SWire,3,0.0019886
+tt03,csr,4,Generate shapes from ITerms,3,0.00160537
+tt03,csr,4,Generate shapes from BTerms,3,1.9913e-05
+tt03,csr,4,Construct terminal node rtree,3,0.000160305
+tt03,csr,4,Shape reduction on met4,3,0.00302025
+tt03,csr,4,Convert shapes to polygons shapes on met4,3,0.0032624200000000003
+tt03,csr,4,Shape reduction on met5,3,0.00100732
+tt03,csr,4,Convert shapes to polygons shapes on met5,3,0.00101251
+tt03,csr,4,Shape generation,3,0.00245149
+tt03,csr,4,Sorting shapes,3,5.5136e-05
+tt03,csr,4,Generate shapes,3,0.0110026
+tt03,csr,4,Generate cut nodes and connections,3,0.000826761
+tt03,csr,4,Generate top layer filler nodes,3,0.0008853390000000001
+tt03,csr,4,Sorting nodes,3,0.0005976609999999999
+tt03,csr,4,Build node -> connection mapping,3,0.00468067
+tt03,csr,4,Remove nodes on met4,3,0.000972642
+tt03,csr,4,Remove nodes on met5,3,0.0016398329999999998
+tt03,csr,4,Cleanup overlapping nodes,3,0.00231691
+tt03,csr,4,Perform merges,3,0.0051546100000000004
+tt03,csr,4,Merging nodes,3,0.00925505
+tt03,csr,4,Cleanup nodes,3,0.013007
+tt03,csr,4,Cleanup invalid connections,3,4.3355e-05
+tt03,csr,4,Cleanup duplicate connections,3,0.004208896
+tt03,csr,4,Cleanup connections,3,0.004604388
+tt03,csr,4,Connect nodes,3,0.000637164
+tt03,csr,4,Sorting connections,3,0.001296211
+tt03,csr,4,Construct,3,0.0329136
+tt03,csr,4,Check open,3,0.005757590000000001
+tt03,csr,4,Check short,3,7.37e-07
+tt03,csr,4,Check,3,0.00577594
+tt03,csr,4,Generate source nodes from bterms,3,0.00271948
+tt03,csr,4,Generate source nodes,3,0.00273209
+tt03,csr,4,Generate conductance map,3,0.00508529
+tt03,csr,4,Build node/connection mapping,3,0.00473952
+tt03,csr,4,Generate instance node map,3,7.868e-05
+tt03,csr,4,Power calculation,3,5.425099999999999e-05
+tt03,csr,4,Build node/current map,3,0.00034070899999999997
+tt03,csr,4,Build G and J,3,0.012201700000000001
+tt03,csr,4,Solve,3,0.046674
+tt03,csr,4,EM solution,3,0.00650077
+tt03,projected,4,Generate shapes from SWire,3,0.00197537
+tt03,projected,4,Generate shapes from ITerms,3,0.0015874600000000002
+tt03,projected,4,Generate shapes from BTerms,3,1.9207999999999996e-05
+tt03,projected,4,Construct terminal node rtree,3,0.000161011
+tt03,projected,4,Shape reduction on met4,3,0.00305698
+tt03,projected,4,Convert shapes to polygons shapes on met4,3,0.0033014299999999997
+tt03,projected,4,Shape reduction on met5,3,0.0010043200000000002
+tt03,projected,4,Convert shapes to polygons shapes on met5,3,0.00100918
+tt03,projected,4,Shape generation,3,0.0024649800000000003
+tt03,projected,4,Sorting shapes,3,5.4069e-05
+tt03,projected,4,Generate shapes,3,0.0110328
+tt03,projected,4,Generate cut nodes and connections,3,0.000833318
+tt03,projected,4,Generate top layer filler nodes,3,0.0008891789999999999
+tt03,projected,4,Sorting nodes,3,0.000598451
+tt03,projected,4,Build node -> connection mapping,3,0.00502386
+tt03,projected,4,Remove nodes on met4,3,0.00101572
+tt03,projected,4,Remove nodes on met5,3,0.0016329830000000002
+tt03,projected,4,Cleanup overlapping nodes,3,0.0023551500000000003
+tt03,projected,4,Perform merges,3,0.00516678
+tt03,projected,4,Merging nodes,3,0.009320970000000001
+tt03,projected,4,Cleanup nodes,3,0.0131816
+tt03,projected,4,Cleanup invalid connections,3,4.3804e-05
+tt03,projected,4,Cleanup duplicate connections,3,0.004310701
+tt03,projected,4,Cleanup connections,3,0.004710092
+tt03,projected,4,Connect nodes,3,0.00064771
+tt03,projected,4,Sorting connections,3,0.0013033139999999999
+tt03,projected,4,Construct,3,0.0336842
+tt03,projected,4,Check open,3,0.00601964
+tt03,projected,4,Check short,3,7.73e-07
+tt03,projected,4,Check,3,0.006037130000000001
+tt03,projected,4,Generate source nodes from bterms,3,0.00286949
+tt03,projected,4,Generate source nodes,3,0.00288314
+tt03,projected,4,Generate conductance map,3,0.00519091
+tt03,projected,4,Build node/connection mapping,3,0.00479918
+tt03,projected,4,Generate instance node map,3,8.3251e-05
+tt03,projected,4,Power calculation,3,5.7137999999999994e-05
+tt03,projected,4,Build node/current map,3,0.000350953
+tt03,projected,4,Build G and J,3,0.0119693
+tt03,projected,4,Solve,3,0.047114500000000004
+tt03,projected,4,EM solution,3,0.00661433
+tt03,adaptive,4,Generate shapes from SWire,3,0.0019788600000000003
+tt03,adaptive,4,Generate shapes from ITerms,3,0.00164346
+tt03,adaptive,4,Generate shapes from BTerms,3,1.9306e-05
+tt03,adaptive,4,Construct terminal node rtree,3,0.00016315799999999997
+tt03,adaptive,4,Shape reduction on met4,3,0.00304174
+tt03,adaptive,4,Convert shapes to polygons shapes on met4,3,0.00328125
+tt03,adaptive,4,Shape reduction on met5,3,0.0010108600000000001
+tt03,adaptive,4,Convert shapes to polygons shapes on met5,3,0.00101624
+tt03,adaptive,4,Shape generation,3,0.00242474
+tt03,adaptive,4,Sorting shapes,3,5.3707999999999995e-05
+tt03,adaptive,4,Generate shapes,3,0.011085800000000002
+tt03,adaptive,4,Generate cut nodes and connections,3,0.000821397
+tt03,adaptive,4,Generate top layer filler nodes,3,0.000887425
+tt03,adaptive,4,Sorting nodes,3,0.000599294
+tt03,adaptive,4,Build node -> connection mapping,3,0.00470491
+tt03,adaptive,4,Remove nodes on met4,3,0.00101559
+tt03,adaptive,4,Remove nodes on met5,3,0.001650298
+tt03,adaptive,4,Cleanup overlapping nodes,3,0.0023412700000000003
+tt03,adaptive,4,Perform merges,3,0.00513978
+tt03,adaptive,4,Merging nodes,3,0.0092403
+tt03,adaptive,4,Cleanup nodes,3,0.0130062
+tt03,adaptive,4,Cleanup invalid connections,3,4.2681999999999996e-05
+tt03,adaptive,4,Cleanup duplicate connections,3,0.004193362
+tt03,adaptive,4,Cleanup connections,3,0.004595391
+tt03,adaptive,4,Connect nodes,3,0.0006429779999999999
+tt03,adaptive,4,Sorting connections,3,0.001304575
+tt03,adaptive,4,Construct,3,0.032924999999999996
+tt03,adaptive,4,Check open,3,0.00573748
+tt03,adaptive,4,Check short,3,8.130000000000001e-07
+tt03,adaptive,4,Check,3,0.00575373
+tt03,adaptive,4,Generate source nodes from bterms,3,0.00274495
+tt03,adaptive,4,Generate source nodes,3,0.00275906
+tt03,adaptive,4,Generate conductance map,3,0.005065399999999999
+tt03,adaptive,4,Build node/connection mapping,3,0.0047386
+tt03,adaptive,4,Generate instance node map,3,8.3552e-05
+tt03,adaptive,4,Power calculation,3,6.4018e-05
+tt03,adaptive,4,Build node/current map,3,0.000357829
+tt03,adaptive,4,Build G and J,3,0.011886200000000001
+tt03,adaptive,4,Solve,3,0.0469182
+tt03,adaptive,4,EM solution,3,0.00651486
+tt03,direct-cert,4,Generate shapes from SWire,3,0.00199312
+tt03,direct-cert,4,Generate shapes from ITerms,3,0.00163703
+tt03,direct-cert,4,Generate shapes from BTerms,3,1.891e-05
+tt03,direct-cert,4,Construct terminal node rtree,3,0.000158024
+tt03,direct-cert,4,Shape reduction on met4,3,0.0030038900000000004
+tt03,direct-cert,4,Convert shapes to polygons shapes on met4,3,0.0032502300000000002
+tt03,direct-cert,4,Shape reduction on met5,3,0.000995181
+tt03,direct-cert,4,Convert shapes to polygons shapes on met5,3,0.00100095
+tt03,direct-cert,4,Shape generation,3,0.00247086
+tt03,direct-cert,4,Sorting shapes,3,5.4174e-05
+tt03,direct-cert,4,Generate shapes,3,0.0110826
+tt03,direct-cert,4,Generate cut nodes and connections,3,0.000855663
+tt03,direct-cert,4,Generate top layer filler nodes,3,0.000881638
+tt03,direct-cert,4,Sorting nodes,3,0.000590795
+tt03,direct-cert,4,Build node -> connection mapping,3,0.0047377999999999995
+tt03,direct-cert,4,Remove nodes on met4,3,0.00102128
+tt03,direct-cert,4,Remove nodes on met5,3,0.001514081
+tt03,direct-cert,4,Cleanup overlapping nodes,3,0.0023769999999999998
+tt03,direct-cert,4,Build node -> shape count,3,0.0029249700000000003
+tt03,direct-cert,4,Perform merges,3,0.006962
+tt03,direct-cert,4,Merging nodes,3,0.011433500000000001
+tt03,direct-cert,4,Cleanup nodes,3,0.0151818
+tt03,direct-cert,4,Cleanup invalid connections,3,4.2819e-05
+tt03,direct-cert,4,Cleanup duplicate connections,3,0.004156676
+tt03,direct-cert,4,Cleanup connections,3,0.00454417
+tt03,direct-cert,4,Connect nodes,3,0.00272071
+tt03,direct-cert,4,Sorting connections,3,0.0012485349999999998
+tt03,direct-cert,4,Construct,3,0.037139200000000004
+tt03,direct-cert,4,Check open,3,0.0058211899999999995
+tt03,direct-cert,4,Check short,3,6.410000000000001e-07
+tt03,direct-cert,4,Check,3,0.00583644
+tt03,direct-cert,4,Generate source nodes from bterms,3,0.0027734
+tt03,direct-cert,4,Generate source nodes,3,0.00278651
+tt03,direct-cert,4,Generate conductance map,3,0.005184139999999999
+tt03,direct-cert,4,Build node/connection mapping,3,0.00479441
+tt03,direct-cert,4,Generate instance node map,3,8.4516e-05
+tt03,direct-cert,4,Power calculation,3,5.6075e-05
+tt03,direct-cert,4,Build node/current map,3,0.000350949
+tt03,direct-cert,4,Build G and J,3,0.0117068
+tt03,direct-cert,4,Solve,3,0.046767699999999995
+tt03,direct-cert,4,EM solution,3,0.0063776200000000005
+tt03,stateless-cert,4,Generate shapes from SWire,3,0.00201593
+tt03,stateless-cert,4,Generate shapes from ITerms,3,0.0017057
+tt03,stateless-cert,4,Generate shapes from BTerms,3,2.0405999999999997e-05
+tt03,stateless-cert,4,Construct terminal node rtree,3,0.00016233
+tt03,stateless-cert,4,Shape reduction on met4,3,0.00301159
+tt03,stateless-cert,4,Convert shapes to polygons shapes on met4,3,0.00326252
+tt03,stateless-cert,4,Shape reduction on met5,3,0.00100302
+tt03,stateless-cert,4,Convert shapes to polygons shapes on met5,3,0.0010083
+tt03,stateless-cert,4,Shape generation,3,0.0025346799999999997
+tt03,stateless-cert,4,Sorting shapes,3,5.542799999999999e-05
+tt03,stateless-cert,4,Generate shapes,3,0.011204
+tt03,stateless-cert,4,Generate cut nodes and connections,3,0.000854534
+tt03,stateless-cert,4,Generate top layer filler nodes,3,0.000894534
+tt03,stateless-cert,4,Sorting nodes,3,0.0005886499999999999
+tt03,stateless-cert,4,Build node -> connection mapping,3,0.00479084
+tt03,stateless-cert,4,Remove nodes on met4,3,0.0009777899999999999
+tt03,stateless-cert,4,Remove nodes on met5,3,0.001613302
+tt03,stateless-cert,4,Cleanup overlapping nodes,3,0.0023623900000000002
+tt03,stateless-cert,4,Perform merges,3,0.0060412999999999994
+tt03,stateless-cert,4,Merging nodes,3,0.014584300000000001
+tt03,stateless-cert,4,Cleanup nodes,3,0.0183353
+tt03,stateless-cert,4,Cleanup invalid connections,3,4.379e-05
+tt03,stateless-cert,4,Cleanup duplicate connections,3,0.004260155
+tt03,stateless-cert,4,Cleanup connections,3,0.00466784
+tt03,stateless-cert,4,Connect nodes,3,0.00209222
+tt03,stateless-cert,4,Sorting connections,3,0.0012494779999999998
+tt03,stateless-cert,4,Construct,3,0.0398499
+tt03,stateless-cert,4,Check open,3,0.00587643
+tt03,stateless-cert,4,Check short,3,7.000000000000001e-07
+tt03,stateless-cert,4,Check,3,0.00589033
+tt03,stateless-cert,4,Generate source nodes from bterms,3,0.00276411
+tt03,stateless-cert,4,Generate source nodes,3,0.00277704
+tt03,stateless-cert,4,Generate conductance map,3,0.00512375
+tt03,stateless-cert,4,Build node/connection mapping,3,0.00484032
+tt03,stateless-cert,4,Generate instance node map,3,8.3028e-05
+tt03,stateless-cert,4,Power calculation,3,6.5661e-05
+tt03,stateless-cert,4,Build node/current map,3,0.00036700599999999996
+tt03,stateless-cert,4,Build G and J,3,0.0119508
+tt03,stateless-cert,4,Solve,3,0.0475701
+tt03,stateless-cert,4,EM solution,3,0.00653481
+tt03,csr-cert,4,Generate shapes from SWire,3,0.00197453
+tt03,csr-cert,4,Generate shapes from ITerms,3,0.00167083
+tt03,csr-cert,4,Generate shapes from BTerms,3,1.962e-05
+tt03,csr-cert,4,Construct terminal node rtree,3,0.000157627
+tt03,csr-cert,4,Shape reduction on met4,3,0.00299728
+tt03,csr-cert,4,Convert shapes to polygons shapes on met4,3,0.0032453300000000003
+tt03,csr-cert,4,Shape reduction on met5,3,0.000993992
+tt03,csr-cert,4,Convert shapes to polygons shapes on met5,3,0.0009997979999999999
+tt03,csr-cert,4,Shape generation,3,0.00247319
+tt03,csr-cert,4,Sorting shapes,3,5.5095999999999996e-05
+tt03,csr-cert,4,Generate shapes,3,0.0111067
+tt03,csr-cert,4,Generate cut nodes and connections,3,0.0008601489999999999
+tt03,csr-cert,4,Generate top layer filler nodes,3,0.00089376
+tt03,csr-cert,4,Sorting nodes,3,0.000593325
+tt03,csr-cert,4,Build node -> connection mapping,3,0.00477114
+tt03,csr-cert,4,Remove nodes on met4,3,0.00101011
+tt03,csr-cert,4,Remove nodes on met5,3,0.001626523
+tt03,csr-cert,4,Cleanup overlapping nodes,3,0.00236105
+tt03,csr-cert,4,Perform merges,3,0.00455982
+tt03,csr-cert,4,Merging nodes,3,0.0135884
+tt03,csr-cert,4,Cleanup nodes,3,0.0173874
+tt03,csr-cert,4,Cleanup invalid connections,3,4.2360999999999996e-05
+tt03,csr-cert,4,Cleanup duplicate connections,3,0.004233228
+tt03,csr-cert,4,Cleanup connections,3,0.004618014
+tt03,csr-cert,4,Connect nodes,3,0.00065051
+tt03,csr-cert,4,Sorting connections,3,0.0012356009999999998
+tt03,csr-cert,4,Construct,3,0.0372233
+tt03,csr-cert,4,Check open,3,0.00583058
+tt03,csr-cert,4,Check short,3,7.74e-07
+tt03,csr-cert,4,Check,3,0.00585015
+tt03,csr-cert,4,Generate source nodes from bterms,3,0.0027642400000000003
+tt03,csr-cert,4,Generate source nodes,3,0.00277671
+tt03,csr-cert,4,Generate conductance map,3,0.00512206
+tt03,csr-cert,4,Build node/connection mapping,3,0.004773080000000001
+tt03,csr-cert,4,Generate instance node map,3,8.293600000000001e-05
+tt03,csr-cert,4,Power calculation,3,6.2379e-05
+tt03,csr-cert,4,Build node/current map,3,0.00035441199999999997
+tt03,csr-cert,4,Build G and J,3,0.0115649
+tt03,csr-cert,4,Solve,3,0.0468839
+tt03,csr-cert,4,EM solution,3,0.0064830600000000006
+tt03,flatline-cert,4,Generate shapes from SWire,3,0.00199333
+tt03,flatline-cert,4,Generate shapes from ITerms,3,0.0016831100000000002
+tt03,flatline-cert,4,Generate shapes from BTerms,3,1.9007e-05
+tt03,flatline-cert,4,Construct terminal node rtree,3,0.000155924
+tt03,flatline-cert,4,Shape reduction on met4,3,0.00298795
+tt03,flatline-cert,4,Convert shapes to polygons shapes on met4,3,0.0032306400000000003
+tt03,flatline-cert,4,Shape reduction on met5,3,0.000993176
+tt03,flatline-cert,4,Convert shapes to polygons shapes on met5,3,0.00100076
+tt03,flatline-cert,4,Shape generation,3,0.00248517
+tt03,flatline-cert,4,Sorting shapes,3,5.6252e-05
+tt03,flatline-cert,4,Generate shapes,3,0.0111531
+tt03,flatline-cert,4,Generate cut nodes and connections,3,0.000866836
+tt03,flatline-cert,4,Generate top layer filler nodes,3,0.0008811319999999999
+tt03,flatline-cert,4,Sorting nodes,3,0.000590623
+tt03,flatline-cert,4,Build node -> connection mapping,3,0.00476391
+tt03,flatline-cert,4,Remove nodes on met4,3,0.0009966749999999998
+tt03,flatline-cert,4,Remove nodes on met5,3,0.0015547860000000003
+tt03,flatline-cert,4,Cleanup overlapping nodes,3,0.00237125
+tt03,flatline-cert,4,Build shared incidence,3,0.00867072
+tt03,flatline-cert,4,Perform merges,3,0.00454738
+tt03,flatline-cert,4,Merging nodes,3,0.0152904
+tt03,flatline-cert,4,Cleanup nodes,3,0.0190607
+tt03,flatline-cert,4,Cleanup invalid connections,3,4.4957e-05
+tt03,flatline-cert,4,Cleanup duplicate connections,3,0.004244586
+tt03,flatline-cert,4,Cleanup connections,3,0.004637749
+tt03,flatline-cert,4,Connect nodes,3,0.000641454
+tt03,flatline-cert,4,Sorting connections,3,0.001261438
+tt03,flatline-cert,4,Construct,3,0.0391323
+tt03,flatline-cert,4,Check open,3,0.0059279599999999995
+tt03,flatline-cert,4,Check short,3,7.16e-07
+tt03,flatline-cert,4,Check,3,0.00594568
+tt03,flatline-cert,4,Generate source nodes from bterms,3,0.00283225
+tt03,flatline-cert,4,Generate source nodes,3,0.00284769
+tt03,flatline-cert,4,Generate conductance map,3,0.00509826
+tt03,flatline-cert,4,Build node/connection mapping,3,0.00479276
+tt03,flatline-cert,4,Generate instance node map,3,8.3258e-05
+tt03,flatline-cert,4,Power calculation,3,7.4438e-05
+tt03,flatline-cert,4,Build node/current map,3,0.00036640399999999997
+tt03,flatline-cert,4,Build G and J,3,0.0115098
+tt03,flatline-cert,4,Solve,3,0.0468279
+tt03,flatline-cert,4,EM solution,3,0.00639554
+tt03,projected-cert,4,Generate shapes from SWire,3,0.00200216
+tt03,projected-cert,4,Generate shapes from ITerms,3,0.0016801
+tt03,projected-cert,4,Generate shapes from BTerms,3,1.9425999999999997e-05
+tt03,projected-cert,4,Construct terminal node rtree,3,0.00016130099999999998
+tt03,projected-cert,4,Shape reduction on met4,3,0.00302929
+tt03,projected-cert,4,Convert shapes to polygons shapes on met4,3,0.00328583
+tt03,projected-cert,4,Shape reduction on met5,3,0.00099397
+tt03,projected-cert,4,Convert shapes to polygons shapes on met5,3,0.0010001500000000002
+tt03,projected-cert,4,Shape generation,3,0.0025207600000000004
+tt03,projected-cert,4,Sorting shapes,3,5.4295e-05
+tt03,projected-cert,4,Generate shapes,3,0.011190400000000001
+tt03,projected-cert,4,Generate cut nodes and connections,3,0.000853305
+tt03,projected-cert,4,Generate top layer filler nodes,3,0.000886836
+tt03,projected-cert,4,Sorting nodes,3,0.0005849379999999999
+tt03,projected-cert,4,Build node -> connection mapping,3,0.00480234
+tt03,projected-cert,4,Remove nodes on met4,3,0.00100489
+tt03,projected-cert,4,Remove nodes on met5,3,0.0016165099999999998
+tt03,projected-cert,4,Cleanup overlapping nodes,3,0.00237397
+tt03,projected-cert,4,Perform merges,3,0.0045617999999999995
+tt03,projected-cert,4,Merging nodes,3,0.0187531
+tt03,projected-cert,4,Cleanup nodes,3,0.022548
+tt03,projected-cert,4,Cleanup invalid connections,3,4.4149999999999996e-05
+tt03,projected-cert,4,Cleanup duplicate connections,3,0.004307554
+tt03,projected-cert,4,Cleanup connections,3,0.004701594
+tt03,projected-cert,4,Connect nodes,3,0.000664113
+tt03,projected-cert,4,Sorting connections,3,0.001261411
+tt03,projected-cert,4,Construct,3,0.043043500000000005
+tt03,projected-cert,4,Check open,3,0.0059349400000000005
+tt03,projected-cert,4,Check short,3,7.08e-07
+tt03,projected-cert,4,Check,3,0.005952219999999999
+tt03,projected-cert,4,Generate source nodes from bterms,3,0.0028454500000000002
+tt03,projected-cert,4,Generate source nodes,3,0.0028599899999999998
+tt03,projected-cert,4,Generate conductance map,3,0.005172090000000001
+tt03,projected-cert,4,Build node/connection mapping,3,0.00477292
+tt03,projected-cert,4,Generate instance node map,3,8.421999999999999e-05
+tt03,projected-cert,4,Power calculation,3,7.0257e-05
+tt03,projected-cert,4,Build node/current map,3,0.00036928199999999997
+tt03,projected-cert,4,Build G and J,3,0.0118348
+tt03,projected-cert,4,Solve,3,0.0472975
+tt03,projected-cert,4,EM solution,3,0.00659572

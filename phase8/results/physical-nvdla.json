@@ -1,0 +1,30 @@
+{
+  "design": "nvdla",
+  "dbu": 1000,
+  "masters": {
+    "sram_asap7_64x256_1rw": {
+      "width": 16720,
+      "height": 33600,
+      "count": 128,
+      "type": "BLOCK"
+    }
+  },
+  "pg_pin_shapes": {
+    "GROUND|VSS|M4": 5632,
+    "POWER|VDD|M4": 5632
+  },
+  "vdd_iterms": 128,
+  "vdd_bterms": 1,
+  "metal_shapes": {
+    "M6": 81,
+    "M5": 81
+  },
+  "max_dimension_dbu": {
+    "M6": 437994,
+    "M5": 434142
+  },
+  "vias": {
+    "M4/M5": 17380,
+    "M5/M6": 6561
+  }
+}

@@ -1,0 +1,20 @@
+OpenROAD 26Q3-1860-g0b54bb3203 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO ODB-0227] LEF file: /tmp/p8-input/Enablements/NanGate45/lef/fakeram45_256x16.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /tmp/p8-extra/ariane.def
+[INFO ODB-0128] Design: ariane
+[INFO ODB-0097] 		Created 100000 Nets
+[INFO ODB-0130]     Created 495 pins.
+[INFO ODB-0131]     Created 89806 components and 587982 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 179612 connections.
+[INFO ODB-0133]     Created 115333 nets and 408370 connections.
+[INFO ODB-0134] Finished DEF file: /tmp/p8-extra/ariane.def
+[INFO ODB-0303] The initial 1142 rows (9616782 sites) were cut with 133 shapes for a total of 1424 rows (5603916 sites).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[ERROR PDN-0006] w_mask_in[0] on metal3 is blocked by obstructions on metal4 for i_cache_subsystem/i_icache/sram_block\[0\].data_sram/macro_mem\[0\].i_ram
+Error: mixed.tcl, 17 PDN-0006

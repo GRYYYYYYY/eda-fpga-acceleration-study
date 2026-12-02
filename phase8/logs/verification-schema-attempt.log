@@ -1,0 +1,10 @@
+Verified 3858 paths, 888 unique chunks
+Verified 2082 paths, 629 unique chunks
+Verified 14570 paths, 8406 unique chunks
+Verified 780 paths, 315 unique chunks
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase8/benchmarks/verify.py", line 38, in <module>
+    d, e, m, f = [x[k] for k in ("design", "edit", "mode", "artifact")]
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/eda-fpga-acceleration-study/phase8/benchmarks/verify.py", line 38, in <listcomp>
+    d, e, m, f = [x[k] for k in ("design", "edit", "mode", "artifact")]
+KeyError: 'artifact'

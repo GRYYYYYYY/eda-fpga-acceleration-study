@@ -1,0 +1,738 @@
+OpenROAD 26Q3-1860-g0b54bb3203 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /inspire/hdd/global_user/guoruiyuan-253208540291/ICLR2026/tools/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/AidanMedcalf_pid_controller.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/AidanMedcalf_pid_controller.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/Asma_Mohsin_conv_enc_core.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/Asma_Mohsin_conv_enc_core.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/adamgreig_tt02_adc_dac.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/adamgreig_tt02_adc_dac.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/adamgreig_tt02_gps_ca_prn.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/adamgreig_tt02_gps_ca_prn.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/afoote_w5s8_tt02_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/afoote_w5s8_tt02_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/aidan_McCoy.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/aidan_McCoy.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/alu_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/alu_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/aramsey118_freq_counter.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/aramsey118_freq_counter.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/asic_multiplier_wrapper.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/asic_multiplier_wrapper.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/asinghani_beepboop.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/asinghani_beepboop.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/azdle_binary_clock.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/azdle_binary_clock.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/browndeer_rv8u.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/browndeer_rv8u.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/c_tt2_mrcs_test.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/c_tt2_mrcs_test.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/cchan_fp8_multiplier.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/cchan_fp8_multiplier.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/chase_the_beat.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/chase_the_beat.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/chrisruk_matrix.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/chrisruk_matrix.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/cpldcpu_MCPU5plus.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/cpldcpu_MCPU5plus.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/cpldcpu_TrainLED2top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/cpldcpu_TrainLED2top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/davidsiaw_stackcalc.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/davidsiaw_stackcalc.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/ericsmi_speed_test.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/ericsmi_speed_test.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/femto_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/femto_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/flygoat_tt02_play_tune.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/flygoat_tt02_play_tune.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/fraserbc_simon.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/fraserbc_simon.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/frog.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/frog.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/gatecat_fpga_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/gatecat_fpga_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/github_com_proppy_tt02_xls_counter.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/github_com_proppy_tt02_xls_counter.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/github_com_proppy_tt02_xls_popcount.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/github_com_proppy_tt02_xls_popcount.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/gregdavill_clock_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/gregdavill_clock_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/gregdavill_serv_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/gregdavill_serv_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/hex_sr.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/hex_sr.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/jar_pi.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/jar_pi.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/jar_sram_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/jar_sram_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/jglim_7seg.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/jglim_7seg.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/jleightcap_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/jleightcap_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/jonpaolo02_async_fifo.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/jonpaolo02_async_fifo.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/klei22_ra.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/klei22_ra.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/krasin_3_bit_8_channel_pwm_driver.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/krasin_3_bit_8_channel_pwm_driver.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/krasin_tt02_verilog_spi_7_channel_pwm_driver.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/krasin_tt02_verilog_spi_7_channel_pwm_driver.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/logisim_demo.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/logisim_demo.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/loxodes_sequencer.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/loxodes_sequencer.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/luthor2k_top_tto.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/luthor2k_top_tto.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/mbikovitsky_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/mbikovitsky_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/meriac_tt02_play_tune.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/meriac_tt02_play_tune.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/migcorre_pwm.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/migcorre_pwm.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/mm21_LEDMatrixTop.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/mm21_LEDMatrixTop.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/moonbase_cpu_4bit.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/moonbase_cpu_4bit.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/moonbase_cpu_8bit.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/moonbase_cpu_8bit.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/moyes0_top_module.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/moyes0_top_module.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/msaghir_top_level.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/msaghir_top_level.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/navray_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/navray_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/noahgaertner_cpu.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/noahgaertner_cpu.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/option22.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/option22.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/option23.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/option23.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/option23ser.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/option23ser.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/phasenoisepon_seven_segment_seconds.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/phasenoisepon_seven_segment_seconds.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/poisonninja_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/poisonninja_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/prog_melody_gen.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/prog_melody_gen.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/pwm_gen.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/pwm_gen.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/razhas_top_level.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/razhas_top_level.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/rc5_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/rc5_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/recepsaid_euclidean_algorithm.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/recepsaid_euclidean_algorithm.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/regymm_funnyblinky.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/regymm_funnyblinky.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/regymm_mcpi.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/regymm_mcpi.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/rglenn_hex_to_7_seg.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/rglenn_hex_to_7_seg.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/rolfmobile99_alu_fsm_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/rolfmobile99_alu_fsm_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/rotary_encoder.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/rotary_encoder.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/s4ga.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/s4ga.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/scan_controller.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/scan_controller.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/scanchain.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/scanchain.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/secretFile.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/secretFile.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/seven_segment_seconds.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/seven_segment_seconds.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/shan1293_2bitalu.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/shan1293_2bitalu.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/sophialiCMU_math.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/sophialiCMU_math.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/stevenmburns_toplevel.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/stevenmburns_toplevel.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/swalense_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/swalense_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/thezoq2_yafpga.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/thezoq2_yafpga.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tholin_avalonsemi_5401.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tholin_avalonsemi_5401.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tholin_avalonsemi_tbb1143.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tholin_avalonsemi_tbb1143.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/thunderbird_taillight_ctrl.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/thunderbird_taillight_ctrl.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tiny_fft.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tiny_fft.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tiny_kinda_pic.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tiny_kinda_pic.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tomkeddie_top_tto.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tomkeddie_top_tto.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tomkeddie_top_tto_a.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tomkeddie_top_tto_a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tt2_tholin_diceroll.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tt2_tholin_diceroll.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tt2_tholin_multiplexed_counter.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tt2_tholin_multiplexed_counter.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tt2_tholin_multiplier.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tt2_tholin_multiplier.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tt2_tholin_namebadge.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tt2_tholin_namebadge.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/tucanae47_gray_ctr6.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/tucanae47_gray_ctr6.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/udxs_sqrt_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/udxs_sqrt_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_339688086163161683.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_339688086163161683.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_340318610245288530.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_340318610245288530.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_340805072482992722.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_340805072482992722.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341164910646919762.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341164910646919762.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341178154799333971.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341178154799333971.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341178481588044372.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341178481588044372.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341277789473735250.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341277789473735250.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341279123277087315.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341279123277087315.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341353928049295956.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341353928049295956.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341423712597181012.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341423712597181012.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341432030163108435.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341432030163108435.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341438392303616596.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341438392303616596.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341490465660469844.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341490465660469844.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341516949939814994.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341516949939814994.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341535056611770964.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341535056611770964.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341541108650607187.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341541108650607187.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341546888233747026.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341546888233747026.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341557831870186068.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341557831870186068.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341571228858843732.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341571228858843732.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341589685194195540.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341589685194195540.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341608574336631379.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341608574336631379.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341609034095264340.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341609034095264340.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341613097060926036.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341613097060926036.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341614346808328788.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341614346808328788.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341614374571475540.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341614374571475540.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341620484740219475.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341620484740219475.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341628725785264722.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341628725785264722.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341631511790879314.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341631511790879314.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341631644820570706.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341631644820570706.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_341678527574180436.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_341678527574180436.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_342981109408072274.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_342981109408072274.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_346553315158393428.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_346553315158393428.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_346916357828248146.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_346916357828248146.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347140425276981843.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347140425276981843.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347144898258928211.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347144898258928211.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347417602591556180.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347417602591556180.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347497504164545108.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347497504164545108.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347592305412145748.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347592305412145748.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347594509754827347.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347594509754827347.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347619669052490324.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347619669052490324.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347688030570545747.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347688030570545747.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347690870424732244.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347690870424732244.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347787021138264660.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347787021138264660.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_347894637149553236.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_347894637149553236.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348121131386929746.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348121131386929746.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348195845106041428.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348195845106041428.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348242239268323922.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348242239268323922.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348255968419643987.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348255968419643987.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348260124451668562.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348260124451668562.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348381622440034899.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348381622440034899.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348540666182107731.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348540666182107731.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_348787952842703444.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_348787952842703444.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349011320806310484.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349011320806310484.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349047610915422802.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349047610915422802.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349228308755382868.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349228308755382868.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349255310782759507.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349255310782759507.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349519263900369490.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349519263900369490.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349546262775726676.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349546262775726676.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349729432862196307.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349729432862196307.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349790606404354643.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349790606404354643.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349803790984020562.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349803790984020562.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349813388252021330.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349813388252021330.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349833797657690706.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349833797657690706.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349886696875098706.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349886696875098706.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349901899339661908.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349901899339661908.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349934460979905106.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349934460979905106.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349952820323025491.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349952820323025491.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_349953952950780498.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_349953952950780498.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_nickoe.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_nickoe.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/user_module_skylersaleh.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/user_module_skylersaleh.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/vaishnavachath_rotary_toplevel.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/vaishnavachath_rotary_toplevel.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/wren6991_whisk_tt2_io_wrapper.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/wren6991_whisk_tt2_io_wrapper.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/xor_shift32_evango.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/xor_shift32_evango.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/xor_shift32_quantamhd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/xor_shift32_quantamhd.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/xyz_peppergray_Potato1_top.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/xyz_peppergray_Potato1_top.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/yubex_egg_timer.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/yubex_egg_timer.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/yupferris_bitslam.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/yupferris_bitslam.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/zoechip.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/zoechip.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /tmp/p8-shuttle/tt02/lef/zymason_tinytop.lef at line 2.
+
+[INFO ODB-0227] LEF file: /tmp/p8-shuttle/tt02/lef/zymason_tinytop.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /tmp/p8-shuttle/tt02/def/user_project_wrapper.def
+[INFO ODB-0128] Design: user_project_wrapper
+[INFO ODB-0130]     Created 645 pins.
+[INFO ODB-0131]     Created 501 components and 11083 component-terminals.
+[INFO ODB-0132]     Created 8 special nets and 1002 connections.
+[INFO ODB-0133]     Created 5641 nets and 10081 connections.
+[INFO ODB-0134] Finished DEF file: /tmp/p8-shuttle/tt02/def/user_project_wrapper.def
+WRAPPER 501 501 1
+[DEBUG PSM-timer] Generate shapes from SWire: 2.16458 msec
+[DEBUG PSM-timer] Generate shapes from ITerms: 1.47171 msec
+[DEBUG PSM-timer] Generate shapes from BTerms: 31.024 usec
+[DEBUG PSM-timer] Construct terminal node rtree: 147.993 usec
+[DEBUG PSM-timer] Shape reduction on met4: 3.04353 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met4: 3.32386 msec
+[DEBUG PSM-timer] Shape reduction on met5: 1.02614 msec
+[DEBUG PSM-timer] Convert shapes to polygons shapes on met5: 1.03282 msec
+[DEBUG PSM-timer] Shape generation: 2.49334 msec
+[DEBUG PSM-timer] Sorting shapes: 62.639 usec
+[DEBUG PSM-timer] Generate shapes: 11.1931 msec
+[DEBUG PSM-timer] Generate cut nodes and connections: 889.469 usec
+[DEBUG PSM-timer] Generate top layer filler nodes: 928.536 usec
+[DEBUG PSM-timer] Sorting nodes: 594.128 usec
+[DEBUG PSM-timer] Build node -> connection mapping: 1.07769 msec
+[DEBUG PSM-timer] Remove nodes on met4: 993.39 usec
+[DEBUG PSM-timer] Remove nodes on met5: 486.955 usec
+[DEBUG PSM-timer] Cleanup overlapping nodes: 2.40042 msec
+[DEBUG PSM-timer] Build node -> shape count: 3.01548 msec
+[DEBUG PSM-timer] Total shapes to check for merging on met4: 2027
+[DEBUG PSM-timer] Total shapes to check for merging on met5: 21
+[DEBUG PSM-timer] Perform merges: 9.58814 msec
+[DEBUG PSM-timer] Remove nodes on met5: 1.14388 msec
+[DEBUG PSM-timer] Merging nodes: 14.203 msec
+[DEBUG PSM-timer] Cleanup nodes: 18.0379 msec
+[DEBUG PSM-timer] Cleanup invalid connections: 19.565 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 623.953 usec
+[DEBUG PSM-timer] Cleanup connections: 654.557 usec
+[DEBUG PSM-timer] Connect nodes: 12.1883 msec
+[DEBUG PSM-timer] Sorting connections: 828.948 usec
+[DEBUG PSM-timer] Cleanup invalid connections: 27.513 usec
+[DEBUG PSM-timer] Cleanup duplicate connections: 3.4143 msec
+[DEBUG PSM-timer] Cleanup connections: 3.81776 msec
+[DEBUG PSM-timer] Sorting connections: 572.806 usec
+[DEBUG PSM-timer] Construct: 49.7825 msec
+[DEBUG PSM-timer] Build node -> connection mapping: 3.98657 msec
+[DEBUG PSM-timer] Check open: 6.29941 msec
+[DEBUG PSM-timer] Check short: 688 nsec
+[DEBUG PSM-timer] Check: 6.31926 msec
+Shapes on met4: 2027
+Shapes on met5: 21
+Total shapes: 2048
+Nodes on met4: 4134
+Nodes on met5: 6334
+Total nodes: 10468
+Total connections: 12575
+[INFO PSM-0040] All shapes on net vccd1 are connected.
+[WARNING PSM-0020] via4 has zero resistance.
+[ERROR PSM-0021] Resistance map constains invalid values.
+[DEBUG PSM-timer] Solve: 396.205 usec
+Error: shuttle.tcl, 27 PSM-0021

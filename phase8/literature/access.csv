@@ -1,0 +1,14 @@
+source,url,status,type,bytes,sha256,pages
+Spatial merge join,https://pages.cs.wisc.edu/~dewitt/includes/paradise/spjoin.pdf,200,application/pdf,122545,71e33f8b81f4d7456ad0f50b1da5534a051ee97ef5b327e74a40740eedf06f38,12
+R-trees,https://www.cs.jhu.edu/~misha/ReadingSeminar/Papers/Guttman84.pdf,200,application/pdf,1098858,06b0d70861e19227b23d51cf25b6fdead40a29698f4efe2fea0c8d7bb3f41001,11
+Corner stitching,https://www2.eecs.berkeley.edu/Pubs/TechRpts/1983/CSD-83-114.pdf,200,application/pdf,1245334,5b1fbf7cbadaa8cd099f45c26943bfcd21e3695d8d7bfe2a466671ed4538216b,36
+MacroPlacement,https://vlsicad.ucsd.edu/Publications/Conferences/412/c412.pdf,200,application/pdf,2791666,c4911239c18bfcfac9d45005412a27175e04e1361044107629de3ea595ba1c3e,9
+SwiftSpatial,https://arxiv.org/pdf/2309.16520,200,application/pdf,3273618,1a03d67f9b04863d2e1c2c4cde83266ed0beddcb8d9ff5f0a4a5e011f7da5368,27
+PETSc DMPlex,https://petsc.org/release/manual/dmplex/,200,text/html,178677,248f126a63338d766cc11f8bcdca217ab26ed10a45b53d45bc3234d9aac23e4f,
+PETSc COO preallocation,https://petsc.org/release/manualpages/Mat/MatSetPreallocationCOO/,200,text/html,29179,31e825caca3eb5e4b00b85bf4a629806ffafc5dd98840af091e5aa79680d8827,
+MFEM table,https://mfem.org/code-overview/,200,text/html,31820,27262cfc7123a6328f1e8d4d39ea407dcdd08aaac32ad8d3606181f262d2b6e1,
+Magic resistance extraction,https://opencircuitdesign.com/magic/howto.html,200,text/html,43321,8d21d4c3ba5be9b5ffac6ae245082247c16af8f2cb9b88be9fc41b0beb4433d5,
+KLayout physical netlist,https://www.klayout.de/doc-qt5/code/class_LayoutToNetlist.html,200,text/html,144140,7c3d3da3f05e317fca3c41fcaf54c81af12c597368bd581b5bced8d1f93e2ff9,
+SQLite materialization,https://www.sqlite.org/lang_with.html,200,text/html,337735,d3d4c329bb80bc53adb30334af712a4b5583e4c548ab401b2887bb43728792f7,
+OpenROAD PSM,https://openroad.readthedocs.io/en/latest/src/psm/README.html,HTTPError HTTP Error 404: Not Found,,,,
+Vyges network builder,https://raw.githubusercontent.com/vyges-tools/extract/487e8f01cc93de56ebef9e22311d9c917b95a305/src/tree.rs,200,text/plain,33969,d23d55a17892df1220648cd7cf71ada0758d65511604619fad200ac6e45088ec,
