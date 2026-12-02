@@ -1,0 +1,14 @@
+{
+  "ariane": {
+    "url": "https://raw.githubusercontent.com/TILOS-AI-Institute/MacroPlacement/20eddb6b35232e86e6008b9deec8da77633a2f07/Flows/NanGate45/ariane133/def/ariane133_fp_placed_macros.def",
+    "sha256": "c0a6df03c67ce89ff4452dad05909cce299605dfd2b205c0e7c1ddd110b79f6a"
+  },
+  "nvdla": {
+    "url": "https://raw.githubusercontent.com/TILOS-AI-Institute/MacroPlacement/20eddb6b35232e86e6008b9deec8da77633a2f07/Flows/ASAP7/nvdla/def/NV_NVDLA_partition_c_fp_placed_macros.def",
+    "sha256": "c2b7ffa80bb1855e2be7ea27ccae6601bfbd42db414a4f6a8b7044c631b07d8f"
+  },
+  "group": {
+    "url": "https://raw.githubusercontent.com/TILOS-AI-Institute/MacroPlacement/20eddb6b35232e86e6008b9deec8da77633a2f07/Flows/NanGate45/mempool_group/def/mempool_group_fp_placed_macros.def",
+    "sha256": "376bdf00ca88c411b74f7b8412c6a11234a893bb474092ecfde10f87b95ab72c"
+  }
+}
