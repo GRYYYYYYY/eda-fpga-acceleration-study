@@ -1,0 +1,3 @@
+# Additional controls
+The primary frozen trace had zero changed alarm sets during the clone prefix. Retain those results. To test publication of changed IDs, replay all nine committed via transactions in order, using both endpoints of all six original ports. For every endpoint use its unedited native FP64 voltage plus and minus 10 nV. Use every resulting distinct threshold and compare full sets with a fresh stock solve. This diagnostic uses baseline data and must be identified separately from the primary experiment.
+For query-count sensitivity replay the same nine committed edits with 1, 4, 16 and 32 distinct limits. Use 1.080 V for one and evenly spaced limits on [1.060,1.100] otherwise. Share the solve once per generation across all thresholds for each backend.
