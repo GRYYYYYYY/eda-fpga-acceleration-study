@@ -1,0 +1,2 @@
+# Connected buffer ECO
+The unmodified Nangate45 PSM fixture supplied no global connection rule for newly inserted buffer terminals. Repeat the AES repair and detailed_placement trace unchanged. Then add explicit VDD/VSS global-connection rules for the matching PG pin names and run global_connect. Capture all rule-triggered and final connectivity effects, with a fresh clean reconstruction and an independent in-process fallback. Apply to all matching cells.
