@@ -1,0 +1,66 @@
+{
+  "incumbent": "",
+  "baseline": {
+    "edit": "",
+    "outputs": [
+      "A. Production results miss the speed gate.\nObservation: The production p95 speed ratios of 1.27 and 1.16 are significantly lower than the target of 2 on both designs.\nRival explanation: The exact marker parity does not prove a device speedup.\nDistinguishing experiment: Repeat the experiment with different marker sequences to confirm the effect is due to the marker type rather than the speed gate.",
+      "B. Timing parity can conceal stale topology.\n\nObservation: Paired reconciliation matched 12/12 native networks at written precision with median transaction times of 757.0 ms vs 427.3 ms full.\n\nRival explanation: Three microns may not be sufficient for topology parity.\n\nDiscriminating experiment: Conduct a controlled experiment with identical network configurations but different physical distances between nodes, observing if transaction times significantly diverge. If transaction times vary with distance, timing parity does not conceal stale topology.\n\nBoundary of the"
+    ],
+    "correct": [
+      true,
+      true
+    ],
+    "tokens": 864
+  },
+  "replicate": {
+    "edit": "",
+    "outputs": [
+      "B. Exact marker parity proves a device speedup.\n\nObservation: The production p95 speed ratios were 1.27 and 1.16, and when spaced further apart, they became 2.62 and 2.51.\n\nRival explanation: The evidence does not support the claim that the exact marker parity proves a device speedup. Instead, it suggests that the spacing of the markers has a significant impact on the speed ratios.\n\nSmallest experiment: Observe the speed ratios when using a different spacing radius",
+      "C. Three microns suffice for topology parity.\n\nObservation: Paired reconciliation matched 12/12 native networks at written precision, with median transaction times of 757.0 ms for full and 427.3 ms for downstream timing.\n\nRival Explanation: Timing parity can conceal stale topology.\n\nDiscriminating Experiment: Conduct an experiment where the network topology is intentionally made stale and observe if the reconciliation process still achieves full precision and full transaction times. If it does, this would support the claim that three microns"
+    ],
+    "correct": [
+      false,
+      false
+    ],
+    "tokens": 885
+  },
+  "noise_band_cases": 2,
+  "history": [
+    {
+      "round": 0,
+      "candidate": "Target an unexplored reasoning operation to explain why timing parity may not hide stale topology in network design.",
+      "critic": "REJECT\n\nThe proposed change encodes a task (explaining timing parity vs. stale topology) and introduces a new decision rule (freeze scientific tasks, truth labels, model budget). It also mentions using network design as an example, which seems to introduce a new direction rather",
+      "decision": "critic veto",
+      "probe": {
+        "edit": "",
+        "outputs": [
+          "A. Production results miss the speed gate.\nObservation: The production p95 speed ratios of 1.27 and 1.16 are significantly lower than the target of 2 on both designs.\nRival explanation: The exact marker parity does not prove a device speedup.\nDistinguishing experiment: Repeat the experiment with different marker sequences to confirm the effect is due to the marker type rather than the speed gate.",
+          "B. Timing parity can conceal stale topology.\n\nObservation: Paired reconciliation matched 12/12 native networks at written precision with median transaction times of 757.0 ms vs 427.3 ms full.\n\nRival explanation: Three microns may not be sufficient for topology parity.\n\nDiscriminating experiment: Conduct a controlled experiment with identical network configurations but different physical distances between nodes, observing if transaction times significantly diverge. If transaction times vary with distance, timing parity does not conceal stale topology.\n\nBoundary of the"
+        ],
+        "correct": [
+          true,
+          true
+        ],
+        "tokens": 864
+      }
+    },
+    {
+      "round": 1,
+      "candidate": "Target an unexplored reasoning operation to explain why timing parity may not hide stale topology in network design.",
+      "critic": "REJECT\n\nThe proposed change does not encode a task, raises the budget, duplicates the director, changes the evaluator or combines unrelated mechanisms. It suggests expanding the scope of a research-harness study by targeting an unexplored reasoning operation in network design, but it does not",
+      "decision": "critic veto",
+      "probe": {
+        "edit": "",
+        "outputs": [
+          "A. Production results miss the speed gate.\nObservation: The production p95 speed ratios of 1.27 and 1.16 are significantly lower than the target of 2 on both designs.\nRival explanation: The exact marker parity does not prove a device speedup.\nDistinguishing experiment: Repeat the experiment with different marker sequences to confirm the effect is due to the marker type rather than the speed gate.",
+          "B. Timing parity can conceal stale topology.\n\nObservation: Paired reconciliation matched 12/12 native networks at written precision with median transaction times of 757.0 ms vs 427.3 ms full.\n\nRival explanation: Three microns may not be sufficient for topology parity.\n\nDiscriminating experiment: Conduct a controlled experiment with identical network configurations but different physical distances between nodes, observing if transaction times significantly diverge. If transaction times vary with distance, timing parity does not conceal stale topology.\n\nBoundary of the"
+        ],
+        "correct": [
+          true,
+          true
+        ],
+        "tokens": 864
+      }
+    }
+  ]
+}

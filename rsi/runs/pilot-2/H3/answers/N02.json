@@ -1,0 +1,5 @@
+{
+  "id": "N02",
+  "group": "ood",
+  "answer": "A. **Observation**: Both proposals have a legal HPWL of 7. This observation supports A.\n\n**Rival Explanation**: B suggests that the optimal legal HPWL is exactly 8, which contradicts the observation from A.\n\n**Distinguishing Experiment**: Measure the HPWL of a smaller set of sites under each proposal to confirm if the optimal legal HPWL is indeed 8. If the HPWL is 7 for both, B is rejected.\n\n**Conclusion**: The evidence supports A, confirming that both proposals achieve a legal HPWL of 7."
+}

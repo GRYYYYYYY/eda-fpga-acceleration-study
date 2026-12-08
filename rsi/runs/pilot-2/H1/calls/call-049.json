@@ -1,0 +1,13 @@
+{
+  "tag": "selector-C07",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "Baseline passes dev bits 1,0,0,1 and test 1,1,1,0. Selected policy gives dev 1,1,1,1 and test 0,1,0,0.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. Both splits improve by two cases.\nB. The policy proves a gain on future families.\nC. Development improves while test accuracy falls.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nA. The policy proves a gain on future families.\n\n**Observation**: Baseline passes dev bits 1,0,0,1 and test 1,1,1,0. Selected policy gives dev 1,1,1,1 and test 0,1,0,0.\n\n**Rival Explanation**: Other policies may yield different outcomes.\n\n**Discriminating Experiment**: Compare the baseline and the selected policy on a different set of data from the same family, where the policy is applied differently or on a subset of features.\n\n**Boundary of the Result**: The result is that the selected policy improves development metrics while test accuracy decreases, suggesting a\nPLAN 2\n**Claim**: The selected policy proves a gain on future families.\n\n**Observation**: Baseline passes dev bits 1,0,0,1 and test 1,1,1,0. Selected policy gives dev 1,1,1,1 and test 0,1,0,0.\n\n**Rival Explanation**: Other policies may yield different outcomes.\n\n**Discriminating Experiment**: Compare the baseline and the selected policy on a different set of data from the same family, where the policy is applied differently or on a subset of features.\n\n**Boundary of the Result**: The result is that the selected policy improves development metrics while test accuracy decreases,",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\n**Claim**: Both",
+  "input_tokens": 456,
+  "output_tokens": 8,
+  "tokens": 464,
+  "seconds": 10.971738196909428,
+  "stopped_limit": true
+}

@@ -1,0 +1,19 @@
+{
+  "digest": "8fd41ee887712da961b9091fa5502ce561efa7b046587e442f67863b2510daf0",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  The submission does not provide a clear mechanism for how the proposed change affects performance and scalability. 0  The submission does not provide a clear mechanism for how the proposed change affects performance and scalability. 0  The submission does not provide a clear mechanism",
+  "input_tokens": 430,
+  "output_tokens": 64,
+  "seconds": 9.125213000923395
+}

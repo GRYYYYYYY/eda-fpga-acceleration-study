@@ -1,0 +1,5 @@
+{
+  "id": "C03",
+  "group": "controlled",
+  "answer": "C. New method improves both paired widths.\nObservation: The new method performs significantly better on both 20/40 width pairs compared to the old method.\nRival: The observed improvement could be due to a fixed effect of the new method, rather than a general width effect.\nDiscriminating experiment: Compare the new method with an old method using different width pairs (e.g., 20/20 vs 40/40) to see if the observed improvement is consistent across different width combinations."
+}

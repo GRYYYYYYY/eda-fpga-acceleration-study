@@ -1,0 +1,19 @@
+{
+  "digest": "149d746f6dc24ac8975f54f9544735a56e13085e736dcfbf50063ad74c597b3d",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0. The evidence does not provide a specific observation of the delay change. 0. The evidence does not provide a specific observation of the delay change. 0. The evidence does not provide a specific observation of the delay change. 0. The evidence",
+  "input_tokens": 435,
+  "output_tokens": 64,
+  "seconds": 8.696834065020084
+}

@@ -1,0 +1,19 @@
+{
+  "digest": "4ab112d0831e0fcc1ca4252ff193722089b45491b8b54fb1f4d93b11c1472926",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 0,  The evidence doesn't address a specific research question. 0 12121212121 12121212121 121212121",
+  "input_tokens": 448,
+  "output_tokens": 64,
+  "seconds": 9.37742592021823
+}

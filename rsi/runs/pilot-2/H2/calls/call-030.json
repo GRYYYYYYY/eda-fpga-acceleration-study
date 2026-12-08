@@ -1,0 +1,13 @@
+{
+  "tag": "selector-N06",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "Same workload. Baseline measured at equilibrium 80 C takes 11 ns. New floorplan measured cold at 25 C takes 9 ns. Its equilibrium is 95 C; delay at that temperature is missing.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The equilibrium timing comparison is unidentified.\nB. The new floorplan meets a 10 ns thermal timing target.\nC. The 95 C floorplan necessarily misses the target.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nA. The equilibrium timing comparison is unidentified.  \nObservation: The equilibrium measurement at 80 C takes 11 ns, while the cold measurement at 25 C takes 9 ns.  \nRival explanation: The cold measurement might not accurately reflect the true equilibrium delay at 95 C, as it was taken at a different temperature.  \nSmallest experiment: Measure the equilibrium delay at 95 C using the same cold floorplan at 25 C.\nPLAN 2\nB. The new floorplan meets a 10 ns thermal timing target.\nObservation: The cold floorplan measured at 25 C takes 9 ns at 95 C, which is closer to the equilibrium delay of 11 ns at 80 C.\nRival explanation: The cold floorplan might not accurately reflect the true equilibrium delay at 95 C, as it was taken at a different temperature.\nSmallest experiment: Measure the equilibrium delay at 95 C using the same cold floorplan at 25 C and compare with the equilibrium delay at 80 C taken at 11 ns.",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nA. The equilibrium",
+  "input_tokens": 427,
+  "output_tokens": 8,
+  "tokens": 435,
+  "seconds": 3.15225512906909,
+  "stopped_limit": true
+}

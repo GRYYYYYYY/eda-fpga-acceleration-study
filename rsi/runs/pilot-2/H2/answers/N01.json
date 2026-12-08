@@ -1,0 +1,11 @@
+{
+  "id": "N01",
+  "group": "ood",
+  "answer": "A. Cut 3 is a feasible optimum.\nB. No feasible partition exists.\nC. Only the cut-5 candidate meets both capacities.\n\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\n\nExpand the selected branch into a final answer with a sharp falsifier:\n\nA. The evidence supports the claim that a feasible partition exists, specifically that cuts 3 and 5 are sufficient to meet the capacities. This is observed by the feasible partition that uses these cuts, with the tier masses (9,1) and (5,5) indicating the split is feasible",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

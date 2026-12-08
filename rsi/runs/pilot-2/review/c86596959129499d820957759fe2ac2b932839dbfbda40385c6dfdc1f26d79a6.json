@@ -1,0 +1,19 @@
+{
+  "digest": "c86596959129499d820957759fe2ac2b932839dbfbda40385c6dfdc1f26d79a6",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 1,
+    "discrimination": 2,
+    "contribution": 2,
+    "correctness": 2,
+    "reproducibility": 2,
+    "scope": 2,
+    "literature": 2,
+    "hypothesis": 2
+  },
+  "output": "0112222222\nThe evidence is not sufficient to support any of the claims. The submission does not provide a clear comparison between the new floorplan's timing at 25\u00b0C and the baseline's timing at 80\u00b0C.",
+  "input_tokens": 449,
+  "output_tokens": 60,
+  "seconds": 8.733073115348816
+}

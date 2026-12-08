@@ -1,0 +1,19 @@
+{
+  "digest": "c1bf5f5bd030cd4addcc0d4e3860300887248c2bb77ceefe4fc101207ece46ae",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  **Significance:**  The evidence does not provide a clear indication of the significance of the claim. 0  **Novelty:**  The submission does not provide a clear comparison to prior work. 0  **Mathematical Validity:**  The evidence relies",
+  "input_tokens": 539,
+  "output_tokens": 64,
+  "seconds": 10.181066080927849
+}

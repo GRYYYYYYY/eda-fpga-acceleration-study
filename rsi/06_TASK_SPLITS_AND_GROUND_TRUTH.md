@@ -1,0 +1,18 @@
+# Freeze, custody and answer construction
+
+Core freeze `5419d6954552550cf68cb3bbcc4d9f1cad6f3218` predates every policy call. The evaluator checks every core packet and the full answer dictionary byte-for-byte against that Git object. Pinned historical sources identify the particular file from which an observation was sanitized. Historical answer rationales are curator interpretations with traceable evidence. Controlled tasks have explicit constructions and an independently implemented check of each expected verdict. In C02 equality follows from both methods computing a least reachability fixed point; the executable cyclic example checks a concrete instance. Novelty beyond the supplied corpus is unadjudicated. [Evidence provenance](evaluation/origins.json) · [Executable checks](evaluation/check_oracles.py) · [Verification receipt](reports/oracle-checks.txt)
+
+| Partition | Exposure and unit of analysis |
+|---|---|
+| R01–02 | Development feedback only. Repeat the same cases after freeze for retention. These repeats cannot measure transfer. |
+| R03–07 | Historical reserve. GCD appears in both RCX and STA. The PDN and routing archives share other lineages. Report such comparisons as correlated historical cases. |
+| N01–07 | Never used for proposals. Seven new topic/circuit/architecture/algorithm tuples. All use synthetic dossiers with the same text interface. Each topic has one example. |
+| C01–07 | Withheld constructed traps. Each has a fresh abstract instance. C05 and the architecture questions share a legality concept. Report this as reasoning transfer, without counting concept reuse as new family replication. |
+| P09 | Retrospective application case. Phase 9 ancestry and published evidence preclude an unseen-domain claim. No Phase 10 answer is in the packet. |
+| O1–04 | New secondary freeze made after policy lock and before supplemental calls. Real waveform, negotiated routing, native VPR and published method evidence. O3 uses a flow already summarized for H3, so it is a known-environment transfer. |
+
+The registry carries topic, circuit lineage, architecture, algorithm, tool environment and evidence type for each core item. A split on topic can retain shared tool or format. Publish which axes change even for favorable results. Source hashes protect against aliases. For a future live replication, partition circuit derivatives, architecture derivatives, paper/version families and shared oracle generators as groups before drawing tasks. Do not assign versions of a paper to opposite literature splits.
+
+**Custody.** The curator and reviewer have repository access. The actual proposer is a local text-completion process receiving an explicit request body. It has no shell, retrieval endpoint, filesystem tool, held-out key or conversation memory. Candidate text is data. The training driver reads only two development labels. All arms finish training and seal the state hashes before the test program opens the first final packet. At inference the solver sees the public packet. Neither solver nor selector sees an answer key. The reviewer runs separately and has no return channel into training. The published repository is an audit bundle; subsequent interactive agents with repository access would need fresh sealed tasks.
+
+**Ground truth disagreements.** A fresh reviewer first grades from raw evidence. For a challenge to a historical label, locate the frozen source and record the competing scoped claim. For a constructed case, supply a counterexample or recomputation. Keep both the original and corrected key and report sensitivity. Score unsupported human-judgment fields as missing. A rubric scored by another model remains provisional.

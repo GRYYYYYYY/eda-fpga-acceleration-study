@@ -1,0 +1,15 @@
+{
+  "id": "C01",
+  "group": "controlled",
+  "answer": "C. The first measurement falsifies both mechanisms.\nObservation: The mechanisms predict a delay of 4 for the first input, and 3 and 6 for the second input.\nRival explanation: The first measurement does not provide enough information to distinguish between the mechanisms.\nDiscriminating experiment: Compare the first measurement with a third input that should have a delay of 5 according to both mechanisms.\nBoundary: The result supports either mechanism if the third input has a delay of 5, otherwise it falsifies both mechanisms.",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "00e01174892702e0982809ff6fbdb7dfaa90f19b",
+    "b0a1e1dd26f7227ba73d3895ea60b204a538d344"
+  ],
+  "decision": "discard"
+}

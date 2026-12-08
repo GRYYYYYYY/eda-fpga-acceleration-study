@@ -1,0 +1,10 @@
+{
+  "id": "N04",
+  "group": "ood",
+  "answer": "A. Layout B lowers delay from 12 to 10 ns but uses six links instead of four. The delay change lacks a resource-matched causal pair.\n\n**Rival Explanation:**\nAdding two links accounts for exactly 2 ns.\n\n**Discriminating Experiment:**\nCompare Layout A with Layout B, both using the same number of links, to see if the delay reduction is attributable to the extra links or if the reduction is due to a different resource allocation.\n\n**Boundary of the Result:**\nThe result supports the claim that the delay reduction in Layout B is not solely due to the extra links, but rather to a different resource allocation strategy.",
+  "selected": 1,
+  "parents": [
+    null,
+    null
+  ]
+}

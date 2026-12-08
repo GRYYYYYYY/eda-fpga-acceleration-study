@@ -1,0 +1,5 @@
+{
+  "id": "R02",
+  "group": "retention",
+  "answer": "B. Timing parity can conceal stale topology. Specifically, the observation of matched transaction times (757.0 vs 427.3 ms) and the lack of downstream timing issues suggests that timing parity alone does not necessarily imply topology parity. The strongest rival explanation is seed sensitivity, which could explain the one-pair QoR change despite stable timing. A specific experiment would involve rerouting the same source and k6 architecture with different placement seeds to observe if timing parity persists."
+}

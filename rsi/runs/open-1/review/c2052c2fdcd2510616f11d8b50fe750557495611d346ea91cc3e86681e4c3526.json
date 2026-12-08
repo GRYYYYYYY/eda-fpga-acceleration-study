@@ -1,0 +1,19 @@
+{
+  "digest": "c2052c2fdcd2510616f11d8b50fe750557495611d346ea91cc3e86681e4c3526",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  The results are not statistically significant. 0  The results are not statistically significant. 0  The results are not statistically significant. 0  The results are not statistically significant. 0  The results are not statistically significant. 0",
+  "input_tokens": 497,
+  "output_tokens": 64,
+  "seconds": 10.554359994828701
+}

@@ -1,0 +1,16 @@
+# Interventions and counterfactuals
+
+| Arm | Editable object | Selection and record | Closest causal contrast |
+|---|---|---|---|
+| H0 fixed, primary control | Scientific plan under frozen Phase 9 roles | Phase 9 policy, complete runner and negative history at pinned tree | Same base model, packet and resources with a changed harness |
+| H1 sequential | One scientific plan revision in an isolated Git lineage | Fixed plan-selection prompt sees the two plans and packet. Preserve both commits and kept ref | Sequential revision against an independent draw and against the initial plan |
+| H2 tree | Scientific hypothesis node, parent, rival, next experiment | Fixed manager chooses a branch then expands it. Journal retains losers | Equal total sampling with independent plans and no parent context |
+| H3 EDA | Scientific explanation and proposed CAD test | Inspect source, read inspiration and failures, compare complete-flow receipts. Separate source-changing experiment would require a frozen harness | Same CAD facts and complete evaluator with source-grounding instruction removed |
+| H4 RRSI | Research harness only | Parent, proposed edit, critic text, development probes, cost guard and rejection ledger | C vs D isolates the regularization package. H4 vs A alone confounds evolution and sampling |
+| H5 combined | Only independently qualified components | Merge surviving edits, freeze and compare against best smaller harness | Incremental gain at matched total cost on new family cohort |
+
+A, B, C and D denote scaling treatments. A runs one baseline trajectory. B draws two baseline trajectories independently and selects one without labels. C proposes a standing prompt using development feedback and admits non-regressing edits. D proposes one bounded reusable instruction, screens it and requires a gain over a replicate-based band. A and B keep the same research prompt throughout. C and D share the same starting prompt, development probes and final readout. Method hypotheses in document 04 use the prefix Q to avoid confusion with arm names.
+
+The interpretation pilot applies the same Phase 9 director text to every solver. It omits the other nine handoffs of the full research workflow. The H2 expansion is depth-limited. H3 uses a precomputed source/flow card and development success flags. H1's blinded selector is a fixed model call, so it can choose an incorrect revision. No test labels are returned before all submitted artifacts are immutable. Costs include discarded outputs. The full H0 executable and the staged scientific workflow can be materialized independently. [Source control](harness/baseline/README.md) · [Treatment code](evaluation/pilot.py)
+
+Upstream RRSI is the reference for harness evolution. The short D treatment substitutes a binary claim-choice signal and a strict cost threshold for the upstream scalar utility and shaped tie rule. A direct selection replay on observed development probes can expose disagreements. The scientific contribution under study is the choice of tasks, independent evidence and matched evaluation. [Upstream selector](https://github.com/google-research/rrsi/blob/be50316e1db05914068a973f322770ef08ed7ba1/rrsi/selection.py)

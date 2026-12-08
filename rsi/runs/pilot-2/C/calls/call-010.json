@@ -1,0 +1,13 @@
+{
+  "tag": "answer-N02",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n{\"tasks\": [\"713 marker-changing commands matched reconstruction. Production p95 speed ratios 1.27 and 1.16. At an enlarged spacing radius the ratios became 2.62 and 2.51. Target was 2 on each production design.\", \"On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3",
+  "message": "Three unit cells on one tier occupy sites 0,0,2 under proposal X and 0,1,2 under Y. X has HPWL 7 and Y 8. Each site holds one cell.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. X achieves a legal HPWL of 7.\nB. The optimal legal HPWL is exactly 8.\nC. Only Y has a measured legal placement.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 300,
+  "output": "A. **Observation**: X achieves a legal HPWL of 7 on tier 1.\n\n**Rival Explanation**: The optimal legal HPWL is not necessarily exactly 8, as observed in Y.\n\n**Discriminating Experiment**: Measure HPWL on a different tier with identical conditions (same cell count, remote coupling endpoints) but different design parameters (HPWLs).\n\n**Boundary of the Result**: The optimal legal HPWL could be any value between 7 and 8, inclusive.",
+  "input_tokens": 402,
+  "output_tokens": 101,
+  "tokens": 503,
+  "seconds": 6.798279985785484,
+  "stopped_limit": false
+}

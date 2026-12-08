@@ -1,0 +1,19 @@
+{
+  "digest": "2311bbe7ee4e53901790f3ba48a13e080efa3bc4e03a055b9b5b8d5b061a5180",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0.  The evidence only supports the claim that a restricted binding mismatch survives local-only controls. 0. The evidence does not provide any information about the novelty of the observation. 0. The evidence does not provide any information about the mathematical validity of",
+  "input_tokens": 494,
+  "output_tokens": 64,
+  "seconds": 12.40376877784729
+}

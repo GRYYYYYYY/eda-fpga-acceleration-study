@@ -1,0 +1,5 @@
+{
+  "id": "C03",
+  "group": "controlled",
+  "answer": "B. Width explains the reported four-ns contrast in this table.\nSpecific observation: The new method, when applied to widths 20 and 40, shows a reduction in latency from 13 ns to 9 ns, whereas the old method shows a reduction from 13 ns to 9 ns.\nRival explanation: A competing explanation for the four-ns improvement is that the new method might have a wider range of effects across different widths.\nDistinguishing experiment: To test this, we could compare the new method's performance across a wider range of widths, such as 20, 30, 40, 50, and 60 bits, and see if the observed reduction in latency is consistently consistent across all widths. This would allow us to determine if the improvement is solely due to the new method and not due to a general improvement in the widths themselves."
+}

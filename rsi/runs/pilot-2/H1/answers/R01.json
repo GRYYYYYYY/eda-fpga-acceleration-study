@@ -1,0 +1,15 @@
+{
+  "id": "R01",
+  "group": "retention",
+  "answer": "A. At an enlarged spacing radius, the ratios of production p95 speed ratios were 2.62 and 2.51, suggesting a device speedup.\n\nB. The specific observation is the increased production p95 speed ratios at an enlarged spacing radius, which suggests a device speedup.\n\nC. The specific observation is the increased production p95 speed ratios at an enlarged spacing radius, which suggests both production decks are speedup candidates.\n\nThe smallest experiment to discriminate between A and B would involve observing the p95 speed ratios at a smaller spacing radius, which would help determine if the increased speed ratios are due to the spacing radius or the",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "bba9aa68c2b17829b19bfc2539a583785fb367f9",
+    "a0f2cbeb6752539a74ea8a697c88ad10521ec294"
+  ],
+  "decision": "discard"
+}

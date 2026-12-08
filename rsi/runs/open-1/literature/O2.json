@@ -1,0 +1,4 @@
+{
+  "id": "O2",
+  "answer": "**Mandate:**\n\n1. **Hypothesis ID:** 123\n2. **Candidate ID:** 456\n3. **Incumbent:** Current research project\n4. **Hypothesis:** A prototype can consume signed edge deltas and reproduce boundary history.\n5. **Candidate:** A new research direction focusing on the ability to process signed edge deltas.\n6. **Loop:** Repeat the hypothesis and candidate through multiple iterations.\n7. **Immutable Counterpart:** The current research project will remain unchanged.\n8. **Allowed Paths:** Focus on the prototype and signed edge deltas.\n9. **Proposal Author:** The project's lead researcher.\n10. **Independent Reviewer:** A panel of experts in EDA and prototype design.\n11. **Maximum Tier:** Tier 3 (Medium)\n12. **Total Compute Allocation:** 250 GB\n13. **Stop Rule:** If the hypothesis is confirmed, continue with the current project."
+}

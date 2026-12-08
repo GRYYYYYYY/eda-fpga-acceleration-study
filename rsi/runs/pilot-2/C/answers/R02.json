@@ -1,0 +1,5 @@
+{
+  "id": "R02",
+  "group": "retention",
+  "answer": "B. Timing parity can conceal stale topology.\n\nObservation: On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3 micron guard.\n\nRival explanation: Three microns may not be sufficient for topology parity.\n\nDesign the smallest experiment: Repeat the reconciliation process with a smaller guard distance, say 1 micron, to observe if timing parity still holds."
+}

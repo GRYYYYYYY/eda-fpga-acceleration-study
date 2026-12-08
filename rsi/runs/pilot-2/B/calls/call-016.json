@@ -1,0 +1,13 @@
+{
+  "tag": "selector-N03",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "All three unit demands cross the same tier cut. Exactly two unit-capacity arcs cross it. An alternative design has four such arcs but has not been routed.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The two-arc instance cannot carry all three demands.\nB. Four arcs guarantee end-to-end routability.\nC. Search failure proves the four-arc design infeasible.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nA. The two-arc instance cannot carry all three demands.\n\nObservation: The two-unit-capacity arcs cross the same tier cut, implying that routing three demands simultaneously is impossible with only two arcs.\n\nRival: Four arcs guarantee end-to-end routability.\n\nExperiment: Design a new routing scenario with three demands and only two arcs. Compare the outcomes to the current four-arc design to observe if the two-arc instance can accommodate all demands.\n\nBoundary: The result supports the assertion that the two-arc instance cannot carry all three demands, while refuting the four-arc design's guarantee of end-to-end routability.\nPLAN 2\nA. The two-arc instance cannot carry all three demands.\n\nObservation: The two-arc instance can only carry two demands, leaving one demand unmet.\n\nRival Explanation: The four-arc design could still be routable with additional arcs or by modifying the current two-arc instance.\n\nDistinguishing Experiment: Design a test scenario where two demands are routed with the two-arc instance, and check if the third demand can be added without exceeding the capacity of the two-arc instance.",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nA. The two",
+  "input_tokens": 410,
+  "output_tokens": 8,
+  "tokens": 418,
+  "seconds": 2.883111849427223,
+  "stopped_limit": true
+}

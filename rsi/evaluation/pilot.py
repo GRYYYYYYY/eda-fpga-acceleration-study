@@ -50,7 +50,7 @@ class Meter:
         self.path.mkdir(parents=True,exist_ok=True)
         self.rows = [read(p) for p in sorted(path.glob('call-*.json'))]
 
-    def ask(self, tag, system, message, seed, limit):
+    def ask(self, tag, system, message, seed, limit, grammar=None):
         started = time.monotonic()
         formatted = f'<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{message}<|im_end|>\n<|im_start|>assistant\n'
         inp = len(post('/tokenize',dict(content=formatted,add_special=True,parse_special=True))['tokens'])
@@ -61,12 +61,16 @@ class Meter:
             raise RuntimeError('arm budget exhausted')
         payload = dict(prompt=formatted, n_predict=limit, seed=seed, temperature=0.65, top_k=40, top_p=0.90,
                        cache_prompt=False, stop=['<|im_end|>','<|im_start|>'])
+        if grammar is not None:
+            payload['grammar']=grammar
         result = post('/completion',payload,min(left,90))
         out = result['content'].strip()
         row = dict(tag=tag, system=system, message=message, seed=seed, limit=limit, output=out,
                    input_tokens=result['tokens_evaluated'],output_tokens=result['tokens_predicted'],
                    tokens=result['tokens_evaluated']+result['tokens_predicted'],seconds=time.monotonic()-started,
                    stopped_limit=result.get('stop_type')=='limit')
+        if grammar is not None:
+            row['grammar']=grammar
         save(self.path/f'call-{len(self.rows):03d}.json',row)
         self.rows.append(row)
         return out
@@ -120,6 +124,13 @@ def training(arm,meter):
     return dict(incumbent=incumbent,baseline=base,replicate=repeat,noise_band_cases=band,history=history)
 
 def choose(meter,task,plans,seed):
+    if SERVER.selector=='constrained':
+        msg=task['evidence']+'\nPlan 1\n'+plans[0]+'\nPlan 2\n'+plans[1]
+        out=meter.ask('selector-'+task['id'],'Choose the plan with the better supported claim and causal test. Reply 1 or 2.',
+                      msg,seed,1,grammar='root ::= [12]')
+        if out not in ('1','2'):
+            raise ValueError('invalid constrained selection')
+        return int(out)-1
     msg = prompt(task)+'\nPLAN 1\n'+plans[0]+'\nPLAN 2\n'+plans[1]
     out=meter.ask('selector-'+task['id'],'You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.',msg,seed,8)
     return 1 if re.match(r'^\s*2\b',out) else 0
@@ -165,6 +176,7 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('stage',choices=['train','test'])
     ap.add_argument('run',type=Path)
+    ap.add_argument('--selector',choices=['locked-v1','constrained'],default='constrained')
     args=ap.parse_args()
     run=args.run.resolve()
     lock=run/'frozen.json'
@@ -183,9 +195,11 @@ def main():
     for a in P['arms']:
         if frozen[a]!=hashlib.sha256((run/a/'state.json').read_bytes()).hexdigest():
             raise ValueError('policy changed after freeze')
+    save(run/'test-protocol.json',dict(selector=args.selector))
     repo=run/'scientific-plans.git'
     subprocess.run(['git','init','-q','--bare',str(repo)],check=True)
     def test_arm(a):
+        SERVER.selector=args.selector
         SERVER.url = f"http://127.0.0.1:{18750+P['arms'].index(a)}"
         meter=Meter(run/a/'calls')
         state=read(run/a/'state.json')

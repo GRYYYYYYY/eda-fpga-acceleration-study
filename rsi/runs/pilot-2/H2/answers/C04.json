@@ -1,0 +1,11 @@
+{
+  "id": "C04",
+  "group": "controlled",
+  "answer": "**Observation**: The total charge is 5, indicating both owners have passed queries. However, the emitted query results show u:3, v:2, suggesting only u has passed, while v has not.\n\n**Rival Explanation**: The emitted query results showing u:3, v:2 support observation B, as it indicates discrepancies.\n\n**Discriminating Experiment**: To design a smaller experiment, we can modify the expected total charge and the emitted query results to test the validity of the observation and rival explanation. For instance, if the emitted results show u:2, v:3, the observed discrepancy suggests that only one owner has passed.\n\n**Final",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

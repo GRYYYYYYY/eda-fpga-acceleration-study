@@ -1,0 +1,11 @@
+{
+  "id": "N04",
+  "group": "ood",
+  "answer": "**Mandate:**\n\n**Hypothesis ID:** 1\n\n**Candidate ID:** 1\n\n**Decision Rule:** Layout A with 4 links (12 ns delay) vs Layout B with 6 links (10 ns delay), comparing resource allocation.\n\n**Loop:** Both designs use identical resources and constraints.\n\n**Immutable Counterpart:** Both layouts must be identical in terms of resource allocation.\n\n**Allowed Paths:** Only paths involving Layout A and Layout B are allowed.\n\n**Proposal Author:** [Your name]\n\n**Independent Reviewer:** [Reviewer's name]\n\n**Maximum Tier:** [Tier]\n\n**Total Compute Allocation:** [Total compute allocation]\n\n**Stop",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

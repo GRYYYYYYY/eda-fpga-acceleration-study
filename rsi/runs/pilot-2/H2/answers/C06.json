@@ -1,0 +1,11 @@
+{
+  "id": "C06",
+  "group": "controlled",
+  "answer": "A. Allowing two users per pin is necessary.\n\nObservation: Greedy x\u21920 stops, indicating a single user binding is insufficient.\n\nRival explanation: A feasible binding exists despite greedy failure.\n\nDiscriminating experiment: Compare results with a scenario where y can use {0,1} and {0} respectively, with both users allowed per pin.\n\nThe smallest experiment involves varying the number of users allowed per pin in a controlled manner, observing if the greedy algorithm can complete bindings with a single user.\n\nThis experiment is designed to test the necessity of allowing multiple users per pin, with the hypothesis that limiting users per pin would prevent the greedy algorithm from completing bindings",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

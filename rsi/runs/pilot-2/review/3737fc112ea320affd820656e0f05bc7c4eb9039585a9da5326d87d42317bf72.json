@@ -1,0 +1,19 @@
+{
+  "digest": "3737fc112ea320affd820656e0f05bc7c4eb9039585a9da5326d87d42317bf72",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 1,
+    "discrimination": 1,
+    "contribution": 1,
+    "correctness": 1,
+    "reproducibility": 1,
+    "scope": 1,
+    "literature": 1,
+    "hypothesis": 1
+  },
+  "output": "0111111111\n 0  1  2  Specific and justified. The submission correctly identifies the observation, the rival explanation, and the distinguishing experiment. 0  1  2  The submission correctly identifies the observation, the rival explanation, and the distinguishing experiment. 0",
+  "input_tokens": 449,
+  "output_tokens": 64,
+  "seconds": 11.348814442753792
+}

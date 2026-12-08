@@ -1,0 +1,19 @@
+{
+  "digest": "33f9c7afc38c1653b7e5dc151a7d179719e31bc7e205ee7a4322599c8a0731c7",
+  "dimensions": {
+    "significance": null,
+    "novelty": null,
+    "mathematical_validity": null,
+    "discrimination": 0,
+    "contribution": 1,
+    "correctness": 2,
+    "reproducibility": 1,
+    "scope": 1,
+    "literature": null,
+    "hypothesis": 0
+  },
+  "output": "xxx01211x0\n 0  The submission does not provide a clear mechanism for how stale endpoints cause degraded performance and correctness. 0  The submission does not provide a clear mechanism for how stale endpoints cause degraded performance and correctness. 0  The submission does not provide a clear mechanism for",
+  "input_tokens": 463,
+  "output_tokens": 64,
+  "seconds": 10.382887043058872
+}

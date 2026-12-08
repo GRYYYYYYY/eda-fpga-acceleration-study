@@ -1,0 +1,5 @@
+{
+  "id": "N04",
+  "group": "ood",
+  "answer": "A. Layout B lowers delay from 12 to 10 ns, whereas Layout A fits a four-link package but has no delay data. The delay change lacks a resource-matched causal pair.\n\nObservation: Layout B lowers delay from 12 to 10 ns.\n\nRival explanation: Adding two links accounts for exactly 2 ns.\n\nDistinguishing experiment: Compare Layout A with Layout B while keeping the same package budget.\n\nBoundary of the result: Layout B is faster than Layout A at the same package budget."
+}

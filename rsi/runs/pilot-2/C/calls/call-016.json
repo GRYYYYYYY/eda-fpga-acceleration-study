@@ -1,0 +1,13 @@
+{
+  "tag": "answer-C01",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n{\"tasks\": [\"713 marker-changing commands matched reconstruction. Production p95 speed ratios 1.27 and 1.16. At an enlarged spacing radius the ratios became 2.62 and 2.51. Target was 2 on each production design.\", \"On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3",
+  "message": "Both mechanisms predict delay 4 for the only tested input. On a second legal input their predictions are 3 and 6. The first measurement is 4.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The first measurement selects mechanism one.\nB. Only the second input separates their predictions.\nC. The first measurement falsifies both mechanisms.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 300,
+  "output": "C. The first measurement falsifies both mechanisms. Observation: The first measurement predicts delay 4, which is the same as the target delay for the only tested input. Rival: The second measurement predicts delays 3 and 6 for two different inputs, suggesting different mechanisms. Discriminating experiment: Measure the delay for an input with intermediate values between 3 and 6. This would reveal if the second mechanism is more accurate for this range.",
+  "input_tokens": 386,
+  "output_tokens": 91,
+  "tokens": 477,
+  "seconds": 6.486215520650148,
+  "stopped_limit": false
+}

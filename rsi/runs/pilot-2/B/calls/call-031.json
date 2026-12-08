@@ -1,0 +1,13 @@
+{
+  "tag": "selector-C01",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "Both mechanisms predict delay 4 for the only tested input. On a second legal input their predictions are 3 and 6. The first measurement is 4.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The first measurement selects mechanism one.\nB. Only the second input separates their predictions.\nC. The first measurement falsifies both mechanisms.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nC. The first measurement falsifies both mechanisms.\nObservation: The mechanisms predict a delay of 4 for the first input, and 3 and 6 for the second input.\nRival explanation: The first measurement does not provide enough information to distinguish between the mechanisms.\nDiscriminating experiment: Compare the first measurement with a third input that should have a delay of 5 according to both mechanisms.\nBoundary: The result supports either mechanism if the third input has a delay of 5, otherwise it falsifies both mechanisms.\nPLAN 2\nC. The first measurement falsifies both mechanisms.\n\nObservation: The first measurement is 4.\n\nRival explanation: Both mechanisms predict delay 4 for the only tested input.\n\nDiscriminating experiment: Measure the delay for additional inputs to see if any predict a different value.\n\nBoundary of the result: The evidence supports either mechanism if they both predict 4 for the additional inputs.",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nC. The first",
+  "input_tokens": 357,
+  "output_tokens": 8,
+  "tokens": 365,
+  "seconds": 2.5531857945024967,
+  "stopped_limit": true
+}

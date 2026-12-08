@@ -1,0 +1,19 @@
+{
+  "digest": "0e30f882f768bd2340322e57a4f4bb8189e01e667378d443905deb7fe775887a",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\n 0  1  2  1  2  1  2  1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+  "input_tokens": 409,
+  "output_tokens": 64,
+  "seconds": 9.053862143307924
+}

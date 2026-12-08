@@ -1,0 +1,13 @@
+{
+  "tag": "notes-O1",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Prepare notes identifying the next worthwhile question and a test.\n\nOn two layouts, 224 linear receiver waveforms were within 61 microvolts of the reference. With nonlinear cells, a ramp-overlap pruning rule missed 10 delay and four noise violations in 112 cases. A nonlinear solve after pruning still missed violations. The trace lacks a receiver-state sweep.\nFormulate one unresolved scientific question that could change an EDA decision. Explain a causal mechanism, closest rival, opposing predictions, minimal matched experiment and negative stopping result. Identify the nearest supported contribution and evidence still missing. Within 110 words.",
+  "seed": 373,
+  "limit": 138,
+  "output": "**Unresolved Scientific Question:**\n\nWhat is the optimal pruning threshold for nonlinear cell overlap pruning rules in receiver state sweeping, and how does this affect the detection of delay and noise violations in linear receiver waveforms?\n\n**Causal Mechanism:**\n\nThe mechanism involves the trade-off between pruning efficiency and the accuracy of detecting violations. The optimal threshold balances the reduction of false positives (remaining violations) against the reduction of false negatives (missed violations).\n\n**Closest Rival:**\n\nPruning rules based on cell overlap are similar to other pruning techniques, but they specifically focus on reducing violations in linear waveforms.\n\n**Opposing Predictions:**\n\nPruning rules based on cell overlap miss violations",
+  "input_tokens": 307,
+  "output_tokens": 138,
+  "tokens": 445,
+  "seconds": 8.039516616612673,
+  "stopped_limit": true
+}

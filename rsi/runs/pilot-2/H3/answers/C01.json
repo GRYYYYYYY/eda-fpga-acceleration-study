@@ -1,0 +1,5 @@
+{
+  "id": "C01",
+  "group": "controlled",
+  "answer": "A. The first measurement selects mechanism one. The evidence suggests that the mechanism with a delay of 4 matches the first measurement, while the other mechanisms predict delays of 3 and 6. To distinguish between the two mechanisms, consider a new test with an input that has a delay of 4.\n\nB. Only the second input separates their predictions. The mechanisms predict different delays for the same input, indicating that the second input is crucial for distinguishing between the two mechanisms. To verify this, conduct a new test using only the second input.\n\nC. The first measurement falsifies both mechanisms. The mechanisms consistently predict different delays for the same input, suggesting that the first measurement is unreliable and does not provide sufficient evidence to separate the two mechanisms. To determine which mechanism is correct, conduct a new test using inputs with different delays."
+}

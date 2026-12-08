@@ -1,0 +1,19 @@
+{
+  "digest": "6748a44b102a850713cc766c3d1c43daf84bf8b3374332bca77965e8f1c73b50",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\n**Significance:**  The evidence does not provide a statistically significant difference between the old and new methods. 0121212121 2121212121 2121212121",
+  "input_tokens": 527,
+  "output_tokens": 64,
+  "seconds": 12.419078923761845
+}

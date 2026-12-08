@@ -1,0 +1,12 @@
+{
+  "kernel": "5.15.0-119-generic",
+  "machine": "x86_64",
+  "python": "3.10.12",
+  "engine_sha256": "44a4da239884eb54d1fa6dc0994424e734f2a024343f0ccbca5b23b07242a45a",
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "phase9_parent": "25a5da2c21f9351eabf6f0b3028c9716311360f9",
+  "registered_pilot": "e4023ad4da4044ac4dd0ee00cd6d9b27d896f1d7",
+  "pilot_transport_revision": "05279be02bd5c7a11100beae53dfa96e48964af8",
+  "open_registration": "2c729b61a33ba2f8378b69951162a67140c40180",
+  "exact_registration": "b7fbe25a9b37443a71cb9ef98fdd15969388cc3f"
+}

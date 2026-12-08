@@ -1,0 +1,104 @@
+{
+  "revision": "be50316e1db05914068a973f322770ef08ed7ba1",
+  "default_schedule": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "slate": {
+    "C": {
+      "calibration": {
+        "delta": 2.0,
+        "z": 2.0,
+        "sd_null": 1.0,
+        "sd_null_bootstrap": 0.486882,
+        "se_bootstrap": 0.243441,
+        "method": "repeated base evaluations",
+        "n_evals": 2,
+        "k": 1,
+        "n_tasks": 2,
+        "S_base": 1.0,
+        "C_base": 432.0,
+        "S_per_eval": [
+          1.0,
+          0.0
+        ],
+        "max_abs_diff": 1.0
+      },
+      "upstream": [
+        {
+          "variant": "0",
+          "admissible": false,
+          "reason": "cost rule failed: gain +0.0000 within delta 2.0000; shaped 100.0*dS - 15.0*dC + 0.5*nu = -2.9688 <= 0 (nu=0)",
+          "S": 1.0,
+          "C": 517.5,
+          "delta_S": 0.0,
+          "delta_C": 0.19791666666666666,
+          "novelty": 0,
+          "guards": []
+        }
+      ]
+    },
+    "D": {
+      "calibration": {
+        "delta": 2.0,
+        "z": 2.0,
+        "sd_null": 1.0,
+        "sd_null_bootstrap": 0.486882,
+        "se_bootstrap": 0.243441,
+        "method": "repeated base evaluations",
+        "n_evals": 2,
+        "k": 1,
+        "n_tasks": 2,
+        "S_base": 1.0,
+        "C_base": 432.0,
+        "S_per_eval": [
+          1.0,
+          0.0
+        ],
+        "max_abs_diff": 1.0
+      },
+      "upstream": [
+        {
+          "variant": "0",
+          "admissible": false,
+          "reason": "critic_reject",
+          "S": null,
+          "C": null,
+          "delta_S": null,
+          "delta_C": null,
+          "novelty": 0,
+          "guards": []
+        },
+        {
+          "variant": "1",
+          "admissible": false,
+          "reason": "critic_reject",
+          "S": null,
+          "C": null,
+          "delta_S": null,
+          "delta_C": null,
+          "novelty": 0,
+          "guards": []
+        }
+      ]
+    }
+  }
+}

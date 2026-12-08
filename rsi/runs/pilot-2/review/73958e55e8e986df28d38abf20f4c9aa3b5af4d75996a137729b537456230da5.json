@@ -1,0 +1,19 @@
+{
+  "digest": "73958e55e8e986df28d38abf20f4c9aa3b5af4d75996a137729b537456230da5",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 2,
+    "hypothesis": null
+  },
+  "output": "012x012x2x\n 0.  The evidence does not provide a specific observation that directly supports the claim. 0. The evidence does not provide a specific observation that directly supports the claim. 0. The evidence does not provide a specific observation that directly supports the claim.",
+  "input_tokens": 457,
+  "output_tokens": 64,
+  "seconds": 6.267050683498383
+}

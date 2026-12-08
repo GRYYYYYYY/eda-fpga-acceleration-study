@@ -1,0 +1,19 @@
+{
+  "digest": "2d3673c21232f559dd0f4ddbd371130d2d9cf89189e59f2170e61f03cb2f5260",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 2  The evidence suggests a discrepancy between production and target designs, which is a potential area of interest. 2.51 and 2.62 are significant changes. 2.62 and 2.51 are not statistically",
+  "input_tokens": 476,
+  "output_tokens": 64,
+  "seconds": 15.94642985612154
+}

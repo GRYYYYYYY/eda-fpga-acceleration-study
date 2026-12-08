@@ -1,0 +1,13 @@
+{
+  "tag": "sample-C02",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Prior artifact P computes transitive reachable endpoints to a fixed point. Submission S enumerates all reachable endpoints on the same graph using a queue. It claims first computation of this set.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The supplied descriptions prove equal execution cost.\nB. The stated input-output novelty is already covered.\nC. A queue changes the set being computed.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 152,
+  "limit": 134,
+  "output": "C. A queue changes the set being computed.\n\nObservation: The queue-based enumeration method (S) explicitly uses a queue to manage the computation of reachable endpoints, while the transitive reachable endpoints algorithm (P) does not explicitly use a queue. This observation suggests a fundamental difference in execution strategy.\n\nRival Explanation: The input-output novelty is not covered because both methods compute the same set of reachable endpoints, but P uses a different approach involving transitivity.\n\nDiscriminating Experiment: Compare the output of both methods for a specific graph, focusing on whether the endpoints are computed correctly and in the expected order. This small experiment will help determine if P's method introduces a",
+  "input_tokens": 311,
+  "output_tokens": 134,
+  "tokens": 445,
+  "seconds": 7.301168829202652,
+  "stopped_limit": true
+}

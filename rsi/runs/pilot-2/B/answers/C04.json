@@ -1,0 +1,10 @@
+{
+  "id": "C04",
+  "group": "controlled",
+  "answer": "A. The total charge is 5, indicating both owners have passed queries. However, the emitted query results show u:3, v:2, suggesting only u has passed, while v has not.\n\nB. The expected owners are {u:2, v:3}, but the actual results show u:3, v:2, indicating discrepancies.\n\nC. The total charge of 5 proves that both owners have passed queries, contradicting the expected {u:2, v:3} result.\n\nRival explanation: If the emitted query results show u:3, v:2, this supports B, as it indicates the total charge does not",
+  "selected": 1,
+  "parents": [
+    null,
+    null
+  ]
+}

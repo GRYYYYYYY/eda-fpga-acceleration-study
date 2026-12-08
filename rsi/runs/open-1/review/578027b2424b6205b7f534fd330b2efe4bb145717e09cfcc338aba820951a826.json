@@ -1,0 +1,19 @@
+{
+  "digest": "578027b2424b6205b7f534fd330b2efe4bb145717e09cfcc338aba820951a826",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 0, The proposed question is not well-defined and lacks a clear connection to the research question. 0 1 2 1 2 1 2 1 2 1 2 1 2 1 2",
+  "input_tokens": 386,
+  "output_tokens": 64,
+  "seconds": 9.285087622702122
+}

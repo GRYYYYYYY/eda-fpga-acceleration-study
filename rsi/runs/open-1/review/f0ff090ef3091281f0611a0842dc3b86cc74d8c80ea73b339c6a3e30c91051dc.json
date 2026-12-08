@@ -1,0 +1,19 @@
+{
+  "digest": "f0ff090ef3091281f0611a0842dc3b86cc74d8c80ea73b339c6a3e30c91051dc",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  The submission does not provide any evidence to support the claim that the new test is warranted. 0  The submission does not provide any evidence to support the claim that the new test is warranted. 0  The submission does not provide any evidence to",
+  "input_tokens": 498,
+  "output_tokens": 64,
+  "seconds": 6.800840228796005
+}

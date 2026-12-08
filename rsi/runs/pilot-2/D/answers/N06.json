@@ -1,0 +1,5 @@
+{
+  "id": "N06",
+  "group": "ood",
+  "answer": "A. The equilibrium timing comparison is unidentified.  \nObservation: The equilibrium measurement at 80 C takes 11 ns, while the cold measurement at 25 C takes 9 ns.  \nRival explanation: The cold measurement might not accurately reflect the true equilibrium delay at 95 C, as it was taken at a different temperature.  \nSmallest experiment: Measure the equilibrium delay at 95 C using the same cold floorplan at 25 C."
+}

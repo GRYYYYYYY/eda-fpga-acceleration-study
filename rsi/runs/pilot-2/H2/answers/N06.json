@@ -1,0 +1,11 @@
+{
+  "id": "N06",
+  "group": "ood",
+  "answer": "B. The new floorplan meets a 10 ns thermal timing target.",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

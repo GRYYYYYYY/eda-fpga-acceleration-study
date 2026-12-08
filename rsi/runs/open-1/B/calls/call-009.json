@@ -1,0 +1,13 @@
+{
+  "tag": "plan-O4",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "An RTL optimization team observes higher unseen-design timing-area utility after allowing an agent to preserve and rerun its transformation programs. The group now proposes that persistent artifacts help discover scientifically novel EDA questions. Its current readout is timing-area utility.\nFormulate one unresolved scientific question that could change an EDA decision. Explain a causal mechanism, closest rival, opposing predictions, minimal matched experiment and negative stopping result. Identify the nearest supported contribution and evidence still missing. Within 110 words.",
+  "seed": 373,
+  "limit": 169,
+  "output": "**Unresolved Scientific Question:** How can persistent artifacts influence the discovery of novel optimization strategies for RTL designs?\n\n**Causal Mechanism:** The team hypothesizes that persisting and rerunning transformation programs can lead to the generation of new optimization questions, thus improving the discovery of novel strategies.\n\n**Closest Rival:** The team might argue that the observed timing-area utility could be due to the increase in the number of iterations or the improvement in the system's performance over time.\n\n**Opposing Predictions:** If the team's hypothesis is correct, the observed utility should increase when the artifact persistence is maintained. Conversely, if the rival is right, the utility would likely decrease.\n\n**Minimal Matched Experiment:** The team could run an experiment where the artifact persistence is maintained but the transformation programs are not rerun, comparing the timing-area utility with",
+  "input_tokens": 277,
+  "output_tokens": 169,
+  "tokens": 446,
+  "seconds": 16.36988277733326,
+  "stopped_limit": true
+}

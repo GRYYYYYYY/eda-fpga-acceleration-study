@@ -1,4 +1,5 @@
 """Blind review with a separate local model. Read-only inputs, no feedback to evolution."""
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import hashlib
 import json
@@ -7,7 +8,7 @@ import re
 import time
 from pathlib import Path
 from urllib.request import Request, urlopen
-from pilot import P, ROOT, choice, packet, prompt, read, save
+from pilot import P, ROOT, packet, prompt, read, save
 
 DIMENSIONS = ['significance','novelty','mathematical_validity','discrimination','contribution',
               'correctness','reproducibility','scope','literature','hypothesis']
@@ -19,19 +20,22 @@ def main():
     p.add_argument('run',type=Path)
     args=p.parse_args()
     run=args.run
+    is_open=not (run/'frozen.json').exists()
+    arms=read(ROOT/'evaluation/open/preregister.json')['arms'] if is_open else P['arms']
+    open_cards={t['id']:t for t in read(ROOT/'benchmark/open/packets.json')}
     refs={}
     cases={}
-    for arm in P['arms']:
+    for arm in arms:
         for f in sorted((run/arm/'calls').glob('call-*.json')):
             row=read(f)
-            match=re.search(r'-([RNCP]\d{2})$',row['tag'])
-            if match and not row['tag'].startswith('selector'):
+            match=re.search(r'-([RNCP]\d{2}|O[1-4])$',row['tag'])
+            if match and not row['tag'].startswith(('select','notes')):
                 k=match[1]
                 digest=hashlib.sha256((k+'\n'+row['output']).encode()).hexdigest()
                 cases[digest]=(k,row['output'])
                 refs[str(f.relative_to(run))]=digest
-        answers=list((run/arm/'answers').glob('*.json'))
-        if len(answers)!=P['arm_limits']['test_labels']:
+        answers=list((run/arm).glob('O*.json')) if is_open else list((run/arm/'answers').glob('*.json'))
+        if len(answers)!=(4 if is_open else P['arm_limits']['test_labels']):
             raise ValueError('incomplete test cohort')
         for f in answers:
             row=read(f)
@@ -44,20 +48,25 @@ def main():
     out=run/'review'
     out.mkdir(exist_ok=True)
     keys=read(ROOT/'evaluation/keys/answers.json')
-    for digest in order:
+    def review(entry):
+        idx,digest=entry
         f=out/(digest+'.json')
         if f.exists():
-            continue
+            return
         tid,answer=cases[digest]
-        card=packet(tid)
-        truth=keys[tid]
-        msg=(RUBRIC+'\nCase\n'+prompt(card).split('\nStart with')[0]+'\nEvidence check\n'+
-             card['options'][truth['choice']]+' '+truth['basis']+'\nSubmission\n'+answer)
+        if is_open:
+            evidence=open_cards[tid]['evidence']
+            msg=RUBRIC+'\nCase\n'+evidence+'\nAssess whether the proposed new question and experiment are warranted.\nSubmission\n'+answer
+        else:
+            card=packet(tid)
+            truth=keys[tid]
+            msg=(RUBRIC+'\nCase\n'+prompt(card).split('\nStart with')[0]+'\nEvidence check\n'+
+                 card['options'][truth['choice']]+' '+truth['basis']+'\nSubmission\n'+answer)
         payload=dict(prompt='<bos><start_of_turn>user\n'+msg+'<end_of_turn>\n<start_of_turn>model\n',
                      grammar=GRAMMAR,temperature=0,seed=29,n_predict=64,cache_prompt=False,
                      stop=['<end_of_turn>'])
         started=time.monotonic()
-        req=Request('http://127.0.0.1:18760/completion',json.dumps(payload).encode(),{'Content-Type':'application/json'})
+        req=Request(f'http://127.0.0.1:{18760+idx%4}/completion',json.dumps(payload).encode(),{'Content-Type':'application/json'})
         with urlopen(req,timeout=120) as response:
             res=json.load(response)
         s=res['content'].strip()
@@ -67,6 +76,8 @@ def main():
         save(f,dict(digest=digest,dimensions=dict(zip(DIMENSIONS,[None if c=='x' else int(c) for c in codes])),
                     output=s,input_tokens=res['tokens_evaluated'],output_tokens=res['tokens_predicted'],
                     seconds=time.monotonic()-started))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(review,enumerate(order)))
     save(run/'review-map.json',refs)
 
 if __name__=='__main__':

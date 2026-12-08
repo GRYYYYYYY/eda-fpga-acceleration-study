@@ -1,0 +1,13 @@
+{
+  "tag": "selector-N03",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "All three unit demands cross the same tier cut. Exactly two unit-capacity arcs cross it. An alternative design has four such arcs but has not been routed.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The two-arc instance cannot carry all three demands.\nB. Four arcs guarantee end-to-end routability.\nC. Search failure proves the four-arc design infeasible.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nA. The two-arc instance cannot carry all three demands.\n\nObservation: The two-unit-capacity arcs cross the same tier cut, implying that routing three demands simultaneously is impossible with only two arcs.\n\nRival: Four arcs guarantee end-to-end routability.\n\nExperiment: Design a new routing scenario with three demands and only two arcs. Compare the outcomes to the current four-arc design to observe if the two-arc instance can accommodate all demands.\n\nBoundary: The result supports the assertion that the two-arc instance cannot carry all three demands, while refuting the four-arc design's guarantee of end-to-end routability.\nPLAN 2\n**Mandate:**\n\n**Hypothesis ID:** 1\n\n**Candidate ID:** 2\n\n**Hypothesis:** The two-arc instance cannot carry all three demands.\n\n**Candidate:** Four arcs guarantee end-to-end routability.\n\n**Loop:** 1\n\n**Immutable Counterpart:** The two-arc instance cannot carry all three demands.\n\n**Allowed Paths:** All paths should be consistent with the observed behavior.\n\n**Proposal Author:** Research Team\n\n**Independent Reviewer:** Expert Panel\n\n**Maximum Tier:** Tier 3\n\n**Total Compute Allocation:** 2000 units\n\n**Stop Rule:** Continue with the two-arc instance until it",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nA. The two",
+  "input_tokens": 443,
+  "output_tokens": 8,
+  "tokens": 451,
+  "seconds": 3.270969644188881,
+  "stopped_limit": true
+}

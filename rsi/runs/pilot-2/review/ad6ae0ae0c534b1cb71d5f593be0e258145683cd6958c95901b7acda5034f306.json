@@ -1,0 +1,19 @@
+{
+  "digest": "ad6ae0ae0c534b1cb71d5f593be0e258145683cd6958c95901b7acda5034f306",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  Novelty:  The novelty is not supported. The submission does not claim to be the first to compute the set of reachable endpoints. 0  Mathematical Validity:  The submission does not provide any mathematical analysis. 0  Discrimination:",
+  "input_tokens": 457,
+  "output_tokens": 64,
+  "seconds": 9.262216616421938
+}

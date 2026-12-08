@@ -1,0 +1,5 @@
+{
+  "id": "N02",
+  "group": "ood",
+  "answer": "A. **Observation**: X achieves a legal HPWL of 7 on tier 1.\n\n**Rival Explanation**: The optimal legal HPWL is not necessarily exactly 8, as observed in Y.\n\n**Discriminating Experiment**: Measure HPWL on a different tier with identical conditions (same cell count, remote coupling endpoints) but different design parameters (HPWLs).\n\n**Boundary of the Result**: The optimal legal HPWL could be any value between 7 and 8, inclusive."
+}

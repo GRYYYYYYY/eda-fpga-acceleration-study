@@ -1,0 +1,19 @@
+{
+  "digest": "b680ce782ee512cf5192d29f0d6d54ae36d82b038cd250c3452681bdca5db77b",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": null,
+    "reproducibility": 0,
+    "scope": 1,
+    "literature": 0,
+    "hypothesis": 0
+  },
+  "output": "01212x0100\n 0  The submission lacks a clear and specific comparison to a state-of-the-art tool. 0  The submission lacks a clear and specific comparison to a state-of-the-art tool. 0  The submission lacks a clear and",
+  "input_tokens": 483,
+  "output_tokens": 64,
+  "seconds": 7.498000010848045
+}

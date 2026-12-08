@@ -1,0 +1,13 @@
+{
+  "tag": "sample-N06",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Same workload. Baseline measured at equilibrium 80 C takes 11 ns. New floorplan measured cold at 25 C takes 9 ns. Its equilibrium is 95 C; delay at that temperature is missing.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The equilibrium timing comparison is unidentified.\nB. The new floorplan meets a 10 ns thermal timing target.\nC. The 95 C floorplan necessarily misses the target.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 152,
+  "limit": 134,
+  "output": "A. The equilibrium timing comparison is unidentified.\nB. The new floorplan meets a 10 ns thermal timing target.\nC. The 95 C floorplan necessarily misses the target.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\n\nA. The equilibrium timing comparison is unidentified.\nObservation: The equilibrium timing comparison for the baseline and new floorplan at 80 C is missing.\nRival: The timing comparison could be available if the system's equilibrium was measured at 95 C instead of 80 C.\nDiscriminating Experiment:",
+  "input_tokens": 331,
+  "output_tokens": 134,
+  "tokens": 465,
+  "seconds": 8.013528071343899,
+  "stopped_limit": true
+}

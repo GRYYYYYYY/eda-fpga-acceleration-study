@@ -1,0 +1,5 @@
+{
+  "id": "C06",
+  "group": "controlled",
+  "answer": "A. Greedy x->0 stops, suggesting a feasible binding might exist despite greedy failure. This observation contradicts B, which implies allowing two users per pin is necessary. A smaller experiment with two pins, where one user is allowed on each, would confirm or refute A.\n\nB. Allowing two users per pin is necessary, as greedy x->0 stops implies a feasible binding. This contradicts C, which suggests all bindings fail due to y having a single choice. A smaller experiment with one pin, where both users are allowed, would confirm or refute B.\n\nC. All bindings fail due to y having a single choice, indicating greedy x->0 stops is insufficient. This contradicts A, which suggests a feasible binding despite greedy failure. A smaller experiment with one pin, where greedy x->0 stops is observed, would confirm or refute C."
+}

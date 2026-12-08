@@ -1,0 +1,5 @@
+{
+  "id": "C01",
+  "group": "controlled",
+  "answer": "C. The first measurement falsifies both mechanisms. Observation: The first measurement predicts delay 4, which is the same as the target delay for the only tested input. Rival: The second measurement predicts delays 3 and 6 for two different inputs, suggesting different mechanisms. Discriminating experiment: Measure the delay for an input with intermediate values between 3 and 6. This would reveal if the second mechanism is more accurate for this range."
+}

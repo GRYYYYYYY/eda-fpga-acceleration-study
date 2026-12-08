@@ -1,0 +1,19 @@
+{
+  "digest": "73d9e8bed6e591af334463c7ccffba2abcc394a7ceee4ba00995bdc4d5f0f0ba",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 0,
+    "scope": 0,
+    "literature": 0,
+    "hypothesis": 0
+  },
+  "output": "012x010000\nSignificance: 0 1. The evidence only shows a change in test accuracy, not a change in performance on future families. 2. The evidence does not provide a clear link between the policy and the observed change in test accuracy. 3. The evidence",
+  "input_tokens": 464,
+  "output_tokens": 64,
+  "seconds": 9.55601068213582
+}

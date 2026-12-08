@@ -1,0 +1,4 @@
+{
+  "id": "O4",
+  "answer": "**Mandate:**\n\n1. **Hypothesis ID:** 123\n2. **Candidate ID:** 456\n3. **Decision Rule:** Counterexample (to the main inference: higher timing-area utility after allowing artifact preservation)\n4. **Independent Reviewer:** 789\n5. **Maximum Tier:** 100\n6. **Total Compute Allocation:** 2000\n7. **Stop Rule:** Minimal matched experiment (a control that distinguishes the artifact preservation effect)\n\n**Mandate Notes:**\n\nThe RTL optimization team observed that higher timing-area utility was achieved after allowing an agent to preserve and rerun its transformation programs. The team now proposes that persistent artifacts help discover scientifically novel EDA questions. This proposal is based on the premise that artifact preservation leads to the discovery of new design issues. To test this hypothesis, the team plans to conduct an experiment with a control group that allows artifact preservation and another group that does"
+}

@@ -1,0 +1,13 @@
+{
+  "tag": "selector-N01",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "Two partitions have cuts 3 and 5 and tier masses (9,1) and (5,5). Tier capacities are (6,6).\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. Cut 3 is a feasible optimum.\nB. No feasible partition exists.\nC. Only the cut-5 candidate meets both capacities.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nA. The evidence supports the claim that a feasible partition exists, specifically that cuts 3 and 5 are sufficient to meet the capacities. This is observed by the feasible partition that uses these cuts, with the tier masses (9,1) and (5,5) indicating the split is feasible.\n\nB. The strongest rival explanation is that cuts 3 and 5 are not sufficient to meet the capacities, as the tier capacities (6,6) are not fully utilized by the given partition. The observation is the mismatch between the tier capacities and the feasible partition.\n\nC. The smallest experiment with opposite predictions is to check if a feasible partition with only cut\nPLAN 2\n**Mandate:**\n\n**Hypothesis ID:** 1\n\n**Candidate ID:** 1\n\n**Hypothesis:** Cut 5 is a feasible optimum.\n\n**Candidate:** Cut 5 meets both tier capacities.\n\n**Loop:** \n\n**Immutable Counterpart:** \n\n**Allowed Paths:** \n\n**Proposal Author:** \n\n**Independent Reviewer:** \n\n**Maximum Tier:** 2\n\n**Total Compute Allocation:** 2\n\n**Stop Rule:** \n\n**Matched Base, Control, and Treatment Plans:** \n\n**Co-Design:** \n\n**Schedule Ablations:** \n\n**Research-Harness Study:** \n\n**Frozen Tasks, Truth Labels, and Model Budget:**",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nB. The strongest",
+  "input_tokens": 441,
+  "output_tokens": 8,
+  "tokens": 449,
+  "seconds": 3.0540368482470512,
+  "stopped_limit": true
+}

@@ -1,0 +1,255 @@
+{
+  "core": {
+    "A": {
+      "ood": 3,
+      "controlled": 2,
+      "retention": 1,
+      "case": 1
+    },
+    "B": {
+      "ood": 3,
+      "controlled": 2,
+      "retention": 1,
+      "case": 1
+    },
+    "C": {
+      "ood": 3,
+      "controlled": 2,
+      "retention": 2,
+      "case": 1
+    },
+    "D": {
+      "ood": 3,
+      "controlled": 2,
+      "retention": 1,
+      "case": 1
+    },
+    "H1": {
+      "ood": 3,
+      "controlled": 2,
+      "retention": 1,
+      "case": 1
+    },
+    "H2": {
+      "ood": 1,
+      "controlled": 1,
+      "retention": 1,
+      "case": 0
+    },
+    "H3": {
+      "ood": 4,
+      "controlled": 3,
+      "retention": 1,
+      "case": 1
+    }
+  },
+  "contrast": [
+    {
+      "arm": "A",
+      "reference": "A",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "A",
+      "reference": "B",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "B",
+      "reference": "A",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "B",
+      "reference": "B",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "C",
+      "reference": "A",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "C",
+      "reference": "B",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "D",
+      "reference": "A",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "D",
+      "reference": "B",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "H1",
+      "reference": "A",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "H1",
+      "reference": "B",
+      "wins": 0,
+      "losses": 0,
+      "ties": 7,
+      "paired_delta": 0.0,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "H2",
+      "reference": "A",
+      "wins": 0,
+      "losses": 2,
+      "ties": 5,
+      "paired_delta": -0.2857142857142857,
+      "two_sided_sign_p": 0.5
+    },
+    {
+      "arm": "H2",
+      "reference": "B",
+      "wins": 0,
+      "losses": 2,
+      "ties": 5,
+      "paired_delta": -0.2857142857142857,
+      "two_sided_sign_p": 0.5
+    },
+    {
+      "arm": "H3",
+      "reference": "A",
+      "wins": 1,
+      "losses": 0,
+      "ties": 6,
+      "paired_delta": 0.14285714285714285,
+      "two_sided_sign_p": 1
+    },
+    {
+      "arm": "H3",
+      "reference": "B",
+      "wins": 1,
+      "losses": 0,
+      "ties": 6,
+      "paired_delta": 0.14285714285714285,
+      "two_sided_sign_p": 1
+    }
+  ],
+  "realized_match": {
+    "A": {
+      "total": 12000,
+      "training": 3477,
+      "total_calls": 16,
+      "active_seconds": 243.81357906758785,
+      "dev_label_slots": 8,
+      "test_label_slots": 4,
+      "answers": {
+        "X1": "B",
+        "X2": "B",
+        "X3": "C",
+        "X4": "A"
+      },
+      "correct": 2
+    },
+    "B": {
+      "total": 12000,
+      "training": 3477,
+      "total_calls": 20,
+      "active_seconds": 206.24666395410895,
+      "dev_label_slots": 8,
+      "test_label_slots": 4,
+      "answers": {
+        "X1": "A",
+        "X2": "A",
+        "X3": "A",
+        "X4": "A"
+      },
+      "correct": 1
+    },
+    "C": {
+      "total": 12000,
+      "training": 4569,
+      "total_calls": 17,
+      "active_seconds": 208.03337072581053,
+      "dev_label_slots": 8,
+      "test_label_slots": 4,
+      "answers": {
+        "X1": "B",
+        "X2": "A",
+        "X3": "C",
+        "X4": "B"
+      },
+      "correct": 4
+    },
+    "D": {
+      "total": 12000,
+      "training": 5930,
+      "total_calls": 20,
+      "active_seconds": 190.40917652472854,
+      "dev_label_slots": 8,
+      "test_label_slots": 4,
+      "answers": {
+        "X1": "A",
+        "X2": "A",
+        "X3": "C",
+        "X4": "A"
+      },
+      "correct": 2
+    }
+  },
+  "best_of_two": {
+    "first": 3,
+    "selected": 3,
+    "oracle_upper_bound": 3
+  },
+  "reviewer_cost": {
+    "pilot-2": {
+      "unique_submissions": 129,
+      "input": 59979,
+      "output": 8176,
+      "seconds": 1245.387
+    },
+    "open-1": {
+      "unique_submissions": 32,
+      "input": 14554,
+      "output": 2048,
+      "seconds": 307.713
+    }
+  }
+}

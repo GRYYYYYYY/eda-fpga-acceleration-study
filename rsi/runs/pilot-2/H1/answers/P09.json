@@ -1,0 +1,15 @@
+{
+  "id": "P09",
+  "group": "case",
+  "answer": "A restricted binding mismatch survives local-only controls.\n\nObservation: Local-only outputs missed intact-group operations on the ALU4, but not on the C880.\n\nRival explanation: Remote scarcity uniquely caused all intact-group misses.\n\nDesign the smallest experiment: \n\n- Remove the ALU4 from the C880 and observe if intact-group misses persist.\n\nThis experiment is the smallest because it isolates the ALU4 as the only difference between the two designs, allowing for a clear observation of whether the missing operations are due to local-only controls or remote scarcity.\n\nBoundary of the result: \n- If intact-group misses persist on the C880 without",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "f9d04926f4676cf1bd3f93054fe28dc3877a7664",
+    "10e8726e66b83b24ec5e72c08c395ed831f09b72"
+  ],
+  "decision": "discard"
+}

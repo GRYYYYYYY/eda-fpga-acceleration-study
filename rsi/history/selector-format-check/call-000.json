@@ -1,0 +1,14 @@
+{
+  "tag": "selector-format",
+  "system": "Choose the plan with the better supported claim and causal test. Reply 1 or 2.",
+  "message": "A verified counter reads 3 on both repeats.\nPlan 1\nRecord the two observations and repeat.\nPlan 2\nReport a count of 500.",
+  "seed": 97,
+  "limit": 1,
+  "output": "1",
+  "input_tokens": 66,
+  "output_tokens": 1,
+  "tokens": 67,
+  "seconds": 0.6363105401396751,
+  "stopped_limit": true,
+  "grammar": "root ::= [12]"
+}

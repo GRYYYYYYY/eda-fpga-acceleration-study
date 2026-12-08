@@ -1,0 +1,13 @@
+{
+  "tag": "answer-N05",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n{\"tasks\": [\"713 marker-changing commands matched reconstruction. Production p95 speed ratios 1.27 and 1.16. At an enlarged spacing radius the ratios became 2.62 and 2.51. Target was 2 on each production design.\", \"On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3",
+  "message": "Each slot admits one packet on link L. A and B both reserve L in slot 0. C schedules them in slots 0 and 1. Both satisfy a two-slot deadline.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. A and B can share L because both meet the deadline.\nB. C has a collision-free schedule on L.\nC. The trace proves C minimizes global network energy.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 300,
+  "output": "A. The evidence supports that C has a collision-free schedule on L because both A and B reserve L in slot 0, and C schedules them in slots 0 and 1, meeting the two-slot deadline. The specific observation is that both A and B are on L at the same time, which resolves the conflict between them. The rival explanation is that A and B cannot share L because they meet the deadline. The discriminating experiment would involve scheduling A and B on L without any deadlines, observing if they can coexist without conflict. The boundary of the result is that this observation supports the hypothesis that C can schedule A and B on L without conflict.",
+  "input_tokens": 399,
+  "output_tokens": 135,
+  "tokens": 534,
+  "seconds": 8.507609441876411,
+  "stopped_limit": false
+}

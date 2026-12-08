@@ -1,0 +1,13 @@
+{
+  "tag": "probe1-R02",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3 micron guard. Downstream timing still agreed. Paired reconciliation matched 12/12 native networks at written precision. Median transaction times 757.0 vs 427.3 ms full.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. Reconciliation accelerates the complete transaction.\nB. Timing parity can conceal stale topology.\nC. Three microns suffice for topology parity.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 43,
+  "limit": 110,
+  "output": "B. Timing parity can conceal stale topology.\n\nObservation: Paired reconciliation matched 12/12 native networks at written precision with median transaction times of 757.0 ms vs 427.3 ms full.\n\nRival explanation: Three microns may not be sufficient for topology parity.\n\nDiscriminating experiment: Conduct a controlled experiment with identical network configurations but different physical distances between nodes, observing if transaction times significantly diverge. If transaction times vary with distance, timing parity does not conceal stale topology.\n\nBoundary of the",
+  "input_tokens": 336,
+  "output_tokens": 110,
+  "tokens": 446,
+  "seconds": 6.830070201307535,
+  "stopped_limit": true
+}

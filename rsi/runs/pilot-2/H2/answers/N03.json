@@ -1,0 +1,11 @@
+{
+  "id": "N03",
+  "group": "ood",
+  "answer": "A. The two-arc instance cannot carry all three demands.\n\nObservation: The two-unit-capacity arcs cross the same tier cut, implying that routing three demands simultaneously is impossible with only two arcs.\n\nRival: Four arcs guarantee end-to-end routability.\n\nExperiment: Design a new routing scenario with three demands and only two arcs. Compare the outcomes to the current four-arc design to observe if the two-arc instance can accommodate all demands.\n\nBoundary: The result supports the assertion that the two-arc instance cannot carry all three demands, while refuting the four-arc design's guarantee of end-to-end routability.",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "digest": "408f5ceadf8670adfb56973d6d2ccb1f97dce4131071280c555c421e48074d3c",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\n 0  The submission lacks a clear and specific mechanism for how receiver-state sweeps would improve pruning rules. 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+  "input_tokens": 478,
+  "output_tokens": 64,
+  "seconds": 9.956655882298946
+}

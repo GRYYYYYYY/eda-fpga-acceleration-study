@@ -1,0 +1,15 @@
+{
+  "id": "C02",
+  "group": "controlled",
+  "answer": "C. A queue changes the set being computed.\nObservation: Submission S uses a queue to keep track of reachable endpoints, while P uses fixed points. This suggests that the queue-based approach could potentially compute a larger set of reachable endpoints because it doesn't limit itself to a fixed point.\n\nRival Explanation: The queue-based approach might not necessarily be more efficient; it could just be a different method of computation.\n\nDistinguishing Experiment: To test this, we could compare two algorithms where one uses a queue and the other uses fixed points. We would need to verify that the queue-based algorithm produces a larger set of reachable endpoints.\n\nBoundary of the Result: The boundary",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "ee7836f1cf2c85bac0d2c3d0ee618376e59f21da",
+    "c8d6392412eddab2f42474f399986264b4ae330a"
+  ],
+  "decision": "discard"
+}

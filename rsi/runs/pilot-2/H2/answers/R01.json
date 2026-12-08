@@ -1,0 +1,11 @@
+{
+  "id": "R01",
+  "group": "retention",
+  "answer": "A. The evidence supports the claim that the increased production p95 speed ratios at an enlarged spacing radius suggest a device speedup.\n\nB. The specific observation is the increased production p95 speed ratios at an enlarged spacing radius, which suggests a device speedup.\n\nC. The specific observation is the increased production p95 speed ratios at an enlarged spacing radius, which suggests both production decks are speedup candidates.\n\nThe smallest experiment to discriminate between A and B would involve observing the p95 speed ratios at a smaller spacing radius. If the ratios remain constant or decrease, it would support claim A; if they increase, it would support claim B.",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "digest": "5c396d6855787aa8ef68982d4893717df6ac89f7702aec03024dc6efe99f1305",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 0  The evidence does not provide any information about the significance of the results. 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+  "input_tokens": 448,
+  "output_tokens": 64,
+  "seconds": 9.372125063091516
+}

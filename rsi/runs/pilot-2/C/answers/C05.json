@@ -1,0 +1,5 @@
+{
+  "id": "C05",
+  "group": "controlled",
+  "answer": "A. The candidate saves four units on legal routes. This evidence supports the claim that the candidate design improves wirelength efficiency by reducing the number of units on legal routes. The observation is that the candidate length (10) results in a reduced wirelength compared to the stock length (14), specifically saving four units on legal routes.\n\nB. Only the stock is a legal routed result. This rival explanation suggests that the stock design is the only legal routed solution, implying that the candidate design is not feasible. The observation is that the candidate design leads to an overflow, suggesting it cannot be a legal routed result.\n\nC. This single overflow proves architecture infeasibility. This experiment supports the claim that the architecture is infeasible based on a single overflow, which is a strong indication of infeasibility.\n\nThe smallest experiment with opposite predictions would be to observe whether the candidate design leads to an overflow or not. This would test the rival explanation that only the stock design is a legal routed result."
+}

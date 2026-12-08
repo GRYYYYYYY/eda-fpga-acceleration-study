@@ -1,0 +1,10 @@
+{
+  "id": "C05",
+  "group": "controlled",
+  "answer": "A. This single overflow proves architecture infeasibility.\n\nObservation: The candidate path with a capacity of 2 units uses 10 units of wirelength, while the stock path with a capacity of 1 unit uses 14 units of wirelength.\n\nRival: The evidence does not support A because the candidate path could still be feasible if it was part of a larger network or had a higher priority.\n\nDistinguishing experiment: To test A, we should run a simulation with the candidate path as the stock path and observe if it results in an overflow. If it does, A is supported; otherwise, B is supported.\n\nThe boundary of the result",
+  "selected": 1,
+  "parents": [
+    null,
+    null
+  ]
+}

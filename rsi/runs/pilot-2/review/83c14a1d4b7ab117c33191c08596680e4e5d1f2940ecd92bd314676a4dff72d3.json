@@ -1,0 +1,19 @@
+{
+  "digest": "83c14a1d4b7ab117c33191c08596680e4e5d1f2940ecd92bd314676a4dff72d3",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 0,
+    "scope": 0,
+    "literature": 0,
+    "hypothesis": 0
+  },
+  "output": "012x010000\n 0  The evidence is not sufficient to support the claim. The observation only shows that greedy x->0 stops, not that a feasible binding exists despite greedy failure.",
+  "input_tokens": 445,
+  "output_tokens": 47,
+  "seconds": 8.656428653746843
+}

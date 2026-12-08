@@ -1,0 +1,19 @@
+{
+  "digest": "26f7c9bd5199b97807b7a3ff77be2ec84b6fe598738e7bd700da775e332b1b49",
+  "dimensions": {
+    "significance": null,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 1,
+    "correctness": null,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 1,
+    "hypothesis": null
+  },
+  "output": "x12x1x2x1x\nThe submission lacks a clear and specific research question. 1. 123 456 123 456 123 456 123 456 123 456",
+  "input_tokens": 461,
+  "output_tokens": 64,
+  "seconds": 10.157740168273449
+}

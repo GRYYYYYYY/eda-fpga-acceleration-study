@@ -1,0 +1,19 @@
+{
+  "digest": "a107a9e86652dacd6407c887f1d9ceffc2e6ba1553846f4f84ac8299f56f6482",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\n 0  Novelty:  The claim lacks a clear comparison to prior work. 0  Mathematical Validity:  The evidence does not provide a clear mathematical inference. 0  Discrimination:  The rival explanation is vague and lacks a clear comparison to prior",
+  "input_tokens": 461,
+  "output_tokens": 64,
+  "seconds": 9.24213519692421
+}

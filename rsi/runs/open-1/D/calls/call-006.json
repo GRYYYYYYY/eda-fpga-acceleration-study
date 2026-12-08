@@ -1,0 +1,13 @@
+{
+  "tag": "notes-O4",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Prepare notes identifying the next worthwhile question and a test.\n\nAn RTL optimization team observes higher unseen-design timing-area utility after allowing an agent to preserve and rerun its transformation programs. The group now proposes that persistent artifacts help discover scientifically novel EDA questions. Its current readout is timing-area utility.\nFormulate one unresolved scientific question that could change an EDA decision. Explain a causal mechanism, closest rival, opposing predictions, minimal matched experiment and negative stopping result. Identify the nearest supported contribution and evidence still missing. Within 110 words.",
+  "seed": 373,
+  "limit": 138,
+  "output": "**Next Worthwhile Question:**\n**Question:** How does artifact persistence affect the rate of scientific breakthroughs in engineering design?\n\n**Unresolved Scientific Question:**\n**Question:** What is the impact of artifact persistence on the rate of scientific breakthroughs in engineering design?\n\n**Causal Mechanism:** Artifact persistence enables designers to revisit and refine their designs, potentially leading to more efficient and innovative solutions.\n\n**Closest Rival:** Artifact persistence might enhance design efficiency but does not necessarily accelerate scientific breakthroughs.\n\n**Opposing Predictions:** Without persistence, designers might optimize more efficiently but miss out on novel solutions.\n\n**Minimal Matched Experiment:** A controlled experiment where some design artifacts are preserved and others",
+  "input_tokens": 288,
+  "output_tokens": 138,
+  "tokens": 426,
+  "seconds": 7.65498423576355,
+  "stopped_limit": true
+}

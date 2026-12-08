@@ -1,0 +1,4 @@
+{
+  "id": "O4",
+  "answer": "**Minimal Matched Experiment:** A controlled experiment where some design artifacts are preserved and others are discarded, with the control group optimizing as usual. The treatment group can preserve artifacts to re-run programs.\n\n**Negative Stopping Result:** If the treated group shows lower scientific breakthroughs, it suggests artifact persistence does not affect scientific breakthroughs, contradicting the hypothesis.\n\n**Nearest Supported Contribution:** The current findings suggest that artifact persistence helps designers discover novel questions, which aligns with the hypothesis.\n\n**Evidence Still Missing:** To fully substantiate the hypothesis, a detailed analysis of artifact persistence and its impact on scientific breakthroughs would be needed. This includes studying how artifacts influence the design process and the subsequent innovations."
+}

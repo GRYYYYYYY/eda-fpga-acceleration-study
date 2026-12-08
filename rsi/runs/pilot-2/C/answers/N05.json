@@ -1,0 +1,5 @@
+{
+  "id": "N05",
+  "group": "ood",
+  "answer": "A. The evidence supports that C has a collision-free schedule on L because both A and B reserve L in slot 0, and C schedules them in slots 0 and 1, meeting the two-slot deadline. The specific observation is that both A and B are on L at the same time, which resolves the conflict between them. The rival explanation is that A and B cannot share L because they meet the deadline. The discriminating experiment would involve scheduling A and B on L without any deadlines, observing if they can coexist without conflict. The boundary of the result is that this observation supports the hypothesis that C can schedule A and B on L without conflict."
+}

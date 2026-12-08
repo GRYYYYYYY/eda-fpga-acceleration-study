@@ -1,0 +1,19 @@
+{
+  "digest": "4b8d3316f107bd5a2d3a511874013475edd4e1440e6c3840912623349af72796",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 2
+  },
+  "output": "012x012x02\n 0  **Significance:**  The evidence does not provide any evidence to support the claim. 0  **Novelty:**  The evidence does not provide any evidence to support the claim. 0  **Mathematical validity:**  The evidence does not provide any",
+  "input_tokens": 488,
+  "output_tokens": 64,
+  "seconds": 9.889374952763319
+}

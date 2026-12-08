@@ -1,0 +1,13 @@
+{
+  "tag": "answer-N02",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Three unit cells on one tier occupy sites 0,0,2 under proposal X and 0,1,2 under Y. X has HPWL 7 and Y 8. Each site holds one cell.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. X achieves a legal HPWL of 7.\nB. The optimal legal HPWL is exactly 8.\nC. Only Y has a measured legal placement.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 300,
+  "output": "A. **Observation**: X has HPWL 7, which is achieved by three unit cells occupying sites 0,0,2.\n\n**Rival Explanation**: The optimal legal HPWL is not necessarily 8. It could be any number greater than or equal to 7, depending on the constraints of the placement.\n\n**Smallest Experiment**: Compare Y's HPWL with a hypothetical optimal placement that maximizes HPWL while respecting the site constraints. If Y's HPWL is less than 7, this supports the rival explanation.\n\n**Boundary of the Result**: The boundary is between 7 and any number greater than 7, inclusive.",
+  "input_tokens": 322,
+  "output_tokens": 132,
+  "tokens": 454,
+  "seconds": 7.607025396078825,
+  "stopped_limit": false
+}

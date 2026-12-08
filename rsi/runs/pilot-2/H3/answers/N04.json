@@ -1,0 +1,5 @@
+{
+  "id": "N04",
+  "group": "ood",
+  "answer": "A. Layout B lowers delay from 12 to 10 ns, indicating a 2 ns reduction.\n\nB. The delay change lacks a resource-matched causal pair.\n\nC. B dominates A at the same package budget.\n\nObservation: Layout B lowers delay from 12 to 10 ns, indicating a 2 ns reduction.\n\nRival: The delay change lacks a resource-matched causal pair.\n\nDistinguishing experiment: We need to check if adding two links accounts for exactly 2 ns.\n\nEvidence: The delay reduction from 12 to 10 ns is due to the 2 ns decrease in delay, not because of any additional links. This suggests that the 2 ns reduction was achieved by optimizing resource allocation rather than by adding links."
+}

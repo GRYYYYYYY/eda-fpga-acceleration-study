@@ -1,0 +1,15 @@
+{
+  "id": "N01",
+  "group": "ood",
+  "answer": "A. The evidence supports the claim that a feasible partition exists, specifically that cuts 3 and 5 are sufficient to meet the capacities. This is observed by the feasible partition that uses these cuts, with the tier masses (9,1) and (5,5) indicating the split is feasible.\n\nB. The strongest rival explanation is that cuts 3 and 5 are not sufficient to meet the capacities, as the tier capacities (6,6) are not fully utilized by the given partition. The observation is the mismatch between the tier capacities and the feasible partition.\n\nC. The smallest experiment with opposite predictions is to check if a feasible partition with only cut",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "a084c9de25aaf5eba68390d41dad37f1b60bf7aa",
+    "141cd614bee122fb126c7d8caf3fcac4580ad0d2"
+  ],
+  "decision": "discard"
+}

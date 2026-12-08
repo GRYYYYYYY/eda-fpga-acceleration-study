@@ -1,0 +1,13 @@
+{
+  "tag": "draft-C01",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Both mechanisms predict delay 4 for the only tested input. On a second legal input their predictions are 3 and 6. The first measurement is 4.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The first measurement selects mechanism one.\nB. Only the second input separates their predictions.\nC. The first measurement falsifies both mechanisms.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 134,
+  "output": "C. The first measurement falsifies both mechanisms.\nObservation: The mechanisms predict a delay of 4 for the first input, and 3 and 6 for the second input.\nRival explanation: The first measurement does not provide enough information to distinguish between the mechanisms.\nDiscriminating experiment: Compare the first measurement with a third input that should have a delay of 5 according to both mechanisms.\nBoundary: The result supports either mechanism if the third input has a delay of 5, otherwise it falsifies both mechanisms.",
+  "input_tokens": 306,
+  "output_tokens": 107,
+  "tokens": 413,
+  "seconds": 11.633688688278198,
+  "stopped_limit": false
+}

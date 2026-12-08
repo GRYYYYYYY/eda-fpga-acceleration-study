@@ -1,0 +1,5 @@
+{
+  "id": "N03",
+  "group": "ood",
+  "answer": "A. The two-arc instance cannot carry all three demands.\n\nObservation: In the alternative design with four arcs, only two of them cross the tier cut, while the other two do not. This observation directly contradicts the claim that two-arc instances are sufficient for all demands.\n\nRival explanation: The observation suggests that two-arc instances may not be sufficient, but it does not provide a specific design or experiment to test this claim.\n\nSmallest experiment: Design a scenario where two-arc instances can carry two demands but fail with the third. This would demonstrate that two-arc instances are not sufficient, supporting the claim A.\n\nBoundary: The experiment should verify that two-arc instances with three demands fail, while two-arc instances with two demands succeed, thereby confirming that two-arc instances are insufficient for all demands."
+}

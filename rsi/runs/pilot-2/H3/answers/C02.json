@@ -1,0 +1,5 @@
+{
+  "id": "C02",
+  "group": "controlled",
+  "answer": "C. The queue changes the set being computed.\n\nObservation: The submission enumerates all reachable endpoints on the same graph using a queue, claiming first computation of this set. This implies that the queue is altering the computation of the reachable endpoints, as the queue's structure could introduce new elements into the set being explored.\n\nRival explanation: The queue does not change the set being computed.\n\nExperiment: To test if the queue changes the set, we could compare the output of the submission with a variant where the queue is removed. If the queue-based submission's output includes elements not present in the queue-based variant, it confirms that the queue alters the computation.\n\nThis minimal experiment allows distinguishing between the two explanations by comparing the effects of the queue on the computation of reachable endpoints."
+}

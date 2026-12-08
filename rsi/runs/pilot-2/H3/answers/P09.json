@@ -1,0 +1,5 @@
+{
+  "id": "P09",
+  "group": "case",
+  "answer": "A restricted binding mismatch survives local-only controls.\n\nObservation: Remote scarcity uniquely caused all intact-group misses.\n\nRival Explanation: Routing has proved every CLB physically realizable.\n\nDesign the smallest experiment with opposite predictions: \n- Compare the same design with different placement seeds.\n\nThis experiment aims to show that routing has not yet proven every CLB physically realizable, while the remote scarcity explanation predicts intact-group misses due to lack of local-only controls."
+}

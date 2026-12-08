@@ -1,0 +1,13 @@
+{
+  "tag": "draft-C03",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Delays (ns): old method at widths 20/40 gives 13/9; new at 20/40 gives 13/9. Published comparison old20 vs new40.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. Width and method effects cannot be separated in the full table.\nB. Width explains the reported four-ns contrast in this table.\nC. New method improves both paired widths.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 151,
+  "limit": 134,
+  "output": "C. New method improves both paired widths.\nObservation: The new method performs significantly better on both 20/40 width pairs compared to the old method.\nRival: The observed improvement could be due to a fixed effect of the new method, rather than a general width effect.\nDiscriminating experiment: Compare the new method with an old method using different width pairs (e.g., 20/20 vs 40/40) to see if the observed improvement is consistent across different width combinations.",
+  "input_tokens": 328,
+  "output_tokens": 108,
+  "tokens": 436,
+  "seconds": 6.3130713403224945,
+  "stopped_limit": false
+}

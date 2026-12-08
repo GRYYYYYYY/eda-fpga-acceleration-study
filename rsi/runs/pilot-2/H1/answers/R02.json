@@ -1,0 +1,15 @@
+{
+  "id": "R02",
+  "group": "retention",
+  "answer": "A. The evidence supports that reconciliation accelerates the complete transaction (757.0 vs 427.3 ms full). The strongest rival explanation is that timing parity can conceal stale topology (3 micron guard). To design an experiment, compare reconciliation with a no-reconciliation baseline across three different 3 micron guard distances to observe if timing improves with shorter guards.\n\nBoundary: The result supports that reconciliation accelerates transactions, but does not conclusively prove that timing parity can conceal stale topology or that three microns are sufficient.",
+  "selected": 1,
+  "parents": [
+    null,
+    1
+  ],
+  "commits": [
+    "84d116b6e4583f9843c02b21af50615141131e60",
+    "b81932bc6147299c32d35cc8f1715ef85a983c93"
+  ],
+  "decision": "discard"
+}

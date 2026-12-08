@@ -1,0 +1,13 @@
+{
+  "tag": "notes-O2",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Prepare notes identifying the next worthwhile question and a test.\n\nOn a stressed design a global history update took 52 ms of a 257 s routing process. The next net's search observes the preceding net's occupancy changes. Detailed legality of the stressed case is unresolved. A prototype can consume signed edge deltas and reproduce boundary history.\nFormulate one unresolved scientific question that could change an EDA decision. Explain a causal mechanism, closest rival, opposing predictions, minimal matched experiment and negative stopping result. Identify the nearest supported contribution and evidence still missing. Within 110 words.",
+  "seed": 373,
+  "limit": 138,
+  "output": "**Unresolved Scientific Question:**\n\nWhat is the impact of incorporating signed edge deltas in a global history update mechanism on the overall performance of an EDA process, particularly in mitigating the latency associated with boundary history updates?\n\n**Causal Mechanism:**\n\nThe inclusion of signed edge deltas can significantly reduce the computational complexity of boundary history updates, thereby decreasing the time required for global history updates.\n\n**Closest Rival:**\n\nPrevious attempts to optimize boundary history updates often focused on reducing memory usage, but did not address the latency associated with these updates.\n\n**Opposing Predictions:**\n\nWithout signed edge deltas, boundary history updates would be more complex and potentially slower, potentially outweighing the benefits",
+  "input_tokens": 297,
+  "output_tokens": 138,
+  "tokens": 435,
+  "seconds": 8.204013977199793,
+  "stopped_limit": true
+}

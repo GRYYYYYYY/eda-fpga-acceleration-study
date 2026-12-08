@@ -1,0 +1,19 @@
+{
+  "digest": "bb81eb966f7503f350dd9c36155a8ea8514e34674ded0c0ce216193a950706b0",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 0  - The evidence does not provide any evidence of a significant impact on the overall design. 0 1 2 3 4 5 6 7 8 9 10 11 12 1",
+  "input_tokens": 574,
+  "output_tokens": 64,
+  "seconds": 7.260760150849819
+}

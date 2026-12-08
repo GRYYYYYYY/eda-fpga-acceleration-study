@@ -1,0 +1,19 @@
+{
+  "digest": "edd34e7e69731987774a8185bff1d36059b8f418d0ed5881eb98c365f4214272",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 0,  The proposed experiment does not address a specific research question. 0 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1",
+  "input_tokens": 495,
+  "output_tokens": 64,
+  "seconds": 11.676519613713026
+}

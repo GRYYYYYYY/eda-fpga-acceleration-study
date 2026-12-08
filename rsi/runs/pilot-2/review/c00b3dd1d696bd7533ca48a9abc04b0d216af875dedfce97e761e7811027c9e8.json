@@ -1,0 +1,19 @@
+{
+  "digest": "c00b3dd1d696bd7533ca48a9abc04b0d216af875dedfce97e761e7811027c9e8",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": 1
+  },
+  "output": "012x012x01\nSignificance: 0,  The evidence only supports the scheduling of A and B on L. 0 1 2 0 1 2 0 1 2 0 1 2 0 1 2 0 1",
+  "input_tokens": 471,
+  "output_tokens": 64,
+  "seconds": 9.784774236381054
+}

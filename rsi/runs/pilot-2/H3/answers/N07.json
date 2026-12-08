@@ -1,0 +1,5 @@
+{
+  "id": "N07",
+  "group": "ood",
+  "answer": "B. Joint successes shorten; completion declines at this budget.\nObservation: The initial routed path was 80 units wide, while the new routed paths are 75 and 78 units wide, respectively.\nRival explanation: A. Timeouts certify the minimum feasible width exceeds 80.\nStronger explanation: C. New architecture shortens each of the four routes.\nDesign the smallest experiment with opposite predictions: Re-routed the circuit with a width of 80 units, but with the same number of placement seeds and architecture.\nBoundary of the result: The experiment should show that the new architecture reduces the lengths of each route to 75 and 78 units, contradicting the claim that the minimum feasible width is 80 units."
+}

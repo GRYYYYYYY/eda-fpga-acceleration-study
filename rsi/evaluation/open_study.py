@@ -1,5 +1,4 @@
 """Prospective open-response pilot and four single-component interventions."""
-import json
 import re
 import subprocess
 import sys

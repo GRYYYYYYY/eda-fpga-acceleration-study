@@ -1,0 +1,5 @@
+{
+  "id": "C03",
+  "group": "controlled",
+  "answer": "C. New method improves both paired widths.  \nObservation: When comparing methods across different widths, the new method consistently shows improved performance across all tested widths.  \nRival: Width effects are not separable in the full table.  \nDistinguishing Experiment:  \n- Repeatability: Perform the same analysis on the full table, this time with the new method applied to all widths.  \n- Method Independence: Apply the old method to the same set of data points (with widths 20/40).  \n- Control: Ensure that the old and new methods are applied to the same data with identical settings and conditions.  \nBoundary: The result implies that the new method consistently outperforms the old method across all widths tested."
+}

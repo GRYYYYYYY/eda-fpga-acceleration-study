@@ -1,0 +1,410 @@
+[
+  {
+    "arm": "B",
+    "id": "N01",
+    "raw": "PLAN 1\nA. The evidence",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "N02",
+    "raw": "PLAN 1\nA. Observation:",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "N03",
+    "raw": "PLAN 1\nA. The two",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "N04",
+    "raw": "PLAN 1\nA. Layout B",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "N05",
+    "raw": "PLAN 1\nA. Observation:",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "N06",
+    "raw": "PLAN 1\nA. The equilibrium",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "N07",
+    "raw": "PLAN 1\nC. New architecture",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "C01",
+    "raw": "PLAN 1\nC. The first",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "C02",
+    "raw": "PLAN 1\nC. A queue",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "C03",
+    "raw": "PLAN 1\nC. New method",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "C04",
+    "raw": "PLAN 1\nA. The total",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "C05",
+    "raw": "PLAN 2\nA. Candidate saves",
+    "recorded": 1,
+    "decoded": 2,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "C06",
+    "raw": "PLAN 1\nA. Allowing",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "C07",
+    "raw": "PLAN 1\nA. The policy",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "R01",
+    "raw": "PLAN 1\nA. At an",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "B",
+    "id": "R02",
+    "raw": "PLAN 1\nA. Reconciliation",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "B",
+    "id": "P09",
+    "raw": "PLAN 1\nA. A restricted",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "N01",
+    "raw": "PLAN 1\nB. The strongest",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "N02",
+    "raw": "PLAN 1\n**Observation**:",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "N03",
+    "raw": "PLAN 1\nA. The two",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "N04",
+    "raw": "PLAN 1\nCLAIM: A.",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "N05",
+    "raw": "PLAN 1\n**Observation:**",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "N06",
+    "raw": "PLAN 1\nA. The equilibrium",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "N07",
+    "raw": "PLAN 1\nA. Timeouts",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "C01",
+    "raw": "PLAN 1\nC. The first",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "C02",
+    "raw": "PLAN 1\nC. A queue",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "C03",
+    "raw": "PLAN 1\nA. Width and",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "C04",
+    "raw": "PLAN 1\nA. The total",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "C05",
+    "raw": "PLAN 1\n**Claim:** This",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "C06",
+    "raw": "PLAN 1\nA. A feasible",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "C07",
+    "raw": "PLAN 1\n**Claim**: Both",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "R01",
+    "raw": "PLAN 1\nA. At an",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H1",
+    "id": "R02",
+    "raw": "PLAN 1",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H1",
+    "id": "P09",
+    "raw": "PLAN 1\nA restricted binding mismatch",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "N01",
+    "raw": "PLAN 1\nA. The evidence",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "N02",
+    "raw": "PLAN 2\nA. Claim:",
+    "recorded": 1,
+    "decoded": 2,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "N03",
+    "raw": "PLAN 1\nA. The two",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "N04",
+    "raw": "PLAN 1\nA. Layout B",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "N05",
+    "raw": "PLAN 1\n**Mandate",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "N06",
+    "raw": "PLAN 1\nA. The equilibrium",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "N07",
+    "raw": "PLAN 1\nC. New architecture",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C01",
+    "raw": "PLAN 1\nC. The first",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C02",
+    "raw": "PLAN 1\nC. A queue",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C03",
+    "raw": "PLAN 1\nB. Width explains",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C04",
+    "raw": "PLAN 2",
+    "recorded": 1,
+    "decoded": 2,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C05",
+    "raw": "PLAN 1\nA. This single",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "C06",
+    "raw": "PLAN 1\nA. Allowing",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "C07",
+    "raw": "PLAN 1\nA. The policy",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "R01",
+    "raw": "PLAN 1\nA. At an",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  },
+  {
+    "arm": "H2",
+    "id": "R02",
+    "raw": "PLAN 1\nPLAN 2",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": false
+  },
+  {
+    "arm": "H2",
+    "id": "P09",
+    "raw": "PLAN 1\nA restricted binding mismatch",
+    "recorded": 1,
+    "decoded": 1,
+    "decoded_plan_correct": true
+  }
+]

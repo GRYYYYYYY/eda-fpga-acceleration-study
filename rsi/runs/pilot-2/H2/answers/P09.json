@@ -1,0 +1,11 @@
+{
+  "id": "P09",
+  "group": "case",
+  "answer": "**Observation:** Local-only outputs missed intact-group operations on the ALU4, but not on the C880.\n\n**Rival explanation:** Remote scarcity uniquely caused all intact-group misses.\n\n**Design the smallest experiment:**\n\n- Remove the ALU4 from the C880 and observe if intact-group misses persist.\n\n**This experiment is the smallest because it isolates the ALU4 as the only difference between the two designs, allowing for a clear observation of whether the missing operations are due to local-only controls or remote scarcity.**\n\n**Boundary of the result:**\n- If intact-group misses persist on the C880 without the ALU",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

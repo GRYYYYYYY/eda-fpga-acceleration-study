@@ -1,0 +1,19 @@
+{
+  "digest": "7f914a9b41b2d382a3792a98129ffe0a8b52026ad6e54281a503b78cc8327e18",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\nSignificance: 1 2.  The claim is supported by the observation that timing parity can conceal stale topology. 2. The claim is supported by the observation that timing parity can conceal stale topology. 2. The claim is supported by the observation that timing",
+  "input_tokens": 462,
+  "output_tokens": 64,
+  "seconds": 9.535031378269196
+}

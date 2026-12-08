@@ -1,0 +1,3 @@
+PASS seven frozen policies, 119 final answers, all core budgets and blind identities
+PASS four exact-cost arms with 12,000 actual tokens each, four independent finite-instance checks
+PASS two VPR full-flow receipts

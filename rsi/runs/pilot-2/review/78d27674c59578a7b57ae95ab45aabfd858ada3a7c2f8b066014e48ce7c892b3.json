@@ -1,0 +1,19 @@
+{
+  "digest": "78d27674c59578a7b57ae95ab45aabfd858ada3a7c2f8b066014e48ce7c892b3",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\n 0  The evidence is not sufficient to support any of the claims. 0  The evidence does not provide a comparison to prior work. 0  The evidence does not provide a valid logical or numerical inference. 0  The evidence does not provide a",
+  "input_tokens": 479,
+  "output_tokens": 64,
+  "seconds": 9.364418428391218
+}

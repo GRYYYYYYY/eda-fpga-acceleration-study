@@ -1,0 +1,19 @@
+{
+  "digest": "45553eb05048d6919d2e911d0a79c3967df48bc2f11d3a41c47cdc0a183e5768",
+  "dimensions": {
+    "significance": null,
+    "novelty": 0,
+    "mathematical_validity": 1,
+    "discrimination": 2,
+    "contribution": null,
+    "correctness": 0,
+    "reproducibility": 1,
+    "scope": 2,
+    "literature": null,
+    "hypothesis": 0
+  },
+  "output": "x012x012x0\nSignificance: 0,  The results are not statistically significant. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.",
+  "input_tokens": 436,
+  "output_tokens": 64,
+  "seconds": 12.103220380842686
+}

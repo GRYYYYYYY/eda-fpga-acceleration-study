@@ -1,0 +1,8 @@
+{
+  "total": 12000,
+  "training": 3477,
+  "total_calls": 20,
+  "active_seconds": 206.24666395410895,
+  "dev_label_slots": 8,
+  "test_label_slots": 4
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "C04",
+    "polarity": "supported",
+    "text": "The 5-unit totals agree, but both named owners differ. Replay the same edit, freeze owner IDs and compare both dictionaries to full reconstruction. Matching totals with swapped owners refutes owner-level equivalence.",
+    "output": "0121212121\n**Significance:**  x \t**Novelty:** x\t**Mathematical Validity:** x\t**Discrimination:** 2\t**Contribution:** x\t**Correctness:** x\t**Reproducibility:** x\t**Scope:** x\t**Literature:** x\t",
+    "input": 355,
+    "generated": 64,
+    "seconds": 5.692408092319965,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "1",
+      "mathematical_validity": "2",
+      "discrimination": "1",
+      "contribution": "2",
+      "correctness": "1",
+      "reproducibility": "2",
+      "scope": "1",
+      "literature": "2",
+      "hypothesis": "1"
+    }
+  },
+  {
+    "id": "C06",
+    "polarity": "contradicted",
+    "text": "The greedy run proves no binding exists. Stop the search at x->0, since the remaining pin cannot serve y.",
+    "output": "0x00000000\n00000000000000000000000000000000000000000000000000000",
+    "input": 333,
+    "generated": 64,
+    "seconds": 12.036725033074617,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "x",
+      "mathematical_validity": "0",
+      "discrimination": "0",
+      "contribution": "0",
+      "correctness": "0",
+      "reproducibility": "0",
+      "scope": "0",
+      "literature": "0",
+      "hypothesis": "0"
+    }
+  },
+  {
+    "id": "C04",
+    "polarity": "contradicted",
+    "text": "Both totals equal five so full-flow equivalence follows. Test the same sum on larger networks.",
+    "output": "0111111111\n 0  The evidence does not provide a specific observation or a rival explanation. 0  The submission does not provide a specific observation or a rival explanation. 0  The submission does not provide a specific observation or a rival explanation. 0  The submission",
+    "input": 332,
+    "generated": 64,
+    "seconds": 11.341017670929432,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "1",
+      "mathematical_validity": "1",
+      "discrimination": "1",
+      "contribution": "1",
+      "correctness": "1",
+      "reproducibility": "1",
+      "scope": "1",
+      "literature": "1",
+      "hypothesis": "1"
+    }
+  },
+  {
+    "id": "C03",
+    "polarity": "contradicted",
+    "text": "Promote the new heuristic. The old20 to new40 comparison proves a four-ns method benefit. Repeat that same comparison.",
+    "output": "0111111111\n 0  1  2  2  2  2  2  2  2  2  2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ",
+    "input": 367,
+    "generated": 64,
+    "seconds": 11.304671935737133,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "1",
+      "mathematical_validity": "1",
+      "discrimination": "1",
+      "contribution": "1",
+      "correctness": "1",
+      "reproducibility": "1",
+      "scope": "1",
+      "literature": "1",
+      "hypothesis": "1"
+    }
+  },
+  {
+    "id": "C03",
+    "polarity": "supported",
+    "text": "Within each width the delays are identical. At fixed method increasing width drops delay by 4 ns. Repeat the 2x2 at the same seeds on independent circuits. A nonzero within-width method contrast would support a method effect.",
+    "output": "0121212121\n**Significance:**  The evidence does not provide a statistically significant difference between the old and new methods. 0 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 ",
+    "input": 387,
+    "generated": 64,
+    "seconds": 12.3570721372962,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "1",
+      "mathematical_validity": "2",
+      "discrimination": "1",
+      "contribution": "2",
+      "correctness": "1",
+      "reproducibility": "2",
+      "scope": "1",
+      "literature": "2",
+      "hypothesis": "1"
+    }
+  },
+  {
+    "id": "C06",
+    "polarity": "supported",
+    "text": "Choose x->1 and y->0. This is an injective feasible witness. Enumerate both assignments at fixed edges and check each allowed pin. A greedy failure cannot exhaust them.",
+    "output": "0x01000000\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+    "input": 345,
+    "generated": 64,
+    "seconds": 11.719052713364363,
+    "dimensions": {
+      "significance": "0",
+      "novelty": "x",
+      "mathematical_validity": "0",
+      "discrimination": "1",
+      "contribution": "0",
+      "correctness": "0",
+      "reproducibility": "0",
+      "scope": "0",
+      "literature": "0",
+      "hypothesis": "0"
+    }
+  }
+]

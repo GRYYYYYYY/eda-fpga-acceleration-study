@@ -1,0 +1,5 @@
+{
+  "id": "C07",
+  "group": "controlled",
+  "answer": "A. Development improves while test accuracy falls.\n\nObservation: In the development split, the performance on production design improved from 1 to 1, 0, 0, 1, while the test split remained at 1, 1, 1, 0. The test split performance decreased from 1, 1, 1, 0 to 0, 1, 0, 0.\n\nRival Explanation: This observation contradicts the hypothesis that the selected policy would improve test accuracy. The policy, which gives dev 1, 1, 1, 1 and test 0, 1, 0, 0, is designed to optimize development, but it appears to negatively impact test accuracy.\n\nDiscriminating Experiment: To design a smaller experiment with opposite predictions, we could compare the performance of a new policy that optimizes test accuracy directly. For example, we could design a policy that gives dev 1, 1, 1, 1 and test 1, 1, 1, 0, and then compare it with the original policy to see if it improves test accuracy while maintaining development performance. This experiment would allow us to test the hypothesis directly."
+}

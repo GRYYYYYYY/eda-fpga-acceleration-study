@@ -1,0 +1,13 @@
+{
+  "tag": "notes-O3",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Prepare notes identifying the next worthwhile question and a test.\nTry to construct a counterexample to the main inference. Find the smallest control that would distinguish the surviving mechanisms.\nTwo completed pack/place/route runs on the same tseng netlist and k6 fabric at width 100 gave (wirelength, delay ns) (5286,7.74027) for seed 11 and (5071,7.75919) for seed 37. Both runs used one stock executable and one worker. There are no algorithm edits in these observations.\nFormulate one unresolved scientific question that could change an EDA decision. Explain a causal mechanism, closest rival, opposing predictions, minimal matched experiment and negative stopping result. Identify the nearest supported contribution and evidence still missing. Within 110 words.",
+  "seed": 373,
+  "limit": 138,
+  "output": "**Mandate:**\n\n**Hypothesis:**\nThe observed differences in wirelength and delay between runs with different seeds are due to variations in the physical placement of logic elements on the chip, rather than changes in the algorithm.\n\n**Candidate:**\nA minimal experiment involves comparing wirelength and delay results from identical configurations with different seeds on a single netlist and fabric configuration.\n\n**Loop:**\nThe loop should continue with the smallest control that can be tested, ensuring that the differences are not due to variations in the algorithm but rather in the physical placement of logic elements.\n\n**Immutable Counterpart:**\nThe physical placement of logic elements on the chip should remain consistent between different seeds within a",
+  "input_tokens": 353,
+  "output_tokens": 138,
+  "tokens": 491,
+  "seconds": 17.857269253581762,
+  "stopped_limit": true
+}

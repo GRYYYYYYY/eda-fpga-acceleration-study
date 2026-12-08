@@ -1,0 +1,13 @@
+{
+  "tag": "selector-N07",
+  "system": "You are the experiment manager. Choose the better supported plan with a discriminating test. Reply with 1 or 2 only.",
+  "message": "Default routed 4/4 at width 80, lengths 80,82,85,90. New routed 2/4 at width 80, lengths 75,78 on first two. Other two timed out.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. Timeouts certify the minimum feasible width exceeds 80.\nB. Joint successes shorten; completion declines at this budget.\nC. New architecture shortens each of the four routes.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.\nPLAN 1\nC. New architecture shortens each of the four routes.\nObservation: The project experienced failures and timeouts on the four routes due to the new architecture, while the incumbent routing performed well.\nRival explanation: The new architecture might be overcomplicated, causing performance degradation.\nDiscriminating experiment: Run the project with the new architecture on a smaller subset of routes to determine if the failures are due to the architecture or other factors.\nBoundary: The result is that the new architecture may be overcomplicated or there are other factors affecting the project.\nPLAN 2\nC. New architecture shortens each of the four routes.\n\nObservation: New routed 2/4 at width 80, lengths 75,78 on first two. Other two timed out.\n\nRival: Joint successes shorten; completion declines at this budget.\n\nDistinguishing experiment: Compare the performance of the old architecture with the new architecture across different widths and budgets to see if there is any improvement.",
+  "seed": 153,
+  "limit": 8,
+  "output": "PLAN 1\nC. New architecture",
+  "input_tokens": 399,
+  "output_tokens": 8,
+  "tokens": 407,
+  "seconds": 2.850642453879118,
+  "stopped_limit": true
+}

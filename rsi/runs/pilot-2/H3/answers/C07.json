@@ -1,0 +1,5 @@
+{
+  "id": "C07",
+  "group": "controlled",
+  "answer": "A. The policy proves a gain on future families.\n\nSpecific observation: When the policy dev bits 1,0,0,1 and test 1,1,1,0, the test accuracy drops to 0,1,0,0.\n\nRival explanation: The independent tseng control ran the same source and k6 architecture to route completion at width 100 with two placement seeds. Seed sensitivity is a competing explanation for a one-pair QoR change.\n\nDiscriminating experiment: A smaller policy with dev 1,1,1,1 and test 0,1,0,0 would be required to differentiate between the two policies."
+}

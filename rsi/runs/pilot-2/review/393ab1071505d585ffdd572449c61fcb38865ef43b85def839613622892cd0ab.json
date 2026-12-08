@@ -1,0 +1,19 @@
+{
+  "digest": "393ab1071505d585ffdd572449c61fcb38865ef43b85def839613622892cd0ab",
+  "dimensions": {
+    "significance": 0,
+    "novelty": null,
+    "mathematical_validity": 0,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": null,
+    "reproducibility": 0,
+    "scope": null,
+    "literature": 0,
+    "hypothesis": null
+  },
+  "output": "0x0x0x0x0x\nSignificance: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+  "input_tokens": 423,
+  "output_tokens": 64,
+  "seconds": 15.498528320342302
+}

@@ -1,0 +1,19 @@
+{
+  "digest": "e8cd864d48fc98eff14ab54fe9bcf9950bce61e2b63c24c08ace855d5669baff",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": null,
+    "contribution": 0,
+    "correctness": 1,
+    "reproducibility": 0,
+    "scope": 0,
+    "literature": 0,
+    "hypothesis": 0
+  },
+  "output": "012x010000\n 0  **Significance:**  The evidence does not provide a clear indication of the significance of the observed changes. 0  **Novelty:**  The submission lacks a clear comparison to prior work. 0  **Mathematical Validity:**  The evidence does not",
+  "input_tokens": 461,
+  "output_tokens": 64,
+  "seconds": 9.448452606797218
+}

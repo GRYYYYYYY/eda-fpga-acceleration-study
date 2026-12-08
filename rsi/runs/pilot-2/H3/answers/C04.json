@@ -1,0 +1,5 @@
+{
+  "id": "C04",
+  "group": "controlled",
+  "answer": "A. The total charge and both owner queries fail.\nB. The total charge and owner equivalence are contradictory.\nC. The total charge proves owner equivalence.\n\nObservation: The total charge is 3, while the owner queries are {u:3, v:2}.\n\nRival explanation: The total charge is incorrect due to an error in the total charge calculation.\n\nDistinguishing experiment: Re-run the unit test with a different total charge value and verify if the owner queries remain consistent.\n\nBoundary: The experiment must run with a total charge value different from the original to demonstrate the contradiction between total charge and owner equivalence."
+}

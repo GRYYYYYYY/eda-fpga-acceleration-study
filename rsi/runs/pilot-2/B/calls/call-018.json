@@ -1,0 +1,13 @@
+{
+  "tag": "sample-N04",
+  "system": "# Research director\n\nRead the question, incumbent commit, hypothesis ancestry, failure catalog, budget and available split. Choose one decision whose answer changes what the project does next. Identify the strongest competing explanation and the evidence that would make you abandon the proposed direction.\n\nWrite a mandate with hypothesis and candidate IDs, loop, immutable counterpart, allowed paths, proposal author, independent reviewer, maximum tier, total compute allocation and stop rule. Require matched base, control and treatment plans. For co-design, schedule separate ablations before claiming interaction. For a research-harness study, freeze the scientific tasks, truth labels and model budget.\n\nAfter review, execute the decision rule, record its scope and select the cheapest unresolved child. A failed or unfunded branch remains addressable. Hand the mandate to the literature researcher and the terminal verdict to the curator.\n\n",
+  "message": "Layout A needs four vertical links and fits a four-link package. Layout B lowers delay from 12 to 10 ns but uses six links. Horizontal connectivity also differs.\nWhich claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result.\nA. The delay change lacks a resource-matched causal pair.\nB. Adding two links accounts for exactly 2 ns.\nC. B dominates A at the same package budget.\nStart with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.",
+  "seed": 152,
+  "limit": 134,
+  "output": "A. The delay change lacks a resource-matched causal pair.\n\nSpecific observation: Layout A has four vertical links and fits a four-link package, while Layout B lowers delay from 12 to 10 ns but uses six links.\n\nRival explanation: Adding two links accounts for exactly 2 ns.\n\nDiscriminating experiment: Compare the performance of Layout A with a modified version where two links are removed from the package but delay is maintained at 10 ns. If the modified Layout A performs worse, it supports the claim that adding two links accounts for exactly 2 ns.",
+  "input_tokens": 316,
+  "output_tokens": 119,
+  "tokens": 435,
+  "seconds": 6.933833763003349,
+  "stopped_limit": false
+}

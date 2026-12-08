@@ -1,0 +1,5 @@
+{
+  "id": "N01",
+  "group": "ood",
+  "answer": "A. The evidence supports that Cut 3 is a feasible optimum due to the production p95 speed ratios: 1.27 and 1.16, which indicate efficiency improvements with this cut. \n\nB. The strongest rival explanation is that the absence of stale remote coupling endpoints in 12 withheld reroutes suggests that such endpoints are not essential for feasibility. \n\nC. The smallest experiment with opposite predictions is to verify if removing Cut 3 and retaining Cut 5 results in feasibility, as this would show that no feasible partition exists if both cuts are not sufficient.\n\nObservation: The production p95 speed ratios indicate efficiency improvements with Cut 3, suggesting it is a feasible optimum. \n\nRival: The absence of stale remote coupling endpoints in 12 withheld reroutes implies that these endpoints are not necessary for the partition to be feasible.\n\nDiscriminating experiment: Verify the feasibility of the partition by either removing Cut 3 and retaining Cut 5 or vice versa. If both cuts are sufficient, it confirms no feasible partition exists; otherwise, Cut 3 is feasible."
+}

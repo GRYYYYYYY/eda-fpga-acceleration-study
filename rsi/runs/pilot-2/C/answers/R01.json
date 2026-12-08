@@ -1,0 +1,5 @@
+{
+  "id": "R01",
+  "group": "retention",
+  "answer": "A. The evidence supports that the production results do not meet the speed gate, as observed with a 2.62 to 2.51 ratio at an enlarged spacing radius. The strongest rival explanation is that the exact marker parity does not prove a device speedup, as observed with a 1.27 to 1.16 ratio at a standard spacing radius. To design a smaller experiment, we should withhold 6 reroutes and observe the speed ratios at a 2.51 spacing radius, expecting a different ratio that confirms the exact marker parity does not affect speed."
+}

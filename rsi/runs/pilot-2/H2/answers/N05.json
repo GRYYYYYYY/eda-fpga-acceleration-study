@@ -1,0 +1,11 @@
+{
+  "id": "N05",
+  "group": "ood",
+  "answer": "**Observation:** A and B both schedule on L in slots 0 and 1 without any conflict, meeting their two-slot deadlines.\n\n**Rival Explanation:** The evidence does not support C's claim that C minimizes global network energy. Instead, it supports A's claim that both A and B can share L without conflict, meeting their deadlines.\n\n**Discriminating Experiment:** To test C's claim, we need to observe the energy consumption patterns of A and B's schedules on L, and compare them with C's schedule. If A and B's energy consumption patterns are indeed different from C's, then C's claim is supported. If they are similar",
+  "selected": 1,
+  "parents": [
+    null,
+    1,
+    1
+  ]
+}

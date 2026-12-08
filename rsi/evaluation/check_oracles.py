@@ -1,6 +1,5 @@
 """Independently recompute the seven controlled fixtures and verify the frozen scoring choices."""
 from itertools import permutations
-from pathlib import Path
 from pilot import ROOT, packet, read
 
 def verify():

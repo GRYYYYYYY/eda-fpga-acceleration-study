@@ -1,0 +1,5 @@
+{
+  "id": "C07",
+  "group": "controlled",
+  "answer": "A. The policy proves a gain on future families.\n\n**Observation**: Baseline passes dev bits 1,0,0,1 and test 1,1,1,0. Selected policy gives dev 1,1,1,1 and test 0,1,0,0.\n\n**Rival Explanation**: Other policies may yield different outcomes.\n\n**Discriminating Experiment**: Compare the baseline and the selected policy on a different set of data from the same family, where the policy is applied differently or on a subset of features.\n\n**Boundary of the Result**: The result is that the selected policy improves development metrics while test accuracy decreases, suggesting a potential trade-off in performance for the sake of improving development metrics."
+}

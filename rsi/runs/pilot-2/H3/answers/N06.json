@@ -1,0 +1,5 @@
+{
+  "id": "N06",
+  "group": "ood",
+  "answer": "A. The equilibrium timing comparison is unidentified.  \nObservation: The equilibrium measurement at 80\u00b0C takes 11 ns, while the cold-floorplan measurement at 25\u00b0C takes 9 ns.  \nRival explanation: The equilibrium timing is missing at 95\u00b0C.  \nDiscriminating experiment: Measure the equilibrium timing at 95\u00b0C."
+}

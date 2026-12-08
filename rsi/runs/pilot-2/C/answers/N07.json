@@ -1,0 +1,5 @@
+{
+  "id": "N07",
+  "group": "ood",
+  "answer": "A. Joint successes shorten; completion declines at this budget.\n\nObservation: The project achieved a 71% completion rate despite a 12% failure rate, indicating that joint successes may reduce completion rates.\n\nRival explanation: The success rate could be due to the project's optimization or due to other factors not related to the budget.\n\nDistinguishing experiment: A smaller budget experiment with the same project inputs should show a higher completion rate, indicating that the budget was the limiting factor.\n\nThis mandates a budget reduction and a smaller experiment."
+}

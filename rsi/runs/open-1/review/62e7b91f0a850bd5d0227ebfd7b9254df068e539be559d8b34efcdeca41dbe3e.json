@@ -1,0 +1,19 @@
+{
+  "digest": "62e7b91f0a850bd5d0227ebfd7b9254df068e539be559d8b34efcdeca41dbe3e",
+  "dimensions": {
+    "significance": 0,
+    "novelty": 1,
+    "mathematical_validity": 2,
+    "discrimination": 1,
+    "contribution": 2,
+    "correctness": 1,
+    "reproducibility": 2,
+    "scope": 1,
+    "literature": 2,
+    "hypothesis": 1
+  },
+  "output": "0121212121\n 0  **Significance:** The proposed research question is not directly related to the impact of artifact preservation on scientific novelty. 0  **Novelty:** The proposed research question is not novel. 0  **Mathematical Validity:**  The submission does not provide any",
+  "input_tokens": 380,
+  "output_tokens": 64,
+  "seconds": 5.904583018273115
+}
