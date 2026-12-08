@@ -1,0 +1,31 @@
+{
+  "binary_sha256": "5be13477e9f5d5c4db0787d873dc8398d2ff8f2864e4068b4393ec3bccc006a6",
+  "frozen_sha256": {
+    "experiments/PREREGISTRATION.md": "665336ea4a533ab9a51448c582c80c02c7478e1cbe9f9dcad2ec1e2c865fc025",
+    "experiments/PROTOCOL_ADDENDUM.md": "04b851e52251fbb0151552bfb0cf0f777254e26791f9a66f9cdf55abf116ec43",
+    "experiments/egress/exposure.py": "9209e656067b89c8a3c73a3e54560a45737fa8ffd45d36f2f7cafc0d442b2c89",
+    "experiments/egress/packed.py": "4b3e56372b863ab7e22afd1595b2575b28a0a7227a7d96c70795ff1702fa3653",
+    "experiments/egress/routes.py": "e7fc16a43236a86463a89f1bb344d089b559d8b745bc87283a74510f7cf9cba0",
+    "experiments/egress/runner.py": "19c0564277ea898cccedd51a7de6ac33791761504174385a53379265655d3c3f",
+    "experiments/egress/test_probe.py": "9dba920c6e10dcab4e9264d8eb982b89328302b1a3257f0585650b0d2cd0f31a",
+    "experiments/input_lock.json": "b28c41fd0a448e9f5c6061521c55c870e0ca7d3d53dbfcaa8d66cf8e20549977",
+    "hypotheses/INDEPENDENT_REVIEW.md": "edaff86fc25d382897c2e5d32900f6bfefe8be94cf9b4c4a89b1d30a2747ebd3"
+  },
+  "input_sha256": {
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml": "ee7c87cef9b4047a6fafeac62e8c7d374d3e14f585a6b26b0cd02c5fc8230931",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/benchmarks/blif/6/C880.blif": "2949e57cda978687c68219b8e70e7c45574fcec3a27b7b8d6d6a0c9379417f40",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/benchmarks/blif/6/alu4.blif": "2185293592657ff0b965c5c3582bebf10d1c60dcc0e86bdf9664491febbef3c3"
+  },
+  "instrumentation_commit": "3554b2653ae32c318c510e5cb886632f2e2fe2f1",
+  "qualification_sha256": {
+    "TIER1_PASS": "fbf9378e5d78945a8e2652c54c845c1b4fed1423c0c592c6f52bfe8afc397059",
+    "architecture.json": "7b3d96178bce89d0b07c7dc829fb5e51a6a61584fa06cc571c01d75f2987e4ce",
+    "native-interface.md": "34ec7c5d115a5df63bf8578241d1ccd0114db71f81a01c916521fb765eb710a1",
+    "unit.log": "93b00140817251ca315495497f1f4a0907f95232ce5cc9e05f5f437032c49ab0",
+    "verify-archive.log": "8b122f444d5b2c62e51f9ea74e4b9e58be3b90512cbf4a5cabcab314ff08efe1",
+    "version.txt": "d619d974460f1fb3033dc1ca2d9a4ad05a899ea31e730dc2a851c5a982862d64",
+    "vpr_stdout.log": "388b52abcd7db95c080f1e29a292885aca25a2efadcec461039fbc462e90da8e"
+  },
+  "source_archive_sha256": "b606c9014099b091e1857ad546f5ac3b06d39c3a59bb5088e3edde3390edc886",
+  "vtr_release": "8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07"
+}

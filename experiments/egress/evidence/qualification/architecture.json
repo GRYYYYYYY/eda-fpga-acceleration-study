@@ -1,0 +1,131 @@
+{
+  "auto_layers": [
+    0,
+    1
+  ],
+  "equivalence": "instance",
+  "pairs": {
+    "0": [
+      0,
+      1
+    ],
+    "1": [
+      2,
+      3
+    ],
+    "2": [
+      4,
+      5
+    ],
+    "3": [
+      6,
+      7
+    ],
+    "4": [
+      8,
+      9
+    ],
+    "5": [
+      10,
+      11
+    ],
+    "6": [
+      12,
+      13
+    ],
+    "7": [
+      14,
+      15
+    ],
+    "8": [
+      16,
+      17
+    ],
+    "9": [
+      18,
+      19
+    ]
+  },
+  "pins": {
+    "0": {
+      "offset": 1,
+      "side": "right"
+    },
+    "1": {
+      "offset": 1,
+      "side": "right"
+    },
+    "2": {
+      "offset": 1,
+      "side": "right"
+    },
+    "3": {
+      "offset": 1,
+      "side": "right"
+    },
+    "4": {
+      "offset": 1,
+      "side": "right"
+    },
+    "5": {
+      "offset": 1,
+      "side": "right"
+    },
+    "6": {
+      "offset": 0,
+      "side": "right"
+    },
+    "7": {
+      "offset": 0,
+      "side": "right"
+    },
+    "8": {
+      "offset": 0,
+      "side": "right"
+    },
+    "9": {
+      "offset": 0,
+      "side": "right"
+    },
+    "10": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "11": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "12": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "13": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "14": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "15": {
+      "offset": 1,
+      "side": "bottom"
+    },
+    "16": {
+      "offset": 0,
+      "side": "bottom"
+    },
+    "17": {
+      "offset": 0,
+      "side": "bottom"
+    },
+    "18": {
+      "offset": 0,
+      "side": "bottom"
+    },
+    "19": {
+      "offset": 0,
+      "side": "bottom"
+    }
+  }
+}
