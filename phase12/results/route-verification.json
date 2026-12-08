@@ -1,0 +1,2100 @@
+{
+ "results/flows/apex4-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 2176,
+   "outputs": 593,
+   "crossing": {
+    "OPIN->CHANX": 258,
+    "OPIN->CHANY": 252
+   },
+   "cpd_ns": 4.47646,
+   "wirelength": 10427.0,
+   "peak_utilization": 0.69
+  },
+  "rr": {
+   "nets": 602,
+   "nodes": 6270,
+   "branches": 1592,
+   "cross": {
+    "CHANX": 258,
+    "CHANY": 252
+   }
+  },
+  "clbs": 88
+ },
+ "results/flows/misex3-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 2172,
+   "outputs": 609,
+   "crossing": {
+    "OPIN->CHANY": 181,
+    "OPIN->CHANX": 203
+   },
+   "cpd_ns": 4.3287,
+   "wirelength": 8771.0,
+   "peak_utilization": 0.58
+  },
+  "rr": {
+   "nets": 623,
+   "nodes": 5912,
+   "branches": 1563,
+   "cross": {
+    "CHANY": 181,
+    "CHANX": 203
+   }
+  },
+  "clbs": 100
+ },
+ "results/flows/C880-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 21,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 4.21382,
+   "wirelength": 1613.0,
+   "peak_utilization": 0.25
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1047,
+   "branches": 158,
+   "cross": {
+    "CHANX": 21,
+    "CHANY": 6
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 21,
+    "OPIN->CHANY": 5
+   },
+   "cpd_ns": 4.28703,
+   "wirelength": 1371.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 988,
+   "branches": 158,
+   "cross": {
+    "CHANX": 21,
+    "CHANY": 5
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/misex3-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 2172,
+   "outputs": 609,
+   "crossing": {
+    "OPIN->CHANX": 193,
+    "OPIN->CHANY": 196
+   },
+   "cpd_ns": 4.81523,
+   "wirelength": 8925.0,
+   "peak_utilization": 0.52
+  },
+  "rr": {
+   "nets": 623,
+   "nodes": 5933,
+   "branches": 1563,
+   "cross": {
+    "CHANX": 193,
+    "CHANY": 196
+   }
+  },
+  "clbs": 100
+ },
+ "results/flows/C1355-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 5,
+    "OPIN->CHANX": 32
+   },
+   "cpd_ns": 3.50547,
+   "wirelength": 907.0,
+   "peak_utilization": 0.28
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 670,
+   "branches": 90,
+   "cross": {
+    "CHANY": 5,
+    "CHANX": 32
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/cm138a-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.13494,
+   "wirelength": 102.0,
+   "peak_utilization": 0.04
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 89,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C6288-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 21,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.9689,
+   "wirelength": 4962.0,
+   "peak_utilization": 0.35
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3401,
+   "branches": 575,
+   "cross": {
+    "CHANX": 21,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/flows/apex4-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 2176,
+   "outputs": 593,
+   "crossing": {
+    "OPIN->CHANX": 282,
+    "OPIN->CHANY": 255
+   },
+   "cpd_ns": 4.81405,
+   "wirelength": 10447.0,
+   "peak_utilization": 0.65
+  },
+  "rr": {
+   "nets": 602,
+   "nodes": 6249,
+   "branches": 1592,
+   "cross": {
+    "CHANX": 282,
+    "CHANY": 255
+   }
+  },
+  "clbs": 88
+ },
+ "results/flows/alu4-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 1894,
+   "outputs": 528,
+   "crossing": {
+    "OPIN->CHANX": 157,
+    "OPIN->CHANY": 108
+   },
+   "cpd_ns": 4.83546,
+   "wirelength": 6528.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 542,
+   "nodes": 4874,
+   "branches": 1360,
+   "cross": {
+    "CHANX": 157,
+    "CHANY": 108
+   }
+  },
+  "clbs": 102
+ },
+ "results/flows/C6288-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 133,
+    "OPIN->CHANY": 71
+   },
+   "cpd_ns": 10.3113,
+   "wirelength": 5284.0,
+   "peak_utilization": 0.44
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3451,
+   "branches": 575,
+   "cross": {
+    "CHANX": 133,
+    "CHANY": 71
+   }
+  },
+  "clbs": 41
+ },
+ "results/flows/alu4-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 1894,
+   "outputs": 528,
+   "crossing": {
+    "OPIN->CHANX": 181,
+    "OPIN->CHANY": 134
+   },
+   "cpd_ns": 4.48469,
+   "wirelength": 6721.0,
+   "peak_utilization": 0.38
+  },
+  "rr": {
+   "nets": 542,
+   "nodes": 4951,
+   "branches": 1360,
+   "cross": {
+    "CHANX": 181,
+    "CHANY": 134
+   }
+  },
+  "clbs": 102
+ },
+ "results/flows/ten-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 10,
+   "crossing": {
+    "OPIN->CHANY": 6,
+    "OPIN->CHANX": 3
+   },
+   "cpd_ns": 1.60922,
+   "wirelength": 172.0,
+   "peak_utilization": 0.03
+  },
+  "rr": {
+   "nets": 16,
+   "nodes": 111,
+   "branches": 0,
+   "cross": {
+    "CHANY": 6,
+    "CHANX": 3
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C1355-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 9,
+    "OPIN->CHANX": 30
+   },
+   "cpd_ns": 3.75826,
+   "wirelength": 1119.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 707,
+   "branches": 90,
+   "cross": {
+    "CHANY": 9,
+    "CHANX": 30
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/ten-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 10,
+   "crossing": {
+    "OPIN->CHANY": 7,
+    "OPIN->CHANX": 2
+   },
+   "cpd_ns": 1.67094,
+   "wirelength": 183.0,
+   "peak_utilization": 0.04
+  },
+  "rr": {
+   "nets": 16,
+   "nodes": 115,
+   "branches": 0,
+   "cross": {
+    "CHANY": 7,
+    "CHANX": 2
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/cm138a-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.78868,
+   "wirelength": 108.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 88,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/global/pairs-1-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.11153,
+   "wirelength": 115.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 74,
+   "branches": 8,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 3
+ },
+ "results/global/pairs-7-fixed-direct-stock-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 2
+   },
+   "cpd_ns": 2.25605,
+   "wirelength": 126.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 75,
+   "branches": 8,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 2
+   }
+  },
+  "clbs": 3
+ },
+ "results/flows/cm138a-7-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C6288-1-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.6886,
+   "wirelength": 4776.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3350,
+   "branches": 575,
+   "cross": {
+    "CHANX": 20,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/flows/cm138a-1-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 103.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 87,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/cm138a-7-fixed-sparse-trace-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C1355-1-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.85759,
+   "wirelength": 1151.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 714,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/C880-7-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-7-fixed-sparse-hybrid-16": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C6288-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.6886,
+   "wirelength": 4776.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3350,
+   "branches": 575,
+   "cross": {
+    "CHANX": 20,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/flows/C6288-1-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.6886,
+   "wirelength": 4776.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3350,
+   "branches": 575,
+   "cross": {
+    "CHANX": 20,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/flows/cm138a-1-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 103.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 87,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C880-1-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-free-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 23,
+    "OPIN->CHANY": 5
+   },
+   "cpd_ns": 4.40036,
+   "wirelength": 1611.0,
+   "peak_utilization": 0.18
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1052,
+   "branches": 158,
+   "cross": {
+    "CHANX": 23,
+    "CHANY": 5
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-fixed-sparse-hybrid-16": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/cm138a-7-fixed-sparse-scalar-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/cm138a-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 103.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 87,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C880-7-fixed-sparse-hybrid-2048": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/cm138a-7-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C1355-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.85759,
+   "wirelength": 1151.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 714,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/C880-1-fixed-sparse-hybrid-2048": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C1355-1-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.85759,
+   "wirelength": 1151.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 714,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/C1355-7-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 27,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 3.62478,
+   "wirelength": 810.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 646,
+   "branches": 90,
+   "cross": {
+    "CHANX": 27,
+    "CHANY": 6
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/C1355-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 27,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 3.62478,
+   "wirelength": 810.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 646,
+   "branches": 90,
+   "cross": {
+    "CHANX": 27,
+    "CHANY": 6
+   }
+  },
+  "clbs": 6
+ },
+ "results/flows/cm138a-7-fixed-sparse-owner-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/cm138a-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C880-7-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/C880-1-free-sparse-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 23,
+    "OPIN->CHANY": 5
+   },
+   "cpd_ns": 4.40036,
+   "wirelength": 1611.0,
+   "peak_utilization": 0.18
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1052,
+   "branches": 158,
+   "cross": {
+    "CHANX": 23,
+    "CHANY": 5
+   }
+  },
+  "clbs": 10
+ },
+ "results/flows/cm138a-7-fixed-sparse-permute-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/flows/C1355-7-fixed-sparse-bounded-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 27,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 3.62478,
+   "wirelength": 810.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 646,
+   "branches": 90,
+   "cross": {
+    "CHANX": 27,
+    "CHANY": 6
+   }
+  },
+  "clbs": 6
+ },
+ "results/staged/filter/C6288-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.6886,
+   "wirelength": 4776.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3350,
+   "branches": 575,
+   "cross": {
+    "CHANX": 20,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/staged/filter/C880-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/staged/filter/C880-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/staged/filter/cm138a-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 103.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 87,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/staged/filter/C1355-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.85759,
+   "wirelength": 1151.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 714,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/staged/filter/C1355-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 27,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 3.62478,
+   "wirelength": 810.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 646,
+   "branches": 90,
+   "cross": {
+    "CHANX": 27,
+    "CHANY": 6
+   }
+  },
+  "clbs": 6
+ },
+ "results/staged/filter/cm138a-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/staged/repair/C6288-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.6886,
+   "wirelength": 4776.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3350,
+   "branches": 575,
+   "cross": {
+    "CHANX": 20,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/staged/repair/C880-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.09526,
+   "wirelength": 1178.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 961,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/staged/repair/C880-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 4.29705,
+   "wirelength": 1609.0,
+   "peak_utilization": 0.23
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1045,
+   "branches": 158,
+   "cross": {
+    "CHANX": 16,
+    "CHANY": 7
+   }
+  },
+  "clbs": 10
+ },
+ "results/staged/repair/cm138a-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 103.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 87,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/staged/repair/C1355-1-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.85759,
+   "wirelength": 1151.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 714,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/staged/repair/C1355-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 27,
+    "OPIN->CHANY": 6
+   },
+   "cpd_ns": 3.62478,
+   "wirelength": 810.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 646,
+   "branches": 90,
+   "cross": {
+    "CHANX": 27,
+    "CHANY": 6
+   }
+  },
+  "clbs": 6
+ },
+ "results/staged/repair/cm138a-7-fixed-sparse-hybrid-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.06482,
+   "wirelength": 117.0,
+   "peak_utilization": 0.045
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/offline/route/C6288-1-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 22,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 10.688,
+   "wirelength": 4813.0,
+   "peak_utilization": 0.38
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3357,
+   "branches": 575,
+   "cross": {
+    "CHANX": 22,
+    "CHANY": 3
+   }
+  },
+  "clbs": 41
+ },
+ "results/offline/route/C1355-1-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 16,
+    "OPIN->CHANX": 22
+   },
+   "cpd_ns": 3.86972,
+   "wirelength": 1127.0,
+   "peak_utilization": 0.16
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 704,
+   "branches": 90,
+   "cross": {
+    "CHANY": 16,
+    "CHANX": 22
+   }
+  },
+  "clbs": 6
+ },
+ "results/offline/route/cm138a-1-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 1.82427,
+   "wirelength": 107.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 88,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/offline/route/C880-1-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 24,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.13837,
+   "wirelength": 1152.0,
+   "peak_utilization": 0.31
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 956,
+   "branches": 158,
+   "cross": {
+    "CHANX": 24,
+    "CHANY": 3
+   }
+  },
+  "clbs": 10
+ },
+ "results/offline/route/cm138a-7-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.1069,
+   "wirelength": 117.0,
+   "peak_utilization": 0.04
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/offline/route/C880-7-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANY": 7,
+    "OPIN->CHANX": 17
+   },
+   "cpd_ns": 4.29661,
+   "wirelength": 1612.0,
+   "peak_utilization": 0.25
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1047,
+   "branches": 158,
+   "cross": {
+    "CHANY": 7,
+    "CHANX": 17
+   }
+  },
+  "clbs": 10
+ },
+ "results/offline/route/C1355-7-fixed-sparse-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANX": 26,
+    "OPIN->CHANY": 7
+   },
+   "cpd_ns": 3.66966,
+   "wirelength": 828.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 650,
+   "branches": 90,
+   "cross": {
+    "CHANX": 26,
+    "CHANY": 7
+   }
+  },
+  "clbs": 6
+ },
+ "results/alternative/C1355-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 9,
+    "OPIN->CHANX": 24,
+    "CHANX->CHANY": 3
+   },
+   "cpd_ns": 3.75826,
+   "wirelength": 1081.0,
+   "peak_utilization": 0.22
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 697,
+   "branches": 90,
+   "cross": {
+    "CHANY": 12,
+    "CHANX": 24
+   }
+  },
+  "clbs": 6
+ },
+ "results/alternative/apex4-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 2176,
+   "outputs": 593,
+   "crossing": {
+    "CHANY->CHANX": 215,
+    "CHANX->CHANY": 227,
+    "OPIN->CHANY": 120,
+    "OPIN->CHANX": 162
+   },
+   "cpd_ns": 4.87616,
+   "wirelength": 11052.0,
+   "peak_utilization": 0.65
+  },
+  "rr": {
+   "nets": 602,
+   "nodes": 6423,
+   "branches": 1592,
+   "cross": {
+    "CHANX": 377,
+    "CHANY": 347
+   }
+  },
+  "clbs": 88
+ },
+ "results/alternative/misex3-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 2172,
+   "outputs": 609,
+   "crossing": {
+    "CHANY->CHANX": 184,
+    "OPIN->CHANY": 111,
+    "CHANX->CHANY": 169,
+    "OPIN->CHANX": 159
+   },
+   "cpd_ns": 4.37315,
+   "wirelength": 9308.0,
+   "peak_utilization": 0.5
+  },
+  "rr": {
+   "nets": 623,
+   "nodes": 6022,
+   "branches": 1563,
+   "cross": {
+    "CHANX": 343,
+    "CHANY": 280
+   }
+  },
+  "clbs": 100
+ },
+ "results/alternative/ten-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 10,
+   "crossing": {
+    "OPIN->CHANY": 5,
+    "OPIN->CHANX": 1,
+    "CHANY->CHANX": 3,
+    "CHANX->CHANY": 2
+   },
+   "cpd_ns": 1.72608,
+   "wirelength": 179.0,
+   "peak_utilization": 0.035
+  },
+  "rr": {
+   "nets": 16,
+   "nodes": 114,
+   "branches": 0,
+   "cross": {
+    "CHANY": 7,
+    "CHANX": 4
+   }
+  },
+  "clbs": 1
+ },
+ "results/alternative/apex4-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 2176,
+   "outputs": 593,
+   "crossing": {
+    "OPIN->CHANX": 166,
+    "OPIN->CHANY": 115,
+    "CHANX->CHANY": 242,
+    "CHANY->CHANX": 215
+   },
+   "cpd_ns": 4.83887,
+   "wirelength": 11034.0,
+   "peak_utilization": 0.69
+  },
+  "rr": {
+   "nets": 602,
+   "nodes": 6407,
+   "branches": 1592,
+   "cross": {
+    "CHANX": 381,
+    "CHANY": 357
+   }
+  },
+  "clbs": 88
+ },
+ "results/alternative/cm138a-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 2,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.18722,
+   "wirelength": 105.0,
+   "peak_utilization": 0.04
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 89,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/alternative/C6288-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 16,
+    "OPIN->CHANY": 1,
+    "CHANX->CHANY": 5,
+    "CHANY->CHANX": 6
+   },
+   "cpd_ns": 10.9689,
+   "wirelength": 4942.0,
+   "peak_utilization": 0.37
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3391,
+   "branches": 575,
+   "cross": {
+    "CHANX": 22,
+    "CHANY": 6
+   }
+  },
+  "clbs": 41
+ },
+ "results/alternative/C880-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 19,
+    "CHANY->CHANX": 4,
+    "CHANX->CHANY": 3,
+    "OPIN->CHANY": 3
+   },
+   "cpd_ns": 4.21603,
+   "wirelength": 1630.0,
+   "peak_utilization": 0.24
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 1050,
+   "branches": 158,
+   "cross": {
+    "CHANX": 23,
+    "CHANY": 6
+   }
+  },
+  "clbs": 10
+ },
+ "results/alternative/ten-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 10,
+   "crossing": {
+    "OPIN->CHANY": 5,
+    "OPIN->CHANX": 1,
+    "CHANX->CHANY": 2,
+    "CHANY->CHANX": 1
+   },
+   "cpd_ns": 1.82739,
+   "wirelength": 194.0,
+   "peak_utilization": 0.04
+  },
+  "rr": {
+   "nets": 16,
+   "nodes": 117,
+   "branches": 0,
+   "cross": {
+    "CHANY": 7,
+    "CHANX": 2
+   }
+  },
+  "clbs": 1
+ },
+ "results/alternative/alu4-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 1894,
+   "outputs": 528,
+   "crossing": {
+    "CHANX->CHANY": 105,
+    "OPIN->CHANX": 119,
+    "CHANY->CHANX": 67,
+    "OPIN->CHANY": 60
+   },
+   "cpd_ns": 4.77106,
+   "wirelength": 6940.0,
+   "peak_utilization": 0.4
+  },
+  "rr": {
+   "nets": 542,
+   "nodes": 4989,
+   "branches": 1360,
+   "cross": {
+    "CHANY": 165,
+    "CHANX": 186
+   }
+  },
+  "clbs": 102
+ },
+ "results/alternative/alu4-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 1894,
+   "outputs": 528,
+   "crossing": {
+    "OPIN->CHANX": 133,
+    "CHANX->CHANY": 119,
+    "CHANY->CHANX": 173,
+    "OPIN->CHANY": 80
+   },
+   "cpd_ns": 4.52991,
+   "wirelength": 7349.0,
+   "peak_utilization": 0.45
+  },
+  "rr": {
+   "nets": 542,
+   "nodes": 5110,
+   "branches": 1360,
+   "cross": {
+    "CHANX": 306,
+    "CHANY": 199
+   }
+  },
+  "clbs": 102
+ },
+ "results/alternative/misex3-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 2172,
+   "outputs": 609,
+   "crossing": {
+    "CHANX->CHANY": 150,
+    "OPIN->CHANX": 156,
+    "CHANY->CHANX": 166,
+    "OPIN->CHANY": 103
+   },
+   "cpd_ns": 4.32646,
+   "wirelength": 9055.0,
+   "peak_utilization": 0.58
+  },
+  "rr": {
+   "nets": 623,
+   "nodes": 5972,
+   "branches": 1563,
+   "cross": {
+    "CHANY": 253,
+    "CHANX": 322
+   }
+  },
+  "clbs": 100
+ },
+ "results/alternative/C6288-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 1010,
+   "outputs": 435,
+   "crossing": {
+    "OPIN->CHANX": 109,
+    "CHANX->CHANY": 61,
+    "OPIN->CHANY": 44,
+    "CHANY->CHANX": 49
+   },
+   "cpd_ns": 10.4753,
+   "wirelength": 5318.0,
+   "peak_utilization": 0.48
+  },
+  "rr": {
+   "nets": 467,
+   "nodes": 3450,
+   "branches": 575,
+   "cross": {
+    "CHANX": 158,
+    "CHANY": 105
+   }
+  },
+  "clbs": 41
+ },
+ "results/alternative/cm138a-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 6,
+   "outputs": 8,
+   "crossing": {
+    "OPIN->CHANX": 1,
+    "CHANY->CHANX": 1,
+    "CHANX->CHANY": 1
+   },
+   "cpd_ns": 2.01296,
+   "wirelength": 112.0,
+   "peak_utilization": 0.05
+  },
+  "rr": {
+   "nets": 14,
+   "nodes": 91,
+   "branches": 0,
+   "cross": {
+    "CHANX": 2,
+    "CHANY": 1
+   }
+  },
+  "clbs": 1
+ },
+ "results/alternative/C1355-7-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 148,
+   "outputs": 49,
+   "crossing": {
+    "OPIN->CHANY": 4,
+    "OPIN->CHANX": 27,
+    "CHANX->CHANY": 3,
+    "CHANY->CHANX": 4
+   },
+   "cpd_ns": 3.63385,
+   "wirelength": 920.0,
+   "peak_utilization": 0.28
+  },
+  "rr": {
+   "nets": 90,
+   "nodes": 675,
+   "branches": 90,
+   "cross": {
+    "CHANY": 7,
+    "CHANX": 31
+   }
+  },
+  "clbs": 6
+ },
+ "results/alternative/C880-1-fixed-sb-stock-128": {
+  "physical": {
+   "inputs": 267,
+   "outputs": 75,
+   "crossing": {
+    "OPIN->CHANX": 20,
+    "CHANX->CHANY": 1,
+    "OPIN->CHANY": 3,
+    "CHANY->CHANX": 3
+   },
+   "cpd_ns": 4.175,
+   "wirelength": 1368.0,
+   "peak_utilization": 0.34
+  },
+  "rr": {
+   "nets": 135,
+   "nodes": 983,
+   "branches": 158,
+   "cross": {
+    "CHANX": 23,
+    "CHANY": 4
+   }
+  },
+  "clbs": 10
+ },
+ "results/global/pairs-7-fixed-joint-stock-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 1,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.74924,
+   "wirelength": 134.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 79,
+   "branches": 8,
+   "cross": {
+    "CHANX": 1,
+    "CHANY": 1
+   }
+  },
+  "clbs": 3
+ },
+ "results/global/pairs-1-fixed-joint-stock-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 1,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.60473,
+   "wirelength": 135.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 81,
+   "branches": 8,
+   "cross": {
+    "CHANX": 1,
+    "CHANY": 1
+   }
+  },
+  "clbs": 3
+ },
+ "results/staged/repair/pairs-7-fixed-positive-hybrid-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 1,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.74924,
+   "wirelength": 134.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 79,
+   "branches": 8,
+   "cross": {
+    "CHANX": 1,
+    "CHANY": 1
+   }
+  },
+  "clbs": 3
+ },
+ "results/staged/repair/pairs-1-fixed-positive-hybrid-128": {
+  "physical": {
+   "inputs": 14,
+   "outputs": 3,
+   "crossing": {
+    "OPIN->CHANX": 1,
+    "OPIN->CHANY": 1
+   },
+   "cpd_ns": 2.60473,
+   "wirelength": 135.0,
+   "peak_utilization": 0.055
+  },
+  "rr": {
+   "nets": 9,
+   "nodes": 81,
+   "branches": 8,
+   "cross": {
+    "CHANX": 1,
+    "CHANY": 1
+   }
+  },
+  "clbs": 3
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "spread",
+  "method": "exact",
+  "repaired": 12,
+  "rejections": [
+    [
+      "n_n3549",
+      "UNSAT"
+    ],
+    [
+      "_6200gat_2403_",
+      "TIMEOUT"
+    ]
+  ],
+  "offline_recorded_seconds": 9.273943156003952,
+  "prepare_seconds": 0.2109621725976467,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "reject"
+}

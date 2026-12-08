@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/global_model/fixture.py", line 94, in <module>
+    if __name__=='__main__':main()
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/global_model/fixture.py", line 23, in main
+    A,B,t=next((a,b,min(common)) for a in coords for b in coords if a<b and (common:=g.choices(a,[key])&g.choices(b,[key])))
+StopIteration

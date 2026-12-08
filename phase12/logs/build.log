@@ -1,0 +1,44 @@
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_util.h:6,
+                 from /tmp/p12-build/cluster_legalizer.cpp:22:
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:41:12: error: multiple definition of ‘enum class ClusterLegalizationStrategy’
+   41 | enum class ClusterLegalizationStrategy {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/p12-build/cluster_legalizer.cpp:13:
+/tmp/p12-build/cluster_legalizer.h:41:12: note: previous definition here
+   41 | enum class ClusterLegalizationStrategy {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_util.h:6,
+                 from /tmp/p12-build/cluster_legalizer.cpp:22:
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:47:12: error: multiple definition of ‘enum class e_block_pack_status’
+   47 | enum class e_block_pack_status {
+      |            ^~~~~~~~~~~~~~~~~~~
+In file included from /tmp/p12-build/cluster_legalizer.cpp:13:
+/tmp/p12-build/cluster_legalizer.h:47:12: note: previous definition here
+   47 | enum class e_block_pack_status {
+      |            ^~~~~~~~~~~~~~~~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_util.h:6,
+                 from /tmp/p12-build/cluster_legalizer.cpp:22:
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:61:8: error: redefinition of ‘struct LegalizationCluster’
+   61 | struct LegalizationCluster {
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /tmp/p12-build/cluster_legalizer.cpp:13:
+/tmp/p12-build/cluster_legalizer.h:61:8: note: previous definition of ‘struct LegalizationCluster’
+   61 | struct LegalizationCluster {
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_util.h:6,
+                 from /tmp/p12-build/cluster_legalizer.cpp:22:
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:166:7: error: redefinition of ‘class ClusterLegalizer’
+  166 | class ClusterLegalizer {
+      |       ^~~~~~~~~~~~~~~~
+In file included from /tmp/p12-build/cluster_legalizer.cpp:13:
+/tmp/p12-build/cluster_legalizer.h:166:7: note: previous definition of ‘class ClusterLegalizer’
+  166 | class ClusterLegalizer {
+      |       ^~~~~~~~~~~~~~~~
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/source/build.py", line 37, in <module>
+    a=parser.parse_args();build(a.root,a.out)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/source/build.py", line 28, in build
+    subprocess.run(args,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/g++', '-I/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/online_packer', '-DEIGEN_INSTALLED', '-DNO_GRAPHICS', '-DNO_SERVER', '-DVTR_ASSERT_LEVEL=2', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/analysis', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/analytical_place', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/gen', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/draw', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/noc', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/place', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/place/move_generators', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/power', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/route', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/server', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/timing', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/util', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/liblog/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libpugixml/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libpugiutil/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libsdcparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/build/libs/EXTERNAL/libsdcparse', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libblifparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/build/libs/EXTERNAL/libblifparse', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libtatum/libtatum', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libargparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/base', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/io/gen', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/io', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/utils', '-isystem', '/usr/include/eigen3', '-fPIC', '-O3', '-DNDEBUG', '-std=c++17', '-Wall', '-Wextra', '-Wpedantic', '-Wcast-qual', '-Wcast-align', '-Wshadow', '-Wformat=2', '-Wno-format-nonliteral', '-Wlogical-op', '-Wmissing-declarations', '-Wmissing-include-dirs', '-Wredundant-decls', '-Wswitch-default', '-Wundef', '-Wunused', '-Wunused-variable', '-Wunused-parameter', '-Wdisabled-optimization', '-Wnoexcept', '-Woverloaded-virtual', '-Wctor-dtor-privacy', '-Wnon-virtual-dtor', '-Wduplicated-cond', '-Wduplicated-branches', '-Wnull-dereference', '-Wuninitialized', '-Winit-self', '-Wcatch-value=3', '-Wextra-semi', '-Wimplicit-fallthrough=3', '-c', '/tmp/p12-build/cluster_legalizer.cpp', '-o', '/tmp/p12-build/cluster_legalizer.cpp.o']' returned non-zero exit status 1.

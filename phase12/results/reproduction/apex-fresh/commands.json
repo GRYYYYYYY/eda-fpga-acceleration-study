@@ -1,0 +1,22 @@
+[
+  [
+    "-c",
+    "import sys;sys.path.insert(0,'phase10/source');from pathlib import Path;import native;native.DEFAULT=Path('/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr');native.run(native.DEFAULT,'apex4-s1',native.BENCH/'apex4.blif',1)"
+  ],
+  [
+    "phase10/oracle/study.py",
+    "apex4-s1"
+  ],
+  [
+    "phase10/oracle/replay.py",
+    "phase10/results/oracle/apex4-s1.json.gz"
+  ],
+  [
+    "-c",
+    "import sys;sys.path.insert(0,'phase10/source');from pathlib import Path;import native;native.DEFAULT=Path('/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr');import integrate;integrate.flow('apex4-s1','oracle')"
+  ],
+  [
+    "-c",
+    "import sys;sys.path.insert(0,'phase10/source');from pathlib import Path;import native;native.DEFAULT=Path('/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr');import json;from validate_integration import validate;print(json.dumps(validate(Path('phase10/results/integration/apex4-s1-oracle'))))"
+  ]
+]

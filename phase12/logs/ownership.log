@@ -1,0 +1,54 @@
+ten 1 sparse exact reject 0
+frac-ten-1-spread_exact 0 True 0.549
+ten 1 spread exact routed 0
+frac-C880-1-sparse_exact 0 True 0.6
+C880 1 sparse exact routed 2
+frac-C880-1-spread_exact 0 True 0.603
+C880 1 spread exact routed 2
+alu4 1 sparse exact reject 50
+frac-alu4-1-spread_exact 0 True 0.953
+alu4 1 spread exact routed 32
+frac-C6288-1-sparse_exact 0 True 0.744
+C6288 1 sparse exact routed 4
+frac-C6288-1-spread_exact 0 True 0.677
+C6288 1 spread exact routed 1
+apex4 1 sparse exact reject 68
+frac-apex4-1-spread_exact 0 True 1.02
+apex4 1 spread exact routed 44
+frac-cm138a-1-sparse_exact 0 True 0.623
+cm138a 1 sparse exact routed 1
+frac-cm138a-1-spread_exact 0 True 0.559
+cm138a 1 spread exact routed 0
+frac-C1355-1-sparse_exact 0 True 0.594
+C1355 1 sparse exact routed 2
+frac-C1355-1-spread_exact 0 True 0.541
+C1355 1 spread exact routed 0
+misex3 1 sparse exact reject 59
+frac-misex3-1-spread_exact 0 True 0.939
+misex3 1 spread exact routed 34
+frac-misex3-7-spread_exact 0 True 0.942
+misex3 7 spread exact routed 39
+misex3 7 sparse exact reject 65
+frac-C1355-7-spread_exact 0 True 0.582
+C1355 7 spread exact routed 0
+frac-C1355-7-sparse_exact 0 True 0.586
+C1355 7 sparse exact routed 3
+frac-cm138a-7-spread_exact 0 True 0.552
+cm138a 7 spread exact routed 0
+frac-cm138a-7-sparse_exact 0 True 0.553
+cm138a 7 sparse exact routed 0
+frac-apex4-7-spread_exact 0 True 1.004
+apex4 7 spread exact routed 50
+apex4 7 sparse exact reject 72
+C6288 7 spread exact reject 12
+C6288 7 sparse exact reject 20
+frac-alu4-7-spread_exact 0 True 0.947
+alu4 7 spread exact routed 34
+alu4 7 sparse exact reject 56
+frac-C880-7-spread_exact 0 True 0.682
+C880 7 spread exact routed 1
+frac-C880-7-sparse_exact 0 True 0.593
+C880 7 sparse exact routed 3
+frac-ten-7-spread_exact 0 True 0.569
+ten 7 spread exact routed 0
+ten 7 sparse exact reject 0

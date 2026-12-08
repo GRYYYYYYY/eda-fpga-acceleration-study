@@ -1,0 +1,27 @@
+{
+  "aggregate_entry_capacity": 5952,
+  "1": {
+    "nets": 9,
+    "nodes": 81,
+    "branches": 8,
+    "cross": {
+      "CHANX": 1,
+      "CHANY": 1
+    }
+  },
+  "7": {
+    "nets": 9,
+    "nodes": 79,
+    "branches": 8,
+    "cross": {
+      "CHANX": 1,
+      "CHANY": 1
+    }
+  },
+  "positive_added_edge": [
+    3534,
+    24709,
+    4
+  ],
+  "failed_cut_detected": true
+}

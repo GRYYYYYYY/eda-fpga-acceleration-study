@@ -1,0 +1,202 @@
+{
+  "analysis_wirelength_reported": true,
+  "artifact_hashes": {
+    "C880.net": {
+      "bytes": 308004,
+      "gzip_bytes": 14406,
+      "gzip_sha256": "592b50272df5e03a93654859cb87973af1af3430b4a530f92cbf4d8996d9b965",
+      "sha256": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9"
+    },
+    "C880.net.post_routing": {
+      "bytes": 308017,
+      "gzip_bytes": 14456,
+      "gzip_sha256": "5ec23235dc0f5ff727e756f59aefae3b46c91881e36c0b871d28ebe9c599a594",
+      "sha256": "d50bc9d4a418bb771a213b11223d8b3a8b75008441698235caf204a6ff6ada52"
+    },
+    "C880.place": {
+      "bytes": 2668,
+      "gzip_bytes": 1083,
+      "gzip_sha256": "125a7b05022d8497d15a4b560b89eb29130a85753d562c1685e1df32c9971a9a",
+      "sha256": "ac35f9af056524c49dd9306642e370693a47ed28e8e31daf5f7b00d1ddc7962d"
+    },
+    "C880.route": {
+      "bytes": 95688,
+      "gzip_bytes": 12114,
+      "gzip_sha256": "1f8df26104aeac91a46e0dd158734395691c687e0362e2effaa3441ff7cf1f06",
+      "sha256": "17ff7c983f57521c6c63d5403a939048f537a3d051c60568749f7f11c1dde359"
+    },
+    "console.log": {
+      "bytes": 43000,
+      "gzip_bytes": 10290,
+      "gzip_sha256": "8e6c1320152ab8de8997956aa47324379334ce0a8da934153e548a1b2e5f1272",
+      "sha256": "b9f8cc54d17e2c1f2f43dcd044894c856086e2f5ed3033cb579d5ca5b1584d3f"
+    },
+    "exposure.json": {
+      "bytes": 422105,
+      "gzip_bytes": 22640,
+      "gzip_sha256": "b7dc522a64697062be68b23586f51d22db4ddcf11a2d3b58109907c0d5c39843",
+      "sha256": "c9e39afe25de13fcaae68d0824a8b575c0f4c323032f7e3204150ccdb2f9bf99"
+    },
+    "packing_pin_util.rpt": {
+      "bytes": 2413,
+      "gzip_bytes": 481,
+      "gzip_sha256": "690e4d9bdfd94c9a0a06f97dfee0df8c6bf50df1a65a5b577a339e33ef6a3136",
+      "sha256": "26571e15e3d13d16f5646dae8635fcb7e91b90513703342db0d2a0c4f8d0b3c5"
+    },
+    "pre_pack.report_timing.setup.rpt": {
+      "bytes": 54261,
+      "gzip_bytes": 2027,
+      "gzip_sha256": "cfe7b4f8aeba01f77306f89901550b3ce855708ead595a3c6aabe9897dab3504",
+      "sha256": "2bcb8ff526c3216bfff28c60ada441ee2c950acb22f002143e9398fec7904b8e"
+    },
+    "report_timing.hold.rpt": {
+      "bytes": 48090,
+      "gzip_bytes": 2009,
+      "gzip_sha256": "a268a5e7c518b491e32bc48de014605eca6103e4f961cd3f761b109f7429a8ca",
+      "sha256": "c09eb223dd5fd4cececfc1d1caeb5143cd9db127c1e414b9e5c41a1c8a61531e"
+    },
+    "report_timing.setup.rpt": {
+      "bytes": 53776,
+      "gzip_bytes": 2659,
+      "gzip_sha256": "a84e631b2ba146338d1cb8fd886412a290fa1db34e0e271cbc0f0f5e003318b5",
+      "sha256": "d9b12bc2869fc19ecc6d42b3a0a1e95ae96719c6a9fc3ad0ce7fbeab479b494a"
+    },
+    "report_unconstrained_timing.hold.rpt": {
+      "bytes": 173,
+      "gzip_bytes": 111,
+      "gzip_sha256": "bda229878726f73da6bd7e1b4bd41e037a7162bbe7247c4ecf9af4ed2af770aa",
+      "sha256": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3"
+    },
+    "report_unconstrained_timing.setup.rpt": {
+      "bytes": 175,
+      "gzip_bytes": 111,
+      "gzip_sha256": "6bd39eb25b93ae8c32b8c6480ad8e0244920ed807a7aca8940ec25a5da631b25",
+      "sha256": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111"
+    },
+    "resources.tsv": {
+      "bytes": 23,
+      "gzip_bytes": 40,
+      "gzip_sha256": "4edf1951abffac37ca4b3030d0d05637e99e0c16299a5a2490a5a4924c2a56f6",
+      "sha256": "6cb0f546ebe7baf872f3927353939a617af3e91033be1898351be2dc8486b089"
+    },
+    "vpr_stdout.log": {
+      "bytes": 42733,
+      "gzip_bytes": 10214,
+      "gzip_sha256": "1bd9072b20ba074b5671f8f951d396bdfc5dcc0d39b84b4eb3415550b79a62b1",
+      "sha256": "c82063388f9240a87bda4e21e22c724103613b0b3830c97441d389d21a5eefaf"
+    }
+  },
+  "case": "C880-light-s1",
+  "cpd_ns": 2.93834,
+  "device_resources": {
+    "clb": {
+      "supply": {
+        "clb": 18
+      },
+      "used": 13
+    },
+    "dsp_top": {
+      "supply": {
+        "dsp_top": 0
+      },
+      "used": 0
+    },
+    "io": {
+      "supply": {
+        "io": 192
+      },
+      "used": 86
+    },
+    "memory": {
+      "supply": {
+        "memory": 0
+      },
+      "used": 0
+    }
+  },
+  "ended_utc": "2026-12-08T20:15:14.996307+00:00",
+  "exposure": {
+    "bound_opins_per_slot": {
+      "0": 66,
+      "1": 55,
+      "2": 9
+    },
+    "bound_outputs": 73,
+    "by_output_kind": {
+      "local_only": 69,
+      "mixed": 1,
+      "remote_only": 3
+    },
+    "checked_route_nets": 73,
+    "clbs": 13,
+    "crossing_clbs": 2,
+    "demand_states": {
+      "0,0": 11,
+      "1,0": 1,
+      "3,0": 1
+    },
+    "endpoint_coverage_complete": true,
+    "fle_modes": {
+      "n1_lut6": 47,
+      "n2_lut5": 48,
+      "open": 35
+    },
+    "internal_feedback_nets": 69,
+    "masks": {
+      "spread_counterfactual": {
+        "grouped_failures": 0,
+        "scalar_failures": 0,
+        "scalar_misses": 0
+      },
+      "stock": {
+        "grouped_failures": 0,
+        "scalar_failures": 0,
+        "scalar_misses": 0
+      }
+    },
+    "occupied_fles": 95,
+    "occupied_fles_per_clb": {
+      "1": 3,
+      "2": 1,
+      "10": 9
+    },
+    "packed_outputs": 73,
+    "packed_remote_nets": 4,
+    "physical_binding": "unproved",
+    "rebind_nets": 69,
+    "remote_demand_per_slot": {
+      "0": 126,
+      "1": 4
+    },
+    "route_check_errors": 0,
+    "route_crosscheck_complete": true,
+    "routed_remote_nets": 4,
+    "valid_clbs": 13
+  },
+  "final_cpd_raw": "2.93834",
+  "full_flow_success": true,
+  "grid": [
+    "5",
+    "5",
+    "50",
+    "auto"
+  ],
+  "manifest_sha256": "9e6302e1548f386e7649bb8e2254c417a7045a88fcfc77f9774486d4eb8e2c04",
+  "native_errors": [],
+  "pack_file": true,
+  "peak_rss_kib": 55908,
+  "place_file": true,
+  "placement_consistency_pass": true,
+  "returncode": 0,
+  "route_consistency_pass": true,
+  "route_file": true,
+  "routed_at_width_300": true,
+  "router_iterations": 39,
+  "rss_exceeds_review": false,
+  "system_s": 0.1,
+  "timed_out_or_killed": false,
+  "user_s": 0.55,
+  "vpr_success": true,
+  "wall_s": 0.6810408346354961,
+  "wirelength": 1069
+}

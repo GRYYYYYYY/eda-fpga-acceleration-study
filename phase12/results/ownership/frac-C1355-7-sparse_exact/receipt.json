@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/tmp/tmpq_g4zchv/phase11/architectures/frac.xml",
+    "/tmp/tmpq_g4zchv/phase11/benchmarks/C1355.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "7",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-sparse.xml"
+  ],
+  "exit": 0,
+  "seconds": 0.5862840935587883,
+  "rss_kib": 78140,
+  "hashes": {
+    "console.log": "a2ad32257aee38a9228081e5a63379b5abca564ec0fc3e7017e458323a276bca",
+    "C1355.net": "a9876dea19974ea8262506ddb70196ebe3a1c0ced7e554c9bdf55e57c0d6bb64",
+    "C1355.place": "616734a77f9955a280ebb5873aab950eaec23f53fe5a3d118d5e74a3be955d01",
+    "C1355.route": "476cd6c23ba78c20811e7e02c33b32e7bd6d101b113079373d4a4927623188b3",
+    "C1355.net.post_routing": "bb990409283d2dfce8acdbe56a899b3d1f90823938a2d816a22520de24cfbf87"
+  },
+  "routed": true
+}

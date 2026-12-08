@@ -1,0 +1,5 @@
+frac direct {'OPIN->CHANY': 43200, 'OPIN->CHANX': 43200}
+frac sparse {'OPIN->CHANY': 27200, 'OPIN->CHANX': 27200}
+frac sink {'OPIN->CHANY': 27200, 'OPIN->CHANX': 27200, 'CHANX->IPIN': 125120, 'CHANY->IPIN': 125120}
+frac spread {'OPIN->CHANY': 27200, 'OPIN->CHANX': 27200}
+frac profile {'OPIN->CHANY': 27200, 'OPIN->CHANX': 27200}

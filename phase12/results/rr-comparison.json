@@ -1,0 +1,42 @@
+{
+  "frac-direct": {
+    "nodes": 34736,
+    "edges": 518234,
+    "direct": true,
+    "cross_edges": 86400,
+    "wide_first_entries": 5498,
+    "shared_wide_entries": 0
+  },
+  "frac-sparse": {
+    "nodes": 34736,
+    "edges": 486234,
+    "direct": true,
+    "cross_edges": 54400,
+    "wide_first_entries": 5498,
+    "shared_wide_entries": 0
+  },
+  "frac-sb": {
+    "nodes": 34736,
+    "edges": 493454,
+    "direct": false,
+    "cross_edges": 61620,
+    "wide_first_entries": 5498,
+    "shared_wide_entries": 0
+  },
+  "p12-positive": {
+    "nodes": 34736,
+    "edges": 517399,
+    "direct": true,
+    "cross_edges": 85616,
+    "wide_first_entries": 5403,
+    "shared_wide_entries": 0
+  },
+  "p12-negative": {
+    "nodes": 34736,
+    "edges": 517398,
+    "direct": true,
+    "cross_edges": 85615,
+    "wide_first_entries": 5402,
+    "shared_wide_entries": 0
+  }
+}

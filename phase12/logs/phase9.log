@@ -1,0 +1,10 @@
+C880-dense-s1 exit 0 full_flow True RSS KiB 55892
+C880-dense-s7 exit 0 full_flow True RSS KiB 55948
+C880-light-s1 exit 0 full_flow True RSS KiB 55908
+C880-light-s7 exit 0 full_flow True RSS KiB 55956
+alu4-dense-s1 exit 0 full_flow True RSS KiB 65344
+alu4-dense-s7 exit 0 full_flow True RSS KiB 65312
+alu4-light-s1 exit 0 full_flow True RSS KiB 65312
+alu4-light-s7 exit 0 full_flow True RSS KiB 65472
+C880-dense-s1-repeat exit 0 full_flow True RSS KiB 55948
+9 cases; 9 accepted routes

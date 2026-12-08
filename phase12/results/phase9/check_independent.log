@@ -1,0 +1,23 @@
+start_utc 2026-12-08T20:15:12.535878+00:00
+cwd /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility
+command /usr/bin/python3 /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/experiments/tier1/check_independent.py /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml --output /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/results/phase9/independent.csv
+python 3.10.12
+sha256 28f1934a6a67077b7ebf62d084fcacbd9f78cbb26c79891cecb5c065b8a2114c check_independent.py
+sha256 b28c41fd0a448e9f5c6061521c55c870e0ca7d3d53dbfcaa8d66cf8e20549977 input_lock.json
+sha256 665336ea4a533ab9a51448c582c80c02c7478e1cbe9f9dcad2ec1e2c865fc025 PREREGISTRATION.md
+sha256 04b851e52251fbb0151552bfb0cf0f777254e26791f9a66f9cdf55abf116ec43 PROTOCOL_ADDENDUM.md
+upstream https://github.com/verilog-to-routing/vtr-verilog-to-routing 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07
+arch_sha256 ee7c87cef9b4047a6fafeac62e8c7d374d3e14f585a6b26b0cd02c5fc8230931 /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml
+clb.O bottom, layer_offset=0: [16, 17, 18, 19]
+clb.O bottom, layer_offset=1: [10, 11, 12, 13, 14, 15]
+clb.O right, layer_offset=0: [6, 7, 8, 9]
+clb.O right, layer_offset=1: [0, 1, 2, 3, 4, 5]
+ascending FLE index -> clb.O pin pairs: [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11), (12, 13), (14, 15), (16, 17), (18, 19)]
+stock: pins=[0, 1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 15], slot capacities=(2, 2, 2, 0, 0, 2, 2, 2, 0, 0)
+stock: 66 states, 28 feasible, 18 scalar misses, 210 distinct slot orders passed
+spread: pins=[0, 1, 2, 4, 6, 8, 10, 11, 12, 14, 16, 18], slot capacities=(2, 1, 1, 1, 1, 2, 1, 1, 1, 1)
+spread: 66 states, 30 feasible, 16 scalar misses, 45 distinct slot orders passed
+mixed (singles, duals)=(6, 1), total=8, stock=0, spread=1
+mixed (singles, duals)=(2, 3), total=8, stock=1, spread=0
+csv_sha256 8c08a4dc4c0308994a6bcd59935f5bb4bc01d26fbbe54d5531c6edbbce68aa33 /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/results/phase9/independent.csv
+PASS 2026-12-08T20:15:12.570772+00:00

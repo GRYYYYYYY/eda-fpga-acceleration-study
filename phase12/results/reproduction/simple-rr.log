@@ -1,0 +1,4 @@
+simple direct {'OPIN->CHANY': 32000, 'OPIN->CHANX': 32000}
+simple sparse {'OPIN->CHANY': 22400, 'OPIN->CHANX': 22400}
+simple sink {'OPIN->CHANY': 22400, 'OPIN->CHANX': 22400, 'CHANX->IPIN': 42000, 'CHANY->IPIN': 42000}
+simple spread {'OPIN->CHANY': 22000, 'OPIN->CHANX': 22000}

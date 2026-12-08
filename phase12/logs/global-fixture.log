@@ -1,0 +1,7 @@
+pairs-1-fixed-direct-stock-128 0 True 0.61
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/global_model/fixture.py", line 107, in <module>
+    if __name__=='__main__':main()
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/global_model/fixture.py", line 75, in main
+    assert entries['b']=={y} and entries['a']==({x} if arm=='negative' else {x,u})
+AssertionError

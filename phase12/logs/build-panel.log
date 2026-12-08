@@ -1,0 +1,312 @@
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1358:56: error: stray ‘\’ in program
+ 1358 |             auto metric_native_route=p12::Clock::now();\n            if (do_detailed_routing_stage) {
+      |                                                        ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1365:1: error: stray ‘\’ in program
+ 1365 | \n            p12::native_route+=p12::ns(metric_native_route);\n            if (do_detailed_routing_stage && !is_routed) {
+      | ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1365:63: error: stray ‘\’ in program
+ 1365 | \n            p12::native_route+=p12::ns(metric_native_route);\n            if (do_detailed_routing_stage && !is_routed) {
+      |                                                               ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1374:57: error: stray ‘\’ in program
+ 1374 |             auto metric_native_commit=p12::Clock::now();\n                if (molecule->is_chain()) {
+      |                                                         ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1430:56: error: stray ‘\’ in program
+ 1430 |                 commit_lookahead_pins_used(cluster.pb);\n            p12::native_commit+=p12::ns(metric_native_commit);\n
+      |                                                        ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1430:120: error: stray ‘\’ in program
+ 1430 |                 commit_lookahead_pins_used(cluster.pb);\n            p12::native_commit+=p12::ns(metric_native_commit);\n
+      |                                                                                                                        ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1436:59: error: stray ‘\’ in program
+ 1436 |             auto metric_native_rollback=p12::Clock::now();\n            for (int i = 0; i < failed_location; i++) {
+      |                                                           ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1456:36: error: stray ‘\’ in program
+ 1456 |             cleanup_pb(cluster.pb);\n            p12::native_rollback+=p12::ns(metric_native_rollback);\n
+      |                                    ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1456:104: error: stray ‘\’ in program
+ 1456 |             cleanup_pb(cluster.pb);\n            p12::native_rollback+=p12::ns(metric_native_rollback);\n
+      |                                                                                                        ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp: In lambda function:
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1185:79: warning: declaration of ‘LegalizationClusterId cluster_id’ shadows a parameter [-Wshadow]
+ 1185 |                                                         LegalizationClusterId cluster_id,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1182:61: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1184:78: warning: declaration of ‘LegalizationCluster& cluster’ shadows a parameter [-Wshadow]
+ 1184 |                                                         LegalizationCluster& cluster,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1182:30: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1183:53: warning: declaration of ‘t_pack_molecule* molecule’ shadows a parameter [-Wshadow]
+ 1183 | auto try_pack_molecule_inner = [&](t_pack_molecule* molecule,
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1181:74: note: shadowed declaration is here
+ 1181 | e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule* molecule,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1358:57: error: ‘n’ was not declared in this scope; did you mean ‘yn’?
+ 1358 |             auto metric_native_route=p12::Clock::now();\n            if (do_detailed_routing_stage) {
+      |                                                         ^
+      |                                                         yn
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1365:3: error: expected ‘;’ before ‘p12’
+ 1365 | \n            p12::native_route+=p12::ns(metric_native_route);\n            if (do_detailed_routing_stage && !is_routed) {
+      |   ^           ~~~
+      |   ;
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1365:65: error: expected ‘;’ before ‘if’
+ 1365 | \n            p12::native_route+=p12::ns(metric_native_route);\n            if (do_detailed_routing_stage && !is_routed) {
+      |                                                                 ^           ~~
+      |                                                                 ;
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1369:15: error: expected ‘}’ before ‘else’
+ 1369 |             } else {
+      |               ^~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1325:67: note: to match this ‘{’
+ 1325 |         if (block_pack_status == e_block_pack_status::BLK_PASSED) {
+      |                                                                   ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1356:18: warning: unused variable ‘is_routed’ [-Wunused-variable]
+ 1356 |             bool is_routed = false;
+      |                  ^~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1357:18: warning: unused variable ‘do_detailed_routing_stage’ [-Wunused-variable]
+ 1357 |             bool do_detailed_routing_stage = (cluster_legalization_strategy_ == ClusterLegalizationStrategy::FULL);
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1374:58: error: ‘n’ was not declared in this scope; did you mean ‘yn’?
+ 1374 |             auto metric_native_commit=p12::Clock::now();\n                if (molecule->is_chain()) {
+      |                                                          ^
+      |                                                          yn
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1430:58: error: expected ‘;’ before ‘p12’
+ 1430 |                 commit_lookahead_pins_used(cluster.pb);\n            p12::native_commit+=p12::ns(metric_native_commit);\n
+      |                                                          ^           ~~~
+      |                                                          ;
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1430:122: error: expected ‘;’ before ‘}’ token
+ 1430 |                 commit_lookahead_pins_used(cluster.pb);\n            p12::native_commit+=p12::ns(metric_native_commit);\n
+      |                                                                                                                          ^
+      |                                                                                                                          ;
+ 1431 |             }
+      |             ~                                                                                                             
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1436:60: error: ‘n’ was not declared in this scope; did you mean ‘yn’?
+ 1436 |             auto metric_native_rollback=p12::Clock::now();\n            for (int i = 0; i < failed_location; i++) {
+      |                                                            ^
+      |                                                            yn
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1436:89: error: ‘i’ was not declared in this scope
+ 1436 |             auto metric_native_rollback=p12::Clock::now();\n            for (int i = 0; i < failed_location; i++) {
+      |                                                                                         ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1436:93: error: ‘failed_location’ was not declared in this scope
+ 1436 |             auto metric_native_rollback=p12::Clock::now();\n            for (int i = 0; i < failed_location; i++) {
+      |                                                                                             ^~~~~~~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1442:22: warning: declaration of ‘i’ shadows a previous local [-Wshadow]
+ 1442 |             for (int i = 0; i < failed_location; i++) {
+      |                      ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1436:89: note: shadowed declaration is here
+ 1436 |             auto metric_native_rollback=p12::Clock::now();\n            for (int i = 0; i < failed_location; i++) {
+      |                                                                                         ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1456:38: error: expected ‘;’ before ‘p12’
+ 1456 |             cleanup_pb(cluster.pb);\n            p12::native_rollback+=p12::ns(metric_native_rollback);\n
+      |                                      ^           ~~~
+      |                                      ;
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1456:106: error: expected ‘;’ before ‘}’ token
+ 1456 |             cleanup_pb(cluster.pb);\n            p12::native_rollback+=p12::ns(metric_native_rollback);\n
+      |                                                                                                          ^
+      |                                                                                                          ;
+ 1457 |         } else {
+      |         ~                                                                                                 
+/tmp/p12-vpr-final/cluster_legalizer.cpp: In member function ‘e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule*, LegalizationCluster&, LegalizationClusterId, const t_ext_pin_util&)’:
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1464:5: error: expected ‘,’ or ‘;’ before ‘reset_tried_but_unused_cluster_placements’
+ 1464 |     reset_tried_but_unused_cluster_placements(cluster.placement_stats);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1466:12: error: ‘block_pack_status’ was not declared in this scope; did you mean ‘e_block_pack_status’?
+ 1466 |     return block_pack_status;
+      |            ^~~~~~~~~~~~~~~~~
+      |            e_block_pack_status
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1181:74: warning: unused parameter ‘molecule’ [-Wunused-parameter]
+ 1181 | e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule* molecule,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1182:30: warning: unused parameter ‘cluster’ [-Wunused-parameter]
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1182:61: warning: unused parameter ‘cluster_id’ [-Wunused-parameter]
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1182:95: warning: unused parameter ‘limit’ [-Wunused-parameter]
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp: At global scope:
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1469:5: error: expected unqualified-id before ‘if’
+ 1469 |     if(!m.active || cluster.type->name!="clb")
+      |     ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1471:5: error: expected unqualified-id before ‘if’
+ 1471 |     if(m.policy=="panel"){
+      |     ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1489:10: error: ‘native_route’ in namespace ‘p12’ does not name a type
+ 1489 |     p12::native_route=p12::native_commit=p12::native_rollback=0;
+      |          ^~~~~~~~~~~~
+In file included from /tmp/p12-vpr-final/cluster_legalizer.cpp:40:
+/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/online_packer/hook.hpp:75:13: note: ‘p12::native_route’ declared here
+   75 | inline long native_route=0,native_commit=0,native_rollback=0;
+      |             ^~~~~~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1491:26: error: ‘cluster’ was not declared in this scope; did you mean ‘close’?
+ 1491 |     p12::Observation obs(cluster,molecule);
+      |                          ^~~~~~~
+      |                          close
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1491:34: error: ‘molecule’ was not declared in this scope
+ 1491 |     p12::Observation obs(cluster,molecule);
+      |                                  ^~~~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1492:5: error: ‘obs’ does not name a type
+ 1492 |     obs.filters(m);
+      |     ^~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1494:5: error: expected unqualified-id before ‘if’
+ 1494 |     if(obs.reason) record_molecule_failure(molecule,cluster.pb);
+      |     ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1495:5: error: expected unqualified-id before ‘else’
+ 1495 |     else result=try_pack_molecule_inner(molecule,cluster,cluster_id,limit);
+      |     ^~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1497:5: error: ‘obs’ does not name a type
+ 1497 |     obs.tentative=p12::sites(obs.ids);
+      |     ^~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1501:5: error: expected unqualified-id before ‘if’
+ 1501 |     if(act) for(size_t j=0;j<obs.ids.size();++j){
+      |     ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1501:28: error: ‘j’ does not name a type
+ 1501 |     if(act) for(size_t j=0;j<obs.ids.size();++j){
+      |                            ^
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1501:45: error: expected unqualified-id before ‘++’ token
+ 1501 |     if(act) for(size_t j=0;j<obs.ids.size();++j){
+      |                                             ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1506:5: error: expected unqualified-id before ‘if’
+ 1506 |     if(mismatch){
+      |     ^~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1592:5: error: ‘m’ does not name a type; did you mean ‘tm’?
+ 1592 |     m.trace<<++m.serial<<'\t'<<size_t(cluster_id)<<'\t'<<obs.before<<'\t'<<obs.proposed<<'\t'<<obs.domain<<'\t'<<obs.far<<'\t'
+      |     ^
+      |     tm
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1596:5: error: expected unqualified-id before ‘return’
+ 1596 |     return result;
+      |     ^~~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1597:1: error: expected declaration before ‘}’ token
+ 1597 | }
+      | ^
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h: In instantiation of ‘vtr::NdMatrixProxy<T, N>::NdMatrixProxy(const size_t*, const size_t*, size_t, const std::unique_ptr<_Tp []>&) [with T = t_grid_tile; long unsigned int N = 2; size_t = long unsigned int]’:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:389:16:   required from ‘const vtr::NdMatrixProxy<T, (N - 1)> vtr::NdMatrix<T, N>::operator[](size_t) const [with T = t_grid_tile; long unsigned int N = 3; size_t = long unsigned int]’
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/device_grid.h:68:40:   required from here
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:37:114: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   37 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_strides, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:37:114: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   37 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_strides, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h: In instantiation of ‘vtr::NdMatrixProxy<T, 1>::NdMatrixProxy(const size_t*, const size_t*, size_t, const std::unique_ptr<_Tp []>&) [with T = t_grid_tile; size_t = long unsigned int]’:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:51:16:   required from ‘const vtr::NdMatrixProxy<T, (N - 1)> vtr::NdMatrixProxy<T, N>::operator[](size_t) const [with T = t_grid_tile; long unsigned int N = 2; size_t = long unsigned int]’
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/device_grid.h:68:52:   required from here
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:95:113: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   95 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_stride, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:95:113: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   95 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_stride, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h: In instantiation of ‘vtr::NdMatrixProxy<T, N>::NdMatrixProxy(const size_t*, const size_t*, size_t, const std::unique_ptr<_Tp []>&) [with T = t_grid_blocks; long unsigned int N = 2; size_t = long unsigned int]’:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:389:16:   required from ‘const vtr::NdMatrixProxy<T, (N - 1)> vtr::NdMatrix<T, N>::operator[](size_t) const [with T = t_grid_blocks; long unsigned int N = 3; size_t = long unsigned int]’
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/grid_block.h:50:38:   required from here
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:37:114: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   37 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_strides, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:37:114: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   37 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_strides, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h: In instantiation of ‘vtr::NdMatrixProxy<T, 1>::NdMatrixProxy(const size_t*, const size_t*, size_t, const std::unique_ptr<_Tp []>&) [with T = t_grid_blocks; size_t = long unsigned int]’:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:51:16:   required from ‘const vtr::NdMatrixProxy<T, (N - 1)> vtr::NdMatrixProxy<T, N>::operator[](size_t) const [with T = t_grid_blocks; long unsigned int N = 2; size_t = long unsigned int]’
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/grid_block.h:50:45:   required from here
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:95:113: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   95 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_stride, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+In file included from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/physical_types.h:42,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src/arch_types.h:12,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/vpr_types.h:32,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/region.h:5,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/partition_region.h:4,
+                 from /tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack/cluster_legalizer.h:19,
+                 from /tmp/p12-vpr-final/cluster_legalizer.cpp:13:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/vtr_ndmatrix.h:95:113: warning: declaration of ‘start’ shadows a global declaration [-Wshadow]
+   95 |     NdMatrixProxy(const size_t* dim_sizes, const size_t* dim_stride, size_t offset, const std::unique_ptr<T[]>& start)
+      |                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:1490:10: note: shadowed declaration is here
+ 1490 |     auto start=p12::Clock::now();
+      |          ^~~~~
+/tmp/p12-vpr-final/cluster_legalizer.cpp:981:13: warning: ‘void update_molecule_chain_info(t_pack_molecule*, const t_pb_graph_node*)’ defined but not used [-Wunused-function]
+  981 | static void update_molecule_chain_info(t_pack_molecule* chain_molecule, const t_pb_graph_node* root_primitive) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/source/build.py", line 42, in <module>
+    a=parser.parse_args();build(a.root,a.out)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/source/build.py", line 33, in build
+    subprocess.run(args,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/g++', '-I/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/online_packer', '-DEIGEN_INSTALLED', '-DNO_GRAPHICS', '-DNO_SERVER', '-DVTR_ASSERT_LEVEL=2', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/analysis', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/analytical_place', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/base/gen', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/draw', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/noc', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/pack', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/place', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/place/move_generators', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/power', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/route', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/server', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/timing', '-I/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/util', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/liblog/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libarchfpga/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libpugixml/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/libpugiutil/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libsdcparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/build/libs/EXTERNAL/libsdcparse', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libblifparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/build/libs/EXTERNAL/libblifparse', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libtatum/libtatum', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libargparse/src', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/base', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/io/gen', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/io', '-I/tmp/phase9-native-vpr.WG8xVScv/src/libs/librrgraph/src/utils', '-isystem', '/usr/include/eigen3', '-fPIC', '-O3', '-DNDEBUG', '-std=c++17', '-Wall', '-Wextra', '-Wpedantic', '-Wcast-qual', '-Wcast-align', '-Wshadow', '-Wformat=2', '-Wno-format-nonliteral', '-Wlogical-op', '-Wmissing-declarations', '-Wmissing-include-dirs', '-Wredundant-decls', '-Wswitch-default', '-Wundef', '-Wunused', '-Wunused-variable', '-Wunused-parameter', '-Wdisabled-optimization', '-Wnoexcept', '-Woverloaded-virtual', '-Wctor-dtor-privacy', '-Wnon-virtual-dtor', '-Wduplicated-cond', '-Wduplicated-branches', '-Wnull-dereference', '-Wuninitialized', '-Winit-self', '-Wcatch-value=3', '-Wextra-semi', '-Wimplicit-fallthrough=3', '-c', '/tmp/p12-vpr-final/cluster_legalizer.cpp', '-o', '/tmp/p12-vpr-final/cluster_legalizer.cpp.o']' returned non-zero exit status 1.
