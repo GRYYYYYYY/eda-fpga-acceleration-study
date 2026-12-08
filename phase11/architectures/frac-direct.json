@@ -1,0 +1,35 @@
+{
+  "tag": "frac",
+  "arm": "direct",
+  "sites": 200,
+  "mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "base_sha256": "ee11d4041276b8d083975e315edd1bc3eb7e508ca50ec789e4c0c4dcc67666b6",
+  "sha256": "7367a66f3aa0fdfb9150c59a47d8b93596bca430b260ac3a190d440aa7c59a03",
+  "base_edges": 768474,
+  "deleted": 250240,
+  "crossing": {
+    "OPIN->CHANY": 43200,
+    "OPIN->CHANX": 43200
+  }
+}

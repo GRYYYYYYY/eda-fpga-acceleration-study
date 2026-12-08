@@ -1,0 +1,29 @@
+{
+  "tag": "frac",
+  "arm": "sink",
+  "sites": 200,
+  "mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "base_sha256": "ee11d4041276b8d083975e315edd1bc3eb7e508ca50ec789e4c0c4dcc67666b6",
+  "sha256": "572afcf9680d1799cc5def06e9ffb8b594a5c0596a56552f587d3bd37646e366",
+  "base_edges": 768474,
+  "deleted": 32000,
+  "crossing": {
+    "OPIN->CHANY": 27200,
+    "OPIN->CHANX": 27200,
+    "CHANX->IPIN": 125120,
+    "CHANY->IPIN": 125120
+  }
+}

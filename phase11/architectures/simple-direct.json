@@ -1,0 +1,19 @@
+{
+  "tag": "simple",
+  "arm": "direct",
+  "sites": 200,
+  "mask": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "base_sha256": "221d4496e019d178ebe677e1b3ceeca181a12f0c6f7db021e7f3d62b1eb9298c",
+  "sha256": "513d17132409faa836108216a01f312bee41a61f22673826205887f72255672e",
+  "base_edges": 419320,
+  "deleted": 84000,
+  "crossing": {
+    "OPIN->CHANY": 32000,
+    "OPIN->CHANX": 32000
+  }
+}

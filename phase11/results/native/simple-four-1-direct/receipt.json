@@ -1,0 +1,40 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/simple.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/fixtures/four.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "1",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--pack",
+    "--place",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--allow_unrelated_clustering",
+    "on",
+    "--read_vpr_constraints",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/fixtures/four.xml",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/simple-direct.xml"
+  ],
+  "exit": 0,
+  "seconds": 0.4921421818435192,
+  "rss_kib": 66156,
+  "hashes": {
+    "console.log": "efbc880bfd7a4a68869931997752f480badcb91a8c2af94b10472e07f76e7aba",
+    "four.net": "e0c381a9902544ffbe3be284978b097c58c46fcbc255fdaa47c0d77dbace7113",
+    "four.place": "748948ff520b126bb5d3fe8c1bcb62ef6718d3192b33fb64067f62e53c1e860d",
+    "four.route": "95a285a21f76deead372b8df3669fdcc50530a1fe919763bb5fdd7cf8838f797",
+    "four.net.post_routing": "85cf90c434e07bc5562c1a4a963d1eea5d9b614aac1c15b7b1a88d3c6ce384bf"
+  },
+  "routed": true
+}
