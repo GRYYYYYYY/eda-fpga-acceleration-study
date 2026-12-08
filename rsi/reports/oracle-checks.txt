@@ -5,4 +5,5 @@ C04 PASS
 C05 PASS
 C06 PASS
 C07 PASS
+Supplemental open and exact-budget packets match their respective registrations
 22 packet identities and answer key match preregistration

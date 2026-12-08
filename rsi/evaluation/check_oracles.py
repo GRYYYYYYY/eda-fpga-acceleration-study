@@ -35,10 +35,20 @@ def verify():
         print(tid,'PASS')
     # Check all identity hashes including the evidence, not just the key.
     import subprocess
-    for f in sorted((ROOT/'benchmark').glob('*/*.json'))+[ROOT/'evaluation/keys/answers.json']:
-        obj='5419d6954552550cf68cb3bbcc4d9f1cad6f3218:rsi/'+str(f.relative_to(ROOT))
-        if f.read_bytes()!=subprocess.check_output(['git','-C',str(ROOT),'show',obj]):
-            raise ValueError('freeze mismatch '+str(f))
+    core=sorted(f for split in ('dev','case','control','ood') for f in (ROOT/'benchmark'/split).glob('*.json'))
+    if len(core)!=22:
+        raise ValueError('core packet count mismatch')
+    locks=read(ROOT/'reports/environment.json')
+    cohorts=[
+        ('5419d6954552550cf68cb3bbcc4d9f1cad6f3218',core+[ROOT/'evaluation/keys/answers.json',ROOT/'benchmark/index.json']),
+        (locks['open_registration'],[ROOT/'benchmark/open/packets.json',ROOT/'evaluation/open/preregister.json']),
+        (locks['exact_registration'],[ROOT/'benchmark/exact/packets.json',ROOT/'evaluation/keys/exact.json'])]
+    for revision,files in cohorts:
+        for f in files:
+            obj=revision+':rsi/'+str(f.relative_to(ROOT))
+            if f.read_bytes()!=subprocess.check_output(['git','-C',str(ROOT),'show',obj]):
+                raise ValueError('freeze mismatch '+str(f))
+    print('Supplemental open and exact-budget packets match their respective registrations')
     print('22 packet identities and answer key match preregistration')
 if __name__=='__main__':
     verify()
