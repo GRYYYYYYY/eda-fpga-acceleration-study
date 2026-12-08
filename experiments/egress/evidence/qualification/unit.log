@@ -1,0 +1,10 @@
+test_bad_owner_and_missing_placement (test_probe.ProbeTest) ... ok
+test_disagreement_and_incomplete_route (test_probe.ProbeTest) ... ok
+test_masks (test_probe.ProbeTest) ... ok
+test_mixed_and_rebound (test_probe.ProbeTest) ... ok
+test_no_stage_inference_from_file (test_probe.ProbeTest) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.043s
+
+OK

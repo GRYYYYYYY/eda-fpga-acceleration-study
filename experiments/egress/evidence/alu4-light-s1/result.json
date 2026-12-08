@@ -1,0 +1,213 @@
+{
+  "analysis_wirelength_reported": true,
+  "artifact_hashes": {
+    "alu4.net": {
+      "bytes": 2744426,
+      "gzip_bytes": 103885,
+      "gzip_sha256": "1728842177ef42dc3616870f09737011382730aed158cd4700229b5da3924ac0",
+      "sha256": "cb36da0d6e7b9506fdf65fbde0c3148cb7b8e76eed53a9d8fadc7d3938c3cc30"
+    },
+    "alu4.net.post_routing": {
+      "bytes": 2744439,
+      "gzip_bytes": 104563,
+      "gzip_sha256": "d8744a265dab8237ed559ed6b5be43e11af615689ce477295665e44d2fb630f0",
+      "sha256": "8ae541229aa046a34d107d2861a730cdfd01419b2e900d1c4b9642489dcbc0e2"
+    },
+    "alu4.place": {
+      "bytes": 2683,
+      "gzip_bytes": 1082,
+      "gzip_sha256": "7f221558ab3e9a99d6f73be71f81df5dcf79238e782b960d73181c0f3448e7e1",
+      "sha256": "ed5bf51930f73d9fa1d15f7ac8ed7058583d7afeb15b9a0ed68625013d61e5f4"
+    },
+    "alu4.route": {
+      "bytes": 624150,
+      "gzip_bytes": 79886,
+      "gzip_sha256": "263e3c10eddef3332983f154deb68e0fcb77d9e87f1ad09ccca2b9ffdfcf443d",
+      "sha256": "9295a21f06c9258383e6f7cdd8647500da8423286c36ecef8ffec1fe1f12ec6f"
+    },
+    "console.log": {
+      "bytes": 42117,
+      "gzip_bytes": 10378,
+      "gzip_sha256": "5b11d6d203d3f59c1ae6723f7d50a728c2bc54e057547566d719f99099b2b1f7",
+      "sha256": "af117c1ff356cbb1f3e9e8c76d535cb8649866728e99b2cf43bab40f5f4a2950"
+    },
+    "exposure.json": {
+      "bytes": 3178034,
+      "gzip_bytes": 162162,
+      "gzip_sha256": "79ef8b2a55627c73c1c144d5e15b13d938996a5fc3db330af8f005baca86c5c8",
+      "sha256": "8f2a0e06fbe1f4a02cdb6d54802a90937d0a9359cf69e78ef332543a9d5ba237"
+    },
+    "packing_pin_util.rpt": {
+      "bytes": 2404,
+      "gzip_bytes": 540,
+      "gzip_sha256": "367297b4be2f8e3d61a21a450c82de21346a090c649440b4690934312660f599",
+      "sha256": "1d8443b00cee59e20757d6ba5932f5a477dbfce96b10de40f45b8967d05b144b"
+    },
+    "pre_pack.report_timing.setup.rpt": {
+      "bytes": 18414,
+      "gzip_bytes": 1122,
+      "gzip_sha256": "8967de9a20114c54cccd0d8859ce8327c2c3cfd479bc9ce4d032d696bf1c3026",
+      "sha256": "a46cd74a8b3ff32e5bce45b504af63514fad2cb97a332602364099005e976ca9"
+    },
+    "report_timing.hold.rpt": {
+      "bytes": 17761,
+      "gzip_bytes": 1106,
+      "gzip_sha256": "dabefe2447b019fd4dd12866bff7047909c1c521bd82ba5c34fa17e00911c3c5",
+      "sha256": "c3d7271002ea4bbfa9b321d9acf72944dfb1e9bd35c843498f84daabba6c7f91"
+    },
+    "report_timing.setup.rpt": {
+      "bytes": 18252,
+      "gzip_bytes": 1379,
+      "gzip_sha256": "1ffa7e1f16db1ac4ce0d0f7207e356b4f038bf4624ecb56198d0e4cc76c28cf3",
+      "sha256": "246ba37f8a922bc0a3bc18dfa61126b8f255a8144d963a835787aabff675cf54"
+    },
+    "report_unconstrained_timing.hold.rpt": {
+      "bytes": 173,
+      "gzip_bytes": 111,
+      "gzip_sha256": "bda229878726f73da6bd7e1b4bd41e037a7162bbe7247c4ecf9af4ed2af770aa",
+      "sha256": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3"
+    },
+    "report_unconstrained_timing.setup.rpt": {
+      "bytes": 175,
+      "gzip_bytes": 111,
+      "gzip_sha256": "6bd39eb25b93ae8c32b8c6480ad8e0244920ed807a7aca8940ec25a5da631b25",
+      "sha256": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111"
+    },
+    "resources.tsv": {
+      "bytes": 23,
+      "gzip_bytes": 41,
+      "gzip_sha256": "2c2854b2be5d19f861e90a13b5425aa8d37bcb239417e47ac8bce386035ac649",
+      "sha256": "d9f362592935c7e721595faceac8092a20ffd0d095441ebd967ecc9d262e6c7c"
+    },
+    "vpr_stdout.log": {
+      "bytes": 41849,
+      "gzip_bytes": 10299,
+      "gzip_sha256": "c3a0bae82a384fa0567010f5c7d0fb4bd4e6bd4215d639c4f80e95284cbbd554",
+      "sha256": "8fdc0d010fbe2260df8dca25631147b47a7122662b6955c1df5f3574763ccbed"
+    }
+  },
+  "case": "alu4-light-s1",
+  "cpd_ns": 3.00544,
+  "device_resources": {
+    "clb": {
+      "supply": {
+        "clb": 127
+      },
+      "used": 104
+    },
+    "dsp_top": {
+      "supply": {
+        "dsp_top": 0
+      },
+      "used": 0
+    },
+    "io": {
+      "supply": {
+        "io": 512
+      },
+      "used": 22
+    },
+    "memory": {
+      "supply": {
+        "memory": 0
+      },
+      "used": 0
+    }
+  },
+  "ended_utc": "2026-12-08T09:47:54.208848+00:00",
+  "exposure": {
+    "bound_opins_per_slot": {
+      "0": 546,
+      "1": 466,
+      "2": 28
+    },
+    "bound_outputs": 522,
+    "by_output_kind": {
+      "local_only": 308,
+      "mixed": 19,
+      "remote_only": 195
+    },
+    "checked_route_nets": 522,
+    "clbs": 104,
+    "crossing_clbs": 71,
+    "demand_states": {
+      "0,0": 23,
+      "1,0": 25,
+      "2,0": 21,
+      "2,1": 2,
+      "3,0": 4,
+      "4,0": 4,
+      "4,1": 1,
+      "5,0": 3,
+      "5,1": 1,
+      "6,0": 3,
+      "7,0": 3,
+      "8,0": 2,
+      "9,0": 2
+    },
+    "endpoint_coverage_complete": false,
+    "fle_modes": {
+      "n1_lut6": 491,
+      "n2_lut5": 519,
+      "open": 30
+    },
+    "internal_feedback_nets": 713,
+    "masks": {
+      "spread_counterfactual": {
+        "grouped_failures": 0,
+        "scalar_failures": 0,
+        "scalar_misses": 0
+      },
+      "stock": {
+        "grouped_failures": 7,
+        "scalar_failures": 0,
+        "scalar_misses": 7
+      }
+    },
+    "occupied_fles": 1010,
+    "occupied_fles_per_clb": {
+      "1": 3,
+      "7": 1,
+      "10": 100
+    },
+    "packed_outputs": 522,
+    "packed_remote_nets": 214,
+    "physical_binding": "unproved",
+    "rebind_nets": 499,
+    "remote_demand_per_slot": {
+      "0": 740,
+      "1": 196,
+      "2": 4
+    },
+    "route_check_errors": 0,
+    "route_crosscheck_complete": false,
+    "routed_remote_nets": 214,
+    "valid_clbs": 94
+  },
+  "final_cpd_raw": "3.00544",
+  "full_flow_success": true,
+  "grid": [
+    "10",
+    "10",
+    "200",
+    "auto"
+  ],
+  "manifest_sha256": "d0651c208e1a758d195cdd04589dc3a296785400721eabf60ecba43d8d8845f4",
+  "native_errors": [],
+  "pack_file": true,
+  "peak_rss_kib": 65332,
+  "place_file": true,
+  "placement_consistency_pass": true,
+  "returncode": 0,
+  "route_consistency_pass": true,
+  "route_file": true,
+  "routed_at_width_300": true,
+  "router_iterations": 24,
+  "rss_exceeds_review": false,
+  "system_s": 0.13,
+  "timed_out_or_killed": false,
+  "user_s": 2.8,
+  "vpr_success": true,
+  "wall_s": 2.963964555412531,
+  "wirelength": 8727
+}
