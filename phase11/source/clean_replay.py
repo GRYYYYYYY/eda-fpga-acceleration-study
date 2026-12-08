@@ -33,9 +33,12 @@ def main():
                     old=re.search(comment,archived);new=re.search(comment,raw)
                     assert old and new and old[0].endswith(('/'+tag+'.xml').encode()) and new[0].endswith(('/'+tag+'.xml').encode())
                     raw=raw[:new.start()]+old[0]+raw[new.end():]
-                    path.write_bytes(gzip.compress(raw,mtime=0))
+                    rec.setdefault('rr_native_sha256',{})[tag]=hashlib.sha256(gzip.decompress(path.read_bytes())).hexdigest()
                 assert raw==archived,(tag,ext)
                 rec['comparisons'].append(tag+' '+ext)
+            shutil.copyfile(folder/'receipt.json',out/(tag+'-fresh-export.json'))
+            shutil.move(folder,d/(tag+'-fresh'))
+            shutil.move(d/(tag+'-archived'),folder)
             arms=['direct','sparse','sink','spread']+(['profile'] if tag=='frac' else [])
             py(tag+'-rr','source/rr.py',tag,*arms)
             for arm in arms:assert (h/'architectures'/f'{tag}-{arm}.json').read_bytes()==(P/'architectures'/f'{tag}-{arm}.json').read_bytes()
@@ -54,11 +57,22 @@ def main():
         # Recompute all primary decisions. SAT search may return a different legal witness.
         for stage in ('dev','held'):
             py(stage+'-decisions','oracle/study.py',stage)
+        for c in ('C880','cm138a'):
+            for seed in (1,7):
+                execute('simple-'+c+'-'+str(seed)+'-solve',sys.executable,'-B','-c',
+                        "import sys;sys.path.insert(0,'phase11/oracle');from study import run;run('simple',"+repr(c)+','+str(seed)+",'sparse')")
         for file in sorted((h/'results/local').glob('*-sparse.json.gz')):
             proj=lambda path:{r['cluster']:r['status'] for r in json.load(gzip.open(path))}
             assert proj(file)==proj(P/'results/local'/file.name)
         # Restore the recorded witnesses for verification against their recorded physical RR trees.
         for file in (P/'results/local').glob('*-sparse.json.gz'):shutil.copyfile(file,h/'results/local'/file.name)
+        for tag in ('frac','simple'):
+            arms=['direct','sparse','sink','spread']+(['profile','sb'] if tag=='frac' else [])
+            py('regenerate-paths-'+tag,'source/route_clusters.py',tag,*arms)
+            for arm in arms:
+                path=Path('results/paths')/(tag+'-'+arm+'.json.gz')
+                assert json.load(gzip.open(h/path))==json.load(gzip.open(P/path)),path
+                rec['comparisons'].append(tag+' '+arm+' per-net physical trees')
         py('independent-replay','source/audit.py')
         for arm,c,seed,method in [('sparse','C880',1,'exact'),('sparse','ten',1,'stock'),('sink','ten',1,'stock'),('sb','ten',1,'stock'),('spread','alu4',7,'exact')]:
             folder=h/'results/native'/f'frac-{c}-{seed}-{arm}_{method}';old=json.loads((folder/'receipt.json').read_text());shutil.move(folder,d/folder.name)
@@ -72,6 +86,7 @@ def main():
                 folder=h/'results/native'/f'frac-tenff-{seed}-{arm}';shutil.move(folder,d/folder.name)
         py('registered','source/registered.py')
         py('mutations','source/mutations.py')
+        py('fresh-apex-repairs','source/apex_replay.py',release,out/'apex-fresh')
     assert not git('status','--porcelain')
     (out/'receipt.json').write_text(json.dumps(rec,indent=2)+'\n')
     print('PASS',rec['commit'],len(rec['comparisons']),'native artifact or flow comparisons; clean checkout.',flush=True)

@@ -12,10 +12,10 @@ from checker import verify,refute
 from partition import audit
 def sha(b):return hashlib.sha256(b).hexdigest()
 @lru_cache(None)
-def case(tag,c,seed):
-    rows=cases(tag,c,seed)
-    d=P/'results/native'/f'{tag}-{c}-{seed}-direct'
-    final={b.get('name'):original(b) for b in ET.fromstring(read(d/(c+'.net.post_routing.gz'))).findall('block') if b.get('name') in rows}
+def case(tag,c,seed,folder=None,blif=None):
+    rows=cases(tag,c,seed,folder,blif)
+    d=folder or P/'results/native'/f'{tag}-{c}-{seed}-direct'
+    final={b.get('name'):original(b,rows[b.get('name')][0]['ff']) for b in ET.fromstring(read(d/(c+'.net.post_routing.gz'))).findall('block') if b.get('name') in rows}
     coords={i['xyz']:n for n,(i,_,_) in rows.items()}
     pads={(int(w[1]),int(w[2]),int(w[4]),int(w[3])):w[0] for line in read(d/(c+'.place.gz')).decode().splitlines() if len(w:=line.partition('#')[0].split())==5 and w[-1].isdigit() and w[0] not in rows}
     return rows,final,coords,pads

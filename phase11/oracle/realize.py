@@ -1,14 +1,14 @@
 """Return a physical witness, a checked certificate or an explicit unresolved status."""
 import argparse,hashlib,json,signal
-from collections import defaultdict,deque
+from collections import Counter,defaultdict,deque
 from pathlib import Path
 from domain import P,Fabric,cases,qnum
 from native import CACHE
 from rr import inventory
 from study import solve_one
 from checker import verify
-def paths(i,w,rr):
-    nodes,root=inventory(rr);adj=defaultdict(list)
+def paths(i,w,nodes,root):
+    adj=defaultdict(list)
     for e in root.find('rr_edges'):adj[int(e.get('src_node'))].append(int(e.get('sink_node')))
     used=set();trees={}
     for n,ends in sorted(i['ends'].items(),key=lambda p:(-len(p[1]),p[0])):
@@ -26,12 +26,19 @@ def paths(i,w,rr):
         for v in ends:
             while v>=0 and v not in tree:tree[v]=pred[v];v=pred[v]
         assert used.isdisjoint(tree);used.update(tree);trees[n]=tree
-    return trees
+    return trees,adj
 def run(a):
     if a.fabric not in ('frac','simple'):return dict(status='INCOMPLETE_MODEL',reason='uncalibrated local fabric')
     tag=a.fabric;f=Fabric(tag);arm=a.arm
     if arm not in set(f.mask)|({'sb'} if tag=='frac' else set()):return dict(status='INCOMPLETE_MODEL',reason='unqualified crossing mechanism')
-    rows=cases(tag,a.circuit,a.seed,a.case_dir,a.blif)
+    from audit import case,net_paths
+    from fabric import expand,check_echo
+    from native import read
+    fresh=expand(P/'architectures'/(tag+'.xml'))
+    assert all(fresh[key]==f.g[key] for key in fresh),'local graph differs from XML'
+    echo=next((P/'results/native').glob(tag+'-*-base-export/pb_graph.echo.gz'))
+    assert check_echo(fresh,read(echo))==f.g['verification']
+    rows,post,coords,pads=case(tag,a.circuit,a.seed,a.case_dir,a.blif)
     i,w,_=rows[a.cluster]
     meta=json.loads((P/'architectures'/f'{tag}-{arm}.json').read_text())
     rr=(CACHE/f'{tag}-{arm}.xml').read_bytes()
@@ -47,11 +54,23 @@ def run(a):
         return dict(result,status='INCOMPLETE_MODEL',reason='unqualified sequential repacking')
     if not i['ff'] and arm in ('sparse','spread','profile'):
         rec=solve_one(f,i,w,arm,'public-'+hashlib.sha256(json.dumps(i,sort_keys=True).encode()).hexdigest()[:20])
+        if rec['status'] in ('UNKNOWN','TIMEOUT') and i['atoms']:
+            from residual import assign,refute_saturated
+            k=max(len(atom['inputs']) for atom in i['atoms'].values())
+            cert=refute_saturated(f,i,mask,k)
+            if cert and assign(f,i,mask)[0] is None:return dict(result,status='UNSAT',certificate=cert)
         if rec['status']!='SAT':return dict(result,status=rec['status'],certificate=rec['certificate'])
         w=rec['witness'] or w
     verify(f.g,i,w,mask)
-    trees=paths(i,w,rr)
-    return dict(result,status='SAT',witness=w,rr_trees=trees) if trees is not None else dict(result,status='UNKNOWN',reason='no checked physical path assignment')
+    nodes,root=inventory(rr)
+    built=paths(i,w,nodes,root)
+    if built is None:return dict(result,status='UNKNOWN',reason='no checked physical path assignment')
+    trees,adj=built
+    cross=Counter(nodes[b][0]+'->'+nodes[v][0] for tree in trees.values() for v,b in tree.items()
+                  if b>=0 and nodes[b][1][2]!=nodes[v][1][2])
+    recorded={n:[v for pair in tree.items() for v in pair] for n,tree in trees.items()}
+    net_paths(i,w,dict(failed=[],trees=recorded,crossing=dict(cross)),nodes,adj,post,coords,pads)
+    return dict(result,status='SAT',witness=w,rr_trees=trees)
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for k in ['fabric','circuit','cluster','arm']:p.add_argument('--'+k,required=True)

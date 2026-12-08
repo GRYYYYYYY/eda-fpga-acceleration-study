@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/tmpaefw1u22/review/phase11/source/audit.py", line 128, in <module>
+    if __name__=='__main__':main()
+  File "/tmp/tmpaefw1u22/review/phase11/source/audit.py", line 85, in main
+    for n,h in json.loads(p.read_text())['hashes'].items():assert sha(read(p.parent/(n+'.gz')))==h
+AssertionError

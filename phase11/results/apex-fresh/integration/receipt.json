@@ -1,0 +1,44 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/tmp/tmptja0vv1q/phase10/results/integration/apex4-s1-oracle/device.xml",
+    "/tmp/tmptja0vv1q/phase10/benchmarks/apex4.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "1"
+  ],
+  "case": "apex4-s1",
+  "variant": "oracle",
+  "exit": 0,
+  "route_success": true,
+  "solver_witnesses": 77,
+  "seconds": 1.4824806042015553,
+  "serialization_and_legalization_seconds": 0.9969374090433121,
+  "metrics": {
+    "cpd_ns": "3.77496",
+    "wirelength": "14318",
+    "overused": null,
+    "iterations": "17",
+    "changed_clb_outputs": 0,
+    "vertical_edges": 455
+  },
+  "hashes": {
+    "device.xml": "0f43a6de48e9be220c37638a2389a9e324ab625b570367b5dc70ee5debce292f",
+    "apex4.net": "788b10fcf00d58baee428649d02d94dcf5bc525b829710b5b64d9bb52b12ca29",
+    "apex4.place": "71ec746d70196c90adf72638f9c0c8426087a44268011cc96b09e71db63a8f3a",
+    "console.log": "40300c70a640b973fa30c1599bc732e513a86f37e9a697ecc280a09863137524",
+    "vpr_stdout.log": "17c35471d4ec6e1b6873994efab680c7979a3380b2b8a10ce9f0933c1f8dc316",
+    "packing_pin_util.rpt": "baa00be1defe6e89c370e8c3a541e9ad79a880f09724df264e394c5db3d5233d",
+    "apex4.route": "ee06f137544e180dddfab6d9e863fdf53d744580152d09b6d4c920f0bd312ad7",
+    "apex4.net.post_routing": "ce080907ce041b1847511f66f787a7c3fc203c167e07caa75a6e2fc8003a7468",
+    "report_timing.hold.rpt": "06e01f2b800e5e158e59d700fc239ff87df60e3118a0103c9f322476f8503764",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_timing.setup.rpt": "0fec7598b339532f028353dd858052ff31a533705c8bb7e6f877d933ebafe589",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111"
+  }
+}
