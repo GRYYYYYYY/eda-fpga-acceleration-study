@@ -1,0 +1,8 @@
+phase10 passed
+frac-export passed
+Traceback (most recent call last):
+  File "/tmp/phase11-check.KRB5rMak/repo/phase11/source/clean_replay.py", line 68, in <module>
+    if __name__=='__main__':main()
+  File "/tmp/phase11-check.KRB5rMak/repo/phase11/source/clean_replay.py", line 27, in main
+    assert gzip.decompress((folder/(ext+'.gz')).read_bytes())==gzip.decompress((d/(tag+'-archived')/(ext+'.gz')).read_bytes())
+AssertionError

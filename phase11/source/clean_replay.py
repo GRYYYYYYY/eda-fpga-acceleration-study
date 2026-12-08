@@ -1,5 +1,5 @@
 """Reproduce from a clean clone. All regenerated measurements go into a disposable sibling tree."""
-import argparse,gzip,hashlib,json,os,shutil,subprocess,sys,tempfile
+import argparse,gzip,hashlib,json,os,re,shutil,subprocess,sys,tempfile
 from pathlib import Path
 P=Path(__file__).resolve().parents[1]
 def main():
@@ -24,7 +24,17 @@ def main():
             shutil.move(folder,d/(tag+'-archived'))
             py(tag+'-export','source/native.py',tag,c,1,'base','--export')
             for ext in ('base.xml','pb_graph.echo'):
-                assert gzip.decompress((folder/(ext+'.gz')).read_bytes())==gzip.decompress((d/(tag+'-archived')/(ext+'.gz')).read_bytes())
+                path=folder/(ext+'.gz')
+                raw=gzip.decompress(path.read_bytes())
+                archived=gzip.decompress((d/(tag+'-archived')/(ext+'.gz')).read_bytes())
+                if ext=='base.xml':
+                    # VPR records the absolute architecture filename in the RR root comment.
+                    comment=rb'(?<=tool_comment=")Generated from arch file [^"]+'
+                    old=re.search(comment,archived);new=re.search(comment,raw)
+                    assert old and new and old[0].endswith(('/'+tag+'.xml').encode()) and new[0].endswith(('/'+tag+'.xml').encode())
+                    raw=raw[:new.start()]+old[0]+raw[new.end():]
+                    path.write_bytes(gzip.compress(raw,mtime=0))
+                assert raw==archived,(tag,ext)
                 rec['comparisons'].append(tag+' '+ext)
             arms=['direct','sparse','sink','spread']+(['profile'] if tag=='frac' else [])
             py(tag+'-rr','source/rr.py',tag,*arms)
