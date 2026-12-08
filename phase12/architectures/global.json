@@ -1,0 +1,34 @@
+{
+  "parent": "7367a66f3aa0fdfb9150c59a47d8b93596bca430b260ac3a190d440aa7c59a03",
+  "A": [
+    4,
+    3,
+    0
+  ],
+  "B": [
+    4,
+    4,
+    0
+  ],
+  "shared": 24031,
+  "entrances": [
+    32485,
+    32511
+  ],
+  "alternate": 24709,
+  "alternate_opin": 0,
+  "graphs": {
+    "negative": {
+      "sha256": "ee0bb71d95e59e604611b8f709c5824ba16fb2a518df6b67914fcbbdf9eebd23",
+      "deleted": 836,
+      "edges": 517398,
+      "nodes": 34736
+    },
+    "positive": {
+      "sha256": "3e447919b711dd4bb9784c6c685fb1bd02ceaf63ceee6cc865dd12f30917cee2",
+      "deleted": 835,
+      "edges": 517399,
+      "nodes": 34736
+    }
+  }
+}
