@@ -1,0 +1,5 @@
+# Contribution
+
+A direct-source N10 can route more designs when its balanced die assignment penalizes concentrated remote output obligations before minimizing total communication. With the same online packer, this changed natural completion from 17/26 to 25/26. The gains include both previously failing held-out designs and both seeds of a newly reserved circuit. The data retain unsuccessful arms and all timing-enabled native results.
+
+A second contribution is causal diagnosis at fixed placement. Each of 33 stranded CLBs in four hybrid holdout placements admitted a legal sparse mapping with forwarding, and none admitted a no-relay partition. Native route completion followed on the original coordinates and topology. A third result bounds the case for global allocation. A proven two-track separator in a controlled graph coexists with a natural panel where global matching supplied no additional completion. [Physical diagnosis](../04_HELDOUT_FAILURE_ANALYSIS.md) · [Allocation comparison](../07_JOINT_LOCAL_GLOBAL_ALLOCATION.md)

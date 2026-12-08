@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 59, in <module>
+    if __name__=='__main__':main()
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 57, in main
+    for d,r in rows:out[d.name]=check(d,r,inv,n8 if graph.startswith('n8') else frac)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 9, in check
+    c=r['c'];pos=positions(d,c);lut,ff,_=read_blif(bench(c));assert not ff
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/driver.py", line 65, in positions
+    return {v[0]:tuple(map(int,(v[1],v[2],v[4],v[3]))) for line in read(d/(c+'.place.gz')).decode().splitlines() if len(v:=line.partition('#')[0].split())==5 and v[-1].isdigit()}
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/driver.py", line 14, in read
+    def read(path):return gzip.decompress(path.read_bytes())
+  File "/usr/lib/python3.10/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/results/native/core-apex4-1-bounded-1-frac-direct/core-apex4-1-bounded.place.gz'

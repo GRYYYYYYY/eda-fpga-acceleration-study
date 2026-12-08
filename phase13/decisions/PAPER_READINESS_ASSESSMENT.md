@@ -1,0 +1,5 @@
+# Paper readiness
+
+Develop a scoped algorithm paper around architecture-aware native cluster growth, die contracts and local forwarding. Lead with paired complete compilation, include the communication-only counterfactual, and separate the preregistered online arm from post-hoc exact recovery. Report the complete outcome distribution, nineteen matched QoR pairs, new-design results, pipeline costs and CPU context. The observed eight gains on two seeds correspond to five distinct designs. Four new designs remain a small holdout cohort.
+
+Keep the global cuts as verified scope tests. They do not justify a prevalence claim or a separate natural global-feasibility paper. N8 validates crossing-path sensitivity but lacks a native successful remote-graph placement flow in this panel. Before a broader compiler paper, compare against a stronger timing-driven partitioner and test an independently specified direct-source topology. A technology or architecture paper would additionally require calibrated physical costs. [Closest prior work](../12_RELATED_WORK_AND_PAPER_SCOPE.md)

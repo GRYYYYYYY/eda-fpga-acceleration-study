@@ -40,7 +40,7 @@ def run(c,s,arm,graph='frac-sparse',constraints=None,policy='stock',packed=None)
         for k,pat in [('cpd',r'Final critical path delay \(least slack\): (\S+)'),('wl',r'Total wirelength: (\d+)'),('util',r'Maximum routing channel utilization:\s*(\S+)')]:
             x=re.findall(pat,log);r[k]=float(x[-1]) if r['route'] and x else None
         for f in sorted(d.iterdir()):
-            if not f.is_file() or f.name.startswith('core'):continue
+            if not f.is_file() or re.fullmatch(r'core(?:\.\d+)?',f.name):continue
             data=f.read_bytes();r['files'][f.name]=sha(data);(out/(f.name+'.gz')).write_bytes(gzip.compress(data,compresslevel=4,mtime=0))
     dump(out/'receipt.json',r);return r
 def physical(d,c):
