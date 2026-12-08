@@ -1,0 +1,7 @@
+# Research contribution
+
+A compiler with a prior die partition can know a subset of remote-output obligations while a native cluster is still growing. On the qualified K6/N10, checking those obligations and rematerializing a legal FLE permutation within the live cluster recovered six complete routes across 16 paired runs. A process-fork panel isolated policy behavior from the changed greedy proposal order. An independent combinatorial solver checked every observed hard rejection. [Matched panel](../05_PROPOSAL_STREAM_PROTOCOL.md) · [Full-flow results](../10_NATIVE_FULL_FLOW_RESULTS.md)
+
+A second result separates source realizability from downstream capacity. Two drivers each have a legal PB and individually reachable remote terminals. Their distinct first crossings converge onto one unit-capacity RR channel. Opening one alternative original edge permits a coordinated local binding and a complete native route. The all-source deletion proof remains valid under every local repacking in the negative case. [Joint repair](../09_MULTI_CLUSTER_REPAIR.md)
+
+The partial-feedback N8 fixture supplies an additional existence result and a failed-cut mutation under remote sinks. These contributions concern programmable connectivity, reproducible CAD decisions and independent validation. Benchmark-wide PPA improvement, unconstrained online partition inference, sequential coverage and silicon-area optimization remain unestablished. [N8 certificate](../proofs/n8.json)

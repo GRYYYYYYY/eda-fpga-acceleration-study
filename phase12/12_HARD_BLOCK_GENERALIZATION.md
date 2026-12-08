@@ -1,0 +1,5 @@
+# Sequential logic and hard blocks
+
+The native prepacker can form LUT/FF and pattern-bound molecules. Their feasible placements depend on clock/reset/enable compatibility, data and control ports, primitive mode and any dedicated arcs. Phase 12's search admits singleton .names atoms only. The limited registered examples replayed from Phase 11 validate their earlier offline scope. They provide no online rollback, multi-cluster or global capacity result for such primitives. [Historical registered replay](results/reproduction/registered.log) · [Admission qualification](online_packer/hook.hpp)
+
+Sequential online integration, DSP and BRAM remain deferred. Validating a DSP or BRAM extension would require separate primitive-mode and port models, physical lane and site correspondence, native positive witnesses and a replayable infeasibility control under the same clocks, latency and configuration. The reported zero active FF count in the primary combinational cohort limits the scope of the conclusions.

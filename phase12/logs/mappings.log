@@ -1,0 +1,2 @@
+stock 16 {'membership': 8, 'sites': 8, 'pins': 8, 'layers': 15}
+hybrid 16 {'membership': 12, 'sites': 15, 'pins': 15, 'layers': 14}

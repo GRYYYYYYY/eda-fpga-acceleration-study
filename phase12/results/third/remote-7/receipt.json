@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/architectures/n8.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/benchmarks/eight.blif",
+    "--device",
+    "stack",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--read_vpr_constraints",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase12-online-packing-global-feasibility/phase12/experiments/eight.xml",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--allow_unrelated_clustering",
+    "on",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/tmpsms6kw_g/remote.xml"
+  ],
+  "exit": 0,
+  "wall_s": 0.619468942284584,
+  "routed": true
+}

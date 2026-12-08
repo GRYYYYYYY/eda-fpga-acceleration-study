@@ -1,0 +1,74 @@
+/tmp/p12-quiet/cluster_legalizer.cpp: In lambda function:
+/tmp/p12-quiet/cluster_legalizer.cpp:1185:79: warning: declaration of ‘LegalizationClusterId cluster_id’ shadows a parameter [-Wshadow]
+ 1185 |                                                         LegalizationClusterId cluster_id,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp:1182:61: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp:1184:78: warning: declaration of ‘LegalizationCluster& cluster’ shadows a parameter [-Wshadow]
+ 1184 |                                                         LegalizationCluster& cluster,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp:1182:30: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp:1183:53: warning: declaration of ‘t_pack_molecule* molecule’ shadows a parameter [-Wshadow]
+ 1183 | auto try_pack_molecule_inner = [&](t_pack_molecule* molecule,
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp:1181:74: note: shadowed declaration is here
+ 1181 | e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule* molecule,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/p12-quiet/cluster_legalizer.cpp: In member function ‘e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule*, LegalizationCluster&, LegalizationClusterId, const t_ext_pin_util&)’:
+/tmp/p12-quiet/cluster_legalizer.cpp:1499:10: warning: variable ‘start’ set but not used [-Wunused-but-set-variable]
+ 1499 |     auto start=p12::Clock::now();
+      |          ^~~~~
+C880-1-fixed-sparse-stock-128 1 False 3.04
+C880-1-fixed-sparse-permute-128 0 True 0.92
+C880-1-fixed-sparse-hybrid-128 0 True 0.92
+C6288-1-fixed-sparse-stock-128 1 False 3.14
+C6288-1-fixed-sparse-permute-128 0 True 1.28
+C6288-1-fixed-sparse-hybrid-128 0 True 1.28
+alu4-1-fixed-sparse-stock-128 1 False 4.99
+alu4-1-fixed-sparse-permute-128 1 False 5.44
+alu4-1-fixed-sparse-hybrid-128 1 False 5.73
+ten-1-fixed-sparse-stock-128 1 False 3.28
+ten-1-fixed-sparse-permute-128 1 False 0.78
+ten-1-fixed-sparse-hybrid-128 1 False 0.79
+cm138a-1-fixed-sparse-stock-128 1 False 4.63
+cm138a-1-fixed-sparse-permute-128 0 True 0.79
+cm138a-1-fixed-sparse-hybrid-128 0 True 0.79
+C1355-1-fixed-sparse-stock-128 1 False 3.53
+C1355-1-fixed-sparse-permute-128 0 True 0.9
+C1355-1-fixed-sparse-hybrid-128 0 True 0.87
+apex4-1-fixed-sparse-stock-128 1 False 3.75
+apex4-1-fixed-sparse-permute-128 1 False 7.03
+apex4-1-fixed-sparse-hybrid-128 1 False 9.18
+misex3-1-fixed-sparse-stock-128 1 False 6.08
+misex3-1-fixed-sparse-permute-128 1 False 5.89
+misex3-1-fixed-sparse-hybrid-128 1 False 6.5
+misex3-7-fixed-sparse-hybrid-128 1 False 5.53
+misex3-7-fixed-sparse-permute-128 1 False 5.06
+misex3-7-fixed-sparse-stock-128 1 False 5.89
+apex4-7-fixed-sparse-hybrid-128 1 False 11.11
+apex4-7-fixed-sparse-permute-128 1 False 6.22
+apex4-7-fixed-sparse-stock-128 1 False 3.77
+C1355-7-fixed-sparse-hybrid-128 0 True 0.87
+C1355-7-fixed-sparse-permute-128 0 True 0.89
+C1355-7-fixed-sparse-stock-128 1 False 2.93
+cm138a-7-fixed-sparse-hybrid-128 0 True 0.81
+cm138a-7-fixed-sparse-permute-128 0 True 0.79
+cm138a-7-fixed-sparse-stock-128 0 True 0.49
+ten-7-fixed-sparse-hybrid-128 1 False 0.8
+ten-7-fixed-sparse-permute-128 1 False 0.8
+ten-7-fixed-sparse-stock-128 1 False 3.56
+alu4-7-fixed-sparse-hybrid-128 1 False 4.59
+alu4-7-fixed-sparse-permute-128 1 False 5.42
+alu4-7-fixed-sparse-stock-128 1 False 4.59
+C6288-7-fixed-sparse-hybrid-128 1 False 5.61
+C6288-7-fixed-sparse-permute-128 1 False 4.27
+C6288-7-fixed-sparse-stock-128 1 False 3.8
+C880-7-fixed-sparse-hybrid-128 0 True 0.93
+C880-7-fixed-sparse-permute-128 0 True 0.94
+C880-7-fixed-sparse-stock-128 1 False 3.02
+stock medians 0.165 3.6564029045403004
+permute medians 0.45 1.1117803994566202
+hybrid medians 0.445 1.1049651633948088

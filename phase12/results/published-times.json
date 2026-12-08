@@ -1,0 +1,290 @@
+[
+  {
+    "circuit": "C880",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 3.28413500264287,
+    "native_s": 3.1692102812230587,
+    "published_s": 0.07846400141716003,
+    "routed": false
+  },
+  {
+    "circuit": "C880",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 1.033725816756487,
+    "native_s": 0.9345751479268074,
+    "published_s": 0.08532753959298134,
+    "routed": true
+  },
+  {
+    "circuit": "C6288",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 3.4521375745534897,
+    "native_s": 3.245753299444914,
+    "published_s": 0.15049171447753906,
+    "routed": false
+  },
+  {
+    "circuit": "C6288",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 1.6328544653952122,
+    "native_s": 1.365673717111349,
+    "published_s": 0.15702694281935692,
+    "routed": true
+  },
+  {
+    "circuit": "alu4",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 5.528686691075563,
+    "native_s": 5.137670058757067,
+    "published_s": 0.1602957881987095,
+    "routed": false
+  },
+  {
+    "circuit": "alu4",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 6.089220110327005,
+    "native_s": 5.842093616724014,
+    "published_s": 0.1639724262058735,
+    "routed": false
+  },
+  {
+    "circuit": "ten",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 3.4676226414740086,
+    "native_s": 3.3969006910920143,
+    "published_s": 0.06781401112675667,
+    "routed": false
+  },
+  {
+    "circuit": "ten",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 0.9018327407538891,
+    "native_s": 0.8360131904482841,
+    "published_s": 0.06294060498476028,
+    "routed": false
+  },
+  {
+    "circuit": "cm138a",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 4.937957290560007,
+    "native_s": 4.8691167160868645,
+    "published_s": 0.06472869589924812,
+    "routed": false
+  },
+  {
+    "circuit": "cm138a",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 0.9040802866220474,
+    "native_s": 0.8279761336743832,
+    "published_s": 0.07222847640514374,
+    "routed": true
+  },
+  {
+    "circuit": "C1355",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 3.6666658110916615,
+    "native_s": 3.581764332950115,
+    "published_s": 0.06963400542736053,
+    "routed": false
+  },
+  {
+    "circuit": "C1355",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 0.9621619656682014,
+    "native_s": 0.8847822472453117,
+    "published_s": 0.06741972640156746,
+    "routed": true
+  },
+  {
+    "circuit": "apex4",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 4.012760907411575,
+    "native_s": 3.795893605798483,
+    "published_s": 0.1425345204770565,
+    "routed": false
+  },
+  {
+    "circuit": "apex4",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 9.435937486588955,
+    "native_s": 9.188347604125738,
+    "published_s": 0.17781182378530502,
+    "routed": false
+  },
+  {
+    "circuit": "misex3",
+    "seed": 1,
+    "policy": "stock",
+    "total_s": 6.476395420730114,
+    "native_s": 6.120181865990162,
+    "published_s": 0.14601661637425423,
+    "routed": false
+  },
+  {
+    "circuit": "misex3",
+    "seed": 1,
+    "policy": "hybrid",
+    "total_s": 6.927770026028156,
+    "native_s": 6.504764661192894,
+    "published_s": 0.18270638957619667,
+    "routed": false
+  },
+  {
+    "circuit": "misex3",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 5.8914957493543625,
+    "native_s": 5.537671320140362,
+    "published_s": 0.22316868230700493,
+    "routed": false
+  },
+  {
+    "circuit": "misex3",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 6.161456473171711,
+    "native_s": 5.917878199368715,
+    "published_s": 0.15435661375522614,
+    "routed": false
+  },
+  {
+    "circuit": "apex4",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 11.806665509939194,
+    "native_s": 11.509836070239544,
+    "published_s": 0.22951962798833847,
+    "routed": false
+  },
+  {
+    "circuit": "apex4",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 4.231236565858126,
+    "native_s": 3.985156174749136,
+    "published_s": 0.135604839771986,
+    "routed": false
+  },
+  {
+    "circuit": "C1355",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 0.9968164823949337,
+    "native_s": 0.9016316309571266,
+    "published_s": 0.0847577191889286,
+    "routed": true
+  },
+  {
+    "circuit": "C1355",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 3.1031197495758533,
+    "native_s": 3.009055569767952,
+    "published_s": 0.07789864763617516,
+    "routed": false
+  },
+  {
+    "circuit": "cm138a",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 0.9114169999957085,
+    "native_s": 0.8404212929308414,
+    "published_s": 0.0667470283806324,
+    "routed": true
+  },
+  {
+    "circuit": "cm138a",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 0.5783631205558777,
+    "native_s": 0.511432908475399,
+    "published_s": 0.06270894780755043,
+    "routed": true
+  },
+  {
+    "circuit": "ten",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 0.8742435276508331,
+    "native_s": 0.8075092434883118,
+    "published_s": 0.06392351910471916,
+    "routed": false
+  },
+  {
+    "circuit": "ten",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 3.6355491429567337,
+    "native_s": 3.5698289647698402,
+    "published_s": 0.06358755007386208,
+    "routed": false
+  },
+  {
+    "circuit": "alu4",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 4.894410096108913,
+    "native_s": 4.580455061048269,
+    "published_s": 0.18629294261336327,
+    "routed": false
+  },
+  {
+    "circuit": "alu4",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 4.911889377981424,
+    "native_s": 4.681709874421358,
+    "published_s": 0.15582699701189995,
+    "routed": false
+  },
+  {
+    "circuit": "C6288",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 5.655512101948261,
+    "native_s": 5.517204560339451,
+    "published_s": 0.10241802781820297,
+    "routed": false
+  },
+  {
+    "circuit": "C6288",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 3.905479319393635,
+    "native_s": 3.7622592486441135,
+    "published_s": 0.10518793389201164,
+    "routed": false
+  },
+  {
+    "circuit": "C880",
+    "seed": 7,
+    "policy": "hybrid",
+    "total_s": 1.0694440305233002,
+    "native_s": 0.965716402977705,
+    "published_s": 0.08981209993362427,
+    "routed": true
+  },
+  {
+    "circuit": "C880",
+    "seed": 7,
+    "policy": "stock",
+    "total_s": 3.104193028062582,
+    "native_s": 3.0131990127265453,
+    "published_s": 0.07459688186645508,
+    "routed": false
+  }
+]

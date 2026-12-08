@@ -8,12 +8,14 @@ from flow import CACHE,P,H,read
 sys.path.insert(0,str(H/'oracle'));from domain import read_trees
 class Inventory:
     def __init__(self,path):
-        self.vertices={};self.edges=set();self.adj=defaultdict(list);node=None
+        self.extents={};self.direction={};self.vertices={};self.edges=set();self.adj=defaultdict(list);node=None
         def start(tag,a):
             nonlocal node
             if tag=='node':
-                node=int(a['id']);self.vertices[node]=[a['type'],int(a['capacity'])]
-            if tag=='loc' and node is not None:self.vertices[node].extend([tuple(int(a[k]) for k in ('xlow','ylow','layer')),int(a['ptc'])])
+                node=int(a['id']);self.vertices[node]=[a['type'],int(a['capacity'])];self.direction[node]=a.get('direction')
+            if tag=='loc' and node is not None:
+                self.extents[node]=tuple(int(a[k]) for k in ('xhigh','yhigh','layer'))
+                self.vertices[node].extend([tuple(int(a[k]) for k in ('xlow','ylow','layer')),int(a['ptc'])])
             if tag=='edge':
                 u,v,s=(int(a[k]) for k in ('src_node','sink_node','switch_id'))
                 self.edges.add((u,v,s));self.adj[u].append(v)
@@ -36,6 +38,7 @@ class Inventory:
             for node,sw,_ in tr:
                 kind,cap,xyz,ptc=self.vertices[node.rr]
                 assert (kind,xyz,ptc)==(node.kind,node.xyz,node.ptc),(net,node)
+                assert self.extents[node.rr]==node.end
                 if prev and prev.kind=='SINK':
                     assert node.rr in seen;branches+=1
                 elif prev:

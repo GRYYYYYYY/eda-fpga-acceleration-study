@@ -1,0 +1,7 @@
+# Paper readiness
+
+The artifact supports a scoped FPGA CAD methods paper or reproducibility report. It includes working native code, frozen candidates, replayed refutations, raw failed runs, a positive and negative global intervention, and an additional PB family. A defensible primary endpoint is complete route recovery under a supplied layer partition. The simple FLE permutation arm should appear beside every comparison with the hybrid.
+
+Broad practical deployment remains uncertain. The online completion gain occurred on development/control designs. Both reserved Phase 12 circuits failed at both seeds. Exact fallback increased search cost without improving completion over permutation. The shared-track fixture deliberately modifies a small set of planar exits and characterizes one structural case. Natural benchmark screening found fixed-binding obstructions but no all-OPIN shared cut. Two seeds do not estimate population-wide completion probability, and the same circuit at two seeds shares structure.
+
+A standalone global-routing optimizer, general online hard-block legalizer, silicon-area architecture paper or claim of first pin-aware packing would exceed this evidence. The next independent test should measure naturally occurring shared cuts and compare against practical partition/placement baselines. [Results](../10_NATIVE_FULL_FLOW_RESULTS.md) · [Prior work](../14_RELATED_WORK_AND_NOVELTY.md)

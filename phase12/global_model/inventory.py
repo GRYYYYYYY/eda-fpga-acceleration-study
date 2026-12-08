@@ -9,6 +9,7 @@ def main():
         assert a.nodes.keys()==b.vertices.keys() and a.edges==b.edges
         for k,(kind,xyz,ptc,label,cap,direction) in a.nodes.items():
             assert [kind,cap,xyz,ptc]==b.vertices[k]
+            assert a.extents[k]==b.extents[k] and direction==b.direction[k]
         private={}
         for (coord,label) in a.opins:
             if coord[2]==0 and label.startswith('clb.O[') and int(label.split('[')[1][:-1])<10:

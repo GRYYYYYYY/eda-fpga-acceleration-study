@@ -6,11 +6,12 @@ class Graph:
         xml=ET.fromstring(raw)
         types={int(t.get('id')):{int(p.get('ptc')):p.text for p in t.findall('pin_class/pin')} for t in xml.find('block_types')}
         grid={(int(x.get('x')),int(x.get('y')),int(x.get('layer'))):int(x.get('block_type_id')) for x in xml.find('grid')}
-        self.nodes={};self.opins=defaultdict(list);self.far=defaultdict(set);self.adj=defaultdict(list);self.edges=set()
+        self.extents={};self.nodes={};self.opins=defaultdict(list);self.far=defaultdict(set);self.adj=defaultdict(list);self.edges=set()
         for n in xml.find('rr_nodes'):
             l=n.find('loc');v=int(n.get('id'));xyz=tuple(int(l.get(k)) for k in ('xlow','ylow','layer'));ptc=int(l.get('ptc'));kind=n.get('type')
             label=types[grid[xyz]].get(ptc,'') if kind in ('IPIN','OPIN') else ''
             self.nodes[v]=(kind,xyz,ptc,label,int(n.get('capacity')),n.get('direction'))
+            self.extents[v]=tuple(int(l.get(k)) for k in ('xhigh','yhigh','layer'))
             if kind=='OPIN':self.opins[xyz,label].append(v)
         for e in xml.find('rr_edges'):
             a,b,sw=map(int,(e.get('src_node'),e.get('sink_node'),e.get('switch_id')))

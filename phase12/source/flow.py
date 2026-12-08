@@ -53,7 +53,7 @@ def run(c,seed,policy,arm='sparse',budget=128,contract='fixed',fault=False,root=
         with (d/'console.log').open('wb') as log:
             proc=subprocess.Popen(['timeout','100',*args],cwd=d,env=env,stdout=log,stderr=subprocess.STDOUT)
             _,status,usage=os.wait4(proc.pid,0);proc.returncode=os.waitstatus_to_exitcode(status)
-        wall=time.monotonic()-start;log=(d/'console.log').read_text(errors='replace')
+        publish_start=time.monotonic();wall=publish_start-start;log=(d/'console.log').read_text(errors='replace')
         receipt=dict(circuit=c,seed=seed,policy=policy,arm=arm,budget=budget,contract=contract,rollback_test=fault,argv=args,exit=proc.returncode,
                      wall_s=wall,rss_kib=usage.ru_maxrss,hashes={},rr=digest(graph),blif=digest(bench),arch=digest(arch),binary=digest(exe),
                      constraint_hash=digest(constraints) if constraints else None,cpu=sorted(os.sched_getaffinity(0)))
@@ -70,6 +70,7 @@ def run(c,seed,policy,arm='sparse',budget=128,contract='fixed',fault=False,root=
         if receipt['pack']:
             blocks=ET.fromstring((d/(c+'.net')).read_bytes()).findall('block')
             receipt['clbs']=sum(b.get('instance').startswith('clb[') for b in blocks)
+    receipt['artifact_prepare_publish_s']=time.monotonic()-publish_start
     (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(name,receipt['exit'],receipt['routed'],round(wall,2),flush=True);return receipt
 def suite(pair):
     c,seed,stage=pair
