@@ -1,0 +1,14 @@
+{
+  "frac": {
+    "release_path": "vtr_flow/arch/timing/k6_frac_N10_40nm.xml",
+    "source": "a51389137cc75da5abc832dc4b6366631a21125b8875ee01ad01a15e67448667",
+    "local_pb": "b72ddb1da4c59f98e0a373a6d2539526e4f73eaf035c37b1d0d134f194503ae0",
+    "xml": "a6244fda4d7ac1990a4b54815f21e0591ad9f2055fa0b6d13febf96ed74f5bea"
+  },
+  "simple": {
+    "release_path": "vtr_flow/arch/multi_die/simple_arch/3d_k4_N4_90nm.xml",
+    "source": "b69aa3b84998d2653382239a75af613987d23433b83f80f765e5232ba5982bd3",
+    "local_pb": "4729914655867a953ee98037ffdaa71bdacd2e25c3e0ee564d38b8c23479ed23",
+    "xml": "d4e53d6b8b1cc333888b92bd6a363ecb51d3f72d69a7ee0d2dd568d528158c4c"
+  }
+}

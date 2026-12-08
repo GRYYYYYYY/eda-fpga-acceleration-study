@@ -1,0 +1,14 @@
+Input, mask, reproduction and native receipt checks passed. 507 native artifact hashes
+C6288-s1.json.gz 6 independent sparse proofs
+C6288-s7.json.gz 5 independent sparse proofs
+C6288-sector-s1.json.gz 0 independent sparse proofs
+C6288-sector-s7.json.gz 0 independent sparse proofs
+C880-dense-s1.json.gz 0 independent sparse proofs
+C880-dense-s7.json.gz 0 independent sparse proofs
+alu4-dense-s1.json.gz 6 independent sparse proofs
+alu4-dense-s7.json.gz 4 independent sparse proofs
+apex4-s1.json.gz 0 independent sparse proofs
+apex4-s7.json.gz 1 independent sparse proofs
+misex3-s1.json.gz 2 independent sparse proofs
+misex3-s7.json.gz 2 independent sparse proofs
+PASS: 708 paired primary decisions, references, small controls, strict route joins and local report links.

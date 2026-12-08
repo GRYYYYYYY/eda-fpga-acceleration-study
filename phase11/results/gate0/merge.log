@@ -1,0 +1,2 @@
+multiple-merge-s2 0
+multiple-merge-s2 [['u1', 'u3']] {'u0': 4, 'u1': 2, 'u2': 14, 'u3': 3} {'u0': 9, 'u1': 9, 'u2': 8, 'u3': 8}
