@@ -1,0 +1,9 @@
+# P9-EGRESS pre-execution amendments
+
+Adopt the five conditions in the independent preflight dated 2026-12-08. The mandatory observations include distinct remote-only, local-only and mixed nets, packed output ownership, modes, cross-layer subset and output assignment. Count internal feedback separately where resolvable. Save the actual pack, place and route files and native logs. An unresolved mapping, capacity failure, or a routed pin that disagrees with the packed binding triggers an explicit limitation. No candidate is accepted from this screen.
+
+One correction to the preflight terminology matters. The XML lists disjoint indices in the local-only and positive-offset CLB O location declarations. In the stock function is_pin_conencted_to_layer, same-layer access passes even for a positive-offset pin. Do not infer separate local and remote *routing* pin pools from disjoint XML declarations. Direct-source access and path alternatives require checking actual route edges and RR semantics. Count remote demand from endpoints. Report additional direct-egress evidence separately.
+
+Independently compare augmenting-path matching, a slot-by-slot assignment search and the two threshold inequalities on all states. Check equal-demand reversals and relabeling and free-pin controls. The rule for pausing physical claims applies to both positive and null Tier 2 results. For identification, a routing failure caused by missing inputs, an incompatible architecture or an incomplete route is a technical failure. Preserve it and retry only instrumentation or qualification errors. The eight cases are kept even if several yield no timing path.
+
+Source: [v9.0.0 layer predicate](https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/libs/libarchfpga/src/physical_types_util.cpp), [independent review](../hypotheses/INDEPENDENT_REVIEW.md).
