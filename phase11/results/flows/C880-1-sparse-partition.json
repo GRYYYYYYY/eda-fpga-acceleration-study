@@ -1,0 +1,25 @@
+{
+  "circuit": "C880",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "partition",
+  "repaired": 2,
+  "rejections": [],
+  "offline_recorded_seconds": 0.14392121136188507,
+  "prepare_seconds": 0.026662327349185944,
+  "original_full_flow_seconds": 0.6900274604558945,
+  "decision": "routed",
+  "native_seconds": 0.6447010561823845,
+  "rss_kib": 78464,
+  "pins": {
+    "inputs": 267,
+    "outputs": 75,
+    "crossing": {
+      "OPIN->CHANX": 19,
+      "OPIN->CHANY": 8
+    },
+    "cpd_ns": 4.02966,
+    "wirelength": 1673.0,
+    "peak_utilization": 0.22
+  }
+}

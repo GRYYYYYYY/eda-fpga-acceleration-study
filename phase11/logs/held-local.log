@@ -1,0 +1,4 @@
+frac-C1355-7-sparse Counter({('SAT', 'identity'): 3, ('SAT', 'permutation'): 3})
+frac-C1355-1-sparse Counter({('SAT', 'identity'): 4, ('SAT', 'permutation'): 2})
+frac-misex3-1-sparse Counter({('SAT', 'permutation'): 56, ('SAT', 'identity'): 36, ('UNSAT', 'partition'): 3, ('SAT', 'partition'): 3, ('UNSAT', 'cut'): 2})
+frac-misex3-7-sparse Counter({('SAT', 'permutation'): 64, ('SAT', 'identity'): 32, ('UNSAT', 'partition'): 3, ('SAT', 'partition'): 1})

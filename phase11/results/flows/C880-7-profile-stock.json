@@ -1,0 +1,15 @@
+{
+  "circuit": "C880",
+  "seed": 7,
+  "arm": "profile",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.020423341542482376,
+  "original_full_flow_seconds": 0.7343279421329498,
+  "decision": "route_failed",
+  "native_seconds": 2.970919147133827,
+  "rss_kib": 123384,
+  "pins": {}
+}

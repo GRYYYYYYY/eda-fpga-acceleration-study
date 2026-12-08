@@ -1,0 +1,41 @@
+{
+  "circuit": "apex4",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "partition",
+  "repaired": 68,
+  "rejections": [
+    [
+      "[32]",
+      "UNSAT"
+    ],
+    [
+      "[40]",
+      "UNSAT"
+    ],
+    [
+      "[112]",
+      "UNSAT"
+    ],
+    [
+      "[232]",
+      "UNSAT"
+    ],
+    [
+      "[91]",
+      "UNSAT"
+    ],
+    [
+      "[51]",
+      "UNSAT"
+    ],
+    [
+      "[4968]",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 1.5566858239471912,
+  "prepare_seconds": 0.8672526217997074,
+  "original_full_flow_seconds": 2.2147725857794285,
+  "decision": "reject"
+}

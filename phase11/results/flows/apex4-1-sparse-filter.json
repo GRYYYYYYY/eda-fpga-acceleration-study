@@ -1,0 +1,25 @@
+{
+  "circuit": "apex4",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [
+    [
+      "[32]",
+      "certified cut"
+    ],
+    [
+      "[40]",
+      "certified cut"
+    ],
+    [
+      "[112]",
+      "certified cut"
+    ]
+  ],
+  "offline_recorded_seconds": 0.009779512882232666,
+  "prepare_seconds": 0.0843605175614357,
+  "original_full_flow_seconds": 2.2147725857794285,
+  "decision": "reject"
+}

@@ -1,0 +1,17 @@
+{
+  "circuit": "ten",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "exact",
+  "repaired": 0,
+  "rejections": [
+    [
+      "y0",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.002676442265510559,
+  "original_full_flow_seconds": 0.598272543400526,
+  "decision": "reject"
+}

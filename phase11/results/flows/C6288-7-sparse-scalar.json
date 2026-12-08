@@ -1,0 +1,17 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "scalar",
+  "repaired": 0,
+  "rejections": [
+    [
+      "n_n3549",
+      "scalar"
+    ]
+  ],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.048872120678424835,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "reject"
+}

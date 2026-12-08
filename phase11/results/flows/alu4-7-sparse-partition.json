@@ -1,0 +1,37 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "partition",
+  "repaired": 56,
+  "rejections": [
+    [
+      "[913]",
+      "UNSAT"
+    ],
+    [
+      "[929]",
+      "UNSAT"
+    ],
+    [
+      "[1225]",
+      "UNSAT"
+    ],
+    [
+      "[7120]",
+      "UNSAT"
+    ],
+    [
+      "[535]",
+      "UNSAT"
+    ],
+    [
+      "[1540]",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 1.451387908309698,
+  "prepare_seconds": 0.6016589254140854,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "reject"
+}

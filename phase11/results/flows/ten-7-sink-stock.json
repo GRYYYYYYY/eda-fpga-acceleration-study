@@ -1,0 +1,27 @@
+{
+  "circuit": "ten",
+  "seed": 7,
+  "arm": "sink",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.0011353455483913422,
+  "original_full_flow_seconds": 0.598272543400526,
+  "decision": "routed",
+  "native_seconds": 0.76419398188591,
+  "rss_kib": 127032,
+  "pins": {
+    "inputs": 6,
+    "outputs": 10,
+    "crossing": {
+      "CHANY->IPIN": 1,
+      "OPIN->CHANY": 4,
+      "OPIN->CHANX": 1,
+      "CHANX->IPIN": 3
+    },
+    "cpd_ns": 1.7413,
+    "wirelength": 172.0,
+    "peak_utilization": 0.03
+  }
+}

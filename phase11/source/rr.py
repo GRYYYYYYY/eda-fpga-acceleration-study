@@ -27,6 +27,8 @@ def make(tag,arms):
     CACHE.mkdir(exist_ok=True,parents=True)
     for arm in arms:
         keep=(set(range(width)) if arm=='direct' else distributed if arm=='spread' else sparse)
+        if arm=='profile':
+            keep=set(json.loads((P/'architectures/profile-training.json').read_text())['mask'])
         hist=Counter(); access=defaultdict(set); remove=set()
         for e in edges:
             a,b=int(e.get('src_node')),int(e.get('sink_node'))

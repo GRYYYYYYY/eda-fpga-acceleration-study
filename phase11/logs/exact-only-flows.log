@@ -1,0 +1,23 @@
+ten 1 sparse partition reject 0
+frac-C880-1-sparse_partition 0 True 0.645
+C880 1 sparse partition routed 2
+alu4 1 sparse partition reject 50
+frac-C6288-1-sparse_partition 0 True 0.82
+C6288 1 sparse partition routed 4
+apex4 1 sparse partition reject 68
+frac-cm138a-1-sparse_partition 0 True 0.553
+cm138a 1 sparse partition routed 1
+misex3 1 sparse partition reject 59
+frac-C1355-1-sparse_partition 0 True 0.576
+C1355 1 sparse partition routed 2
+frac-C1355-7-sparse_partition 0 True 0.586
+C1355 7 sparse partition routed 3
+misex3 7 sparse partition reject 65
+frac-cm138a-7-sparse_partition 0 True 0.56
+cm138a 7 sparse partition routed 0
+apex4 7 sparse partition reject 72
+C6288 7 sparse partition reject 20
+alu4 7 sparse partition reject 56
+frac-C880-7-sparse_partition 0 True 0.594
+C880 7 sparse partition routed 3
+ten 7 sparse partition reject 0

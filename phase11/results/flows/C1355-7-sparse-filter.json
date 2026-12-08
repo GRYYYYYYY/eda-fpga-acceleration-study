@@ -1,0 +1,15 @@
+{
+  "circuit": "C1355",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0012440644204616547,
+  "prepare_seconds": 0.00547993928194046,
+  "original_full_flow_seconds": 0.6818032190203667,
+  "decision": "route_failed",
+  "native_seconds": 3.1087075918912888,
+  "rss_kib": 131076,
+  "pins": {}
+}

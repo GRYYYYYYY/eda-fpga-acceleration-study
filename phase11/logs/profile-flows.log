@@ -1,0 +1,55 @@
+frac-ten-1-profile_stock 1 False 3.267
+ten 1 profile stock route_failed 0
+ten 1 profile exact reject 0
+frac-C880-1-profile_stock 1 False 3.434
+C880 1 profile stock route_failed 0
+frac-C880-1-profile_exact 0 True 0.618
+C880 1 profile exact routed 3
+frac-C6288-1-profile_stock 0 True 0.766
+C6288 1 profile stock routed 0
+frac-C6288-1-profile_exact 0 True 0.766
+C6288 1 profile exact routed 0
+frac-cm138a-1-profile_stock 0 True 0.561
+cm138a 1 profile stock routed 0
+frac-cm138a-1-profile_exact 0 True 0.557
+cm138a 1 profile exact routed 0
+frac-alu4-1-profile_stock 1 False 4.734
+alu4 1 profile stock route_failed 0
+alu4 1 profile exact reject 43
+frac-apex4-1-profile_stock 1 False 5.095
+apex4 1 profile stock route_failed 0
+apex4 1 profile exact reject 54
+frac-misex3-1-profile_stock 1 False 4.817
+misex3 1 profile stock route_failed 0
+misex3 1 profile exact reject 54
+frac-C1355-1-profile_stock 1 False 2.878
+C1355 1 profile stock route_failed 0
+frac-C1355-1-profile_exact 0 True 0.593
+C1355 1 profile exact routed 3
+frac-C1355-7-profile_exact 0 True 0.607
+C1355 7 profile exact routed 4
+frac-C1355-7-profile_stock 1 False 2.88
+C1355 7 profile stock route_failed 0
+misex3 7 profile exact reject 59
+frac-misex3-7-profile_stock 1 False 4.768
+misex3 7 profile stock route_failed 0
+apex4 7 profile exact reject 58
+frac-apex4-7-profile_stock 1 False 3.053
+apex4 7 profile stock route_failed 0
+alu4 7 profile exact reject 43
+frac-alu4-7-profile_stock 1 False 4.199
+alu4 7 profile stock route_failed 0
+frac-cm138a-7-profile_exact 0 True 0.561
+cm138a 7 profile exact routed 1
+frac-cm138a-7-profile_stock 1 False 2.706
+cm138a 7 profile stock route_failed 0
+C6288 7 profile exact reject 21
+frac-C6288-7-profile_stock 1 False 3.388
+C6288 7 profile stock route_failed 0
+frac-C880-7-profile_exact 0 True 0.6
+C880 7 profile exact routed 1
+frac-C880-7-profile_stock 1 False 2.971
+C880 7 profile stock route_failed 0
+ten 7 profile exact reject 0
+frac-ten-7-profile_stock 1 False 3.297
+ten 7 profile stock route_failed 0

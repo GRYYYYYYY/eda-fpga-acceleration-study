@@ -1,0 +1,26 @@
+{
+  "circuit": "cm138a",
+  "seed": 1,
+  "arm": "sb",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.000888429582118988,
+  "original_full_flow_seconds": 0.6403490975499153,
+  "decision": "routed",
+  "native_seconds": 0.6452854797244072,
+  "rss_kib": 78456,
+  "pins": {
+    "inputs": 6,
+    "outputs": 8,
+    "crossing": {
+      "OPIN->CHANX": 1,
+      "CHANX->CHANY": 1,
+      "CHANY->CHANX": 1
+    },
+    "cpd_ns": 1.2897,
+    "wirelength": 43.0,
+    "peak_utilization": 0.07
+  }
+}

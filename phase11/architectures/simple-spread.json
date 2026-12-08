@@ -1,0 +1,17 @@
+{
+  "tag": "simple",
+  "arm": "spread",
+  "sites": 200,
+  "mask": [
+    0,
+    2
+  ],
+  "base_sha256": "221d4496e019d178ebe677e1b3ceeca181a12f0c6f7db021e7f3d62b1eb9298c",
+  "sha256": "10f7c06a2a7c73adae0595f0e2447944cf8615e69db8fa8d31340f47d6cdf363",
+  "base_edges": 419320,
+  "deleted": 104000,
+  "crossing": {
+    "OPIN->CHANY": 22000,
+    "OPIN->CHANX": 22000
+  }
+}

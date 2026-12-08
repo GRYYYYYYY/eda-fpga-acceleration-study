@@ -1,0 +1,29 @@
+{
+  "circuit": "misex3",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 64,
+  "rejections": [
+    [
+      "[5744]",
+      "defer"
+    ],
+    [
+      "[5594]",
+      "defer"
+    ],
+    [
+      "[44]",
+      "defer"
+    ],
+    [
+      "[6235]",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 1.6346132457256317,
+  "prepare_seconds": 0.7357167601585388,
+  "original_full_flow_seconds": 1.907112505286932,
+  "decision": "defer"
+}

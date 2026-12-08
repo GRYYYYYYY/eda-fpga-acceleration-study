@@ -1,0 +1,15 @@
+{
+  "circuit": "misex3",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.011074502021074295,
+  "prepare_seconds": 0.12427505850791931,
+  "original_full_flow_seconds": 1.907112505286932,
+  "decision": "route_failed",
+  "native_seconds": 4.7762541100382805,
+  "rss_kib": 132492,
+  "pins": {}
+}

@@ -1,0 +1,15 @@
+{
+  "circuit": "cm138a",
+  "seed": 7,
+  "arm": "profile",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.0018367879092693329,
+  "original_full_flow_seconds": 0.6806822866201401,
+  "decision": "route_failed",
+  "native_seconds": 2.705903235822916,
+  "rss_kib": 123384,
+  "pins": {}
+}

@@ -1,0 +1,15 @@
+{
+  "circuit": "ten",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.0026154108345508575,
+  "original_full_flow_seconds": 0.598272543400526,
+  "decision": "route_failed",
+  "native_seconds": 3.749183226376772,
+  "rss_kib": 137208,
+  "pins": {}
+}

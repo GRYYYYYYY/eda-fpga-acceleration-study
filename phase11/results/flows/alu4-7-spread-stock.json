@@ -1,0 +1,15 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "spread",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.15076583996415138,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "route_failed",
+  "native_seconds": 4.38071171194315,
+  "rss_kib": 126652,
+  "pins": {}
+}

@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/tmp/tmpxo2ov2th/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/tmp/tmpxo2ov2th/phase10/benchmarks/C1355.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0"
+  ],
+  "seconds": 0.4239041954278946,
+  "exit": 0,
+  "hashes": {
+    "C1355.net": "65affb7143978de1bc528931716f106fa9383367304a69f8b97e11eddb62b50e",
+    "C1355.net.post_routing": "ca30756c8b9fac2c76249541925b993b7b3455a77edba32fae29892e27ed8acf",
+    "C1355.place": "d21474faeb29c4f9bcad5bcfd5cc01481fe81257cef2240042603a5b1b065ec3",
+    "C1355.route": "64193bebbec9e3b78148c0fcefd672538ac9dbb001e81940fdbc9e67d473a5b8",
+    "console.log": "f782c756c31c7a694a6a8e91ed50fc777b0f348c92cd8c02c44c4d2766d3037f",
+    "packing_pin_util.rpt": "c4c196780a7e396026e3d6a602f2d26efbf6289bbe77371005049f445c714cb9",
+    "pre_pack.report_timing.setup.rpt": "36ee0ef987f027f0ce6e5eeb8c38afff168797280b71dc704d758446d69ba995",
+    "report_timing.hold.rpt": "093c166e3883070627eb5b033e5b3ab213d8bc540f2c22328e913ef5721cde79",
+    "report_timing.setup.rpt": "f801d7bfef8f3704cddd0706dec5de576839f3d0b994e9959dcccded3579c74d",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "896523dfc51c42a56dee0e6e3e52cdb7ef545871d6af9f663895b28ebc963ecb"
+  }
+}

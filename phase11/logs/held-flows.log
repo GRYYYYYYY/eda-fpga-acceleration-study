@@ -1,0 +1,39 @@
+frac-misex3-1-sparse_stock 1 False 3.209
+misex3 1 sparse stock route_failed 0
+frac-misex3-1-sparse_scalar 1 False 3.183
+misex3 1 sparse scalar route_failed 0
+misex3 1 sparse filter reject 0
+misex3 1 sparse bounded defer 56
+misex3 1 sparse exact reject 59
+misex3 1 sparse full routed 0
+frac-C1355-1-sparse_stock 1 False 2.997
+C1355 1 sparse stock route_failed 0
+frac-C1355-1-sparse_scalar 1 False 3.105
+C1355 1 sparse scalar route_failed 0
+frac-C1355-1-sparse_filter 1 False 2.906
+C1355 1 sparse filter route_failed 0
+frac-C1355-1-sparse_bounded 0 True 0.591
+C1355 1 sparse bounded routed 2
+frac-C1355-1-sparse_exact 0 True 0.603
+C1355 1 sparse exact routed 2
+C1355 1 sparse full routed 0
+C1355 7 sparse full routed 0
+frac-C1355-7-sparse_exact 0 True 0.597
+C1355 7 sparse exact routed 3
+frac-C1355-7-sparse_bounded 0 True 0.593
+C1355 7 sparse bounded routed 3
+frac-C1355-7-sparse_filter 1 False 3.109
+C1355 7 sparse filter route_failed 0
+frac-C1355-7-sparse_scalar 1 False 3.088
+C1355 7 sparse scalar route_failed 0
+frac-C1355-7-sparse_stock 1 False 3.107
+C1355 7 sparse stock route_failed 0
+misex3 7 sparse full routed 0
+misex3 7 sparse exact reject 65
+misex3 7 sparse bounded defer 64
+frac-misex3-7-sparse_filter 1 False 4.776
+misex3 7 sparse filter route_failed 0
+frac-misex3-7-sparse_scalar 1 False 4.646
+misex3 7 sparse scalar route_failed 0
+frac-misex3-7-sparse_stock 1 False 4.649
+misex3 7 sparse stock route_failed 0

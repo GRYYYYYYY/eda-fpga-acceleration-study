@@ -1,0 +1,41 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 55,
+  "rejections": [
+    [
+      "[518]",
+      "defer"
+    ],
+    [
+      "[913]",
+      "defer"
+    ],
+    [
+      "[929]",
+      "defer"
+    ],
+    [
+      "[1225]",
+      "defer"
+    ],
+    [
+      "[7120]",
+      "certified cut"
+    ],
+    [
+      "[535]",
+      "defer"
+    ],
+    [
+      "[1540]",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 0.7684288918972015,
+  "prepare_seconds": 0.5598988197743893,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "reject"
+}

@@ -1,0 +1,21 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "partition",
+  "repaired": 20,
+  "rejections": [
+    [
+      "n_n2603",
+      "UNSAT"
+    ],
+    [
+      "n_n3549",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 7.042767684906721,
+  "prepare_seconds": 0.36937710642814636,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "reject"
+}

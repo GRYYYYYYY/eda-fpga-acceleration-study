@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/benchmarks/misex3.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "1",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-profile.xml"
+  ],
+  "exit": 1,
+  "seconds": 4.8170425444841385,
+  "rss_kib": 118612,
+  "hashes": {
+    "console.log": "3c2f53786f876c80d72d708fcbebe70cddb8d4f87863b74a9ac059cc00954de6",
+    "misex3.net": "efaa93e38a7752990cd6d322d84fd0ef021bb0f69855302dcabd909a33d34010",
+    "misex3.place": "a2aa4bf0c37517340f87dcd64742e0852fecde84b3d931b5091df86cdce5c667",
+    "misex3.route": "07204011a6a7295e8f3ea035eebd33cf9b0c2e8290f1562096fcdc24638eabf0"
+  },
+  "routed": false
+}

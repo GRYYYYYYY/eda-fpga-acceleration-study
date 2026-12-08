@@ -21,8 +21,8 @@ def joined(tag,c,seed,out,irows,arm,f):
     counts=Counter()
     for b in ET.fromstring(read(out/(c+'.net.post_routing.gz'))).findall('block'):
         if b.get('name') not in irows:continue
-        i=irows[b.get('name')][0];w=original(b);w['init']=config_bits(i,w)
-        verify(f.g,i,w,f.mask[arm if arm!='sink' else 'direct'])
+        i=irows[b.get('name')][0];w=original(b,i['ff']);w['init']=config_bits(i,w)
+        verify(f.g,i,w,f.mask['direct' if arm in ('sink','sb') else arm])
         for (xyz,pin),n in pins.items():
             if xyz!=tuple(i['xyz']):continue
             p=':'+pin[1:];output=p.startswith(':O')
@@ -36,10 +36,13 @@ def compare(c,seed,arm,methods):
     tag='frac';f=Fabric(tag);spec=ET.parse(P/'architectures/frac.xml').find(".//complexblocklist/pb_type[@name='clb']")
     base=P/'results/native'/f'{tag}-{c}-{seed}-direct'
     rows=cases(tag,c,seed)
-    records={r['cluster']:r for r in json.loads(read(P/'results/local'/f'{tag}-{c}-{seed}-{"spread" if arm=="spread" else "sparse"}.json.gz'))}
+    records={r['cluster']:r for r in json.loads(read(P/'results/local'/f'{tag}-{c}-{seed}-{arm if arm in ("spread","profile") else "sparse"}.json.gz'))}
     dest=P/'results/flows';dest.mkdir(exist_ok=True)
     methods=methods if seed==1 else list(reversed(methods))
     for method in methods:
+        direct_exact={}
+        if method=='partition':
+            direct_exact={r['cluster']:r for r in json.loads(read(P/'results/exact-only'/f'{tag}-{c}-{seed}-sparse.json.gz'))}
         receipt=json.loads((base/'receipt.json').read_text())
         start=time.monotonic();repaired=0;rejections=[]
         archmask=arm if method!='full' else 'direct'
@@ -52,16 +55,23 @@ def compare(c,seed,arm,methods):
             reason=None
             if method=='scalar' and not m['scalar']:reason='scalar'
             if method=='filter' and m['hard_reject']:reason='certified cut'
-            if method in ('bounded','exact') and r['status']!='SAT':reason=r['status']
-            if method=='bounded' and r['method'] not in ('identity','permutation','bounded'):reason='defer'
-            if reason:rejections.append([name,reason]);continue
-            if method in ('bounded','exact') and r.get('witness'):
-                candidate=serialize(b,r['witness'],i,spec);verify(f.g,i,candidate,f.mask[archmask]);repaired+=1
-            if method in ('bounded','exact'):searched+=m['seconds']
+            if method=='exact' and r['status']!='SAT':reason=r['status']
+            if method=='bounded':
+                if m['hard_reject']:reason='certified cut'
+                elif r['method'] not in ('identity','permutation','bounded'):reason='defer'
+            if method=='exact':searched+=m['seconds']
+            if method=='bounded':
+                searched+=m['filter_seconds']+m.get('permutation_seconds',0)+m.get('bounded',{}).get('seconds',0)
             if method=='filter':searched+=m['filter_seconds']
+            if method=='partition':
+                r=direct_exact[name];searched+=r['seconds']
+                if r['status']=='UNSAT':reason='UNSAT'
+            if reason:rejections.append([name,reason]);continue
+            if method in ('bounded','exact','partition') and r.get('witness'):
+                candidate=serialize(b,r['witness'],i,spec);verify(f.g,i,candidate,f.mask[archmask]);repaired+=1
         info=dict(circuit=c,seed=seed,arm=arm,method=method,repaired=repaired,rejections=rejections,
                   offline_recorded_seconds=searched,prepare_seconds=time.monotonic()-start,original_full_flow_seconds=receipt['seconds'])
-        if rejections:info['decision']='defer' if any(r[1]=='defer' or r[1]=='TIMEOUT' for r in rejections) else 'reject'
+        if rejections:info['decision']='reject' if any(r[1] in ('scalar','certified cut','UNSAT') for r in rejections) else 'defer'
         else:
             if method=='full':out=base
             else:
@@ -82,5 +92,5 @@ if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('arm');a.add_argument('circuits',nargs='+');x=a.parse_args()
     for seed in (1,7):
         for c in (x.circuits if seed==1 else x.circuits[::-1]):
-            ms=['stock','scalar','filter','bounded','exact','full'] if x.arm=='sparse' else ['stock'] if x.arm=='sink' else ['stock','exact']
+            ms=['stock','scalar','filter','bounded','exact','full'] if x.arm=='sparse' else ['stock'] if x.arm in ('sink','sb') else ['stock','exact']
             compare(c,seed,x.arm,ms)

@@ -21,13 +21,13 @@ def run(tag,arm):
         f.write(' '.join(str(int(nodes[i][0] in ('CHANX','CHANY'))) for i in range(len(nodes)))+'\n')
         f.writelines(f'{a} {b}\n' for a,bs in enumerate(adj) for b in sorted(bs))
     queries=[];groups=[];plans=[]
-    names=sorted((P/'results/local').glob(tag+'-*-'+('spread' if arm=='spread' else 'sparse')+'.json.gz'))
+    names=sorted((P/'results/local').glob(tag+'-*-'+(arm if arm in ('spread','profile') else 'sparse')+'.json.gz'))
     for file in names:
         _,c,ss,_=file.name.split('.')[0].split('-');seed=int(ss)
         records=json.loads(read(file));instances=cases(tag,c,seed)
         for row in records:
             i,w,_=instances[row['cluster']]
-            if arm in ('sparse','spread'):
+            if arm in ('sparse','spread','profile'):
                 if row['status']!='SAT':continue
                 w=row['witness'] or w
             opin={n:qnum(p) for p,n in w['opins'].items()}

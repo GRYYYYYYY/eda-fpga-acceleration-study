@@ -1,0 +1,33 @@
+{
+  "circuit": "misex3",
+  "seed": 1,
+  "arm": "profile",
+  "method": "exact",
+  "repaired": 54,
+  "rejections": [
+    [
+      "[954]",
+      "UNSAT"
+    ],
+    [
+      "[5343]",
+      "UNSAT"
+    ],
+    [
+      "[5371]",
+      "UNSAT"
+    ],
+    [
+      "[44]",
+      "UNSAT"
+    ],
+    [
+      "[6048]",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 2.0978191755712032,
+  "prepare_seconds": 0.7137594372034073,
+  "original_full_flow_seconds": 1.8381758779287338,
+  "decision": "reject"
+}

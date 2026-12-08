@@ -1,0 +1,37 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/benchmarks/apex4.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "7",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--pack",
+    "--place",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--allow_unrelated_clustering",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-spread.xml"
+  ],
+  "exit": 1,
+  "seconds": 6.307797897607088,
+  "rss_kib": 84856,
+  "hashes": {
+    "console.log": "71af625ed209ab0be0a50fa749d50ff1f90e82f1fc85c655409d4ca21a731880",
+    "apex4.net": "e4250ea37f40d98fff91158230184146552ac99f528a743ce7b34fc18178fc93",
+    "apex4.place": "d205e62bb746281ea1d1cb886b0bb924f29d4ccea6234124c367448fe81913ca",
+    "apex4.route": "8902ef31f12de25d142242120db1e22a1a56752d27d9dcaf2de151fa5eb741cc"
+  },
+  "routed": false
+}

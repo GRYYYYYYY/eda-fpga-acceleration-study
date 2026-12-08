@@ -1,0 +1,15 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.06111891567707062,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "route_failed",
+  "native_seconds": 3.8253298960626125,
+  "rss_kib": 137208,
+  "pins": {}
+}

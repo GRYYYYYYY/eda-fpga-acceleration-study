@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/benchmarks/cm138a.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "7",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-profile.xml"
+  ],
+  "exit": 0,
+  "seconds": 0.5610768236219883,
+  "rss_kib": 123384,
+  "hashes": {
+    "console.log": "5d110f8d0d8dc7bd693f7246c79169ee3b525d9ba594f6c8811ecf6b5c80a436",
+    "cm138a.net": "22521feb94f26339d086c4233d23c32b028228f1fb7d1e54a619af1609c7d1b1",
+    "cm138a.place": "8c128fd3ccd775562935e8c672d9acefb4fd982658c3b0cebd6e8c04e6b73cd5",
+    "cm138a.route": "8f3103f99aaf2447092dccab14e156efa9b8b7e93b63b9e95b11e35a00d0be5a",
+    "cm138a.net.post_routing": "906c30c574d53aa48cc5b5dc962a80ed278de628e165732bfdabdbc480c43eef"
+  },
+  "routed": true
+}

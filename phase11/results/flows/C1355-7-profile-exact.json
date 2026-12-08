@@ -1,0 +1,25 @@
+{
+  "circuit": "C1355",
+  "seed": 7,
+  "arm": "profile",
+  "method": "exact",
+  "repaired": 4,
+  "rejections": [],
+  "offline_recorded_seconds": 0.12747471779584885,
+  "prepare_seconds": 0.04578469693660736,
+  "original_full_flow_seconds": 0.6818032190203667,
+  "decision": "routed",
+  "native_seconds": 0.607153382152319,
+  "rss_kib": 119704,
+  "pins": {
+    "inputs": 148,
+    "outputs": 49,
+    "crossing": {
+      "OPIN->CHANX": 26,
+      "OPIN->CHANY": 8
+    },
+    "cpd_ns": 3.54723,
+    "wirelength": 841.0,
+    "peak_utilization": 0.31
+  }
+}

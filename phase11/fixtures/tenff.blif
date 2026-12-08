@@ -1,0 +1,34 @@
+.model tenff
+.inputs x0 x1 x2 x3 x4 x5 clk
+.outputs q0 q1 q2 q3 q4 q5 q6 q7 q8 q9
+.names x0 x1 x2 x3 x4 x5 y0
+000000 1
+.names x0 x1 x2 x3 x4 x5 y1
+000001 1
+.names x0 x1 x2 x3 x4 x5 y2
+000010 1
+.names x0 x1 x2 x3 x4 x5 y3
+000011 1
+.names x0 x1 x2 x3 x4 x5 y4
+000100 1
+.names x0 x1 x2 x3 x4 x5 y5
+000101 1
+.names x0 x1 x2 x3 x4 x5 y6
+000110 1
+.names x0 x1 x2 x3 x4 x5 y7
+000111 1
+.names x0 x1 x2 x3 x4 x5 y8
+001000 1
+.names x0 x1 x2 x3 x4 x5 y9
+001001 1
+.latch y0 q0 re clk 0
+.latch y1 q1 re clk 0
+.latch y2 q2 re clk 0
+.latch y3 q3 re clk 0
+.latch y4 q4 re clk 0
+.latch y5 q5 re clk 0
+.latch y6 q6 re clk 0
+.latch y7 q7 re clk 0
+.latch y8 q8 re clk 0
+.latch y9 q9 re clk 0
+.end

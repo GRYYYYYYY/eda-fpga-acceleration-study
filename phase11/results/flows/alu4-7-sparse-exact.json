@@ -1,0 +1,37 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "exact",
+  "repaired": 56,
+  "rejections": [
+    [
+      "[913]",
+      "UNSAT"
+    ],
+    [
+      "[929]",
+      "UNSAT"
+    ],
+    [
+      "[1225]",
+      "UNSAT"
+    ],
+    [
+      "[7120]",
+      "UNSAT"
+    ],
+    [
+      "[535]",
+      "UNSAT"
+    ],
+    [
+      "[1540]",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 2.2292365543544292,
+  "prepare_seconds": 0.6143479272723198,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "reject"
+}

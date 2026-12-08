@@ -1,0 +1,8 @@
+frac-misex3-1-sink_stock 0 True 1.11
+misex3 1 sink stock routed 0
+frac-C1355-1-sink_stock 0 True 0.878
+C1355 1 sink stock routed 0
+frac-C1355-7-sink_stock 0 True 0.797
+C1355 7 sink stock routed 0
+frac-misex3-7-sink_stock 0 True 1.148
+misex3 7 sink stock routed 0

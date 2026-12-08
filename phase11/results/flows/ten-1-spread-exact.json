@@ -1,0 +1,25 @@
+{
+  "circuit": "ten",
+  "seed": 1,
+  "arm": "spread",
+  "method": "exact",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.016126446425914764,
+  "prepare_seconds": 0.002391878515481949,
+  "original_full_flow_seconds": 0.6340973041951656,
+  "decision": "routed",
+  "native_seconds": 0.5594865642488003,
+  "rss_kib": 77384,
+  "pins": {
+    "inputs": 6,
+    "outputs": 10,
+    "crossing": {
+      "OPIN->CHANY": 7,
+      "OPIN->CHANX": 2
+    },
+    "cpd_ns": 1.67094,
+    "wirelength": 185.0,
+    "peak_utilization": 0.04
+  }
+}

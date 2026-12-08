@@ -11,6 +11,8 @@ def run(tag,c,seed,arm='direct',export=False,packed=None):
     out=P/'results/native'/label
     out.mkdir(parents=True)
     arch=P/'architectures'/(tag+'.xml'); bench=P/'benchmarks'/(c+'.blif')
+    mapped=P/'benchmarks'/tag/(c+'.blif')
+    if mapped.exists():bench=mapped
     if not bench.exists():bench=P/'fixtures'/(c+'.blif')
     args=[str(VPR),str(arch),str(bench),'--device','stack','--seed',str(seed),'--route_chan_width','100','--num_workers','1','--timing_analysis','on']
     with tempfile.TemporaryDirectory() as tmp:

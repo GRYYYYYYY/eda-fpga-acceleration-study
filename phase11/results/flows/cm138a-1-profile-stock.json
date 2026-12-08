@@ -1,0 +1,24 @@
+{
+  "circuit": "cm138a",
+  "seed": 1,
+  "arm": "profile",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.0005940943956375122,
+  "original_full_flow_seconds": 0.6403490975499153,
+  "decision": "routed",
+  "native_seconds": 0.5611381754279137,
+  "rss_kib": 77448,
+  "pins": {
+    "inputs": 6,
+    "outputs": 8,
+    "crossing": {
+      "OPIN->CHANX": 3
+    },
+    "cpd_ns": 0.948962,
+    "wirelength": 22.0,
+    "peak_utilization": 0.06
+  }
+}

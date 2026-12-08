@@ -1,0 +1,45 @@
+{
+  "circuit": "misex3",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 56,
+  "rejections": [
+    [
+      "[954]",
+      "defer"
+    ],
+    [
+      "[5343]",
+      "certified cut"
+    ],
+    [
+      "[5371]",
+      "certified cut"
+    ],
+    [
+      "[5110]",
+      "defer"
+    ],
+    [
+      "[5348]",
+      "defer"
+    ],
+    [
+      "[6016]",
+      "defer"
+    ],
+    [
+      "[44]",
+      "defer"
+    ],
+    [
+      "[6048]",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 0.6679103076457977,
+  "prepare_seconds": 0.5867380537092686,
+  "original_full_flow_seconds": 1.8381758779287338,
+  "decision": "reject"
+}

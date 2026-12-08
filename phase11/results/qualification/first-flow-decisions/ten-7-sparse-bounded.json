@@ -1,0 +1,17 @@
+{
+  "circuit": "ten",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 0,
+  "rejections": [
+    [
+      "y0",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.002652786672115326,
+  "original_full_flow_seconds": 0.598272543400526,
+  "decision": "defer"
+}

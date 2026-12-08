@@ -1,0 +1,239 @@
+{
+  "frac-ten-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 3.3914114348590374,
+    "physical": {}
+  },
+  "frac-ten-1-spread_fresh": {
+    "routed": true,
+    "seconds": 0.5631691999733448,
+    "physical": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 7,
+        "OPIN->CHANX": 2
+      },
+      "cpd_ns": 1.67094,
+      "wirelength": 185.0,
+      "peak_utilization": 0.04
+    }
+  },
+  "frac-C880-1-sparse_fresh": {
+    "routed": true,
+    "seconds": 0.7869830243289471,
+    "physical": {
+      "inputs": 267,
+      "outputs": 75,
+      "crossing": {
+        "OPIN->CHANX": 23,
+        "OPIN->CHANY": 5
+      },
+      "cpd_ns": 4.40036,
+      "wirelength": 1611.0,
+      "peak_utilization": 0.18
+    }
+  },
+  "frac-C880-1-spread_fresh": {
+    "routed": false,
+    "seconds": 3.0397590696811676,
+    "physical": {}
+  },
+  "frac-alu4-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 6.345965072512627,
+    "physical": {}
+  },
+  "frac-alu4-1-spread_fresh": {
+    "routed": false,
+    "seconds": 6.405801985412836,
+    "physical": {}
+  },
+  "frac-C6288-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 3.584154386073351,
+    "physical": {}
+  },
+  "frac-C6288-1-spread_fresh": {
+    "routed": false,
+    "seconds": 3.4386155270040035,
+    "physical": {}
+  },
+  "frac-apex4-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 4.200572345405817,
+    "physical": {}
+  },
+  "frac-apex4-1-spread_fresh": {
+    "routed": false,
+    "seconds": 5.766071055084467,
+    "physical": {}
+  },
+  "frac-cm138a-1-sparse_fresh": {
+    "routed": true,
+    "seconds": 0.5809607431292534,
+    "physical": {
+      "inputs": 6,
+      "outputs": 8,
+      "crossing": {
+        "OPIN->CHANX": 4
+      },
+      "cpd_ns": 1.22042,
+      "wirelength": 39.0,
+      "peak_utilization": 0.065
+    }
+  },
+  "frac-cm138a-1-spread_fresh": {
+    "routed": true,
+    "seconds": 0.5641637556254864,
+    "physical": {
+      "inputs": 6,
+      "outputs": 8,
+      "crossing": {
+        "OPIN->CHANX": 4
+      },
+      "cpd_ns": 1.22042,
+      "wirelength": 39.0,
+      "peak_utilization": 0.065
+    }
+  },
+  "frac-misex3-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 6.2386511489748955,
+    "physical": {}
+  },
+  "frac-misex3-1-spread_fresh": {
+    "routed": false,
+    "seconds": 6.306961141526699,
+    "physical": {}
+  },
+  "frac-C1355-1-sparse_fresh": {
+    "routed": false,
+    "seconds": 2.963243491947651,
+    "physical": {}
+  },
+  "frac-C1355-1-spread_fresh": {
+    "routed": true,
+    "seconds": 0.6928256191313267,
+    "physical": {
+      "inputs": 148,
+      "outputs": 49,
+      "crossing": {
+        "OPIN->CHANX": 36,
+        "OPIN->CHANY": 2
+      },
+      "cpd_ns": 3.3905,
+      "wirelength": 585.0,
+      "peak_utilization": 0.38
+    }
+  },
+  "frac-C1355-7-spread_fresh": {
+    "routed": true,
+    "seconds": 0.6118236146867275,
+    "physical": {
+      "inputs": 148,
+      "outputs": 49,
+      "crossing": {
+        "OPIN->CHANX": 34,
+        "OPIN->CHANY": 3
+      },
+      "cpd_ns": 3.48162,
+      "wirelength": 718.0,
+      "peak_utilization": 0.34
+    }
+  },
+  "frac-C1355-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 3.055250618606806,
+    "physical": {}
+  },
+  "frac-misex3-7-spread_fresh": {
+    "routed": false,
+    "seconds": 7.939411152154207,
+    "physical": {}
+  },
+  "frac-misex3-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 5.520793832838535,
+    "physical": {}
+  },
+  "frac-cm138a-7-spread_fresh": {
+    "routed": true,
+    "seconds": 0.6755799390375614,
+    "physical": {
+      "inputs": 6,
+      "outputs": 8,
+      "crossing": {
+        "OPIN->CHANY": 2
+      },
+      "cpd_ns": 1.4252,
+      "wirelength": 66.0,
+      "peak_utilization": 0.045
+    }
+  },
+  "frac-cm138a-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 2.708449576050043,
+    "physical": {}
+  },
+  "frac-apex4-7-spread_fresh": {
+    "routed": false,
+    "seconds": 6.307797897607088,
+    "physical": {}
+  },
+  "frac-apex4-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 6.970854084938765,
+    "physical": {}
+  },
+  "frac-C6288-7-spread_fresh": {
+    "routed": false,
+    "seconds": 4.833107758313417,
+    "physical": {}
+  },
+  "frac-C6288-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 3.8768670223653316,
+    "physical": {}
+  },
+  "frac-alu4-7-spread_fresh": {
+    "routed": false,
+    "seconds": 5.857002269476652,
+    "physical": {}
+  },
+  "frac-alu4-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 6.233944803476334,
+    "physical": {}
+  },
+  "frac-C880-7-spread_fresh": {
+    "routed": false,
+    "seconds": 3.1457159630954266,
+    "physical": {}
+  },
+  "frac-C880-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 2.950907751917839,
+    "physical": {}
+  },
+  "frac-ten-7-spread_fresh": {
+    "routed": true,
+    "seconds": 0.590539313852787,
+    "physical": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 6,
+        "OPIN->CHANX": 3
+      },
+      "cpd_ns": 1.60922,
+      "wirelength": 175.0,
+      "peak_utilization": 0.03
+    }
+  },
+  "frac-ten-7-sparse_fresh": {
+    "routed": false,
+    "seconds": 3.7081590332090855,
+    "physical": {}
+  }
+}

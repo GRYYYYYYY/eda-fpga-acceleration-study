@@ -1,0 +1,15 @@
+{
+  "circuit": "cm138a",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.000773165374994278,
+  "original_full_flow_seconds": 0.6403490975499153,
+  "decision": "route_failed",
+  "native_seconds": 2.658369943499565,
+  "rss_kib": 77364,
+  "pins": {}
+}

@@ -1,0 +1,3752 @@
+{
+  "1": {
+    "instance": {
+      "name": "y0",
+      "xyz": [
+        5,
+        5,
+        0
+      ],
+      "atoms": {
+        "y1": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000001",
+              "1"
+            ]
+          ]
+        },
+        "y2": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000010",
+              "1"
+            ]
+          ]
+        },
+        "y3": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000011",
+              "1"
+            ]
+          ]
+        },
+        "y4": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000100",
+              "1"
+            ]
+          ]
+        },
+        "y5": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000101",
+              "1"
+            ]
+          ]
+        },
+        "y6": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000110",
+              "1"
+            ]
+          ]
+        },
+        "y7": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000111",
+              "1"
+            ]
+          ]
+        },
+        "y8": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "001000",
+              "1"
+            ]
+          ]
+        },
+        "y9": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "001001",
+              "1"
+            ]
+          ]
+        },
+        "y0": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000000",
+              "1"
+            ]
+          ]
+        }
+      },
+      "ff": {
+        "q1": {
+          "d": "y1",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q2": {
+          "d": "y2",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q3": {
+          "d": "y3",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q4": {
+          "d": "y4",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q5": {
+          "d": "y5",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q6": {
+          "d": "y6",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q7": {
+          "d": "y7",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q8": {
+          "d": "y8",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q9": {
+          "d": "y9",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q0": {
+          "d": "y0",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        }
+      },
+      "far": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8"
+      ],
+      "sinks": {
+        "q7": [
+          "out:q7"
+        ],
+        "q1": [
+          "out:q1"
+        ],
+        "q4": [
+          "out:q4"
+        ],
+        "q3": [
+          "out:q3"
+        ],
+        "q2": [
+          "out:q2"
+        ],
+        "q0": [
+          "out:q0"
+        ],
+        "q6": [
+          "out:q6"
+        ],
+        "q5": [
+          "out:q5"
+        ],
+        "q8": [
+          "out:q8"
+        ],
+        "q9": [
+          "out:q9"
+        ]
+      },
+      "ends": {
+        "q0": [
+          11608
+        ],
+        "q7": [
+          18141
+        ],
+        "q1": [
+          16247
+        ],
+        "q6": [
+          11653
+        ],
+        "q4": [
+          17161
+        ],
+        "q5": [
+          10541
+        ],
+        "q8": [
+          20329
+        ],
+        "q9": [
+          5098
+        ],
+        "q3": [
+          10406
+        ],
+        "q2": [
+          14398
+        ]
+      },
+      "ideal": []
+    },
+    "witness": {
+      "modes": {
+        "": "default",
+        "/fle[0]": "n1_lut6",
+        "/fle[0]/ble6[0]": "default",
+        "/fle[0]/ble6[0]/lut6[0]": "lut6",
+        "/fle[1]": "n1_lut6",
+        "/fle[1]/ble6[0]": "default",
+        "/fle[1]/ble6[0]/lut6[0]": "lut6",
+        "/fle[2]": "n1_lut6",
+        "/fle[2]/ble6[0]": "default",
+        "/fle[2]/ble6[0]/lut6[0]": "lut6",
+        "/fle[3]": "n1_lut6",
+        "/fle[3]/ble6[0]": "default",
+        "/fle[3]/ble6[0]/lut6[0]": "lut6",
+        "/fle[4]": "n1_lut6",
+        "/fle[4]/ble6[0]": "default",
+        "/fle[4]/ble6[0]/lut6[0]": "lut6",
+        "/fle[5]": "n1_lut6",
+        "/fle[5]/ble6[0]": "default",
+        "/fle[5]/ble6[0]/lut6[0]": "lut6",
+        "/fle[6]": "n1_lut6",
+        "/fle[6]/ble6[0]": "default",
+        "/fle[6]/ble6[0]/lut6[0]": "lut6",
+        "/fle[7]": "n1_lut6",
+        "/fle[7]/ble6[0]": "default",
+        "/fle[7]/ble6[0]/lut6[0]": "lut6",
+        "/fle[8]": "n1_lut6",
+        "/fle[8]/ble6[0]": "default",
+        "/fle[8]/ble6[0]/lut6[0]": "lut6",
+        "/fle[9]": "n1_lut6",
+        "/fle[9]/ble6[0]": "default",
+        "/fle[9]/ble6[0]/lut6[0]": "lut6"
+      },
+      "atoms": {
+        "y1": [
+          "/fle[0]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            1,
+            5,
+            3,
+            0,
+            4
+          ]
+        ],
+        "y2": [
+          "/fle[1]/ble6[0]/lut6[0]/lut[0]",
+          [
+            1,
+            2,
+            5,
+            3,
+            4,
+            0
+          ]
+        ],
+        "y3": [
+          "/fle[2]/ble6[0]/lut6[0]/lut[0]",
+          [
+            4,
+            2,
+            0,
+            5,
+            3,
+            1
+          ]
+        ],
+        "y4": [
+          "/fle[3]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            5
+          ]
+        ],
+        "y5": [
+          "/fle[4]/ble6[0]/lut6[0]/lut[0]",
+          [
+            5,
+            2,
+            4,
+            3,
+            0,
+            1
+          ]
+        ],
+        "y6": [
+          "/fle[5]/ble6[0]/lut6[0]/lut[0]",
+          [
+            0,
+            5,
+            2,
+            4,
+            3,
+            1
+          ]
+        ],
+        "y7": [
+          "/fle[6]/ble6[0]/lut6[0]/lut[0]",
+          [
+            3,
+            5,
+            0,
+            2,
+            1,
+            4
+          ]
+        ],
+        "y8": [
+          "/fle[7]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            3,
+            1,
+            5,
+            0,
+            4
+          ]
+        ],
+        "y9": [
+          "/fle[8]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            1,
+            5,
+            0,
+            4,
+            3
+          ]
+        ],
+        "y0": [
+          "/fle[9]/ble6[0]/lut6[0]/lut[0]",
+          [
+            0,
+            4,
+            3,
+            1,
+            2,
+            5
+          ]
+        ]
+      },
+      "arcs": {
+        ":O[0]": [
+          "/fle[0]:out[0]",
+          "clbouts1"
+        ],
+        ":O[1]": [
+          "/fle[1]:out[0]",
+          "clbouts1"
+        ],
+        ":O[2]": [
+          "/fle[2]:out[0]",
+          "clbouts1"
+        ],
+        ":O[3]": [
+          "/fle[3]:out[0]",
+          "clbouts1"
+        ],
+        ":O[4]": [
+          "/fle[4]:out[0]",
+          "clbouts1"
+        ],
+        ":O[5]": [
+          "/fle[5]:out[0]",
+          "clbouts1"
+        ],
+        ":O[6]": [
+          "/fle[6]:out[0]",
+          "clbouts1"
+        ],
+        ":O[7]": [
+          "/fle[7]:out[0]",
+          "clbouts1"
+        ],
+        ":O[8]": [
+          "/fle[8]:out[0]",
+          "clbouts1"
+        ],
+        ":O[9]": [
+          "/fle[9]:out[0]",
+          "clbouts1"
+        ],
+        "/fle[0]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[0]:in[1]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[0]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[0]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[0]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[0]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[0]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[0]:out[0]": [
+          "/fle[0]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[0]/ble6[0]:in[0]": [
+          "/fle[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[1]": [
+          "/fle[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[2]": [
+          "/fle[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[3]": [
+          "/fle[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[4]": [
+          "/fle[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[5]": [
+          "/fle[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:clk[0]": [
+          "/fle[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[0]/ble6[0]:out[0]": [
+          "/fle[0]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[0]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[0]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[0]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[0]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[0]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[0]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[0]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/ff[0]:D[0]": [
+          "/fle[0]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[0]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[0]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[1]:in[0]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[1]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[1]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[1]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[1]:in[4]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[1]:in[5]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[1]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[1]:out[0]": [
+          "/fle[1]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[1]/ble6[0]:in[0]": [
+          "/fle[1]:in[0]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[1]": [
+          "/fle[1]:in[1]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[2]": [
+          "/fle[1]:in[2]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[3]": [
+          "/fle[1]:in[3]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[4]": [
+          "/fle[1]:in[4]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[5]": [
+          "/fle[1]:in[5]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:clk[0]": [
+          "/fle[1]:clk[0]",
+          "direct3"
+        ],
+        "/fle[1]/ble6[0]:out[0]": [
+          "/fle[1]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[1]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[1]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[1]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[1]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[1]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[1]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[1]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/ff[0]:D[0]": [
+          "/fle[1]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[1]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[1]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[2]:in[0]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[2]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[2]:in[2]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[2]:in[3]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[2]:in[4]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[2]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[2]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[2]:out[0]": [
+          "/fle[2]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[2]/ble6[0]:in[0]": [
+          "/fle[2]:in[0]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[1]": [
+          "/fle[2]:in[1]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[2]": [
+          "/fle[2]:in[2]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[3]": [
+          "/fle[2]:in[3]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[4]": [
+          "/fle[2]:in[4]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[5]": [
+          "/fle[2]:in[5]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:clk[0]": [
+          "/fle[2]:clk[0]",
+          "direct3"
+        ],
+        "/fle[2]/ble6[0]:out[0]": [
+          "/fle[2]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[2]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[2]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[2]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[2]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[2]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[2]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[2]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/ff[0]:D[0]": [
+          "/fle[2]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[2]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[2]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[3]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[3]:in[1]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[3]:in[2]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[3]:in[3]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[3]:in[4]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[3]:in[5]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[3]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[3]:out[0]": [
+          "/fle[3]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[3]/ble6[0]:in[0]": [
+          "/fle[3]:in[0]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[1]": [
+          "/fle[3]:in[1]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[2]": [
+          "/fle[3]:in[2]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[3]": [
+          "/fle[3]:in[3]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[4]": [
+          "/fle[3]:in[4]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[5]": [
+          "/fle[3]:in[5]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:clk[0]": [
+          "/fle[3]:clk[0]",
+          "direct3"
+        ],
+        "/fle[3]/ble6[0]:out[0]": [
+          "/fle[3]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[3]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[3]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[3]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[3]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[3]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[3]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[3]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/ff[0]:D[0]": [
+          "/fle[3]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[3]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[3]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[4]:in[0]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[4]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[4]:in[2]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[4]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[4]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[4]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[4]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[4]:out[0]": [
+          "/fle[4]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[4]/ble6[0]:in[0]": [
+          "/fle[4]:in[0]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[1]": [
+          "/fle[4]:in[1]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[2]": [
+          "/fle[4]:in[2]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[3]": [
+          "/fle[4]:in[3]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[4]": [
+          "/fle[4]:in[4]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[5]": [
+          "/fle[4]:in[5]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:clk[0]": [
+          "/fle[4]:clk[0]",
+          "direct3"
+        ],
+        "/fle[4]/ble6[0]:out[0]": [
+          "/fle[4]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[4]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[4]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[4]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[4]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[4]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[4]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[4]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/ff[0]:D[0]": [
+          "/fle[4]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[4]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[4]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[5]:in[0]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[5]:in[1]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[5]:in[2]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[5]:in[3]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[5]:in[4]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[5]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[5]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[5]:out[0]": [
+          "/fle[5]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[5]/ble6[0]:in[0]": [
+          "/fle[5]:in[0]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[1]": [
+          "/fle[5]:in[1]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[2]": [
+          "/fle[5]:in[2]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[3]": [
+          "/fle[5]:in[3]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[4]": [
+          "/fle[5]:in[4]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[5]": [
+          "/fle[5]:in[5]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:clk[0]": [
+          "/fle[5]:clk[0]",
+          "direct3"
+        ],
+        "/fle[5]/ble6[0]:out[0]": [
+          "/fle[5]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[5]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[5]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[5]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[5]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[5]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[5]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[5]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/ff[0]:D[0]": [
+          "/fle[5]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[5]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[5]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[6]:in[0]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[6]:in[1]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[6]:in[2]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[6]:in[3]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[6]:in[4]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[6]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[6]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[6]:out[0]": [
+          "/fle[6]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[6]/ble6[0]:in[0]": [
+          "/fle[6]:in[0]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[1]": [
+          "/fle[6]:in[1]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[2]": [
+          "/fle[6]:in[2]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[3]": [
+          "/fle[6]:in[3]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[4]": [
+          "/fle[6]:in[4]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[5]": [
+          "/fle[6]:in[5]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:clk[0]": [
+          "/fle[6]:clk[0]",
+          "direct3"
+        ],
+        "/fle[6]/ble6[0]:out[0]": [
+          "/fle[6]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[6]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[6]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[6]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[6]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[6]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[6]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[6]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/ff[0]:D[0]": [
+          "/fle[6]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[6]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[6]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[7]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[7]:in[1]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[7]:in[2]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[7]:in[3]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[7]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[7]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[7]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[7]:out[0]": [
+          "/fle[7]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[7]/ble6[0]:in[0]": [
+          "/fle[7]:in[0]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[1]": [
+          "/fle[7]:in[1]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[2]": [
+          "/fle[7]:in[2]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[3]": [
+          "/fle[7]:in[3]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[4]": [
+          "/fle[7]:in[4]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[5]": [
+          "/fle[7]:in[5]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:clk[0]": [
+          "/fle[7]:clk[0]",
+          "direct3"
+        ],
+        "/fle[7]/ble6[0]:out[0]": [
+          "/fle[7]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[7]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[7]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[7]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[7]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[7]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[7]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[7]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/ff[0]:D[0]": [
+          "/fle[7]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[7]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[7]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[8]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[8]:in[1]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[8]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[8]:in[3]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[8]:in[4]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[8]:in[5]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[8]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[8]:out[0]": [
+          "/fle[8]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[8]/ble6[0]:in[0]": [
+          "/fle[8]:in[0]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[1]": [
+          "/fle[8]:in[1]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[2]": [
+          "/fle[8]:in[2]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[3]": [
+          "/fle[8]:in[3]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[4]": [
+          "/fle[8]:in[4]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[5]": [
+          "/fle[8]:in[5]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:clk[0]": [
+          "/fle[8]:clk[0]",
+          "direct3"
+        ],
+        "/fle[8]/ble6[0]:out[0]": [
+          "/fle[8]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[8]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[8]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[8]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[8]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[8]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[8]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[8]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/ff[0]:D[0]": [
+          "/fle[8]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[8]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[8]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[9]:in[0]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[9]:in[1]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[9]:in[2]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[9]:in[3]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[9]:in[4]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[9]:in[5]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[9]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[9]:out[0]": [
+          "/fle[9]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[9]/ble6[0]:in[0]": [
+          "/fle[9]:in[0]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[1]": [
+          "/fle[9]:in[1]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[2]": [
+          "/fle[9]:in[2]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[3]": [
+          "/fle[9]:in[3]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[4]": [
+          "/fle[9]:in[4]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[5]": [
+          "/fle[9]:in[5]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:clk[0]": [
+          "/fle[9]:clk[0]",
+          "direct3"
+        ],
+        "/fle[9]/ble6[0]:out[0]": [
+          "/fle[9]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[9]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[9]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[9]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[9]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[9]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[9]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[9]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/ff[0]:D[0]": [
+          "/fle[9]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[9]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[9]/ble6[0]:clk[0]",
+          "direct3"
+        ]
+      },
+      "banks": {
+        ":I[0]": "x1",
+        ":I[1]": "x3",
+        ":I[2]": "x5",
+        ":I[3]": "x0",
+        ":I[4]": "x2",
+        ":I[5]": "x4",
+        ":clk[0]": "clk"
+      },
+      "opins": {
+        ":O[0]": "q1",
+        ":O[1]": "q2",
+        ":O[2]": "q3",
+        ":O[3]": "q4",
+        ":O[4]": "q5",
+        ":O[5]": "q6",
+        ":O[6]": "q7",
+        ":O[7]": "q8",
+        ":O[8]": "q9",
+        ":O[9]": "q0"
+      },
+      "ff": {
+        "q1": [
+          "/fle[0]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q2": [
+          "/fle[1]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q3": [
+          "/fle[2]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q4": [
+          "/fle[3]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q5": [
+          "/fle[4]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q6": [
+          "/fle[5]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q7": [
+          "/fle[6]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q8": [
+          "/fle[7]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q9": [
+          "/fle[8]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q0": [
+          "/fle[9]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ]
+      },
+      "init": {
+        "y1": "0x10",
+        "y2": "0x10000",
+        "y3": "0x200",
+        "y4": "0x4",
+        "y5": "0x200",
+        "y6": "0x1000000",
+        "y7": "0x800000000",
+        "y8": "0x2",
+        "y9": "0x20",
+        "y0": "0x1"
+      }
+    },
+    "wide": 10,
+    "remote": [
+      "q0",
+      "q1",
+      "q2",
+      "q3",
+      "q4",
+      "q5",
+      "q6",
+      "q7",
+      "q8"
+    ],
+    "wide_accessible": 6,
+    "direct": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 6,
+        "OPIN->CHANX": 3
+      },
+      "cpd_ns": 1.01661,
+      "wirelength": 183.0,
+      "peak_utilization": 0.025
+    },
+    "sparse": {},
+    "sink": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "CHANX->IPIN": 3,
+        "OPIN->CHANY": 2,
+        "OPIN->CHANX": 3,
+        "CHANY->IPIN": 1
+      },
+      "cpd_ns": 1.01661,
+      "wirelength": 183.0,
+      "peak_utilization": 0.035
+    },
+    "sb": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 4,
+        "OPIN->CHANX": 2,
+        "CHANX->CHANY": 3,
+        "CHANY->CHANX": 2
+      },
+      "cpd_ns": 1.02871,
+      "wirelength": 190.0,
+      "peak_utilization": 0.025
+    }
+  },
+  "7": {
+    "instance": {
+      "name": "y0",
+      "xyz": [
+        5,
+        5,
+        0
+      ],
+      "atoms": {
+        "y1": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000001",
+              "1"
+            ]
+          ]
+        },
+        "y2": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000010",
+              "1"
+            ]
+          ]
+        },
+        "y3": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000011",
+              "1"
+            ]
+          ]
+        },
+        "y4": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000100",
+              "1"
+            ]
+          ]
+        },
+        "y5": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000101",
+              "1"
+            ]
+          ]
+        },
+        "y6": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000110",
+              "1"
+            ]
+          ]
+        },
+        "y7": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000111",
+              "1"
+            ]
+          ]
+        },
+        "y8": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "001000",
+              "1"
+            ]
+          ]
+        },
+        "y9": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "001001",
+              "1"
+            ]
+          ]
+        },
+        "y0": {
+          "inputs": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "cover": [
+            [
+              "000000",
+              "1"
+            ]
+          ]
+        }
+      },
+      "ff": {
+        "q1": {
+          "d": "y1",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q2": {
+          "d": "y2",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q3": {
+          "d": "y3",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q4": {
+          "d": "y4",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q5": {
+          "d": "y5",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q6": {
+          "d": "y6",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q7": {
+          "d": "y7",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q8": {
+          "d": "y8",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q9": {
+          "d": "y9",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        },
+        "q0": {
+          "d": "y0",
+          "clock": "clk",
+          "edge": "re",
+          "init": "0"
+        }
+      },
+      "far": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8"
+      ],
+      "sinks": {
+        "q7": [
+          "out:q7"
+        ],
+        "q1": [
+          "out:q1"
+        ],
+        "q4": [
+          "out:q4"
+        ],
+        "q3": [
+          "out:q3"
+        ],
+        "q2": [
+          "out:q2"
+        ],
+        "q0": [
+          "out:q0"
+        ],
+        "q6": [
+          "out:q6"
+        ],
+        "q5": [
+          "out:q5"
+        ],
+        "q8": [
+          "out:q8"
+        ],
+        "q9": [
+          "out:q9"
+        ]
+      },
+      "ends": {
+        "q0": [
+          15375
+        ],
+        "q7": [
+          19945
+        ],
+        "q1": [
+          10451
+        ],
+        "q6": [
+          11617
+        ],
+        "q4": [
+          12594
+        ],
+        "q5": [
+          18084
+        ],
+        "q8": [
+          14431
+        ],
+        "q9": [
+          6060
+        ],
+        "q3": [
+          18144
+        ],
+        "q2": [
+          14386
+        ]
+      },
+      "ideal": []
+    },
+    "witness": {
+      "modes": {
+        "": "default",
+        "/fle[0]": "n1_lut6",
+        "/fle[0]/ble6[0]": "default",
+        "/fle[0]/ble6[0]/lut6[0]": "lut6",
+        "/fle[1]": "n1_lut6",
+        "/fle[1]/ble6[0]": "default",
+        "/fle[1]/ble6[0]/lut6[0]": "lut6",
+        "/fle[2]": "n1_lut6",
+        "/fle[2]/ble6[0]": "default",
+        "/fle[2]/ble6[0]/lut6[0]": "lut6",
+        "/fle[3]": "n1_lut6",
+        "/fle[3]/ble6[0]": "default",
+        "/fle[3]/ble6[0]/lut6[0]": "lut6",
+        "/fle[4]": "n1_lut6",
+        "/fle[4]/ble6[0]": "default",
+        "/fle[4]/ble6[0]/lut6[0]": "lut6",
+        "/fle[5]": "n1_lut6",
+        "/fle[5]/ble6[0]": "default",
+        "/fle[5]/ble6[0]/lut6[0]": "lut6",
+        "/fle[6]": "n1_lut6",
+        "/fle[6]/ble6[0]": "default",
+        "/fle[6]/ble6[0]/lut6[0]": "lut6",
+        "/fle[7]": "n1_lut6",
+        "/fle[7]/ble6[0]": "default",
+        "/fle[7]/ble6[0]/lut6[0]": "lut6",
+        "/fle[8]": "n1_lut6",
+        "/fle[8]/ble6[0]": "default",
+        "/fle[8]/ble6[0]/lut6[0]": "lut6",
+        "/fle[9]": "n1_lut6",
+        "/fle[9]/ble6[0]": "default",
+        "/fle[9]/ble6[0]/lut6[0]": "lut6"
+      },
+      "atoms": {
+        "y1": [
+          "/fle[0]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            1,
+            5,
+            3,
+            0,
+            4
+          ]
+        ],
+        "y2": [
+          "/fle[1]/ble6[0]/lut6[0]/lut[0]",
+          [
+            1,
+            2,
+            5,
+            3,
+            4,
+            0
+          ]
+        ],
+        "y3": [
+          "/fle[2]/ble6[0]/lut6[0]/lut[0]",
+          [
+            4,
+            2,
+            0,
+            5,
+            3,
+            1
+          ]
+        ],
+        "y4": [
+          "/fle[3]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            5
+          ]
+        ],
+        "y5": [
+          "/fle[4]/ble6[0]/lut6[0]/lut[0]",
+          [
+            5,
+            2,
+            4,
+            3,
+            0,
+            1
+          ]
+        ],
+        "y6": [
+          "/fle[5]/ble6[0]/lut6[0]/lut[0]",
+          [
+            0,
+            5,
+            2,
+            4,
+            3,
+            1
+          ]
+        ],
+        "y7": [
+          "/fle[6]/ble6[0]/lut6[0]/lut[0]",
+          [
+            3,
+            5,
+            0,
+            2,
+            1,
+            4
+          ]
+        ],
+        "y8": [
+          "/fle[7]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            3,
+            1,
+            5,
+            0,
+            4
+          ]
+        ],
+        "y9": [
+          "/fle[8]/ble6[0]/lut6[0]/lut[0]",
+          [
+            2,
+            1,
+            5,
+            0,
+            4,
+            3
+          ]
+        ],
+        "y0": [
+          "/fle[9]/ble6[0]/lut6[0]/lut[0]",
+          [
+            0,
+            4,
+            3,
+            1,
+            2,
+            5
+          ]
+        ]
+      },
+      "arcs": {
+        ":O[0]": [
+          "/fle[0]:out[0]",
+          "clbouts1"
+        ],
+        ":O[1]": [
+          "/fle[1]:out[0]",
+          "clbouts1"
+        ],
+        ":O[2]": [
+          "/fle[2]:out[0]",
+          "clbouts1"
+        ],
+        ":O[3]": [
+          "/fle[3]:out[0]",
+          "clbouts1"
+        ],
+        ":O[4]": [
+          "/fle[4]:out[0]",
+          "clbouts1"
+        ],
+        ":O[5]": [
+          "/fle[5]:out[0]",
+          "clbouts1"
+        ],
+        ":O[6]": [
+          "/fle[6]:out[0]",
+          "clbouts1"
+        ],
+        ":O[7]": [
+          "/fle[7]:out[0]",
+          "clbouts1"
+        ],
+        ":O[8]": [
+          "/fle[8]:out[0]",
+          "clbouts1"
+        ],
+        ":O[9]": [
+          "/fle[9]:out[0]",
+          "clbouts1"
+        ],
+        "/fle[0]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[0]:in[1]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[0]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[0]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[0]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[0]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[0]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[0]:out[0]": [
+          "/fle[0]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[0]/ble6[0]:in[0]": [
+          "/fle[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[1]": [
+          "/fle[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[2]": [
+          "/fle[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[3]": [
+          "/fle[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[4]": [
+          "/fle[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:in[5]": [
+          "/fle[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]:clk[0]": [
+          "/fle[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[0]/ble6[0]:out[0]": [
+          "/fle[0]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[0]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[0]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[0]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[0]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[0]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[0]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[0]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[0]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[0]/ble6[0]/ff[0]:D[0]": [
+          "/fle[0]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[0]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[0]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[1]:in[0]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[1]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[1]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[1]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[1]:in[4]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[1]:in[5]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[1]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[1]:out[0]": [
+          "/fle[1]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[1]/ble6[0]:in[0]": [
+          "/fle[1]:in[0]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[1]": [
+          "/fle[1]:in[1]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[2]": [
+          "/fle[1]:in[2]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[3]": [
+          "/fle[1]:in[3]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[4]": [
+          "/fle[1]:in[4]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:in[5]": [
+          "/fle[1]:in[5]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]:clk[0]": [
+          "/fle[1]:clk[0]",
+          "direct3"
+        ],
+        "/fle[1]/ble6[0]:out[0]": [
+          "/fle[1]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[1]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[1]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[1]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[1]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[1]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[1]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[1]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[1]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[1]/ble6[0]/ff[0]:D[0]": [
+          "/fle[1]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[1]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[1]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[2]:in[0]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[2]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[2]:in[2]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[2]:in[3]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[2]:in[4]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[2]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[2]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[2]:out[0]": [
+          "/fle[2]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[2]/ble6[0]:in[0]": [
+          "/fle[2]:in[0]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[1]": [
+          "/fle[2]:in[1]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[2]": [
+          "/fle[2]:in[2]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[3]": [
+          "/fle[2]:in[3]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[4]": [
+          "/fle[2]:in[4]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:in[5]": [
+          "/fle[2]:in[5]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]:clk[0]": [
+          "/fle[2]:clk[0]",
+          "direct3"
+        ],
+        "/fle[2]/ble6[0]:out[0]": [
+          "/fle[2]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[2]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[2]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[2]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[2]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[2]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[2]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[2]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[2]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[2]/ble6[0]/ff[0]:D[0]": [
+          "/fle[2]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[2]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[2]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[3]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[3]:in[1]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[3]:in[2]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[3]:in[3]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[3]:in[4]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[3]:in[5]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[3]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[3]:out[0]": [
+          "/fle[3]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[3]/ble6[0]:in[0]": [
+          "/fle[3]:in[0]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[1]": [
+          "/fle[3]:in[1]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[2]": [
+          "/fle[3]:in[2]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[3]": [
+          "/fle[3]:in[3]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[4]": [
+          "/fle[3]:in[4]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:in[5]": [
+          "/fle[3]:in[5]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]:clk[0]": [
+          "/fle[3]:clk[0]",
+          "direct3"
+        ],
+        "/fle[3]/ble6[0]:out[0]": [
+          "/fle[3]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[3]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[3]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[3]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[3]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[3]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[3]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[3]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[3]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[3]/ble6[0]/ff[0]:D[0]": [
+          "/fle[3]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[3]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[3]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[4]:in[0]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[4]:in[1]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[4]:in[2]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[4]:in[3]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[4]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[4]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[4]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[4]:out[0]": [
+          "/fle[4]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[4]/ble6[0]:in[0]": [
+          "/fle[4]:in[0]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[1]": [
+          "/fle[4]:in[1]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[2]": [
+          "/fle[4]:in[2]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[3]": [
+          "/fle[4]:in[3]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[4]": [
+          "/fle[4]:in[4]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:in[5]": [
+          "/fle[4]:in[5]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]:clk[0]": [
+          "/fle[4]:clk[0]",
+          "direct3"
+        ],
+        "/fle[4]/ble6[0]:out[0]": [
+          "/fle[4]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[4]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[4]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[4]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[4]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[4]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[4]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[4]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[4]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[4]/ble6[0]/ff[0]:D[0]": [
+          "/fle[4]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[4]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[4]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[5]:in[0]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[5]:in[1]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[5]:in[2]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[5]:in[3]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[5]:in[4]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[5]:in[5]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[5]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[5]:out[0]": [
+          "/fle[5]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[5]/ble6[0]:in[0]": [
+          "/fle[5]:in[0]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[1]": [
+          "/fle[5]:in[1]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[2]": [
+          "/fle[5]:in[2]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[3]": [
+          "/fle[5]:in[3]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[4]": [
+          "/fle[5]:in[4]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:in[5]": [
+          "/fle[5]:in[5]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]:clk[0]": [
+          "/fle[5]:clk[0]",
+          "direct3"
+        ],
+        "/fle[5]/ble6[0]:out[0]": [
+          "/fle[5]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[5]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[5]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[5]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[5]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[5]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[5]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[5]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[5]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[5]/ble6[0]/ff[0]:D[0]": [
+          "/fle[5]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[5]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[5]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[6]:in[0]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[6]:in[1]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[6]:in[2]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[6]:in[3]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[6]:in[4]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[6]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[6]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[6]:out[0]": [
+          "/fle[6]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[6]/ble6[0]:in[0]": [
+          "/fle[6]:in[0]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[1]": [
+          "/fle[6]:in[1]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[2]": [
+          "/fle[6]:in[2]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[3]": [
+          "/fle[6]:in[3]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[4]": [
+          "/fle[6]:in[4]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:in[5]": [
+          "/fle[6]:in[5]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]:clk[0]": [
+          "/fle[6]:clk[0]",
+          "direct3"
+        ],
+        "/fle[6]/ble6[0]:out[0]": [
+          "/fle[6]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[6]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[6]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[6]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[6]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[6]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[6]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[6]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[6]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[6]/ble6[0]/ff[0]:D[0]": [
+          "/fle[6]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[6]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[6]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[7]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[7]:in[1]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[7]:in[2]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[7]:in[3]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[7]:in[4]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[7]:in[5]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[7]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[7]:out[0]": [
+          "/fle[7]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[7]/ble6[0]:in[0]": [
+          "/fle[7]:in[0]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[1]": [
+          "/fle[7]:in[1]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[2]": [
+          "/fle[7]:in[2]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[3]": [
+          "/fle[7]:in[3]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[4]": [
+          "/fle[7]:in[4]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:in[5]": [
+          "/fle[7]:in[5]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]:clk[0]": [
+          "/fle[7]:clk[0]",
+          "direct3"
+        ],
+        "/fle[7]/ble6[0]:out[0]": [
+          "/fle[7]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[7]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[7]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[7]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[7]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[7]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[7]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[7]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[7]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[7]/ble6[0]/ff[0]:D[0]": [
+          "/fle[7]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[7]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[7]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[8]:in[0]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[8]:in[1]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[8]:in[2]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[8]:in[3]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[8]:in[4]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[8]:in[5]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[8]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[8]:out[0]": [
+          "/fle[8]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[8]/ble6[0]:in[0]": [
+          "/fle[8]:in[0]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[1]": [
+          "/fle[8]:in[1]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[2]": [
+          "/fle[8]:in[2]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[3]": [
+          "/fle[8]:in[3]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[4]": [
+          "/fle[8]:in[4]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:in[5]": [
+          "/fle[8]:in[5]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]:clk[0]": [
+          "/fle[8]:clk[0]",
+          "direct3"
+        ],
+        "/fle[8]/ble6[0]:out[0]": [
+          "/fle[8]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[8]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[8]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[8]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[8]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[8]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[8]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[8]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[8]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[8]/ble6[0]/ff[0]:D[0]": [
+          "/fle[8]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[8]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[8]/ble6[0]:clk[0]",
+          "direct3"
+        ],
+        "/fle[9]:in[0]": [
+          ":I[3]",
+          "crossbar"
+        ],
+        "/fle[9]:in[1]": [
+          ":I[5]",
+          "crossbar"
+        ],
+        "/fle[9]:in[2]": [
+          ":I[1]",
+          "crossbar"
+        ],
+        "/fle[9]:in[3]": [
+          ":I[0]",
+          "crossbar"
+        ],
+        "/fle[9]:in[4]": [
+          ":I[4]",
+          "crossbar"
+        ],
+        "/fle[9]:in[5]": [
+          ":I[2]",
+          "crossbar"
+        ],
+        "/fle[9]:clk[0]": [
+          ":clk[0]",
+          "clks"
+        ],
+        "/fle[9]:out[0]": [
+          "/fle[9]/ble6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[9]/ble6[0]:in[0]": [
+          "/fle[9]:in[0]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[1]": [
+          "/fle[9]:in[1]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[2]": [
+          "/fle[9]:in[2]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[3]": [
+          "/fle[9]:in[3]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[4]": [
+          "/fle[9]:in[4]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:in[5]": [
+          "/fle[9]:in[5]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]:clk[0]": [
+          "/fle[9]:clk[0]",
+          "direct3"
+        ],
+        "/fle[9]/ble6[0]:out[0]": [
+          "/fle[9]/ble6[0]/ff[0]:Q[0]",
+          "mux1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[0]": [
+          "/fle[9]/ble6[0]:in[0]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[1]": [
+          "/fle[9]/ble6[0]:in[1]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[2]": [
+          "/fle[9]/ble6[0]:in[2]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[3]": [
+          "/fle[9]/ble6[0]:in[3]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[4]": [
+          "/fle[9]/ble6[0]:in[4]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:in[5]": [
+          "/fle[9]/ble6[0]:in[5]",
+          "direct1"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]:out[0]": [
+          "/fle[9]/ble6[0]/lut6[0]/lut[0]:out[0]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[0]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[0]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[1]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[1]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[2]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[2]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[3]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[3]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[4]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[4]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/lut6[0]/lut[0]:in[5]": [
+          "/fle[9]/ble6[0]/lut6[0]:in[5]",
+          "direct:lut6"
+        ],
+        "/fle[9]/ble6[0]/ff[0]:D[0]": [
+          "/fle[9]/ble6[0]/lut6[0]:out[0]",
+          "direct2"
+        ],
+        "/fle[9]/ble6[0]/ff[0]:clk[0]": [
+          "/fle[9]/ble6[0]:clk[0]",
+          "direct3"
+        ]
+      },
+      "banks": {
+        ":I[0]": "x1",
+        ":I[1]": "x3",
+        ":I[2]": "x5",
+        ":I[3]": "x0",
+        ":I[4]": "x2",
+        ":I[5]": "x4",
+        ":clk[0]": "clk"
+      },
+      "opins": {
+        ":O[0]": "q1",
+        ":O[1]": "q2",
+        ":O[2]": "q3",
+        ":O[3]": "q4",
+        ":O[4]": "q5",
+        ":O[5]": "q6",
+        ":O[6]": "q7",
+        ":O[7]": "q8",
+        ":O[8]": "q9",
+        ":O[9]": "q0"
+      },
+      "ff": {
+        "q1": [
+          "/fle[0]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q2": [
+          "/fle[1]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q3": [
+          "/fle[2]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q4": [
+          "/fle[3]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q5": [
+          "/fle[4]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q6": [
+          "/fle[5]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q7": [
+          "/fle[6]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q8": [
+          "/fle[7]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q9": [
+          "/fle[8]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ],
+        "q0": [
+          "/fle[9]/ble6[0]/ff[0]",
+          "re",
+          "0"
+        ]
+      },
+      "init": {
+        "y1": "0x10",
+        "y2": "0x10000",
+        "y3": "0x200",
+        "y4": "0x4",
+        "y5": "0x200",
+        "y6": "0x1000000",
+        "y7": "0x800000000",
+        "y8": "0x2",
+        "y9": "0x20",
+        "y0": "0x1"
+      }
+    },
+    "wide": 10,
+    "remote": [
+      "q0",
+      "q1",
+      "q2",
+      "q3",
+      "q4",
+      "q5",
+      "q6",
+      "q7",
+      "q8"
+    ],
+    "wide_accessible": 6,
+    "direct": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 6,
+        "OPIN->CHANX": 3
+      },
+      "cpd_ns": 0.98796,
+      "wirelength": 172.0,
+      "peak_utilization": 0.035
+    },
+    "sparse": {},
+    "sink": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "CHANY->IPIN": 1,
+        "OPIN->CHANY": 3,
+        "OPIN->CHANX": 2,
+        "CHANX->IPIN": 3
+      },
+      "cpd_ns": 1.01616,
+      "wirelength": 180.0,
+      "peak_utilization": 0.03
+    },
+    "sb": {
+      "inputs": 6,
+      "outputs": 10,
+      "crossing": {
+        "OPIN->CHANY": 4,
+        "OPIN->CHANX": 2,
+        "CHANY->CHANX": 3,
+        "CHANX->CHANY": 2
+      },
+      "cpd_ns": 1.01616,
+      "wirelength": 183.0,
+      "peak_utilization": 0.025
+    }
+  }
+}

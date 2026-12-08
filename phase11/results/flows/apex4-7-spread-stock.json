@@ -1,0 +1,15 @@
+{
+  "circuit": "apex4",
+  "seed": 7,
+  "arm": "spread",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.2278030589222908,
+  "original_full_flow_seconds": 2.298145789653063,
+  "decision": "route_failed",
+  "native_seconds": 4.4425155855715275,
+  "rss_kib": 124364,
+  "pins": {}
+}

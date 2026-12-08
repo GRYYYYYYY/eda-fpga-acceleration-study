@@ -1,0 +1,21 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 20,
+  "rejections": [
+    [
+      "n_n2603",
+      "certified cut"
+    ],
+    [
+      "n_n3549",
+      "certified cut"
+    ]
+  ],
+  "offline_recorded_seconds": 0.12447179481387138,
+  "prepare_seconds": 0.3199615105986595,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "reject"
+}

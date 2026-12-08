@@ -1,0 +1,25 @@
+{
+  "circuit": "apex4",
+  "seed": 7,
+  "arm": "spread",
+  "method": "exact",
+  "repaired": 50,
+  "rejections": [],
+  "offline_recorded_seconds": 1.436627883464098,
+  "prepare_seconds": 0.7055729404091835,
+  "original_full_flow_seconds": 2.298145789653063,
+  "decision": "routed",
+  "native_seconds": 1.034722764045,
+  "rss_kib": 124100,
+  "pins": {
+    "inputs": 2176,
+    "outputs": 593,
+    "crossing": {
+      "OPIN->CHANY": 239,
+      "OPIN->CHANX": 285
+    },
+    "cpd_ns": 4.6168,
+    "wirelength": 9755.0,
+    "peak_utilization": 0.75
+  }
+}

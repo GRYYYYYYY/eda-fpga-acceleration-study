@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/fixtures/tenff.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "1",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-sink.xml"
+  ],
+  "exit": 0,
+  "seconds": 0.7670048028230667,
+  "rss_kib": 105284,
+  "hashes": {
+    "console.log": "26c29724fbf7bb88f2b46c721d3aa1177ba02f94b330c0ee537fd9ddda103b13",
+    "tenff.net": "3c4e87b798e3df279b976855779541ad952e6d3e33e952b14f7521e9ba108f0f",
+    "tenff.place": "bef1ba4352de7536de614ccce9d28744cbdb50c88fd00601e8f2771fe6c0517d",
+    "tenff.route": "e47c88aa527b866b11058d1b28ad9d887f42ebe8647bff4fd38dbea0e85dcc5b",
+    "tenff.net.post_routing": "40d069b8e744c06f81d19cab38c9c4a993dc922ae63641c78f2cc6aac4c74d71"
+  },
+  "routed": true
+}

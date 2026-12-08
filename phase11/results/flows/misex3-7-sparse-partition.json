@@ -1,0 +1,25 @@
+{
+  "circuit": "misex3",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "partition",
+  "repaired": 65,
+  "rejections": [
+    [
+      "[5744]",
+      "UNSAT"
+    ],
+    [
+      "[5594]",
+      "UNSAT"
+    ],
+    [
+      "[44]",
+      "UNSAT"
+    ]
+  ],
+  "offline_recorded_seconds": 1.287744790315628,
+  "prepare_seconds": 0.680267047137022,
+  "original_full_flow_seconds": 1.907112505286932,
+  "decision": "reject"
+}

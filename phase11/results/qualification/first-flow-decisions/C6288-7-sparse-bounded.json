@@ -1,0 +1,21 @@
+{
+  "circuit": "C6288",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 20,
+  "rejections": [
+    [
+      "n_n2603",
+      "defer"
+    ],
+    [
+      "n_n3549",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 0.9454761259257793,
+  "prepare_seconds": 0.31688616797327995,
+  "original_full_flow_seconds": 1.1085046604275703,
+  "decision": "defer"
+}

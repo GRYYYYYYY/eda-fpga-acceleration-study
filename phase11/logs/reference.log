@@ -1,0 +1,12 @@
+cm138a-s1 0
+cm138a-s1 Counter({('D', 'SAT'): 1, ('A', 'UNSAT'): 1, ('B-intact', 'SAT'): 1, ('C', 'SAT'): 1})
+cm138a-s1.json.gz 0 verified sparse cuts
+C1355-s1 0
+C1355-s1 Counter({('D', 'SAT'): 6, ('A', 'UNSAT'): 6, ('B-intact', 'SAT'): 6, ('C', 'SAT'): 6})
+C1355-s1.json.gz 0 verified sparse cuts
+C1355-s7 0
+C1355-s7 Counter({('D', 'SAT'): 6, ('A', 'UNSAT'): 6, ('B-intact', 'SAT'): 6, ('C', 'SAT'): 6})
+C1355-s7.json.gz 0 verified sparse cuts
+cm138a-s7 0
+cm138a-s7 Counter({('D', 'SAT'): 1, ('A', 'SAT'): 1, ('B-intact', 'SAT'): 1, ('C', 'SAT'): 1})
+cm138a-s7.json.gz 0 verified sparse cuts

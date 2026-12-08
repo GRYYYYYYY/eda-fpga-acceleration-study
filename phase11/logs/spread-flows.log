@@ -1,0 +1,63 @@
+frac-ten-1-spread_stock 0 True 0.599
+ten 1 spread stock routed 0
+frac-ten-1-spread_exact 0 True 0.559
+ten 1 spread exact routed 0
+frac-C880-1-spread_stock 1 False 3.486
+C880 1 spread stock route_failed 0
+frac-C880-1-spread_exact 0 True 0.612
+C880 1 spread exact routed 2
+frac-C6288-1-spread_stock 1 False 3.233
+C6288 1 spread stock route_failed 0
+frac-C6288-1-spread_exact 0 True 0.768
+C6288 1 spread exact routed 1
+frac-cm138a-1-spread_stock 0 True 0.554
+cm138a 1 spread stock routed 0
+frac-cm138a-1-spread_exact 0 True 0.561
+cm138a 1 spread exact routed 0
+frac-alu4-1-spread_stock 1 False 4.763
+alu4 1 spread stock route_failed 0
+frac-alu4-1-spread_exact 0 True 0.952
+alu4 1 spread exact routed 32
+frac-apex4-1-spread_stock 1 False 5.474
+apex4 1 spread stock route_failed 0
+frac-apex4-1-spread_exact 0 True 1.028
+apex4 1 spread exact routed 44
+frac-misex3-1-spread_stock 1 False 3.345
+misex3 1 spread stock route_failed 0
+frac-misex3-1-spread_exact 0 True 0.935
+misex3 1 spread exact routed 34
+frac-C1355-1-spread_stock 0 True 0.682
+C1355 1 spread stock routed 0
+frac-C1355-1-spread_exact 0 True 0.589
+C1355 1 spread exact routed 0
+frac-C1355-7-spread_exact 0 True 0.585
+C1355 7 spread exact routed 0
+frac-C1355-7-spread_stock 0 True 0.59
+C1355 7 spread stock routed 0
+frac-misex3-7-spread_exact 0 True 0.978
+misex3 7 spread exact routed 39
+frac-misex3-7-spread_stock 1 False 4.687
+misex3 7 spread stock route_failed 0
+frac-apex4-7-spread_exact 0 True 1.035
+apex4 7 spread exact routed 50
+frac-apex4-7-spread_stock 1 False 4.443
+apex4 7 spread stock route_failed 0
+frac-alu4-7-spread_exact 0 True 0.979
+alu4 7 spread exact routed 34
+frac-alu4-7-spread_stock 1 False 4.381
+alu4 7 spread stock route_failed 0
+frac-cm138a-7-spread_exact 0 True 0.565
+cm138a 7 spread exact routed 0
+frac-cm138a-7-spread_stock 0 True 0.558
+cm138a 7 spread stock routed 0
+C6288 7 spread exact defer 12
+frac-C6288-7-spread_stock 1 False 3.553
+C6288 7 spread stock route_failed 0
+frac-C880-7-spread_exact 0 True 0.621
+C880 7 spread exact routed 1
+frac-C880-7-spread_stock 1 False 2.944
+C880 7 spread stock route_failed 0
+frac-ten-7-spread_exact 0 True 0.572
+ten 7 spread exact routed 0
+frac-ten-7-spread_stock 0 True 0.571
+ten 7 spread stock routed 0

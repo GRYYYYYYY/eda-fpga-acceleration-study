@@ -1,0 +1,37 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/benchmarks/alu4.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "7",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--pack",
+    "--place",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--allow_unrelated_clustering",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-sparse.xml"
+  ],
+  "exit": 1,
+  "seconds": 6.233944803476334,
+  "rss_kib": 86088,
+  "hashes": {
+    "console.log": "a3c9ef6b3ce3b0dcdaaca0af1ab84f578866c5f6b53eebb8137a9cc35683449e",
+    "alu4.net": "00756401026ef92be1d3da92da1815af879e492b0e693fe358b28b3496cf40fc",
+    "alu4.place": "2ca30d9d39e966e000d63e717d1b15258db7a2f8bafe1037020487a9983df1d9",
+    "alu4.route": "785dd6465a8188804a058e4af3de86fcd14f36ed370a4c8743bea401939b8cec"
+  },
+  "routed": false
+}

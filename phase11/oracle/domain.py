@@ -9,6 +9,7 @@ sys.path.insert(0,str(P.parent/'phase10/oracle'))
 from native import read
 from inputs import original,read_blif
 from check import config_bits
+sys.path.remove(str(P.parent/'phase10/oracle'))
 from route_trees import read_trees
 def slot(path):return '/'+path.partition(':')[0].strip('/').split('/')[0]
 def qnum(p):return int(p.split('[')[-1][:-1])
@@ -57,12 +58,16 @@ class Fabric:
                 assert t and len({tuple(p for p,_ in x['inputs']) for x in t})==1
                 assert len({x['q'] for x in t})==len(t)
         self.mask={a:set(e['mask']) for a,e in g['root_access'].items()}
-        other=P/'architectures'/(tag+'-spread.json')
-        if other.exists():self.mask['spread']=set(json.loads(other.read_text())['mask'])
-def cases(tag,c,seed):
-    base=P/'results/native'/f'{tag}-{c}-{seed}-direct'
+        for name in ('spread','profile'):
+            other=P/'architectures'/(tag+'-'+name+'.json')
+            if other.exists():self.mask[name]=set(json.loads(other.read_text())['mask'])
+def cases(tag,c,seed,folder=None,circuit_file=None):
+    base=folder or P/'results/native'/f'{tag}-{c}-{seed}-direct'
     net=ET.fromstring(read(base/(c+'.net.gz')))
-    blif=next(p for p in [P/'benchmarks'/(c+'.blif'),P/'fixtures'/(c+'.blif')] if p.exists())
+    blif=circuit_file or next(p for p in [P/'benchmarks'/tag/(c+'.blif'),P/'benchmarks'/(c+'.blif'),P/'fixtures'/(c+'.blif')] if p.exists())
+    import hashlib
+    for prop,path in [('atom_netlist_id',blif),('architecture_id',P/'architectures'/(tag+'.xml'))]:
+        assert net.get(prop)=='SHA256:'+hashlib.sha256(path.read_bytes()).hexdigest(),prop
     luts,regs,users=read_blif(blif)
     place={v[0]:(int(v[1]),int(v[2]),int(v[4])) for ln in read(base/(c+'.place.gz')).decode().splitlines() if len(v:=ln.split('#')[0].split())==5 and v[-1].isdigit()}
     route=read(base/(c+'.route.gz'))

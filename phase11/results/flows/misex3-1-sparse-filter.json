@@ -1,0 +1,21 @@
+{
+  "circuit": "misex3",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [
+    [
+      "[5343]",
+      "certified cut"
+    ],
+    [
+      "[5371]",
+      "certified cut"
+    ]
+  ],
+  "offline_recorded_seconds": 0.010693412274122238,
+  "prepare_seconds": 0.09837797284126282,
+  "original_full_flow_seconds": 1.8381758779287338,
+  "decision": "reject"
+}

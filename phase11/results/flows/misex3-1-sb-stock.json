@@ -1,0 +1,27 @@
+{
+  "circuit": "misex3",
+  "seed": 1,
+  "arm": "sb",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.15538828819990158,
+  "original_full_flow_seconds": 1.8381758779287338,
+  "decision": "routed",
+  "native_seconds": 1.0624171234667301,
+  "rss_kib": 125208,
+  "pins": {
+    "inputs": 2172,
+    "outputs": 609,
+    "crossing": {
+      "CHANX->CHANY": 149,
+      "OPIN->CHANY": 130,
+      "CHANY->CHANX": 82,
+      "OPIN->CHANX": 144
+    },
+    "cpd_ns": 4.46818,
+    "wirelength": 8889.0,
+    "peak_utilization": 0.51
+  }
+}

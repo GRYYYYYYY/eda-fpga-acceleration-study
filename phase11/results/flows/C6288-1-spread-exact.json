@@ -1,0 +1,25 @@
+{
+  "circuit": "C6288",
+  "seed": 1,
+  "arm": "spread",
+  "method": "exact",
+  "repaired": 1,
+  "rejections": [],
+  "offline_recorded_seconds": 0.8779376819729805,
+  "prepare_seconds": 0.09329085424542427,
+  "original_full_flow_seconds": 1.127969827502966,
+  "decision": "routed",
+  "native_seconds": 0.7680352292954922,
+  "rss_kib": 81072,
+  "pins": {
+    "inputs": 1010,
+    "outputs": 435,
+    "crossing": {
+      "OPIN->CHANX": 27,
+      "OPIN->CHANY": 4
+    },
+    "cpd_ns": 11.2359,
+    "wirelength": 4945.0,
+    "peak_utilization": 0.31
+  }
+}

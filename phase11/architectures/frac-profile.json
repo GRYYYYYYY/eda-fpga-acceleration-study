@@ -1,0 +1,27 @@
+{
+  "tag": "frac",
+  "arm": "profile",
+  "sites": 200,
+  "mask": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    16,
+    17,
+    18,
+    19
+  ],
+  "base_sha256": "ee11d4041276b8d083975e315edd1bc3eb7e508ca50ec789e4c0c4dcc67666b6",
+  "sha256": "e1b6c5358a0275f5e57de041cd86f51671bf620798efe4205caa98da07398c66",
+  "base_edges": 768474,
+  "deleted": 282240,
+  "crossing": {
+    "OPIN->CHANY": 27200,
+    "OPIN->CHANX": 27200
+  }
+}

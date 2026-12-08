@@ -1,0 +1,4 @@
+# Post-freeze controls
+Keep the frozen primary and ownership holdout results. For a distinct switch-box path control, retain the entire sparse graph. At each existing planar CHANX→CHANY or CHANY→CHANX turn sourced by a track with ptc divisible by ten, add a switch to the geometrically identical receiving track on the other die. Use the native inter-die segment mux. Test the same fixed placements and endpoints. This controlled RR topology is synthetic. Its resource budget differs from the direct and remote-sink arms. Its purpose is path-mechanism isolation.
+
+Evaluate the secondary K4/N4 family on release four-input mappings of C880 and cm138a, seeds 1 and 7. Compare two accessible single-lane owners, contiguous versus alternating. These controls are supplementary and preserve the earlier cohort split. Audit the frozen policies with separate bounded search timings and a new sequential positive control. No supplementary result tunes a primary decision.

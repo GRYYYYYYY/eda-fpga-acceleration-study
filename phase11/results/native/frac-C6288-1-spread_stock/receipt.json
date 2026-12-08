@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/architectures/frac.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase11-generalized-interconnect-realizability/phase11/benchmarks/C6288.blif",
+    "--device",
+    "stack",
+    "--seed",
+    "1",
+    "--route_chan_width",
+    "100",
+    "--num_workers",
+    "1",
+    "--timing_analysis",
+    "on",
+    "--route",
+    "--analysis",
+    "--read_rr_graph",
+    "/tmp/phase11-rr-cache/frac-spread.xml"
+  ],
+  "exit": 1,
+  "seconds": 3.2334802858531475,
+  "rss_kib": 81172,
+  "hashes": {
+    "console.log": "04d84001d026e78cc0f3608c9026ae3f3e6d59ac25844ded52f4337f583e1a7c",
+    "C6288.net": "f49b660ad473bfb823801ec348bc640cbf8972c084dedc5486df3892eff9c0d3",
+    "C6288.place": "321c7b3ee8f035da5582d2e89f6ef25b721811e8fc355212994043baf4683492",
+    "C6288.route": "f9833d6004e1b5e42fdbf55a7d49ff72637c1f08d7f2cab31a61d4af667e6941"
+  },
+  "routed": false
+}

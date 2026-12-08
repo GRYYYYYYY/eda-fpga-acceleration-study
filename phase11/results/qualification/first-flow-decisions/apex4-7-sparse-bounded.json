@@ -1,0 +1,65 @@
+{
+  "circuit": "apex4",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "bounded",
+  "repaired": 64,
+  "rejections": [
+    [
+      "[32]",
+      "defer"
+    ],
+    [
+      "[39]",
+      "defer"
+    ],
+    [
+      "[40]",
+      "defer"
+    ],
+    [
+      "[112]",
+      "defer"
+    ],
+    [
+      "[113]",
+      "defer"
+    ],
+    [
+      "[232]",
+      "defer"
+    ],
+    [
+      "[46]",
+      "defer"
+    ],
+    [
+      "[57]",
+      "defer"
+    ],
+    [
+      "[67]",
+      "defer"
+    ],
+    [
+      "[25]",
+      "defer"
+    ],
+    [
+      "[51]",
+      "defer"
+    ],
+    [
+      "[203]",
+      "defer"
+    ],
+    [
+      "[5853]",
+      "defer"
+    ]
+  ],
+  "offline_recorded_seconds": 1.4103828221559525,
+  "prepare_seconds": 0.7877208516001701,
+  "original_full_flow_seconds": 2.298145789653063,
+  "decision": "defer"
+}

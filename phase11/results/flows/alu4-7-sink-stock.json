@@ -1,0 +1,27 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "sink",
+  "method": "stock",
+  "repaired": 0,
+  "rejections": [],
+  "offline_recorded_seconds": 0.0,
+  "prepare_seconds": 0.1211552694439888,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "routed",
+  "native_seconds": 1.1454284526407719,
+  "rss_kib": 126120,
+  "pins": {
+    "inputs": 1894,
+    "outputs": 528,
+    "crossing": {
+      "OPIN->CHANX": 135,
+      "CHANY->IPIN": 607,
+      "CHANX->IPIN": 192,
+      "OPIN->CHANY": 84
+    },
+    "cpd_ns": 4.42659,
+    "wirelength": 4628.0,
+    "peak_utilization": 0.35
+  }
+}

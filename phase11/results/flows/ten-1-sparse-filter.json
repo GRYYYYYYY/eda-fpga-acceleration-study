@@ -1,0 +1,17 @@
+{
+  "circuit": "ten",
+  "seed": 1,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [
+    [
+      "y0",
+      "certified cut"
+    ]
+  ],
+  "offline_recorded_seconds": 0.0004243887960910797,
+  "prepare_seconds": 0.0007470622658729553,
+  "original_full_flow_seconds": 0.6340973041951656,
+  "decision": "reject"
+}

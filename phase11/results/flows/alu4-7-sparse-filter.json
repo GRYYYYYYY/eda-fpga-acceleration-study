@@ -1,0 +1,17 @@
+{
+  "circuit": "alu4",
+  "seed": 7,
+  "arm": "sparse",
+  "method": "filter",
+  "repaired": 0,
+  "rejections": [
+    [
+      "[7120]",
+      "certified cut"
+    ]
+  ],
+  "offline_recorded_seconds": 0.012152127921581268,
+  "prepare_seconds": 0.13830816745758057,
+  "original_full_flow_seconds": 1.853147991001606,
+  "decision": "reject"
+}
