@@ -1,0 +1,27 @@
+{
+  "upstream": "vtr_flow/arch/timing/fixed_size/fixed_k6_frac_N8_22nm.xml",
+  "upstream_sha256": "5bd5bdd51e9bf87657641fdb6afe633655a10ba8015981be66ee387f0519cd1a",
+  "local_pb": "efbf4fcdc32bbf713d2685c07f018f9f295a3db9c082eb216ebbaca80ad23533",
+  "xml": "1788986d0d0b284a47008d220a207f76879d881c89ca9bacfc619457cebccc4b",
+  "blif": "f34b49835b0e24e6d9c745f37c7a9d2d97656d78e976939404b9fb98ef4b20c1",
+  "constraints": "cc8fbc135a731d9de4f490725f19bdde16e8f85fae39bf433da501ef40b64f68",
+  "mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seeds": [
+    1,
+    7
+  ],
+  "controls": [
+    "full-direct",
+    "sparse-direct",
+    "sparse-plus-native-remote-IPIN"
+  ]
+}

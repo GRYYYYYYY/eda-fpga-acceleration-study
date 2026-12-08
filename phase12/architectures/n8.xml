@@ -1,0 +1,306 @@
+<architecture>
+  
+  <models>
+  </models>
+  <tiles>
+    <tile name="io" area="0">
+      <sub_tile name="io" capacity="8">
+        <equivalent_sites>
+          <site pb_type="io" pin_mapping="direct" />
+        </equivalent_sites>
+        <input name="outpad" num_pins="1" />
+        <output name="inpad" num_pins="1" />
+        <clock name="clock" num_pins="1" />
+        <fc in_type="frac" in_val="0.15" out_type="frac" out_val="0.10" />
+        <pinlocations pattern="custom"><loc side="left" layer_offset="1">io.outpad io.inpad io.clock</loc><loc side="right" layer_offset="1">io.outpad io.inpad io.clock</loc><loc side="top" layer_offset="1">io.outpad io.inpad io.clock</loc><loc side="bottom" layer_offset="1">io.outpad io.inpad io.clock</loc></pinlocations></sub_tile>
+    </tile>
+    <tile name="clb">
+      <sub_tile name="clb">
+        <equivalent_sites>
+          <site pb_type="clb" pin_mapping="direct" />
+        </equivalent_sites>
+        <input name="I1" num_pins="10" equivalent="full" />
+        <input name="I2" num_pins="10" equivalent="full" />
+        <input name="I3" num_pins="10" equivalent="full" />
+        <input name="I4" num_pins="10" equivalent="full" />
+        <output name="O" num_pins="16" equivalent="none" />
+        <clock name="clk" num_pins="1" />
+        <fc in_type="frac" in_val="0.2" out_type="frac" out_val="0.10" />
+        <pinlocations pattern="custom">
+          <loc side="right" layer_offset="1">clb.O clb.I1[4:0] clb.I2[4:0] clb.I3[4:0] clb.I4[4:0] clb.clk</loc>
+          <loc side="bottom" layer_offset="1">clb.O clb.I1[9:5] clb.I2[9:5] clb.I3[9:5] clb.I4[9:5]</loc>
+        </pinlocations>
+      </sub_tile>
+    </tile>
+    </tiles>
+  
+  
+  <layout><fixed_layout name="stack" width="12" height="12"><layer die="0"><perimeter type="io" priority="100" /><corners type="EMPTY" priority="101" /><fill type="clb" priority="10" /></layer><layer die="1"><perimeter type="io" priority="100" /><corners type="EMPTY" priority="101" /><fill type="clb" priority="10" /></layer></fixed_layout></layout><device>
+    
+    <sizing R_minW_nmos="8926" R_minW_pmos="16067" />
+    
+    <area grid_logic_tile_area="0" />
+    <chan_width_distr>
+      <x distr="uniform" peak="1.000000" />
+      <y distr="uniform" peak="1.000000" />
+    </chan_width_distr>
+    <switch_block type="wilton" fs="3" />
+    <connection_block input_switch_name="ipin_cblock" input_inter_die_switch_name="inter_die_ipin_cblock" />
+  </device>
+  <switchlist>
+    
+    <switch type="mux" name="0" R="551" Cin=".77e-15" Cout="4e-15" Tdel="58e-12" mux_trans_size="2.630740" buf_size="27.645901" />
+    
+    <switch type="mux" name="ipin_cblock" R="2231.5" Cout="0." Cin="1.47e-15" Tdel="7.247000e-11" mux_trans_size="1.222260" buf_size="auto" />
+  <switch type="mux" name="inter_die_seg_driver" R="0.000000" Cin="0.000000e+00" Cout="0.000000e+00" Tdel="6.244000e-11" mux_trans_size="1.835460" buf_size="10.498600" />
+    
+    <switch type="mux" name="inter_die_ipin_cblock" R="1055.232544" Cout="0." Cin="0.000000e+00" Tdel="8.045000e-11" mux_trans_size="0.983352" buf_size="auto" />
+  </switchlist>
+  <segmentlist>
+    
+    <segment freq="1.000000" length="4" type="unidir" Rmetal="101" Cmetal="22.5e-15">
+      <mux name="0" />
+      <mux_inter_die name="inter_die_seg_driver" /><sb type="pattern">1 1 1 1 1</sb>
+      <cb type="pattern">1 1 1 1</cb>
+    </segment>
+  </segmentlist>
+  <complexblocklist>
+    
+    
+    
+    <pb_type name="io">
+      <input name="outpad" num_pins="1" />
+      <output name="inpad" num_pins="1" />
+      <clock name="clock" num_pins="1" />
+      
+      <mode name="inpad">
+        <pb_type name="inpad" blif_model=".input" num_pb="1">
+          <output name="inpad" num_pins="1" />
+        </pb_type>
+        <interconnect>
+          <direct name="inpad" input="inpad.inpad" output="io.inpad">
+            <delay_constant max="4.243e-11" in_port="inpad.inpad" out_port="io.inpad" />
+          </direct>
+        </interconnect>
+      </mode>
+      <mode name="outpad">
+        <pb_type name="outpad" blif_model=".output" num_pb="1">
+          <input name="outpad" num_pins="1" />
+        </pb_type>
+        <interconnect>
+          <direct name="outpad" input="io.outpad" output="outpad.outpad">
+            <delay_constant max="1.394e-11" in_port="io.outpad" out_port="outpad.outpad" />
+          </direct>
+        </interconnect>
+      </mode>
+      
+      
+      
+      <power method="ignore" />
+    </pb_type>
+    
+    
+    
+    <pb_type name="clb">
+      <input name="I1" num_pins="10" equivalent="full" />
+      <input name="I2" num_pins="10" equivalent="full" />
+      <input name="I3" num_pins="10" equivalent="full" />
+      <input name="I4" num_pins="10" equivalent="full" />
+      <output name="O" num_pins="16" equivalent="none" />
+      <clock name="clk" num_pins="1" />
+      
+      <pb_type name="ble6" num_pb="8">
+        <input name="in_A" num_pins="1" />
+        <input name="in_B" num_pins="1" />
+        <input name="in_C" num_pins="1" />
+        <input name="in_D" num_pins="1" />
+        <input name="in_E" num_pins="1" />
+        <input name="in_F" num_pins="1" />
+        <output name="out_local" num_pins="2" />
+        <output name="out_routing" num_pins="2" />
+        <clock name="clk" num_pins="1" />
+        <mode name="6ble">
+          <pb_type name="lut6" blif_model=".names" num_pb="1" class="lut">
+            <input name="in" num_pins="6" port_class="lut_in" />
+            
+            <output name="out" num_pins="1" port_class="lut_out" />
+            <delay_matrix type="max" in_port="lut6.in" out_port="lut6.out">
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+				</delay_matrix>
+          </pb_type>
+          <pb_type name="ff" blif_model=".latch" num_pb="1" class="flipflop">
+            <input name="D" num_pins="1" port_class="D" />
+            <output name="Q" num_pins="1" port_class="Q" />
+            <clock name="clk" num_pins="1" port_class="clock" />
+            <T_setup value="1.891e-11" port="ff.D" clock="clk" />
+            <T_clock_to_Q max="6.032e-11" port="ff.Q" clock="clk" />
+          </pb_type>
+          <interconnect>
+            
+            <direct name="direct1" input="ble6.in_A" output="lut6.in[0:0]">
+				</direct>
+            <direct name="direct2" input="ble6.in_B" output="lut6.in[1:1]">
+				</direct>
+            <direct name="direct3" input="ble6.in_D" output="lut6.in[3:3]">
+				</direct>
+            <direct name="direct4" input="ble6.in_E" output="lut6.in[4:4]">
+				</direct>
+            <direct name="direct5" input="ble6.in_F" output="lut6.in[5:5]">
+				</direct>
+            
+            <direct name="direct6" input="ble6.clk" output="ff.clk" />
+            
+            <mux name="mux1" input="ble6.in_C ff.Q" output="lut6.in[2:2]">
+              <delay_constant max="0.392e-10" in_port="ble6.in_C" out_port="lut6.in[2:2]" />
+              <delay_constant max="0.392e-10" in_port="ff.Q" out_port="lut6.in[2:2]" />
+            </mux>
+            
+            <mux name="mux2" input="lut6.out ble6.in_C" output="ff.D">
+              <delay_constant max="1.33594e-11" in_port="lut6.out" out_port="ff.D" />
+              <delay_constant max="1.57355e-11" in_port="ble6.in_C" out_port="ff.D" />
+              <pack_pattern name="ble6" in_port="lut6.out" out_port="ff.D" />
+            </mux>
+            
+            <mux name="mux3" input="ff.Q lut6.out" output="ble6.out_local[0:0]">
+              <delay_constant max="1.053e-10" in_port="ff.Q" out_port="ble6.out_local[0:0]" />
+              <delay_constant max="1.053e-10" in_port="lut6.out" out_port="ble6.out_local[0:0]" />
+            </mux>
+            
+            <mux name="mux4" input="ff.Q lut6.out" output="ble6.out_routing[0:0]">
+              <delay_constant max="3.912e-11" in_port="ff.Q" out_port="ble6.out_routing[0:0]" />
+              <delay_constant max="3.912e-11" in_port="lut6.out" out_port="ble6.out_routing[0:0]" />
+            </mux>
+          </interconnect>
+        </mode>
+        <mode name="5ble">
+          <pb_type name="lut5" blif_model=".names" num_pb="2" class="lut">
+            <input name="in" num_pins="5" port_class="lut_in" />
+            
+            <output name="out" num_pins="1" port_class="lut_out" />
+            <delay_matrix type="max" in_port="lut5.in" out_port="lut5.out">
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+					   1.45353e-10
+				</delay_matrix>
+          </pb_type>
+          <pb_type name="ff" blif_model=".latch" num_pb="2" class="flipflop">
+            <input name="D" num_pins="1" port_class="D" />
+            <output name="Q" num_pins="1" port_class="Q" />
+            <clock name="clk" num_pins="1" port_class="clock" />
+            <T_setup value="1.891e-11" port="ff.D" clock="clk" />
+            <T_clock_to_Q max="6.032e-11" port="ff.Q" clock="clk" />
+          </pb_type>
+          <interconnect>
+            
+            <direct name="direct1" input="ble6.in_A" output="lut5[0:0].in[0:0]">
+				</direct>
+            <direct name="direct2" input="ble6.in_B" output="lut5[0:0].in[1:1]">
+				</direct>
+            <direct name="direct3" input="ble6.in_D" output="lut5[0:0].in[3:3]">
+				</direct>
+            <direct name="direct4" input="ble6.in_E" output="lut5[0:0].in[4:4]">
+				</direct>
+            <direct name="direct2b" input="ble6.in_B" output="lut5[1:1].in[1:1]">
+				</direct>
+            <direct name="direct3b" input="ble6.in_D" output="lut5[1:1].in[3:3]">
+				</direct>
+            <direct name="direct4b" input="ble6.in_E" output="lut5[1:1].in[4:4]">
+				</direct>
+            <direct name="direct5b" input="ble6.in_F" output="lut5[1:1].in[0:0]">
+				</direct>
+            
+            <complete name="direct6" input="ble6.clk" output="ff.clk" />
+            
+            <mux name="mux1" input="ble6.in_C ff[0:0].Q" output="lut5[0:0].in[2:2]">
+              <delay_constant max="0.392e-10" in_port="ble6.in_C" out_port="lut5[0:0].in[2:2]" />
+              <delay_constant max="0.392e-10" in_port="ff[0:0].Q" out_port="lut5[0:0].in[2:2]" />
+            </mux>
+            <mux name="mux1b" input="ble6.in_C ff[0:0].Q" output="lut5[1:1].in[2:2]">
+              <delay_constant max="0.392e-10" in_port="ble6.in_C" out_port="lut5[1:1].in[2:2]" />
+              <delay_constant max="0.392e-10" in_port="ff[0:0].Q" out_port="lut5[1:1].in[2:2]" />
+            </mux>
+            
+            <mux name="mux2" input="lut5[0:0].out ble6.in_C" output="ff[0:0].D">
+              <delay_constant max="1.33594e-11" in_port="lut5[0:0].out" out_port="ff[0:0].D" />
+              <delay_constant max="1.57355e-11" in_port="ble6.in_C" out_port="ff[0:0].D" />
+              <pack_pattern name="ble5" in_port="lut5[0:0].out" out_port="ff[0:0].D" />
+            </mux>
+            <mux name="mux2b" input="lut5[1:1].out ble6.in_C" output="ff[1:1].D">
+              <delay_constant max="1.33594e-11" in_port="lut5[1:1].out" out_port="ff[1:1].D" />
+              <delay_constant max="1.57355e-11" in_port="ble6.in_C" out_port="ff[1:1].D" />
+              <pack_pattern name="ble5" in_port="lut5[1:1].out" out_port="ff[1:1].D" />
+            </mux>
+            
+            <mux name="mux3" input="ff[0:0].Q lut5[0:0].out" output="ble6.out_local[0:0]">
+              <delay_constant max="1.053e-10" in_port="ff[0:0].Q" out_port="ble6.out_local[0:0]" />
+              <delay_constant max="1.053e-10" in_port="lut5[0:0].out" out_port="ble6.out_local[0:0]" />
+            </mux>
+            <mux name="mux3b" input="ff[1:1].Q lut5[1:1].out" output="ble6.out_local[1:1]">
+              <delay_constant max="1.053e-10" in_port="ff[1:1].Q" out_port="ble6.out_local[1:1]" />
+              <delay_constant max="1.053e-10" in_port="lut5[1:1].out" out_port="ble6.out_local[1:1]" />
+            </mux>
+            
+            <mux name="mux4" input="ff[0:0].Q lut5[0:0].out" output="ble6.out_routing[0:0]">
+              <delay_constant max="3.912e-11" in_port="ff[0:0].Q" out_port="ble6.out_routing[0:0]" />
+              <delay_constant max="3.912e-11" in_port="lut5[0:0].out" out_port="ble6.out_routing[0:0]" />
+            </mux>
+            <mux name="mux4b" input="ff[1:1].Q lut5[1:1].out" output="ble6.out_routing[1:1]">
+              <delay_constant max="3.912e-11" in_port="ff[1:1].Q" out_port="ble6.out_routing[1:1]" />
+              <delay_constant max="3.912e-11" in_port="lut5[1:1].out" out_port="ble6.out_routing[1:1]" />
+            </mux>
+          </interconnect>
+        </mode>
+      </pb_type>
+      <interconnect>
+        
+        <complete name="lutA" input="clb.I4 clb.I3 ble6[1:0].out_local ble6[3:2].out_local" output="ble6[7:0].in_A">
+          <delay_constant max="6.604e-11" in_port="clb.I4" out_port="ble6.in_A" />
+          <delay_constant max="6.604e-11" in_port="clb.I3" out_port="ble6.in_A" />
+        </complete>
+        <complete name="lutB" input="clb.I3 clb.I2 ble6[3:2].out_local ble6[5:4].out_local" output="ble6[7:0].in_B">
+          <delay_constant max="6.604e-11" in_port="clb.I3" out_port="ble6.in_B" />
+          <delay_constant max="6.604e-11" in_port="clb.I2" out_port="ble6.in_B" />
+        </complete>
+        <complete name="lutC" input="clb.I2 clb.I1 ble6[5:4].out_local ble6[7:6].out_local" output="ble6[7:0].in_C">
+          <delay_constant max="6.604e-11" in_port="clb.I2" out_port="ble6.in_C" />
+          <delay_constant max="6.604e-11" in_port="clb.I1" out_port="ble6.in_C" />
+        </complete>
+        <complete name="lutD" input="clb.I4 clb.I2 ble6[1:0].out_local ble6[5:4].out_local" output="ble6[7:0].in_D">
+          <delay_constant max="6.604e-11" in_port="clb.I4" out_port="ble6.in_D" />
+          <delay_constant max="6.604e-11" in_port="clb.I2" out_port="ble6.in_D" />
+        </complete>
+        <complete name="lutE" input="clb.I3 clb.I1 ble6[3:2].out_local ble6[7:6].out_local" output="ble6[7:0].in_E">
+          <delay_constant max="6.604e-11" in_port="clb.I3" out_port="ble6.in_E" />
+          <delay_constant max="6.604e-11" in_port="clb.I1" out_port="ble6.in_E" />
+        </complete>
+        <complete name="lutF" input="clb.I4 clb.I1 ble6[1:0].out_local ble6[7:6].out_local" output="ble6[7:0].in_F">
+          <delay_constant max="6.604e-11" in_port="clb.I4" out_port="ble6.in_F" />
+          <delay_constant max="6.604e-11" in_port="clb.I1" out_port="ble6.in_F" />
+        </complete>
+        <complete name="clks" input="clb.clk" output="ble6[7:0].clk">
+          </complete>
+        
+        <direct name="clbouts1" input="ble6[7:0].out_routing" output="clb.O" />
+      </interconnect>
+      
+    </pb_type>
+    
+    
+    </complexblocklist>
+  <power>
+    <local_interconnect C_wire="2.5e-10" />
+    <mux_transistor_size mux_transistor_size="3" />
+    <FF_size FF_size="4" />
+    <LUT_transistor_size LUT_transistor_size="4" />
+  </power>
+  <clocks>
+    <clock buffer_size="auto" C_wire="2.5e-10" />
+  </clocks>
+</architecture>
