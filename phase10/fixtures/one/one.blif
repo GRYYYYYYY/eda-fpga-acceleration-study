@@ -1,0 +1,8 @@
+.model one
+.inputs a b c
+.outputs u0 u1
+.names a b u0
+11 1
+.names a c u1
+11 1
+.end

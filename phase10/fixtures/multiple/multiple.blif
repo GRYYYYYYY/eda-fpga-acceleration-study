@@ -1,0 +1,12 @@
+.model multiple
+.inputs a b c d e f
+.outputs u0 u1 u2 u3
+.names a b u0
+11 1
+.names a c u1
+11 1
+.names d e u2
+11 1
+.names d f u3
+11 1
+.end
