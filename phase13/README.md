@@ -26,3 +26,5 @@ For the supplementary staged-allocator setup benchmark, run the following with t
 ```sh
 P13_OUT=/tmp/phase13-fresh/phase13 P13_CACHE=/tmp/phase13-fresh/rr PYTHONPATH=/tmp/p10-deps/lib python3 -B phase13/source/setup_cost.py
 ```
+
+The release replay regenerated 270 native trials, matched 931 pack/place/route/post-route file hashes, compared 174 certificate files and checked 84 partition decisions. The physical checker accepted all 133 completed routes. The cold-start benchmark was replayed in a separate clean checkout. [Release receipts and stage logs](logs/release)

@@ -1,0 +1,7 @@
+free 28 3 new holdout 0 3.3218047954142094
+hash 28 6 new holdout 2 7.512565730139613
+comm 28 19 new holdout 6 4.624146807938814
+local-stock 28 0 new holdout 0 7.594098860397935
+local 28 27 new holdout 8 4.622881570830941
+joint 28 27 new holdout 8 5.411863846704364
+screens 144 131 {'nets': 19138, 'cuts': 1626, 'hall': 0, 'deficient': 0, 'fixed_unreachable': 2615, 'relaxed_unreachable': 0}
