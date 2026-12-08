@@ -19,7 +19,7 @@ Start with a clean clone of this branch. Provide the Phase 9 native build tree c
 python3 -B phase12/source/clean_replay.py /path/to/native-build-tree /tmp/phase12-fresh-evidence
 ~~~
 
-Use a new output directory. Replay produces new VPR binaries, proposal streams, physical outputs and independent decisions in disposable work directories and retains the external replay logs. Timings are measurements and are allowed to vary. The comparison matches circuit and architecture hashes, exit stages, physical outputs, paired proposals and independent certificates. Historical reproductions have separate fresh receipts under results/reproduction, results/phase9 and results/phase10-native. The Phase 11 replay itself runs at its original commit because its historical integrity check is rooted at Phase 10.
+Use a new output directory. Replay produces new VPR binaries, proposal streams, physical outputs and independent decisions under generated/ in the external output directory and retains the replay logs. Timings are measurements and are allowed to vary. The comparison matches circuit and architecture hashes, exit stages, physical outputs, paired proposals and independent certificates. Historical reproductions have separate fresh receipts under results/reproduction, results/phase9 and results/phase10-native. The Phase 11 replay itself runs at its original commit because its historical integrity check is rooted at Phase 10.
 
 The primary raw results are under results/flows. Each receipt supplies argv, input and binary hashes, seed, exit status, runtime and memory. Compressed native PB, placement, route and post-routing PB files accompany it as available. The panel stores all intermediate physical site bindings. The staged driver saves accepted and discarded allocation attempts. Earlier qualification runs, negative controls and failed native exports are retained. [Machine-readable native table](results/native.csv) · [Proposal table](results/same-stream.csv.gz) · [Proofs](proofs)
 
@@ -28,3 +28,5 @@ The preserved source, architecture, benchmark and protocol hashes can be checked
 ~~~bash
 sha256sum -c phase12/experiments/inputs.sha256
 ~~~
+
+A second clean-clone pass collected the additional native VPR files, including packing pin utilization, pre-pack timing, native stdout and echo files. The index maps original filenames to gzip-compressed objects by uncompressed SHA-256. It covers 355 executions and 1,512 file references. The replay also matched 1,099 packed-netlist, placement, route and post-route files. [Auxiliary file index](results/native-auxiliary/index.json) · [Capture and validation](source/native_outputs.py)

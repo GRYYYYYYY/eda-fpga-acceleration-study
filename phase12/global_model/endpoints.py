@@ -41,7 +41,7 @@ def main():
             src=owner.get(n,n)
             if src not in pos or n in lut and not lut[n]['inputs']:continue
             xyz,sub=pos[src]
-            for dest in {owner.get(a,a) for a in consumers}:
+            for dest in sorted({owner.get(a,a) for a in consumers}):
                 if dest not in pos or pos[dest][0][2]==xyz[2]:continue
                 z,ss=pos[dest]
                 if dest in blocks:
@@ -60,7 +60,7 @@ def main():
             cap={v:g.vertices[v][1] for vs in nets.values() for v in vs}
             _,cut=allocation(nets,cap)
             if cut:cuts.append([dest,cut])
-        report[d.name]=dict(rows=rows,sink_cuts=cuts,fixed_unreachable=sum(not row[4] for row in rows),relaxed_unreachable=sum(not row[5] for row in rows))
+        report[d.name]=dict(rows=sorted(rows),sink_cuts=sorted(cuts),fixed_unreachable=sum(not row[4] for row in rows),relaxed_unreachable=sum(not row[5] for row in rows))
     raw=json.dumps(report,separators=(',',':')).encode()
     (P/'results/endpoint-screen.json.gz').write_bytes(gzip.compress(raw,mtime=0))
     print('placed',sum('rows' in r for r in report.values()),'sink checks',sum(len(r.get('rows',[])) for r in report.values()),'fixed unreachable',sum(r.get('fixed_unreachable',0) for r in report.values()),'relaxed unreachable',sum(r.get('relaxed_unreachable',0) for r in report.values()),'sink cuts',sum(len(r.get('sink_cuts',[])) for r in report.values()))
