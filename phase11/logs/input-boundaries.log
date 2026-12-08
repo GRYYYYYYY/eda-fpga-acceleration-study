@@ -1,0 +1,1 @@
+Checked input-boundary witnesses {('frac', 'direct'): 698, ('frac', 'sparse'): 665, ('frac', 'spread'): 696, ('frac', 'profile'): 665, ('frac', 'sink'): 698, ('frac', 'sb'): 698, ('simple', 'direct'): 96, ('simple', 'sparse'): 92, ('simple', 'spread'): 92, ('simple', 'sink'): 96}

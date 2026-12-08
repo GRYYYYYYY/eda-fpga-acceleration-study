@@ -18,6 +18,9 @@ def main():
                 subprocess.run(cmd,cwd=work,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
             rec['programs'].append(list(map(str,cmd)));print(name,'passed',flush=True)
         def py(name,script,*args):execute(name,sys.executable,'-B','phase11/'+script,*map(str,args))
+        for line in (P/'experiments/release-inputs.sha256').read_text().splitlines():
+            expected, name=line.split(maxsplit=1)
+            assert hashlib.sha256((P/name).read_bytes()).hexdigest()==expected,name
         py('phase10','source/reproduce10.py',release,d/'g0')
         for tag,c in [('frac','ten'),('simple','four')]:
             folder=h/'results/native'/f'{tag}-{c}-1-base-export'
@@ -85,6 +88,17 @@ def main():
             for arm in ('direct','sparse_registered','sink_registered','sb_registered'):
                 folder=h/'results/native'/f'frac-tenff-{seed}-{arm}';shutil.move(folder,d/folder.name)
         py('registered','source/registered.py')
+        for script, evidence in [('boundary_audit','input-boundaries.json.gz'),('patterns','ownership-patterns.json')]:
+            py(script,'source/'+script+'.py')
+            assert (h/'results'/evidence).read_bytes()==(P/'results'/evidence).read_bytes(),evidence
+            rec['comparisons'].append(evidence)
+        for arm,expect in [('sparse','UNSAT'),('direct','SAT'),('sb','SAT')]:
+            path=out/('public-'+arm+'.json')
+            py('public-'+arm,'oracle/realize.py','--fabric','frac','--circuit','ten','--cluster','y0',
+               '--case-dir',h/'results/native/frac-ten-1-direct','--blif',h/'fixtures/ten.blif','--arm',arm,'--out',path)
+            result=json.loads(path.read_text())
+            assert result['status']==expect and (expect!='SAT' or len(result['incoming_rr'])==6)
+            rec['comparisons'].append('fresh external-case CLI '+arm)
         py('mutations','source/mutations.py')
         py('fresh-apex-repairs','source/apex_replay.py',release,out/'apex-fresh')
     assert not git('status','--porcelain')

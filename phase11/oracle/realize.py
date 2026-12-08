@@ -1,5 +1,6 @@
 """Return a physical witness, a checked certificate or an explicit unresolved status."""
-import argparse,hashlib,json,signal
+import argparse,gzip,hashlib,json,signal
+from xml.etree.ElementTree import ParseError
 from collections import Counter,defaultdict,deque
 from pathlib import Path
 from domain import P,Fabric,cases,qnum
@@ -50,7 +51,7 @@ def run(a):
         if not a.case_dir and a.circuit=='tenff' and arm=='sparse':
             from registered import check
             _,_,proof=check(a.seed)
-            return dict(result,status='UNSAT',certificate={k:proof[k] for k in ('wide','remote','wide_accessible')})
+            return dict(result,status='UNSAT',certificate=dict(kind='saturated-registered-Q',**{k:proof[k] for k in ('wide','remote','wide_accessible')}))
         return dict(result,status='INCOMPLETE_MODEL',reason='unqualified sequential repacking')
     if not i['ff'] and arm in ('sparse','spread','profile'):
         rec=solve_one(f,i,w,arm,'public-'+hashlib.sha256(json.dumps(i,sort_keys=True).encode()).hexdigest()[:20])
@@ -62,7 +63,14 @@ def run(a):
         if rec['status']!='SAT':return dict(result,status=rec['status'],certificate=rec['certificate'])
         w=rec['witness'] or w
     verify(f.g,i,w,mask)
+    from input_boundary import bind,terminals
+    folder=a.case_dir or P/'results/native'/f'{tag}-{a.circuit}-{a.seed}-direct'
+    arrivals,ideal=terminals(folder,a.circuit)
+    w,incoming=bind(f,i,w,post[a.cluster],arrivals,ideal)
+    verify(f.g,i,w,mask)
     nodes,root=inventory(rr)
+    for pin,v in incoming.items():
+        if v!='ideal':assert nodes[v]==('IPIN',tuple(i['xyz']),'clb.'+pin[1:])
     built=paths(i,w,nodes,root)
     if built is None:return dict(result,status='UNKNOWN',reason='no checked physical path assignment')
     trees,adj=built
@@ -70,7 +78,7 @@ def run(a):
                   if b>=0 and nodes[b][1][2]!=nodes[v][1][2])
     recorded={n:[v for pair in tree.items() for v in pair] for n,tree in trees.items()}
     net_paths(i,w,dict(failed=[],trees=recorded,crossing=dict(cross)),nodes,adj,post,coords,pads)
-    return dict(result,status='SAT',witness=w,rr_trees=trees)
+    return dict(result,status='SAT',witness=w,incoming_rr=incoming,rr_trees=trees)
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for k in ['fabric','circuit','cluster','arm']:p.add_argument('--'+k,required=True)
@@ -83,7 +91,7 @@ if __name__=='__main__':
         if a.timeout<=0:raise ValueError('timeout must be positive')
         signal.alarm(a.timeout);res=run(a)
     except TimeoutError:res=dict(status='TIMEOUT')
-    except (FileNotFoundError,ValueError,KeyError,StopIteration,AssertionError) as exc:
+    except (FileNotFoundError,gzip.BadGzipFile,EOFError,ParseError,ValueError,KeyError,IndexError,StopIteration,AssertionError) as exc:
         res=dict(status='INCOMPLETE_MODEL' if 'INCOMPLETE' in str(exc) else 'INVALID_INPUT',reason=str(exc))
     finally:signal.alarm(0)
     text=json.dumps(res,indent=2)+'\n'

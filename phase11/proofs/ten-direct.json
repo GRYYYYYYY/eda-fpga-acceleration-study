@@ -181,67 +181,67 @@
       "y8"
     ],
     "sinks": {
-      "y5": [
-        "out:y5"
-      ],
       "y3": [
         "out:y3"
-      ],
-      "y2": [
-        "out:y2"
       ],
       "y7": [
         "out:y7"
       ],
-      "y1": [
-        "out:y1"
-      ],
-      "y4": [
-        "out:y4"
+      "y8": [
+        "out:y8"
       ],
       "y0": [
         "out:y0"
       ],
-      "y8": [
-        "out:y8"
+      "y4": [
+        "out:y4"
+      ],
+      "y5": [
+        "out:y5"
       ],
       "y6": [
         "out:y6"
       ],
       "y9": [
         "out:y9"
+      ],
+      "y2": [
+        "out:y2"
+      ],
+      "y1": [
+        "out:y1"
       ]
     },
     "ends": {
-      "y5": [
-        16235
-      ],
       "y3": [
         10406
-      ],
-      "y2": [
-        14398
       ],
       "y7": [
         18141
       ],
-      "y1": [
-        16247
-      ],
-      "y4": [
-        12543
+      "y8": [
+        10742
       ],
       "y0": [
         11608
       ],
-      "y8": [
-        10742
+      "y5": [
+        16235
       ],
       "y6": [
         18096
       ],
       "y9": [
         5107
+      ],
+      "y1": [
+        16247
+      ],
+      "y2": [
+        14398
+      ],
+      "y4": [
+        12543
       ]
     },
     "ideal": []
@@ -438,27 +438,27 @@
         "clbouts1"
       ],
       "/fle[0]:in[0]": [
-        ":I[4]",
-        "crossbar"
-      ],
-      "/fle[0]:in[1]": [
         ":I[0]",
         "crossbar"
       ],
+      "/fle[0]:in[1]": [
+        ":I[4]",
+        "crossbar"
+      ],
       "/fle[0]:in[2]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[0]:in[3]": [
-        ":I[1]",
-        "crossbar"
-      ],
-      "/fle[0]:in[4]": [
         ":I[5]",
         "crossbar"
       ],
+      "/fle[0]:in[3]": [
+        ":I[9]",
+        "crossbar"
+      ],
+      "/fle[0]:in[4]": [
+        ":I[2]",
+        "crossbar"
+      ],
       "/fle[0]:in[5]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[0]:out[0]": [
@@ -546,27 +546,27 @@
         "direct:lut6"
       ],
       "/fle[1]:in[0]": [
-        ":I[0]",
+        ":I[4]",
         "crossbar"
       ],
       "/fle[1]:in[1]": [
-        ":I[3]",
-        "crossbar"
-      ],
-      "/fle[1]:in[2]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[1]:in[3]": [
         ":I[1]",
         "crossbar"
       ],
-      "/fle[1]:in[4]": [
+      "/fle[1]:in[2]": [
         ":I[5]",
         "crossbar"
       ],
+      "/fle[1]:in[3]": [
+        ":I[9]",
+        "crossbar"
+      ],
+      "/fle[1]:in[4]": [
+        ":I[2]",
+        "crossbar"
+      ],
       "/fle[1]:in[5]": [
-        ":I[4]",
+        ":I[0]",
         "crossbar"
       ],
       "/fle[1]:out[0]": [
@@ -654,27 +654,27 @@
         "direct:lut6"
       ],
       "/fle[2]:in[0]": [
-        ":I[5]",
-        "crossbar"
-      ],
-      "/fle[2]:in[1]": [
-        ":I[4]",
-        "crossbar"
-      ],
-      "/fle[2]:in[2]": [
-        ":I[3]",
-        "crossbar"
-      ],
-      "/fle[2]:in[3]": [
         ":I[2]",
         "crossbar"
       ],
-      "/fle[2]:in[4]": [
+      "/fle[2]:in[1]": [
+        ":I[0]",
+        "crossbar"
+      ],
+      "/fle[2]:in[2]": [
         ":I[1]",
         "crossbar"
       ],
+      "/fle[2]:in[3]": [
+        ":I[5]",
+        "crossbar"
+      ],
+      "/fle[2]:in[4]": [
+        ":I[9]",
+        "crossbar"
+      ],
       "/fle[2]:in[5]": [
-        ":I[0]",
+        ":I[4]",
         "crossbar"
       ],
       "/fle[2]:out[0]": [
@@ -762,27 +762,27 @@
         "direct:lut6"
       ],
       "/fle[3]:in[0]": [
-        ":I[3]",
-        "crossbar"
-      ],
-      "/fle[3]:in[1]": [
         ":I[1]",
         "crossbar"
       ],
+      "/fle[3]:in[1]": [
+        ":I[9]",
+        "crossbar"
+      ],
       "/fle[3]:in[2]": [
-        ":I[5]",
+        ":I[2]",
         "crossbar"
       ],
       "/fle[3]:in[3]": [
-        ":I[4]",
-        "crossbar"
-      ],
-      "/fle[3]:in[4]": [
         ":I[0]",
         "crossbar"
       ],
+      "/fle[3]:in[4]": [
+        ":I[4]",
+        "crossbar"
+      ],
       "/fle[3]:in[5]": [
-        ":I[2]",
+        ":I[5]",
         "crossbar"
       ],
       "/fle[3]:out[0]": [
@@ -870,27 +870,27 @@
         "direct:lut6"
       ],
       "/fle[4]:in[0]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[4]:in[1]": [
         ":I[5]",
         "crossbar"
       ],
+      "/fle[4]:in[1]": [
+        ":I[2]",
+        "crossbar"
+      ],
       "/fle[4]:in[2]": [
-        ":I[4]",
+        ":I[0]",
         "crossbar"
       ],
       "/fle[4]:in[3]": [
-        ":I[1]",
+        ":I[9]",
         "crossbar"
       ],
       "/fle[4]:in[4]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[4]:in[5]": [
-        ":I[0]",
+        ":I[4]",
         "crossbar"
       ],
       "/fle[4]:out[0]": [
@@ -978,27 +978,27 @@
         "direct:lut6"
       ],
       "/fle[5]:in[0]": [
-        ":I[4]",
+        ":I[0]",
         "crossbar"
       ],
       "/fle[5]:in[1]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[5]:in[2]": [
         ":I[5]",
         "crossbar"
       ],
-      "/fle[5]:in[3]": [
-        ":I[3]",
+      "/fle[5]:in[2]": [
+        ":I[2]",
         "crossbar"
       ],
-      "/fle[5]:in[4]": [
+      "/fle[5]:in[3]": [
         ":I[1]",
         "crossbar"
       ],
+      "/fle[5]:in[4]": [
+        ":I[9]",
+        "crossbar"
+      ],
       "/fle[5]:in[5]": [
-        ":I[0]",
+        ":I[4]",
         "crossbar"
       ],
       "/fle[5]:out[0]": [
@@ -1086,27 +1086,27 @@
         "direct:lut6"
       ],
       "/fle[6]:in[0]": [
-        ":I[1]",
+        ":I[9]",
         "crossbar"
       ],
       "/fle[6]:in[1]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[6]:in[2]": [
         ":I[5]",
         "crossbar"
       ],
+      "/fle[6]:in[2]": [
+        ":I[2]",
+        "crossbar"
+      ],
       "/fle[6]:in[3]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[6]:in[4]": [
-        ":I[0]",
+        ":I[4]",
         "crossbar"
       ],
       "/fle[6]:in[5]": [
-        ":I[4]",
+        ":I[0]",
         "crossbar"
       ],
       "/fle[6]:out[0]": [
@@ -1194,27 +1194,27 @@
         "direct:lut6"
       ],
       "/fle[7]:in[0]": [
-        ":I[5]",
-        "crossbar"
-      ],
-      "/fle[7]:in[1]": [
-        ":I[1]",
-        "crossbar"
-      ],
-      "/fle[7]:in[2]": [
-        ":I[0]",
-        "crossbar"
-      ],
-      "/fle[7]:in[3]": [
         ":I[2]",
         "crossbar"
       ],
+      "/fle[7]:in[1]": [
+        ":I[9]",
+        "crossbar"
+      ],
+      "/fle[7]:in[2]": [
+        ":I[4]",
+        "crossbar"
+      ],
+      "/fle[7]:in[3]": [
+        ":I[5]",
+        "crossbar"
+      ],
       "/fle[7]:in[4]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[7]:in[5]": [
-        ":I[4]",
+        ":I[0]",
         "crossbar"
       ],
       "/fle[7]:out[0]": [
@@ -1302,27 +1302,27 @@
         "direct:lut6"
       ],
       "/fle[8]:in[0]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[8]:in[1]": [
-        ":I[0]",
-        "crossbar"
-      ],
-      "/fle[8]:in[2]": [
-        ":I[2]",
-        "crossbar"
-      ],
-      "/fle[8]:in[3]": [
         ":I[4]",
         "crossbar"
       ],
-      "/fle[8]:in[4]": [
+      "/fle[8]:in[2]": [
         ":I[5]",
         "crossbar"
       ],
+      "/fle[8]:in[3]": [
+        ":I[0]",
+        "crossbar"
+      ],
+      "/fle[8]:in[4]": [
+        ":I[2]",
+        "crossbar"
+      ],
       "/fle[8]:in[5]": [
-        ":I[1]",
+        ":I[9]",
         "crossbar"
       ],
       "/fle[8]:out[0]": [
@@ -1410,27 +1410,27 @@
         "direct:lut6"
       ],
       "/fle[9]:in[0]": [
-        ":I[5]",
+        ":I[2]",
         "crossbar"
       ],
       "/fle[9]:in[1]": [
-        ":I[4]",
-        "crossbar"
-      ],
-      "/fle[9]:in[2]": [
-        ":I[1]",
-        "crossbar"
-      ],
-      "/fle[9]:in[3]": [
         ":I[0]",
         "crossbar"
       ],
+      "/fle[9]:in[2]": [
+        ":I[9]",
+        "crossbar"
+      ],
+      "/fle[9]:in[3]": [
+        ":I[4]",
+        "crossbar"
+      ],
       "/fle[9]:in[4]": [
-        ":I[3]",
+        ":I[1]",
         "crossbar"
       ],
       "/fle[9]:in[5]": [
-        ":I[2]",
+        ":I[5]",
         "crossbar"
       ],
       "/fle[9]:out[0]": [
@@ -1519,12 +1519,12 @@
       ]
     },
     "banks": {
-      ":I[0]": "x1",
-      ":I[1]": "x3",
-      ":I[2]": "x5",
-      ":I[3]": "x0",
-      ":I[4]": "x2",
-      ":I[5]": "x4"
+      ":I[4]": "x1",
+      ":I[9]": "x3",
+      ":I[5]": "x5",
+      ":I[1]": "x0",
+      ":I[0]": "x2",
+      ":I[2]": "x4"
     },
     "opins": {
       ":O[0]": "y1",
@@ -1550,6 +1550,14 @@
       "y9": "0x1000",
       "y0": "0x1"
     }
+  },
+  "incoming_rr": {
+    ":I[4]": 4590,
+    ":I[9]": 4595,
+    ":I[5]": 4591,
+    ":I[1]": 4587,
+    ":I[0]": 4586,
+    ":I[2]": 4588
   },
   "rr_trees": {
     "y0": {
