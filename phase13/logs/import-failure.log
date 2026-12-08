@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/study.py", line 2, in <module>
+    from native import *
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/native.py", line 11, in <module>
+    from domain import read_blif,original,config_bits
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase11/oracle/domain.py", line 9, in <module>
+    from native import read
+ImportError: cannot import name 'read' from partially initialized module 'native' (most likely due to a circular import) (/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/native.py)

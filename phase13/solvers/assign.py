@@ -1,7 +1,7 @@
 """Balanced group exchanges on the driver-to-sink hypergraph."""
 import hashlib,random,time
 from collections import defaultdict
-from native import *
+from driver import *
 def assign(c,s,method):
     start=time.monotonic();_,w,groups=physical(folder(c,s,'free'),c)
     owner={a:n for n,atoms in groups.items() for a in atoms};lut,_,users=read_blif(bench(c))

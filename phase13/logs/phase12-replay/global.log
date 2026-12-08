@@ -1,0 +1,10 @@
+pairs-1-fixed-direct-stock-128 0 True 0.58
+pairs-1-fixed-negative-stock-128 2 False 0.66
+pairs-1-fixed-positive-stock-128 2 False 0.59
+pairs-1-fixed-joint-stock-128 0 True 0.57
+checked global pair 1 {'nets': ['a', 'b'], 'resources': [24031], 'capacity': 1} {'changed': 1, 'physical': {'inputs': 14, 'outputs': 3, 'crossing': {'OPIN->CHANX': 1, 'OPIN->CHANY': 1}, 'cpd_ns': 2.60473, 'wirelength': 135.0, 'peak_utilization': 0.055}}
+pairs-7-fixed-direct-stock-128 0 True 0.58
+pairs-7-fixed-negative-stock-128 2 False 0.59
+pairs-7-fixed-positive-stock-128 2 False 0.58
+pairs-7-fixed-joint-stock-128 0 True 0.57
+checked global pair 7 {'nets': ['a', 'b'], 'resources': [24031], 'capacity': 1} {'changed': 1, 'physical': {'inputs': 14, 'outputs': 3, 'crossing': {'OPIN->CHANX': 1, 'OPIN->CHANY': 1}, 'cpd_ns': 2.74924, 'wirelength': 134.0, 'peak_utilization': 0.055}}

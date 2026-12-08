@@ -1,0 +1,10 @@
+.model three
+.inputs x0 x1 x2 x3 x4 x5
+.outputs a b c
+.names x0 x1 x2 x3 x4 x5 a
+101010 1
+.names x0 x1 x2 x3 x4 x5 b
+110101 1
+.names x0 x1 x2 x3 x4 x5 c
+000101 1
+.end

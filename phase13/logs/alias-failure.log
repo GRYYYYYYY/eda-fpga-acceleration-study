@@ -1,0 +1,68 @@
+('cm138a', 1, 'baseline')
+('C880', 1, 'baseline')
+('C1355', 1, 'baseline')
+('C1908', 1, 'baseline')
+('ten', 1, 'baseline')
+('C6288', 1, 'baseline')
+('i9', 1, 'baseline')
+('apex4', 1, 'baseline')
+('C3540', 1, 'baseline')
+('alu4', 1, 'baseline')
+('misex3', 1, 'baseline')
+('ten', 7, 'baseline')
+('i9', 7, 'baseline')
+('dalu', 1, 'baseline')
+('apex2', 1, 'baseline')
+('apex2', 7, 'baseline')
+('dalu', 7, 'baseline')
+('cm138a', 7, 'baseline')
+('C3540', 7, 'baseline')
+('misex3', 7, 'baseline')
+('apex4', 7, 'baseline')
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/study.py", line 8, in trial
+    part=assign(c,s,'hash')
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/solvers/assign.py", line 6, in assign
+    start=time.monotonic();_,w,groups=physical(folder(c,s,'free'),c)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/driver.py", line 48, in physical
+    w={n:original(b,{}) for n,b in blocks.items() if b.get('instance').startswith('clb[')}
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/driver.py", line 48, in <dictcomp>
+    w={n:original(b,{}) for n,b in blocks.items() if b.get('instance').startswith('clb[')}
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase10/oracle/inputs.py", line 155, in original
+    visit(block,'','')
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase10/oracle/inputs.py", line 154, in visit
+    visit(ch,path+'/'+ch.get('instance'),path)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase10/oracle/inputs.py", line 154, in visit
+    visit(ch,path+'/'+ch.get('instance'),path)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase10/oracle/inputs.py", line 154, in visit
+    visit(ch,path+'/'+ch.get('instance'),path)
+  [Previous line repeated 2 more times]
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase10/oracle/inputs.py", line 143, in visit
+    assert sec=='outputs' and tok==b.get('name') and path.endswith(('/lut[0]','/ff[0]'))
+AssertionError
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/study.py", line 21, in <module>
+    with ProcessPoolExecutor(8) as pool:list(pool.map(trial,[(c,s,stage) for s in (1,7) for c in (cs if s==1 else cs[::-1])]))
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 575, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+AssertionError

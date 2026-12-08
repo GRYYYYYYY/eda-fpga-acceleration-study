@@ -1,5 +1,5 @@
 from concurrent.futures import ProcessPoolExecutor
-from native import *
+from driver import *
 sys.path.insert(0,str(P/'solvers'));from assign import assign
 def trial(job):
     c,s,stage=job

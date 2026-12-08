@@ -1,0 +1,6 @@
+.model min-misex3-1
+.inputs j k m n
+.outputs [113]
+.names j k m n [113]
+0110 1
+.end

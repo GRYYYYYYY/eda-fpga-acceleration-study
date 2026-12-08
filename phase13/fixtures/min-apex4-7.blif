@@ -1,0 +1,7 @@
+.model min-apex4-7
+.inputs [107] i_6_ i_7_ i_8_ n_n103 n_n77
+.outputs [71]
+.names i_7_ i_8_ i_6_ n_n77 [107] n_n103 [71]
+---11- 1
+1001-1 1
+.end

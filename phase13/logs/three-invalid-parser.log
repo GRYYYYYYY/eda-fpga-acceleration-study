@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/global_model/multicut.py", line 71, in <module>
+    if __name__=='__main__':main()
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/global_model/multicut.py", line 65, in main
+    left=surviving({t,u});assert bool(left)==positive,(arm,left,t,u)
+AssertionError: ('three-negative', ['a', 'b', 'c'], 24381, 24405)
