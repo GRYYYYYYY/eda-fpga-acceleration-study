@@ -1,0 +1,1 @@
+PASS native wide drivers [0, 2, 4, 6] for 7 distinct remote nets; mutant refuted by both native remote-sink trees

@@ -1,0 +1,19 @@
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp: In lambda function:
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1185:79: warning: declaration of ‘LegalizationClusterId cluster_id’ shadows a parameter [-Wshadow]
+ 1185 |                                                         LegalizationClusterId cluster_id,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1182:61: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1184:78: warning: declaration of ‘LegalizationCluster& cluster’ shadows a parameter [-Wshadow]
+ 1184 |                                                         LegalizationCluster& cluster,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1182:30: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1183:53: warning: declaration of ‘t_pack_molecule* molecule’ shadows a parameter [-Wshadow]
+ 1183 | auto try_pack_molecule_inner = [&](t_pack_molecule* molecule,
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/compiler/cluster_legalizer.cpp:1181:74: note: shadowed declaration is here
+ 1181 | e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule* molecule,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~

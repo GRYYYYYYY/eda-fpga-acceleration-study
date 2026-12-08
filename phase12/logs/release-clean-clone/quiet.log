@@ -1,0 +1,74 @@
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp: In lambda function:
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1185:79: warning: declaration of ‘LegalizationClusterId cluster_id’ shadows a parameter [-Wshadow]
+ 1185 |                                                         LegalizationClusterId cluster_id,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1182:61: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1184:78: warning: declaration of ‘LegalizationCluster& cluster’ shadows a parameter [-Wshadow]
+ 1184 |                                                         LegalizationCluster& cluster,
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1182:30: note: shadowed declaration is here
+ 1182 |         LegalizationCluster& cluster, LegalizationClusterId cluster_id, const t_ext_pin_util& limit) {
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1183:53: warning: declaration of ‘t_pack_molecule* molecule’ shadows a parameter [-Wshadow]
+ 1183 | auto try_pack_molecule_inner = [&](t_pack_molecule* molecule,
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1181:74: note: shadowed declaration is here
+ 1181 | e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule* molecule,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp: In member function ‘e_block_pack_status ClusterLegalizer::try_pack_molecule(t_pack_molecule*, LegalizationCluster&, LegalizationClusterId, const t_ext_pin_util&)’:
+/tmp/phase12-release-audit.eKTjrYnU/replay/generated/quiet-compiler/cluster_legalizer.cpp:1499:10: warning: variable ‘start’ set but not used [-Wunused-but-set-variable]
+ 1499 |     auto start=p12::Clock::now();
+      |          ^~~~~
+C880-1-fixed-sparse-stock-128 1 False 2.96
+C880-1-fixed-sparse-permute-128 0 True 0.91
+C880-1-fixed-sparse-hybrid-128 0 True 0.91
+C6288-1-fixed-sparse-stock-128 1 False 3.15
+C6288-1-fixed-sparse-permute-128 0 True 1.29
+C6288-1-fixed-sparse-hybrid-128 0 True 1.29
+alu4-1-fixed-sparse-stock-128 1 False 5.02
+alu4-1-fixed-sparse-permute-128 1 False 5.44
+alu4-1-fixed-sparse-hybrid-128 1 False 5.72
+ten-1-fixed-sparse-stock-128 1 False 3.3
+ten-1-fixed-sparse-permute-128 1 False 0.78
+ten-1-fixed-sparse-hybrid-128 1 False 0.77
+cm138a-1-fixed-sparse-stock-128 1 False 4.61
+cm138a-1-fixed-sparse-permute-128 0 True 0.78
+cm138a-1-fixed-sparse-hybrid-128 0 True 0.79
+C1355-1-fixed-sparse-stock-128 1 False 3.48
+C1355-1-fixed-sparse-permute-128 0 True 0.84
+C1355-1-fixed-sparse-hybrid-128 0 True 0.85
+apex4-1-fixed-sparse-stock-128 1 False 3.74
+apex4-1-fixed-sparse-permute-128 1 False 7.1
+apex4-1-fixed-sparse-hybrid-128 1 False 9.04
+misex3-1-fixed-sparse-stock-128 1 False 5.99
+misex3-1-fixed-sparse-permute-128 1 False 5.89
+misex3-1-fixed-sparse-hybrid-128 1 False 6.58
+misex3-7-fixed-sparse-hybrid-128 1 False 5.5
+misex3-7-fixed-sparse-permute-128 1 False 5.06
+misex3-7-fixed-sparse-stock-128 1 False 5.82
+apex4-7-fixed-sparse-hybrid-128 1 False 11.1
+apex4-7-fixed-sparse-permute-128 1 False 6.24
+apex4-7-fixed-sparse-stock-128 1 False 3.75
+C1355-7-fixed-sparse-hybrid-128 0 True 0.87
+C1355-7-fixed-sparse-permute-128 0 True 0.87
+C1355-7-fixed-sparse-stock-128 1 False 2.9
+cm138a-7-fixed-sparse-hybrid-128 0 True 0.78
+cm138a-7-fixed-sparse-permute-128 0 True 0.79
+cm138a-7-fixed-sparse-stock-128 0 True 0.49
+ten-7-fixed-sparse-hybrid-128 1 False 0.78
+ten-7-fixed-sparse-permute-128 1 False 0.78
+ten-7-fixed-sparse-stock-128 1 False 3.54
+alu4-7-fixed-sparse-hybrid-128 1 False 4.57
+alu4-7-fixed-sparse-permute-128 1 False 5.39
+alu4-7-fixed-sparse-stock-128 1 False 4.6
+C6288-7-fixed-sparse-hybrid-128 1 False 5.56
+C6288-7-fixed-sparse-permute-128 1 False 4.24
+C6288-7-fixed-sparse-stock-128 1 False 3.74
+C880-7-fixed-sparse-hybrid-128 0 True 0.93
+C880-7-fixed-sparse-permute-128 0 True 0.92
+C880-7-fixed-sparse-stock-128 1 False 3.02
+stock medians 0.155 3.6423316597938538
+permute medians 0.445 1.1005433071404696
+hybrid medians 0.45 1.1087530795484781

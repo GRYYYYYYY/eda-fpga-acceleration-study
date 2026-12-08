@@ -30,3 +30,5 @@ sha256sum -c phase12/experiments/inputs.sha256
 ~~~
 
 A second clean-clone pass collected the additional native VPR files, including packing pin utilization, pre-pack timing, native stdout and echo files. The index maps original filenames to gzip-compressed objects by uncompressed SHA-256. It covers 355 executions and 1,512 file references. The replay also matched 1,099 packed-netlist, placement, route and post-route files. [Auxiliary file index](results/native-auxiliary/index.json) · [Capture and validation](source/native_outputs.py)
+
+The release replay from a clean clone at ffd1b7c rebuilt both instrumented and quiet binaries, matched all 348 ordinary run receipts and checked seven additional N8 executions. It matched 1,243 physical-output or atom-catalog hashes and all 10,970 paired decisions. The endpoint rows are canonically ordered and passed a two-hash-seed check. The release receipt records the commands and the audited source commit. [Clean-clone receipt](logs/release-clean-clone/receipt.json) · [Replay log](logs/release-clean-clone/console.log)
