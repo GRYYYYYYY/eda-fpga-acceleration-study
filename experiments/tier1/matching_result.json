@@ -1,0 +1,25 @@
+{
+  "id": "P9-I1-matching",
+  "tier": 1,
+  "hypotheses": [
+    "A1",
+    "B1"
+  ],
+  "base": "d346297",
+  "branch": "p9/abstract",
+  "code_commit": "bf33ca44eef334a2fccc44f70734c0546739718d",
+  "tool": "3.10.12",
+  "model": "one cluster, free permutation of intact groups and output lanes, source-only direct egress",
+  "resource_log": "matching.log",
+  "rows": 66,
+  "scalar_pass": 46,
+  "stock_misses_among_scalar_pass": 18,
+  "spread_misses_among_scalar_pass": 16,
+  "stock_only": 10,
+  "spread_only": 12,
+  "sha256": {
+    "match.py": "cc4358de2dbebeb264748c9c532c6179cdf0466acd1c7ee974b12edee59cff84",
+    "matching.csv": "9e1f23690605c542053356135538cd222ddbc97acf7a5cb0a8b2ad074621c70c",
+    "matching.log": "ec0ad4e6419d9991c031e597f0ddfe77cbfac344b7a03d72ee114c5f38ccb0c7"
+  }
+}
