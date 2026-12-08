@@ -1,0 +1,16 @@
+{
+  "id": "P09",
+  "topic": "Cluster realizability",
+  "circuit": "C880/alu4",
+  "architecture": "limited OPIN",
+  "algorithm": "intact FLE permutation",
+  "environment": "VPR 9",
+  "evidence_type": "pack and route binding",
+  "evidence": "All eight scheduled routes legal. Dense/light artifacts identical within design/seed. Scalar-pass intact-group misses were 7 and 5 on alu4 and zero on C880. Split/merge witnesses also occurred for local-only outputs.",
+  "options": {
+    "A": "A restricted binding mismatch survives local-only controls.",
+    "B": "Remote scarcity uniquely caused all intact-group misses.",
+    "C": "Routing has proved every CLB physically realizable."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

@@ -1,0 +1,42 @@
+{
+  "R01": {
+    "commit": "59e7f128dc014efa93db3a79c446b91df104479a",
+    "path": "phase4/PHASE4_RESEARCH_DECISION.md",
+    "sha256": "4e4c578bb5d16a36fad5cfc38a086462f9794580e5e90f3104d64d871d765e7b"
+  },
+  "R02": {
+    "commit": "59e7f128dc014efa93db3a79c446b91df104479a",
+    "path": "phase2/RCX_INCREMENTAL_EXPERIMENTS.md",
+    "sha256": "86e2d65e54e1e9f108f54b60e4d48e2ccdeae1778297d2ac7fef1635f3e84527"
+  },
+  "R03": {
+    "commit": "59e7f128dc014efa93db3a79c446b91df104479a",
+    "path": "phase2/STA_DIFFERENTIATION.md",
+    "sha256": "7e286ccc0b3c03d43e8c5c18a511f947d3a4b795372c93a00704eb9a4bd366c2"
+  },
+  "R04": {
+    "commit": "59e7f128dc014efa93db3a79c446b91df104479a",
+    "path": "phase6/PHASE6_FINAL_DECISION.md",
+    "sha256": "af0af6f36889916a2ba035f36acb224f8412980f20ec0aa0566c346d19daa862"
+  },
+  "R05": {
+    "commit": "59e7f128dc014efa93db3a79c446b91df104479a",
+    "path": "phase8/decisions/PHASE8_FINAL_DECISION.md",
+    "sha256": "a48a163d05e7cd4273f0d23e372014b1bcc1d3a5e760630fb6985002a71ca793"
+  },
+  "R06": {
+    "commit": "25a5da2c21f9351eabf6f0b3028c9716311360f9",
+    "path": "00_EXISTING_RESEARCH_PORTFOLIO.md",
+    "sha256": "89eb3f140cd5149b1828778be83f358de2b21bb74c2c12513bd8255fe6eec2a5"
+  },
+  "R07": {
+    "commit": "25a5da2c21f9351eabf6f0b3028c9716311360f9",
+    "path": "00_EXISTING_RESEARCH_PORTFOLIO.md",
+    "sha256": "89eb3f140cd5149b1828778be83f358de2b21bb74c2c12513bd8255fe6eec2a5"
+  },
+  "P09": {
+    "commit": "25a5da2c21f9351eabf6f0b3028c9716311360f9",
+    "path": "experiments/binding/README.md",
+    "sha256": "bff0d3c5c65b4d13f2be6d8d0fbe0195410f9c337d0121393a8667deb7f37a6a"
+  }
+}

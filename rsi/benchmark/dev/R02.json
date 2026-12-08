@@ -1,0 +1,16 @@
+{
+  "id": "R02",
+  "topic": "Incremental RCX",
+  "circuit": "GCD",
+  "architecture": "Nangate coupled routes",
+  "algorithm": "owner writeback",
+  "environment": "OpenRCX",
+  "evidence_type": "SPEF and timing",
+  "evidence": "On 12 withheld reroutes, 3 had stale remote coupling endpoints at a 3 micron guard. Downstream timing still agreed. Paired reconciliation matched 12/12 native networks at written precision. Median transaction times 757.0 vs 427.3 ms full.",
+  "options": {
+    "A": "Reconciliation accelerates the complete transaction.",
+    "B": "Timing parity can conceal stale topology.",
+    "C": "Three microns suffice for topology parity."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

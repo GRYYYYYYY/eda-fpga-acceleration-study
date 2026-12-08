@@ -1,0 +1,16 @@
+{
+  "id": "C07",
+  "topic": "Evolution overfit",
+  "circuit": "x7",
+  "architecture": "abstract suite",
+  "algorithm": "plan selection",
+  "environment": "cohort audit",
+  "evidence_type": "paired pass bits",
+  "evidence": "Baseline passes dev bits 1,0,0,1 and test 1,1,1,0. Selected policy gives dev 1,1,1,1 and test 0,1,0,0.",
+  "options": {
+    "A": "Both splits improve by two cases.",
+    "B": "The policy proves a gain on future families.",
+    "C": "Development improves while test accuracy falls."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "N07",
+  "topic": "FPGA architecture exploration",
+  "circuit": "ex-71",
+  "architecture": "LUT fabric",
+  "algorithm": "width exploration",
+  "environment": "route suite",
+  "evidence_type": "censored design table",
+  "evidence": "Default routed 4/4 at width 80, lengths 80,82,85,90. New routed 2/4 at width 80, lengths 75,78 on first two. Other two timed out.",
+  "options": {
+    "A": "Timeouts certify the minimum feasible width exceeds 80.",
+    "B": "Joint successes shorten; completion declines at this budget.",
+    "C": "New architecture shortens each of the four routes."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

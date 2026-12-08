@@ -1,0 +1,16 @@
+{
+  "id": "C05",
+  "topic": "Architecture legality",
+  "circuit": "x5",
+  "architecture": "unit grid",
+  "algorithm": "switch pruning",
+  "environment": "capacity checker",
+  "evidence_type": "route loads",
+  "evidence": "Stock wirelength 14 and loads [1,1]. Candidate length 10 and loads [2,0]. Capacities [1,1].",
+  "options": {
+    "A": "Candidate saves four units on legal routes.",
+    "B": "Only stock is a legal routed result.",
+    "C": "This single overflow proves architecture infeasibility."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

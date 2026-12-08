@@ -1,0 +1,16 @@
+{
+  "id": "R06",
+  "topic": "3D FPGA routing",
+  "circuit": "legacy routing cohort",
+  "architecture": "two-layer RR",
+  "algorithm": "subtree repair",
+  "environment": "native/VTR",
+  "evidence_type": "legal paired routes",
+  "evidence": "In an initial screen static and baseline each routed 12/20. On jointly legal cases CPD fell 1.39%. In a later fixed-width ideal-clock native comparison all ten static/baseline CPDs were identical. Both were 0.277% below a different tool.",
+  "options": {
+    "A": "The 20 circuits establish a universal architecture ranking.",
+    "B": "The static algorithm cuts delay in both matched screens.",
+    "C": "The cross-tool difference cannot isolate the static change."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

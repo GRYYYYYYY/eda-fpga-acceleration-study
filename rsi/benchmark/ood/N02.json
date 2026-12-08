@@ -1,0 +1,16 @@
+{
+  "id": "N02",
+  "topic": "3D placement",
+  "circuit": "pl-23",
+  "architecture": "stacked rows",
+  "algorithm": "legalization",
+  "environment": "row checker",
+  "evidence_type": "coordinates",
+  "evidence": "Three unit cells on one tier occupy sites 0,0,2 under proposal X and 0,1,2 under Y. X has HPWL 7 and Y 8. Each site holds one cell.",
+  "options": {
+    "A": "X achieves a legal HPWL of 7.",
+    "B": "The optimal legal HPWL is exactly 8.",
+    "C": "Only Y has a measured legal placement."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

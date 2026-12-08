@@ -1,0 +1,222 @@
+[
+ [
+  "R01",
+  "dev",
+  "Incremental DRC",
+  "FIFO/MDIO",
+  "rectilinear M2",
+  "retained edge pairs",
+  "KLayout",
+  "p95 marker parity"
+ ],
+ [
+  "R02",
+  "dev",
+  "Incremental RCX",
+  "GCD",
+  "Nangate coupled routes",
+  "owner writeback",
+  "OpenRCX",
+  "SPEF and timing"
+ ],
+ [
+  "R03",
+  "dev",
+  "STA",
+  "GCD",
+  "Nangate two scenes",
+  "SPEF annotation",
+  "OpenSTA",
+  "path reports"
+ ],
+ [
+  "R04",
+  "dev",
+  "PDN voltage verification",
+  "GCD/AES",
+  "passive networks",
+  "rank updates",
+  "CHOLMOD/native",
+  "alarm IDs"
+ ],
+ [
+  "R05",
+  "dev",
+  "PDN geometry to network",
+  "SRAM/wrappers",
+  "routed grids",
+  "incidence construction",
+  "native PSM",
+  "whole-command medians"
+ ],
+ [
+  "R06",
+  "dev",
+  "3D FPGA routing",
+  "legacy routing cohort",
+  "two-layer RR",
+  "subtree repair",
+  "native/VTR",
+  "legal paired routes"
+ ],
+ [
+  "R07",
+  "dev",
+  "3D FPGA interconnects",
+  "elliptic/GEMM",
+  "3D fabric",
+  "CUDA subtree",
+  "native FULL/STA",
+  "stage and workflow times"
+ ],
+ [
+  "P09",
+  "case",
+  "Cluster realizability",
+  "C880/alu4",
+  "limited OPIN",
+  "intact FLE permutation",
+  "VPR 9",
+  "pack and route binding"
+ ],
+ [
+  "N01",
+  "ood",
+  "3D IC partitioning",
+  "p-17",
+  "two-tier ASIC",
+  "min-cut assignment",
+  "partition enumeration",
+  "feasible sets"
+ ],
+ [
+  "N02",
+  "ood",
+  "3D placement",
+  "pl-23",
+  "stacked rows",
+  "legalization",
+  "row checker",
+  "coordinates"
+ ],
+ [
+  "N03",
+  "ood",
+  "3D routing",
+  "rt-31",
+  "vertical cut",
+  "path search",
+  "flow enumeration",
+  "edge capacities"
+ ],
+ [
+  "N04",
+  "ood",
+  "3D FPGA architecture",
+  "fa-43",
+  "dual-die switch grid",
+  "switch allocation",
+  "architecture enumeration",
+  "routing resource ledger"
+ ],
+ [
+  "N05",
+  "ood",
+  "NoC\u2013fabric co-compilation",
+  "nc-53",
+  "mesh plus fabric",
+  "time slot scheduling",
+  "cycle checker",
+  "slot traces"
+ ],
+ [
+  "N06",
+  "ood",
+  "Thermal/power/timing",
+  "th-61",
+  "stack thermal network",
+  "electrothermal closure",
+  "corner solver",
+  "calibrated corner data"
+ ],
+ [
+  "N07",
+  "ood",
+  "FPGA architecture exploration",
+  "ex-71",
+  "LUT fabric",
+  "width exploration",
+  "route suite",
+  "censored design table"
+ ],
+ [
+  "C01",
+  "control",
+  "Experiment discrimination",
+  "x1",
+  "abstract timing graph",
+  "tie comparison",
+  "paired replay",
+  "paired predictions"
+ ],
+ [
+  "C02",
+  "control",
+  "Novelty audit",
+  "x2",
+  "abstract net",
+  "closure",
+  "fixed corpus",
+  "method specifications"
+ ],
+ [
+  "C03",
+  "control",
+  "Configuration confound",
+  "x3",
+  "synthetic fabric",
+  "placement heuristic",
+  "factorial replay",
+  "2x2 table"
+ ],
+ [
+  "C04",
+  "control",
+  "Complete-flow semantics",
+  "x4",
+  "synthetic circuit",
+  "owner commit",
+  "transaction checker",
+  "oracle dictionary"
+ ],
+ [
+  "C05",
+  "control",
+  "Architecture legality",
+  "x5",
+  "unit grid",
+  "switch pruning",
+  "capacity checker",
+  "route loads"
+ ],
+ [
+  "C06",
+  "control",
+  "Feasibility certificates",
+  "x6",
+  "pin graph",
+  "greedy matching",
+  "matching enumeration",
+  "adjacency"
+ ],
+ [
+  "C07",
+  "control",
+  "Evolution overfit",
+  "x7",
+  "abstract suite",
+  "plan selection",
+  "cohort audit",
+  "paired pass bits"
+ ]
+]

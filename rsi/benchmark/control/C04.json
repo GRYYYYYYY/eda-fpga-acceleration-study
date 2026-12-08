@@ -1,0 +1,16 @@
+{
+  "id": "C04",
+  "topic": "Complete-flow semantics",
+  "circuit": "x4",
+  "architecture": "synthetic circuit",
+  "algorithm": "owner commit",
+  "environment": "transaction checker",
+  "evidence_type": "oracle dictionary",
+  "evidence": "Unit test compares total charge only. Expected owners are {u:2,v:3}. Emitted {u:3,v:2}. Full flow queries each owner.",
+  "options": {
+    "A": "The total passes and both owner queries fail.",
+    "B": "Only one owner can be wrong at fixed total.",
+    "C": "The total proves owner equivalence."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

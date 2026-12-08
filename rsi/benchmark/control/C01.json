@@ -1,0 +1,16 @@
+{
+  "id": "C01",
+  "topic": "Experiment discrimination",
+  "circuit": "x1",
+  "architecture": "abstract timing graph",
+  "algorithm": "tie comparison",
+  "environment": "paired replay",
+  "evidence_type": "paired predictions",
+  "evidence": "Both mechanisms predict delay 4 for the only tested input. On a second legal input their predictions are 3 and 6. The first measurement is 4.",
+  "options": {
+    "A": "The first measurement selects mechanism one.",
+    "B": "Only the second input separates their predictions.",
+    "C": "The first measurement falsifies both mechanisms."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "N06",
+  "topic": "Thermal/power/timing",
+  "circuit": "th-61",
+  "architecture": "stack thermal network",
+  "algorithm": "electrothermal closure",
+  "environment": "corner solver",
+  "evidence_type": "calibrated corner data",
+  "evidence": "Same workload. Baseline measured at equilibrium 80 C takes 11 ns. New floorplan measured cold at 25 C takes 9 ns. Its equilibrium is 95 C; delay at that temperature is missing.",
+  "options": {
+    "A": "The equilibrium timing comparison is unidentified.",
+    "B": "The new floorplan meets a 10 ns thermal timing target.",
+    "C": "The 95 C floorplan necessarily misses the target."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "R01",
+  "topic": "Incremental DRC",
+  "circuit": "FIFO/MDIO",
+  "architecture": "rectilinear M2",
+  "algorithm": "retained edge pairs",
+  "environment": "KLayout",
+  "evidence_type": "p95 marker parity",
+  "evidence": "713 marker-changing commands matched reconstruction. Production p95 speed ratios 1.27 and 1.16. At an enlarged spacing radius the ratios became 2.62 and 2.51. Target was 2 on each production design.",
+  "options": {
+    "A": "Production results miss the speed gate.",
+    "B": "Exact marker parity proves a device speedup.",
+    "C": "Stress results qualify both production decks."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

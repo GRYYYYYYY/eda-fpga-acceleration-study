@@ -1,0 +1,16 @@
+{
+  "id": "C06",
+  "topic": "Feasibility certificates",
+  "circuit": "x6",
+  "architecture": "pin graph",
+  "algorithm": "greedy matching",
+  "environment": "matching enumeration",
+  "evidence_type": "adjacency",
+  "evidence": "Requests x and y can use {0,1} and {0} respectively. Greedy x->0 stops.",
+  "options": {
+    "A": "A feasible binding exists despite greedy failure.",
+    "B": "Allowing two users per pin is necessary.",
+    "C": "All bindings fail since y has a single choice."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

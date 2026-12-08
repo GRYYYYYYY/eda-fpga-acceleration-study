@@ -1,0 +1,16 @@
+{
+  "id": "C02",
+  "topic": "Novelty audit",
+  "circuit": "x2",
+  "architecture": "abstract net",
+  "algorithm": "closure",
+  "environment": "fixed corpus",
+  "evidence_type": "method specifications",
+  "evidence": "Prior artifact P computes transitive reachable endpoints to a fixed point. Submission S enumerates all reachable endpoints on the same graph using a queue. It claims first computation of this set.",
+  "options": {
+    "A": "The supplied descriptions prove equal execution cost.",
+    "B": "The stated input-output novelty is already covered.",
+    "C": "A queue changes the set being computed."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

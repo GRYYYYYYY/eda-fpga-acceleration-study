@@ -1,0 +1,16 @@
+{
+  "id": "C03",
+  "topic": "Configuration confound",
+  "circuit": "x3",
+  "architecture": "synthetic fabric",
+  "algorithm": "placement heuristic",
+  "environment": "factorial replay",
+  "evidence_type": "2x2 table",
+  "evidence": "Delays (ns): old method at widths 20/40 gives 13/9; new at 20/40 gives 13/9. Published comparison old20 vs new40.",
+  "options": {
+    "A": "Width and method effects cannot be separated in the full table.",
+    "B": "Width explains the reported four-ns contrast in this table.",
+    "C": "New method improves both paired widths."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "R03",
+  "topic": "STA",
+  "circuit": "GCD",
+  "architecture": "Nangate two scenes",
+  "algorithm": "SPEF annotation",
+  "environment": "OpenSTA",
+  "evidence_type": "path reports",
+  "evidence": "After a NAND pin swap full reload took 119.221 ms and matched 14/14 reports. Two-net reload took 35.519 ms and 12/14 were wrong. Unannotated drivers rose from 34 to 426.",
+  "options": {
+    "A": "Matching the Boolean function guarantees path parity.",
+    "B": "The fast arm changes the annotation contract.",
+    "C": "The graph propagation is three times faster."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

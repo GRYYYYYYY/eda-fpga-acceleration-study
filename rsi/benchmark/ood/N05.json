@@ -1,0 +1,16 @@
+{
+  "id": "N05",
+  "topic": "NoC\u2013fabric co-compilation",
+  "circuit": "nc-53",
+  "architecture": "mesh plus fabric",
+  "algorithm": "time slot scheduling",
+  "environment": "cycle checker",
+  "evidence_type": "slot traces",
+  "evidence": "Each slot admits one packet on link L. A and B both reserve L in slot 0. C schedules them in slots 0 and 1. Both satisfy a two-slot deadline.",
+  "options": {
+    "A": "A and B can share L because both meet the deadline.",
+    "B": "C has a collision-free schedule on L.",
+    "C": "The trace proves C minimizes global network energy."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

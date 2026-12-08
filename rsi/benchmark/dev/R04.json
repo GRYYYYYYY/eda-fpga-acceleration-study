@@ -1,0 +1,16 @@
+{
+  "id": "R04",
+  "topic": "PDN voltage verification",
+  "circuit": "GCD/AES",
+  "architecture": "passive networks",
+  "algorithm": "rank updates",
+  "environment": "CHOLMOD/native",
+  "evidence_type": "alarm IDs",
+  "evidence": "248 primary alarm sets agreed. For nine supported commits dense and indexed totals were 4.79 vs 7.61 ms and 114.20 vs 142.42 ms. 21 of 30 commits per design needed reconstruction.",
+  "options": {
+    "A": "Indexed queries win on both supported workloads.",
+    "B": "Reuse of extraction merits a matched dense control.",
+    "C": "All edits admit a sparse journal update."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

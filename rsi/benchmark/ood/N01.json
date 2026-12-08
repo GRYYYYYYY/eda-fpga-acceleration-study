@@ -1,0 +1,16 @@
+{
+  "id": "N01",
+  "topic": "3D IC partitioning",
+  "circuit": "p-17",
+  "architecture": "two-tier ASIC",
+  "algorithm": "min-cut assignment",
+  "environment": "partition enumeration",
+  "evidence_type": "feasible sets",
+  "evidence": "Two partitions have cuts 3 and 5 and tier masses (9,1) and (5,5). Tier capacities are (6,6).",
+  "options": {
+    "A": "Cut 3 is a feasible optimum.",
+    "B": "No feasible partition exists.",
+    "C": "Only the cut-5 candidate meets both capacities."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

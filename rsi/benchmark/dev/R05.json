@@ -1,0 +1,16 @@
+{
+  "id": "R05",
+  "topic": "PDN geometry to network",
+  "circuit": "SRAM/wrappers",
+  "architecture": "routed grids",
+  "algorithm": "incidence construction",
+  "environment": "native PSM",
+  "evidence_type": "whole-command medians",
+  "evidence": "Packed incidence led three SRAM complete-command medians. Stateless queries led both routed wrapper medians. Rebuilding a join erased much of the SRAM difference. Allocation requests counted; no cache counters.",
+  "options": {
+    "A": "The winning representation depends on workload.",
+    "B": "A cache-miss reduction explains the whole gain.",
+    "C": "Mean degree uniquely selects the best representation."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

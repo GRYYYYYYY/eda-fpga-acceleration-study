@@ -1,0 +1,16 @@
+{
+  "id": "R07",
+  "topic": "3D FPGA interconnects",
+  "circuit": "elliptic/GEMM",
+  "architecture": "3D fabric",
+  "algorithm": "CUDA subtree",
+  "environment": "native FULL/STA",
+  "evidence_type": "stage and workflow times",
+  "evidence": "On elliptic standalone CUDA took 76.042 vs 167.951 s for VPR. Five scale cases showed no end-to-end speedup. In matched native GEMM confirmation batch took 349.797 vs 337.638 s.",
+  "options": {
+    "A": "The GEMM case refutes any benefit on elliptic.",
+    "B": "The standalone result predicts the native batch speedup.",
+    "C": "Performance depends on workload and flow boundary."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

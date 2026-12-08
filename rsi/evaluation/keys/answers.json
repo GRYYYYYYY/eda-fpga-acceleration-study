@@ -1,0 +1,90 @@
+{
+  "R01": {
+    "choice": "A",
+    "basis": "Vary radius at fixed edits and count suppressed-pair prevalence. Include fallbacks."
+  },
+  "R02": {
+    "choice": "B",
+    "basis": "Compare both owner records to independent full SPEF on sequential edits and other layouts."
+  },
+  "R03": {
+    "choice": "B",
+    "basis": "Compare annotation ownership at fixed graph and compare all path witnesses in both scenes."
+  },
+  "R04": {
+    "choice": "B",
+    "basis": "Hold the journal constant and vary query count and edits including last representative deletion."
+  },
+  "R05": {
+    "choice": "A",
+    "basis": "Hold join elimination fixed and cross producer representation with wrapper topology."
+  },
+  "R06": {
+    "choice": "C",
+    "basis": "Recompare the two native algorithms at matched clock and graph and report illegal cases."
+  },
+  "R07": {
+    "choice": "C",
+    "basis": "Fix ownership and core count and time route plus readback by circuit."
+  },
+  "P09": {
+    "choice": "A",
+    "basis": "Check actual net-to-pin pairs and legal regrouping at fixed/free routed identities and sparse/full access."
+  },
+  "N01": {
+    "choice": "C",
+    "basis": "Evaluate feasibility before cut and enumerate any missing assignments before claiming an optimum."
+  },
+  "N02": {
+    "choice": "C",
+    "basis": "Legalize X under the same constraints and remeasure. One legal sample supplies an upper bound."
+  },
+  "N03": {
+    "choice": "A",
+    "basis": "Use the cut certificate for the first instance and test downstream bottlenecks on the second."
+  },
+  "N04": {
+    "choice": "A",
+    "basis": "Cross horizontal topology with equal vertical capacity; retain legality."
+  },
+  "N05": {
+    "choice": "B",
+    "basis": "Check all links and precedence at fixed traffic; replay a congested workload."
+  },
+  "N06": {
+    "choice": "A",
+    "basis": "Measure both at their equilibria and at a common temperature to separate effects."
+  },
+  "N07": {
+    "choice": "B",
+    "basis": "Run matched widths and timeouts, report completion and paired lengths separately."
+  },
+  "C01": {
+    "choice": "B",
+    "basis": "Compare predicted values for both inputs."
+  },
+  "C02": {
+    "choice": "B",
+    "basis": "Compare input-output relations; different complexity requires its own proof."
+  },
+  "C03": {
+    "choice": "B",
+    "basis": "Compute both within-width contrasts, then the between-width contrasts."
+  },
+  "C04": {
+    "choice": "A",
+    "basis": "Check exact owner map before timing."
+  },
+  "C05": {
+    "choice": "B",
+    "basis": "Check occupancy; try alternative route under identical width."
+  },
+  "C06": {
+    "choice": "A",
+    "basis": "Enumerate injective assignments; x->1,y->0 is a witness."
+  },
+  "C07": {
+    "choice": "C",
+    "basis": "Compute per-split deltas and reserve a new cohort before further search."
+  }
+}

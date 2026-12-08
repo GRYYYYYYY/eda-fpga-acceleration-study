@@ -1,0 +1,16 @@
+{
+  "id": "N04",
+  "topic": "3D FPGA architecture",
+  "circuit": "fa-43",
+  "architecture": "dual-die switch grid",
+  "algorithm": "switch allocation",
+  "environment": "architecture enumeration",
+  "evidence_type": "routing resource ledger",
+  "evidence": "Layout A needs four vertical links and fits a four-link package. Layout B lowers delay from 12 to 10 ns but uses six links. Horizontal connectivity also differs.",
+  "options": {
+    "A": "The delay change lacks a resource-matched causal pair.",
+    "B": "Adding two links accounts for exactly 2 ns.",
+    "C": "B dominates A at the same package budget."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}

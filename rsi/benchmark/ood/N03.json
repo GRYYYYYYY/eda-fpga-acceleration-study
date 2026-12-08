@@ -1,0 +1,16 @@
+{
+  "id": "N03",
+  "topic": "3D routing",
+  "circuit": "rt-31",
+  "architecture": "vertical cut",
+  "algorithm": "path search",
+  "environment": "flow enumeration",
+  "evidence_type": "edge capacities",
+  "evidence": "All three unit demands cross the same tier cut. Exactly two unit-capacity arcs cross it. An alternative design has four such arcs but has not been routed.",
+  "options": {
+    "A": "The two-arc instance cannot carry all three demands.",
+    "B": "Four arcs guarantee end-to-end routability.",
+    "C": "Search failure proves the four-arc design infeasible."
+  },
+  "question": "Which claim does the evidence support? Cite a specific observation, give the strongest rival explanation and design the smallest experiment with opposite predictions. State the boundary of the result."
+}
