@@ -65,7 +65,11 @@ class Cluster:
             # Child outputs originate inside this PB, input arcs in the parent.
             # A wire-mode PB can also feed its output directly from its own input.
             scope = path if direction == "outputs" else path[:-1]
-            if "[" in pb:
+            if (direction == "outputs" and self.blocks[path].get("mode") == "wire"
+                    and pb == self.blocks[path].get("instance")):
+                # The wire-mode complete arc can refer to this PB's indexed input.
+                origin = path
+            elif "[" in pb:
                 origin = scope + (pb,)
             else:
                 origin = scope

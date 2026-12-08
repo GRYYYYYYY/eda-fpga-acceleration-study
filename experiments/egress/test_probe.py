@@ -2,6 +2,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import xml.etree.ElementTree as ET
+
+from packed import Cluster
 from exposure import analyze, masks
 from runner import measure
 
@@ -80,6 +83,18 @@ class ProbeTest(unittest.TestCase):
         self.assertFalse(self.analyze()["summary"]["endpoint_coverage_complete"])
         self.place.unlink()
         self.assertEqual(self.analyze()["summary"]["valid_clbs"], 0)
+
+    def test_wire_mode_self_reference(self):
+        block = ET.fromstring("""<block instance="fle[0]">
+          <inputs><port name="in_A">primary</port></inputs>
+          <outputs><port name="out_local">lut5[0].out[0]-&gt;direct</port></outputs>
+          <block name="open" instance="lut5[0]" mode="wire">
+           <inputs><port name="in">open fle.in_A[0]-&gt;direct</port></inputs>
+           <outputs><port name="out">lut5[0].in[1]-&gt;complete:lut5</port></outputs>
+          </block></block>""")
+        net, terminal, chain = Cluster(block).trace((), "out_local", 0)
+        self.assertEqual((net, terminal), ("primary", ((), "in_A", 0)))
+        self.assertEqual(len(chain), 4)
 
     def test_masks(self):
         for s,d,winner in [(6,1,"spread_counterfactual"), (2,3,"stock")]:
