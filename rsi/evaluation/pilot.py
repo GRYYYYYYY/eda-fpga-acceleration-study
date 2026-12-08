@@ -1,5 +1,7 @@
 """Meter a fixed local text model. Train all policies before dispatching any test packet."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
+import threading
 import hashlib
 import json
 import re
@@ -12,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 P = json.loads((ROOT/'evaluation/policy.json').read_text())
 DIRECTOR = (ROOT/'harness/baseline/research_director.md').read_text()
 FORMAT = 'Start with A, B, or C followed by a period. Give a specific observation, rival and discriminating experiment in up to 75 words.'
-URL = 'http://127.0.0.1:18743'
+SERVER = threading.local()
 
 def read(path):
     return json.loads(path.read_text())
@@ -24,7 +26,7 @@ def save(path, data):
         f.write('\n')
 
 def post(endpoint, payload, timeout=90):
-    req = Request(URL+endpoint, json.dumps(payload).encode(), {'Content-Type':'application/json'})
+    req = Request(SERVER.url+endpoint, json.dumps(payload).encode(), {'Content-Type':'application/json'})
     with urlopen(req, timeout=timeout) as res:
         return json.load(res)
 
@@ -64,7 +66,7 @@ class Meter:
         row = dict(tag=tag, system=system, message=message, seed=seed, limit=limit, output=out,
                    input_tokens=result['tokens_evaluated'],output_tokens=result['tokens_predicted'],
                    tokens=result['tokens_evaluated']+result['tokens_predicted'],seconds=time.monotonic()-started,
-                   stopped_limit=result['stopped_limit'])
+                   stopped_limit=result.get('stop_type')=='limit')
         save(self.path/f'call-{len(self.rows):03d}.json',row)
         self.rows.append(row)
         return out
@@ -168,10 +170,13 @@ def main():
     lock=run/'frozen.json'
     if args.stage=='train':
         run.mkdir(parents=True,exist_ok=False)
-        states={}
-        for arm in P['arms']:
-            states[arm]=training(arm,Meter(run/arm/'calls'))
-            save(run/arm/'state.json',states[arm])
+        def train_arm(arm):
+            SERVER.url = f"http://127.0.0.1:{18750+P['arms'].index(arm)}"
+            state=training(arm,Meter(run/arm/'calls'))
+            save(run/arm/'state.json',state)
+            return arm,state
+        with ThreadPoolExecutor(max_workers=len(P['arms'])) as pool:
+            states=dict(pool.map(train_arm,P['arms']))
         save(lock,{a:hashlib.sha256((run/a/'state.json').read_bytes()).hexdigest() for a in states})
         return
     frozen=read(lock)
@@ -180,7 +185,8 @@ def main():
             raise ValueError('policy changed after freeze')
     repo=run/'scientific-plans.git'
     subprocess.run(['git','init','-q','--bare',str(repo)],check=True)
-    for a in P['arms']:
+    def test_arm(a):
+        SERVER.url = f"http://127.0.0.1:{18750+P['arms'].index(a)}"
         meter=Meter(run/a/'calls')
         state=read(run/a/'state.json')
         for group in ['ood','controlled','retention','case']:
@@ -190,6 +196,8 @@ def main():
                     raise FileExistsError(dest)
                 out,meta=solve(a,meter,packet(tid),state,repo)
                 save(dest,dict(id=tid,group=group,answer=out,**meta))
+    with ThreadPoolExecutor(max_workers=len(P['arms'])) as pool:
+        list(pool.map(test_arm,P['arms']))
     subprocess.run(['git','-C',str(repo),'bundle','create',str(run/'scientific-plans.bundle'),'--all'],check=True)
 
 if __name__=='__main__':

@@ -1,0 +1,1 @@
+{"event":"transport_schema_failure","stage":"first development call","cohort":"pilot-1","requests":1,"tokens_in":329,"tokens_out":89,"model_seconds":3.60316,"effect":"server returned a completion; legacy stopped_limit field missing; no output was captured or selected; no test exposure","repair":"use stop_type, start a fresh metered cohort, preserve this cost in setup ledger"}
