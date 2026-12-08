@@ -1,0 +1,11 @@
+# Rejections and reopening conditions
+
+| Rejected proposition | Specific reason | Evidence that could reopen it |
+|---|---|---|
+| C2 as a new fixed-flow hard-NoC placement contribution | Placement of declared logical endpoints already has a stock timing/wiring/NoC cost baseline. | A new predictor producing independently observed, nonredundant choices at fixed move budget with ordinary endpoints and hard bridges costed. C1 remains open. |
+| E2 as a stock-platform cross-die clock replication experiment | The selected device model does not qualify legal replica sites, dedicated entry capacity, phase, jitter or skew after replication. | A documented device network, realizable primitive and independent functional and physical clock checks. E1 remains open. |
+| Hard-prune die moves using the A1 intact-group failure alone | A witness depends on the admissible whole-FLE transformations, constrained egress and absence of detours. All native runs completed and local-only controls also show binding changes. | A proven compulsory crossing and a checked local oracle with legal regrouping, plus replication. This motivates A3. |
+| Select a preferred physical architecture by scalar misses in B1 | Both mask rankings occur on the abstract state space. Only the grouped mask was compiled; architecture-dependent loads and legal rebindings are open. | Independently verified binding, equal-cost DSE comparator, complete-flow result and unseen workload. |
+| Treat light packing as an effective intervention in these two designs | Native net, place and route bytes matched within each dense/light circuit-seed pair. | A preregistered, separate design cohort with a measured change in packing. Preserve the current null result. |
+
+Previously settled incremental DRC/RCX, PDN solver, lookahead mapping and routing-repair claims are indexed by their restricted scope. A new implementation of one does not count as a new candidate without a different formulation and a discriminating test. [Historical exclusions](../00_EXISTING_RESEARCH_PORTFOLIO.md) · [Independent preflight](INDEPENDENT_REVIEW.md) · [Native evidence](../experiments/egress/RESULTS.md) · [Binding controls](../experiments/binding/README.md)

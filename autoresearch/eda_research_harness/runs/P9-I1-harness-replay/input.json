@@ -1,0 +1,187 @@
+{
+  "acceptance": {
+    "loop_paths": {
+      "A": [
+        "cad",
+        "algorithm",
+        "architecture",
+        "vpr",
+        "libs",
+        "vtr_flow/arch"
+      ],
+      "B": [
+        "research_harness",
+        "prompts",
+        "agents"
+      ]
+    },
+    "max_design_regression_fraction": 0.02,
+    "min_designs": 2,
+    "min_keep_tier": 3,
+    "min_seeds": 3,
+    "objectives": {
+      "area": {
+        "direction": "min",
+        "min_fraction": 0.02
+      },
+      "critical_path_ns": {
+        "direction": "min",
+        "min_fraction": 0.02
+      },
+      "decision_accuracy": {
+        "direction": "max",
+        "min_absolute": 0.02
+      },
+      "duplicate_proposal_rate": {
+        "direction": "min",
+        "min_absolute": 0.02
+      },
+      "evidence_support_rate": {
+        "direction": "max",
+        "min_absolute": 0.02
+      },
+      "missed_failure_rate": {
+        "direction": "min",
+        "min_absolute": 0.02
+      },
+      "model_tokens": {
+        "direction": "min",
+        "min_fraction": 0.05
+      },
+      "peak_memory_mb": {
+        "direction": "min",
+        "min_fraction": 0.05
+      },
+      "power_w": {
+        "direction": "min",
+        "min_fraction": 0.03
+      },
+      "runtime_s": {
+        "direction": "min",
+        "min_fraction": 0.05
+      },
+      "throughput": {
+        "direction": "max",
+        "min_fraction": 0.05
+      },
+      "wirelength": {
+        "direction": "min",
+        "min_fraction": 0.02
+      }
+    },
+    "version": 1
+  },
+  "benchmarks": {
+    "whole-fle-states": {
+      "family": "exact synthetic states",
+      "files": {
+        "experiments/input_lock.json": "b28c41fd0a448e9f5c6061521c55c870e0ca7d3d53dbfcaa8d66cf8e20549977"
+      },
+      "split": "development"
+    }
+  },
+  "budget": {
+    "max_cases": 16,
+    "max_core_seconds": 1800,
+    "max_cores": 1,
+    "max_timeout_s": 120,
+    "purpose": "structural oracle or surrogate",
+    "review_required": false,
+    "split": "development"
+  },
+  "candidate": {
+    "base_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+    "candidate_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+    "editable_paths": [],
+    "hypothesis_id": "A1",
+    "id": "egress-reference",
+    "loop": "A",
+    "owner": "experiment-engineer"
+  },
+  "harness_sha256": {
+    "compare_candidates.py": "f58942307f5633a2cb48b86612624b237b443a89edd388d3ef1f4323d7af5693",
+    "recover_experiment.py": "80d1105dacdadef0be8d80c7299cfb3d82ca2d2c1d140b8332a41e43dc11d174",
+    "run_experiment.py": "576b89131af27ba8a3751289622c5bf97536e5cefc5dbba699e429df1a0403ec",
+    "summarize_history.py": "758324c7f003d59ca1da684df523b9ac7d7c0407e4d6f3fb273073eee1475cca",
+    "validate_result.py": "8e1621bc25c93f972c4c5da1baba30cdbc264621d819b19b526ac9eff4cb0404"
+  },
+  "host": {
+    "affinity": [
+      0
+    ],
+    "kernel": "5.15.0-119-generic",
+    "machine": "x86_64",
+    "node": "fpgaacc2--72bfa719011c-t3bmq3vohp"
+  },
+  "hypothesis": {
+    "falsifier": "With source-only egress, count scalar-pass/group-fail placements and verify concrete instances against pin-level realization.",
+    "id": "A1",
+    "loop": "A",
+    "mechanism": "Filter moves only under proven necessary conditions, otherwise rank moves or request intra-cluster remapping.",
+    "metadata": {
+      "competing_explanation": "Router pin equivalence, repacking, or a switch-box crossing may remove all binding constraints.",
+      "current_evidence": "Released XML has 10 direct output pairs. Physical relevance needs a mapping oracle.",
+      "expected_implementation_cost": "days for diagnostics, weeks for pack-aware refinement",
+      "expected_mechanism": "Two nets owned by one FLE may have to move together.",
+      "falsification_test": "With source-only egress, count scalar-pass/group-fail placements and verify concrete instances against pin-level realization.",
+      "hypothesis_id": "A1",
+      "literature_evidence": [
+        "https://vlsicad.ucsd.edu/Publications/Conferences/415/c415.pdf",
+        "https://arxiv.org/html/2604.01078v1",
+        "https://doi.org/10.1145/3734798",
+        "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+        "https://janders.eecg.utoronto.ca/pdfs/p21-luu.pdf"
+      ],
+      "mathematical_formulation": "For each candidate die move update d_g, distinct crossing nets of group g. Match whole groups to compatible slots with supply s_j >= d_g, subject also to type capacity and legal cluster modes.",
+      "parent_hypothesis": "A",
+      "proposed_algorithm": "Filter moves only under proven necessary conditions, otherwise rank moves or request intra-cluster remapping.",
+      "required_benchmark": "Tier 1 demand histograms; Tier 2 P9-EGRESS; future heterogeneous applications.",
+      "research_contribution_type": "algorithm adaptation",
+      "research_question": "Does an egress constraint on intact output groups change legal die moves relative to a cut and scalar-pin budget?",
+      "status": "proposed"
+    },
+    "owner": "research-director",
+    "parent_id": "A",
+    "prediction": "Two nets owned by one FLE may have to move together."
+  },
+  "manifest": {
+    "base_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+    "benchmarks": [
+      "whole-fle-states"
+    ],
+    "candidate_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+    "candidate_id": "egress-reference",
+    "command": [
+      "python3",
+      "-I",
+      "experiments/tier1/replay_adapter.py",
+      "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml"
+    ],
+    "cores": 1,
+    "fixed_files": {
+      "experiments/tier1/gate.json": "45bcfc3e8e224a20286a3bbcc354d8b9393bcd86b264d8e6219c2c73a60ef54d",
+      "experiments/tier1/match.py": "cc4358de2dbebeb264748c9c532c6179cdf0466acd1c7ee974b12edee59cff84",
+      "experiments/tier1/replay_adapter.py": "eceb477d1e93497132248a1bf52940cb771eef39434387eb9f12de7889a24896"
+    },
+    "hypothesis_id": "A1",
+    "id": "P9-I1-harness-replay",
+    "loop": "A",
+    "metrics": [
+      "runtime_s"
+    ],
+    "owner": "experiment-engineer",
+    "repo": "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/phase9",
+    "review": null,
+    "seeds": [
+      1
+    ],
+    "tier": 1,
+    "timeout_s": 20,
+    "versions": {
+      "python": [
+        "python3",
+        "--version"
+      ]
+    }
+  }
+}

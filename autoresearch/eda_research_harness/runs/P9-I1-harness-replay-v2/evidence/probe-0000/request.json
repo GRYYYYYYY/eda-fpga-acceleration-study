@@ -1,0 +1,22 @@
+{
+  "affinity": [
+    0
+  ],
+  "argv": [
+    "python3",
+    "--version"
+  ],
+  "cwd": "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/phase9/autoresearch/eda_research_harness/runs/P9-I1-harness-replay-v2/worktree",
+  "env": {
+    "LANG": "C",
+    "LC_ALL": "C",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PATH": "/inspire/hdd/global_user/guoruiyuan-253208540291/codex/home/packages/app-server-daemon/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/home/tmp/arg0-linux/codex-arg0fh0UJl:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/home/packages/app-server-daemon/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/home/tmp/arg0-linux/codex-arg0SfpFsV:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/home/packages/standalone/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:/inspire/hdd/global_user/guoruiyuan-253208540291/claude-code/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/claude-code/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/claude-code/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/inspire/hdd/global_user/guoruiyuan-253208540291/codex/bin:/root/.nvm/versions/node/v22.23.2/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/inspire/hdd/global_public/public_bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/inspire/hdd/global_public/public_bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/inspire/hdd/global_public/public_bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/inspire/hdd/global_public/public_bin",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TZ": "UTC"
+  },
+  "log": "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/phase9/autoresearch/eda_research_harness/runs/P9-I1-harness-replay-v2/evidence/probe-0000/console.log",
+  "receipt": "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/phase9/autoresearch/eda_research_harness/runs/P9-I1-harness-replay-v2/evidence/probe-0000/invocation.json",
+  "timeout_s": 15
+}

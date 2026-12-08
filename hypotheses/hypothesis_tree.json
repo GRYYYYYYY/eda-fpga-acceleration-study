@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "policy": "Best-first among critic-approved leaves: prioritize independent discriminator, closest baseline, then cost. Ties favor an untested family. Preserve siblings on rejection.",
   "roots": [
     {
@@ -26,8 +26,10 @@
           "required_benchmark": "Tier 1 demand histograms; Tier 2 P9-EGRESS; future heterogeneous applications.",
           "expected_implementation_cost": "days for diagnostics, weeks for pack-aware refinement",
           "research_contribution_type": "algorithm adaptation",
-          "current_evidence": "Released XML has 10 direct output pairs. Physical relevance needs a mapping oracle.",
-          "status": "proposed"
+          "current_evidence": "66/66 independent agreement. C880 stock misses 0/13 on both seeds; alu4 7/104 and 5/104. All route. Exact pair relabeling also fails in local-only controls.",
+          "status": "reformulated",
+          "review_rationale": "Matching exposes stock scalar misses only on alu4. A completed route and legal local repacking can diverge. Replace the hard filter with a checked binding study.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         },
         {
           "hypothesis_id": "A2",
@@ -48,7 +50,34 @@
           "expected_implementation_cost": "weeks plus matching integration",
           "research_contribution_type": "placement algorithm",
           "current_evidence": "Related methods already address heterogeneity and placement feedback.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "Local typed-site shortage beyond existing legalization has no witness here.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "hypothesis_id": "A3",
+          "parent_hypothesis": "A",
+          "reformulates": "A1",
+          "research_question": "Can legal local regrouping remove the observed mismatch, or does sparse source access still change a feasible die assignment?",
+          "literature_evidence": [
+            "https://vlsicad.ucsd.edu/Publications/Conferences/415/c415.pdf",
+            "https://arxiv.org/html/2604.01078v1",
+            "https://doi.org/10.1145/3734798",
+            "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+            "https://janders.eecg.utoronto.ca/pdfs/p21-luu.pdf"
+          ],
+          "mathematical_formulation": "For matched instance I and mask S, solve F(I,S) over legal atom-to-slot, mode, mux, control and pin bindings with required remote nets. Attribute an access failure only when F(I,sparse) is proven empty and F(I,full) contains an independently checked binding.",
+          "proposed_algorithm": "Small exact local binding oracle plus separate solution/witness checker. Compare identity, intact FLE remap, intra-CLB regrouping and freed routed pin identities. Condition any upstream filter on compulsory egress.",
+          "expected_mechanism": "Typed local pin connectivity can survive scalar cut balance even after legal regrouping.",
+          "competing_explanation": "Generic instance pin swaps or equivalent local repacking explain all apparent conflicts.",
+          "falsification_test": "Use identical cluster/sinks, allow legal regrouping and compare full and sparse access, paired to matched zero-remote cases. Retire if all stock cases repair or no causal difference replicates.",
+          "required_benchmark": "Existing C880 and alu4 witnesses for debugging, separate preregistered independent application cohort before algorithm investment.",
+          "expected_implementation_cost": "One bounded oracle and one independent checker; initial budget one to two engineer-weeks. No full placer implementation authorized by this decision.",
+          "research_contribution_type": "cross-domain formulation and algorithm qualification",
+          "current_evidence": "Selected for investigation only; no oracle or cross-design physical binding result yet.",
+          "status": "selected_next_question",
+          "review_record": "decisions/INDEPENDENT_EVALUATION.md",
+          "review_rationale": "Independent review admits this experiment with strengthened same-instance and control matching."
         }
       ]
     },
@@ -75,8 +104,10 @@
           "required_benchmark": "P9-EGRESS, then untouched fractured-mode application family.",
           "expected_implementation_cost": "days for combinatorial test, weeks for architecture validation",
           "research_contribution_type": "architecture\u2013CAD co-design",
-          "current_evidence": "Equal-degree masks can be constructed in the stock tile schema.",
-          "status": "proposed"
+          "current_evidence": "At equal nominal capacity, 10 stock-only and 12 spread-only abstract patterns. On fixed alu4 vectors, spread misses 0/104 and 1/104. Spread never compiled.",
+          "status": "conditional",
+          "review_rationale": "Stock-only versus spread-only patterns exist; only stock has native routes. Gate architecture trials on verified bindings and electrical cost.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         },
         {
           "hypothesis_id": "B2",
@@ -96,7 +127,9 @@
           "expected_implementation_cost": "weeks for graph generator and paired runs",
           "research_contribution_type": "architecture design method",
           "current_evidence": "DSE and density sweeps already exist.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "Needs workload transfer, equal-cost random/uniform controls and reproducible nonuniform demand.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         }
       ]
     },
@@ -122,7 +155,9 @@
           "expected_implementation_cost": "months including functional validation",
           "research_contribution_type": "systems co-compilation",
           "current_evidence": "VPR offers fixed NoC traffic abstractions; interchangeable endpoint library is a dependency.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "A valid comparison needs functionally equivalent protocol bridges and traffic/backpressure validation.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         },
         {
           "hypothesis_id": "C2",
@@ -141,7 +176,9 @@
           "expected_implementation_cost": "weeks",
           "research_contribution_type": "system algorithm adaptation",
           "current_evidence": "Closest baseline is stock NoC-aware placement.",
-          "status": "proposed"
+          "status": "rejected_as_standalone",
+          "review_rationale": "VTR already maps fixed traffic endpoints. Keep as the C1 control.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         }
       ]
     },
@@ -167,7 +204,9 @@
           "expected_implementation_cost": "months, depends on external calibration",
           "research_contribution_type": "physical-design co-optimization",
           "current_evidence": "Thermal boundary conditions for the modeled FPGA are missing.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "Stack parameters, independently measured activity and temperature-dependent delays unavailable.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         },
         {
           "hypothesis_id": "D2",
@@ -186,7 +225,9 @@
           "expected_implementation_cost": "months, dependent on reference model",
           "research_contribution_type": "certified screening",
           "current_evidence": "Prior local selective RC study found all-fallback regimes; thermal evidence is absent.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "Without a high-fidelity reference, a stopping bound can pass vacuously or always fall back.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         }
       ]
     },
@@ -212,7 +253,9 @@
           "expected_implementation_cost": "weeks once clock network qualified",
           "research_contribution_type": "algorithm adaptation",
           "current_evidence": "Requires explicit clock network and clock legality oracle.",
-          "status": "proposed"
+          "status": "parked",
+          "review_rationale": "Need actual cross-die clock entry and region capacities.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         },
         {
           "hypothesis_id": "E2",
@@ -231,9 +274,13 @@
           "expected_implementation_cost": "months and device data",
           "research_contribution_type": "architecture\u2013clock co-design",
           "current_evidence": "No qualified programmable cross-die replica resource identified.",
-          "status": "proposed"
+          "status": "rejected_on_selected_platform",
+          "review_rationale": "No qualified device primitive or phase/skew realization for this platform.",
+          "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
         }
       ]
     }
-  ]
+  ],
+  "evidence_root": "phase9",
+  "decision": "decisions/PHASE9_FINAL_DECISION.md"
 }

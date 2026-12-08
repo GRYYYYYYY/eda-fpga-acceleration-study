@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "native_stock_vpr": {
+    "source": "egress/evidence/*/result.json and adjacent manifest.json",
+    "cases": 9,
+    "workers_per_case": 1,
+    "timeout_per_case_s": 300,
+    "sum_wall_s": 18.494192,
+    "sum_user_cpu_s": 14.93,
+    "sum_system_cpu_s": 0.94,
+    "max_peak_rss_kib": 65480,
+    "scope": "Mapped BLIF through pack, place, route and analysis, including the independent repeat. Build, literature review, data reconstruction and fixture costs are outside this timing boundary."
+  },
+  "research_agents": {
+    "source": "Terminal Codex CLI token receipts for completed scoped worker sessions, with transcript digests. Extracted final integer after the tokens used heading.",
+    "receipts": [
+      {
+        "role": "binding",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 75673,
+        "transcript_sha256": "c7444f837a67258703c16b08b10dcd10619d6299452dc73f93161451689d0692"
+      },
+      {
+        "role": "cadengineer",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 97746,
+        "transcript_sha256": "52aed097e0d644a5166f110c28c38e2fdde5f4272cea0731407a43fef465bde5"
+      },
+      {
+        "role": "critic",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 232630,
+        "transcript_sha256": "ba5fe4c1c0f2f0c1882b7bde074c269871d04919da34e352501071793ab3979c"
+      },
+      {
+        "role": "framework",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 131176,
+        "transcript_sha256": "063832a88c24775daffd58fdf6b509a5a81dd51c4a5ec9f7a93bb75af9a3391a"
+      },
+      {
+        "role": "harness",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 81341,
+        "transcript_sha256": "1e9f58bcdebb1c5da23af14b3c6ee40d7be942c45f64cc45b5f13f16fd9e8fb4"
+      },
+      {
+        "role": "independent",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 29018,
+        "transcript_sha256": "f549425758222afed2ccec906fdaacdd97721cf1b8f2753f752ff0544f639588"
+      },
+      {
+        "role": "landscape",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 178801,
+        "transcript_sha256": "27ec31b1a755faa17103c43d16834cc8dc4272584ae3a97ab41c06b78b9f5c89"
+      },
+      {
+        "role": "lit",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 211276,
+        "transcript_sha256": "428cb05ba07aa951621370afbcc8b1be34a6122fef6837eef5fdb922b4c88150"
+      },
+      {
+        "role": "native",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 80387,
+        "transcript_sha256": "7b339a4c1fc58f5b575e30a1a188d2a50044629eb99821d57393257f65c6920d"
+      },
+      {
+        "role": "portfolio",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 128438,
+        "transcript_sha256": "8350c6e1038fbc833d77410b9f6ab60b4c29a28648e1415461979c6b19798911"
+      },
+      {
+        "role": "postreview",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 63567,
+        "transcript_sha256": "55470a73151d1815a6d9b2871564a0b51710a7b64ec7016bf660f2a8cccaf915"
+      },
+      {
+        "role": "transfer",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 111303,
+        "transcript_sha256": "763945b75cf5a30663d669eddd45b8d7000c686b7b422ac66a6eebb7ad55dceb"
+      },
+      {
+        "role": "vtr",
+        "model": "gpt-6.2-astra",
+        "cli_reported_tokens": 139483,
+        "transcript_sha256": "3bd2bfce0cbd9f369aa6879ce823cba0d4c08d2dbbe697150083c071e01a8f82"
+      }
+    ],
+    "sum_cli_reported_tokens": 1560839,
+    "coordinator_tokens": null,
+    "interrupted_session_tokens": null,
+    "billing_usd": null,
+    "scope": "Partial usage accounting. Session pricing, input/output and cache splits, coordinator usage and usage from interrupted sessions were unavailable."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "P9-I1-harness-replay",
+  "hypothesis_id": "A1",
+  "candidate_id": "egress-reference",
+  "owner": "experiment-engineer",
+  "loop": "A",
+  "repo": "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/phase9",
+  "base_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+  "candidate_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+  "tier": 1,
+  "benchmarks": [
+    "whole-fle-states"
+  ],
+  "seeds": [
+    1
+  ],
+  "command": [
+    "python3",
+    "-I",
+    "experiments/tier1/replay_adapter.py",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml"
+  ],
+  "versions": {
+    "python": [
+      "python3",
+      "--version"
+    ]
+  },
+  "fixed_files": {
+    "experiments/tier1/match.py": "cc4358de2dbebeb264748c9c532c6179cdf0466acd1c7ee974b12edee59cff84",
+    "experiments/tier1/gate.json": "45bcfc3e8e224a20286a3bbcc354d8b9393bcd86b264d8e6219c2c73a60ef54d",
+    "experiments/tier1/replay_adapter.py": "eceb477d1e93497132248a1bf52940cb771eef39434387eb9f12de7889a24896"
+  },
+  "timeout_s": 20,
+  "cores": 1,
+  "metrics": [
+    "runtime_s"
+  ],
+  "review": null
+}

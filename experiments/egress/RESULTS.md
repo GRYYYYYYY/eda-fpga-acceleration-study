@@ -1,6 +1,6 @@
 # Tier 2 stock VPR exposure
 
-Stock VPR legally routed all eight preregistered cases and the independent C880 dense seed-1 repeat. The scalar budget missed a whole-FLE matching failure in **24 of 468 primary CLB observations on the stock mask** and **2 of 468 on the counterfactual spread mask**. All misses came from alu4. C880 contributed 52 observations with zero misses. The positive result reaches the witness-inspection threshold. Independent circuit replication and a simultaneous physical output-binding proof remain outstanding. Hard filtering, candidate optimization and architecture selection remain unqualified.
+Stock VPR legally routed all eight preregistered cases and the C880 dense seed-1 repeat. On alu4 the scalar pin budget admitted every cluster, while an assignment that kept each FLE's outputs together failed for 7 of 104 clusters at seed 1 and 5 of 104 at seed 7. C880 showed zero such cases among 13 clusters at either seed. Changing the target packing density reproduced the same four mappings. These observations qualified the alu4 clusters for an independent binding check. [Binding controls](../binding/README.md)
 
 | Circuit | Target | Seed | Valid / crossing CLBs | Distinct remote nets | Stock / spread misses | CPD (ns) | Wirelength | Packed / routed OPIN mismatches¹ |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -14,7 +14,7 @@ Stock VPR legally routed all eight preregistered cases and the independent C880 
 | alu4 | light | 7 | 104 / 81 | 248 | 5 / 1 | 3.08660 | 8910 | 501 / 522 |
 | C880 | dense repeat | 1 | 13 / 2 | 4 | 0 / 0 | 2.93834 | 1069 | 69 / 73 |
 
-¹ Distinct FLE-driven nets with a changed OPIN set / all checked FLE-driven boundary nets. All nets passed the scalar budget. Each of the four dense/light pairs had byte-identical native packing, placement and route. Thus the eight-case sum counts repeated packings and placements. The separate repeat also reproduced the three native files, the post-routing packed XML and both exposure analyses byte for byte. It is excluded from the primary denominator. See the [case metrics](audit/cases.csv) and [repeat hashes comparison](audit/repeat.json).
+¹ Distinct FLE-driven nets with a changed OPIN set / all checked FLE-driven boundary nets. All evaluated CLBs passed the scalar budget. Each of the four dense/light pairs had byte-identical native packing, placement and route. Thus the eight-case sum counts repeated packings and placements. The separate repeat also reproduced the three native files, the post-routing packed XML and both exposure analyses byte for byte. It is excluded from the primary denominator. See the [case metrics](audit/cases.csv) and [repeat hashes comparison](audit/repeat.json).
 
 ## Occupancy and endpoint checks
 
@@ -45,11 +45,11 @@ The instrumentation and its five pre-run unit checks were frozen at `3554b2653ae
 
 The original parser flagged ten alu4 CLBs per invocation. An indexed self-reference in a wire-mode LUT sent the trace to a nonexistent child. The fix and its sixth unit test are in `504cb63`. The corrected offline audit used the retained native outputs. It restored ten CLBs per alu4 case, including `[544]`, which accounts for the extra stock and spread miss at seed 7. The initial parser outputs, errors and coverage flags are preserved in each native case directory. The corrected analysis covers all CLBs. All nine native attempts and all generated files remain in their original case records.
 
-The scientific CLI was `python3 -B experiments/egress/runner.py --run`. Each manifest records the full args, cwd, supervisor, limits and start time. The runner requires a fresh evidence directory. Each result records both compressed and native SHA-256 hashes. To verify the existing results from the CAD worktree, use these offline commands.
+The scientific CLI was `python3 -B experiments/egress/runner.py --run`. Each manifest records the full args, cwd, supervisor, limits and start time. The runner requires a fresh evidence directory. Each result records both compressed and native SHA-256 hashes. To verify the existing results from the repository root, set VTR_SOURCE to the extracted v9.0.0 source tree and run the commands below. The qualification handoff preserves paths from the original worker. Its archived build records are also available in the [build dossier](../../vtr/BUILD_RECORD.md).
 
 ```sh
 python3 -B -m unittest discover -v -s experiments/egress -p test_probe.py
-python3 -B experiments/egress/audit.py --verify
+python3 -B experiments/egress/audit.py --verify --vtr-source "$VTR_SOURCE"
 ```
 
 The verifier checks compressed and decompressed hashes and the native BLIF/XML → pack → place → route identity chain, then recomputes the archived audit. The local [history handoff](audit/history.jsonl) has nine terminal records with result and manifest digests, frozen instrumentation commit, and corrected evidence paths and digests. It can be linked to the parallel harness without rerunning VPR. The native screen used only the two locked development circuits and the limited-OPIN architecture.

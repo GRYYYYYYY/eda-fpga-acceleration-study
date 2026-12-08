@@ -1,0 +1,133 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- CMAKE_BUILD_TYPE: Release
+-- Building with IPO: off
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wall
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wall - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wextra
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wextra - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wpedantic
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wpedantic - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcast-qual
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcast-qual - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcast-align
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcast-align - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wshadow
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wshadow - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wformat=2
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wformat=2 - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-format-nonliteral
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-format-nonliteral - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wlogical-op
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wlogical-op - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wmissing-declarations
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wmissing-declarations - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wmissing-include-dirs
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wmissing-include-dirs - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wredundant-decls
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wredundant-decls - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wswitch-default
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wswitch-default - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wundef
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wundef - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused-variable
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused-variable - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused-parameter
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wunused-parameter - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wdisabled-optimization
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wdisabled-optimization - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnoexcept
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnoexcept - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Woverloaded-virtual
+-- Performing Test CXX_COMPILER_SUPPORTS_-Woverloaded-virtual - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wctor-dtor-privacy
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wctor-dtor-privacy - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnon-virtual-dtor
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnon-virtual-dtor - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wduplicated-cond
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wduplicated-cond - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wduplicated-branches
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wduplicated-branches - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnull-dereference
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wnull-dereference - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wuninitialized
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wuninitialized - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Winit-self
+-- Performing Test CXX_COMPILER_SUPPORTS_-Winit-self - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcatch-value=3
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wcatch-value=3 - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wextra-semi
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wextra-semi - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wimplicit-fallthrough=3
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wimplicit-fallthrough=3 - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-redundant-decls
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-redundant-decls - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-switch-default
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-switch-default - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-unused-parameter
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-unused-parameter - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-missing-declarations
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-missing-declarations - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wimplicit-fallthrough=0
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wimplicit-fallthrough=0 - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-sign-compare
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-sign-compare - Success
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-null-dereference
+-- Performing Test CXX_COMPILER_SUPPORTS_-Wno-null-dereference - Success
+-- Found BISON: /usr/bin/bison (found version "3.8.2")
+-- Found FLEX: /usr/bin/flex (found version "2.6.4")
+CMake Warning at libs/EXTERNAL/libtatum/libtatum/CMakeLists.txt:12 (find_package):
+  By not providing "FindTBB.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "TBB", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "TBB" with any of
+  the following names:
+
+    TBBConfig.cmake
+    tbb-config.cmake
+
+  Add the installation prefix of "TBB" to CMAKE_PREFIX_PATH or set "TBB_DIR"
+  to a directory containing one of the above files.  If "TBB" provides a
+  separate development package or SDK, be sure it has been installed.
+
+
+-- Tatum: will support only serial execution
+-- Performing Test HAVE_FLAG__ffile_prefix_map__tmp_phase9_native_vpr_WG8xVScv_src_libs_EXTERNAL_libcatch2__
+-- Performing Test HAVE_FLAG__ffile_prefix_map__tmp_phase9_native_vpr_WG8xVScv_src_libs_EXTERNAL_libcatch2__ - Success
+-- EZGL: graphics disabled
+-- Server mode is disabled
+-- Eigen3: Found
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+CMake Warning at vpr/CMakeLists.txt:269 (find_package):
+  By not providing "FindTBB.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "TBB", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "TBB" with any of
+  the following names:
+
+    TBBConfig.cmake
+    tbb-config.cmake
+
+  Add the installation prefix of "TBB" to CMAKE_PREFIX_PATH or set "TBB_DIR"
+  to a directory containing one of the above files.  If "TBB" provides a
+  separate development package or SDK, be sure it has been installed.
+
+
+-- VPR: will only support serial execution
+-- Configuring done (10.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: /tmp/phase9-native-vpr.WG8xVScv/build

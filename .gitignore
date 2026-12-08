@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+autoresearch/eda_research_harness/runs/.locks/
+autoresearch/eda_research_harness/runs/*/repository.git/
+autoresearch/eda_research_harness/runs/*/worktree/
+autoresearch/eda_research_harness/runs/*/worktrees/
+autoresearch/eda_research_harness/history/.events.lock

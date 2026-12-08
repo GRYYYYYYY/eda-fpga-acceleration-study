@@ -1,0 +1,46 @@
+PASS two designs x three seeds; six clean worktrees per side
+PASS input, console, version and output evidence verified
+PASS independent post-review gates a 10% paired effect
+PASS self-review cannot approve
+PASS idempotent replay keeps both decision revisions and one run event
+PASS baseline-dominated candidate is discarded
+PASS single design and unmatched cohorts cannot earn keep
+PASS Loop B accuracy versus token-cost Pareto tradeoff leaves both candidates
+PASS replicated baseline uncertainty can exceed the practical floor
+PASS nonzero exits retained for all cases and entered in failure catalog
+PASS invalid adapter measurements fail closed
+PASS opposite-loop Git edit rejected
+PASS preflight required at tier 2
+PASS per-case budget enforced before launch
+PASS heldout tier rejects development inputs
+PASS wall timeout sealed with console log
+PASS orphan monitor retains run lock after runner SIGKILL
+PASS interrupted evidence sealed once and original failure history preserved
+PASS post-seal recovery repairs missing failure event exactly once
+PASS offline evidence modification detected
+PASS run ID cannot be rebound
+PASS all source refs, historical branch, dirty checkout and worktree list preserved
+PASS candidate branch lives in the private clone
+PASS history reconciles every terminal run
+{
+  "history_rows": {
+    "hypothesis_history": 0,
+    "experiment_history": 14,
+    "failure_catalog": 6,
+    "research_skills": 0
+  },
+  "runs": {
+    "failed": 4,
+    "success": 9,
+    "interrupted": 1
+  },
+  "decisions": {
+    "keep": 1,
+    "reformulate": 4,
+    "discard": 1
+  },
+  "unfinished": [],
+  "missing_run_events": [],
+  "missing_results": [],
+  "observed_case_core_seconds": 4.933706000000001
+}

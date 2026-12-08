@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "decision",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "baseline_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "candidate_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "subject_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "outcome": {
+      "enum": [
+        "keep",
+        "discard",
+        "reformulate"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "enum": [
+        "development",
+        "heldout",
+        "ineligible"
+      ]
+    },
+    "review": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "reviewer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verdict": {
+              "enum": [
+                "approve",
+                "reject",
+                "revise"
+              ]
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            },
+            "subject_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "required": [
+            "reviewer",
+            "verdict",
+            "rationale",
+            "subject_sha256"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "design_gains": {
+      "type": "object",
+      "minProperties": 0,
+      "additionalProperties": {
+        "type": "object",
+        "minProperties": 0,
+        "additionalProperties": {
+          "type": "number"
+        }
+      }
+    },
+    "median_gains": {
+      "type": "object",
+      "minProperties": 0,
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "pareto_relation": {
+      "enum": [
+        "ineligible",
+        "tradeoff",
+        "candidate_dominates",
+        "baseline_dominates",
+        "equal"
+      ]
+    }
+  },
+  "required": [
+    "version",
+    "baseline_id",
+    "candidate_id",
+    "subject_sha256",
+    "outcome",
+    "reason",
+    "scope",
+    "review",
+    "design_gains",
+    "median_gains"
+  ],
+  "additionalProperties": false
+}

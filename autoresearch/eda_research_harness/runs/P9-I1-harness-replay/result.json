@@ -1,0 +1,46 @@
+{
+  "artifacts_sha256": {
+    "evidence/case-0000/case.json": "96901c220ef70723a1bbde610e80a3917389517d805e028f90303c92e4b0c2ef",
+    "evidence/case-0000/console.log": "c3ba3ae8881083bec28e1092f5a17f2f5ad79e8eb620d40dd1532fe16eeeb3e2",
+    "evidence/case-0000/invocation.json": "7fd38616da300ad52de88fc68c309b70a0c87ff431bbd00ec1965bdd47d7c0e7",
+    "evidence/case-0000/output/matching.csv": "9e1f23690605c542053356135538cd222ddbc97acf7a5cb0a8b2ad074621c70c",
+    "evidence/case-0000/output/metrics.json": "1ed3dc67278b714c3efc5d7ac2a442ea5543e1d9b31a44f9c318abe5f5ab5bae",
+    "evidence/case-0000/request.json": "8933b1209808f1e4b32b57a34b628ab8b6f27f18e38c612d88cccb557b33303c",
+    "evidence/probe-0000/console.log": "f6b75e07f1488db28a89724a522725e3e01af3dc78f6fd365f17eb4059e41056",
+    "evidence/probe-0000/invocation.json": "db2f8b5929a2e74829401f8d8345e14cc34ab37ab6fd41b61e31438702499963",
+    "evidence/probe-0000/request.json": "6efed91370bfd763bd4754f78d9a28a163a5852eb99d8de3281cc56efedae665",
+    "evidence/provenance.json": "846f3ff869b800ae3808732feb0f5159c795a389995ba24d9a5f35552049a451",
+    "evidence/versions.json": "67aa0e0cb2b29e862a6bab92e172b2f55fe4adc71077acd01727e99928f669f0"
+  },
+  "cases": [
+    {
+      "benchmark": "whole-fle-states",
+      "elapsed_s": 0.168467,
+      "metrics": {
+        "runtime_s": 0.0763077661395073
+      },
+      "reason": "",
+      "returncode": 0,
+      "seed": 1,
+      "status": "success"
+    }
+  ],
+  "host": {
+    "affinity": [
+      0
+    ],
+    "kernel": "5.15.0-119-generic",
+    "machine": "x86_64",
+    "node": "fpgaacc2--72bfa719011c-t3bmq3vohp"
+  },
+  "id": "P9-I1-harness-replay",
+  "input_sha256": "b0b821d741a55a7618ad317c398433e8fc8b978b8eea5820923db1473e11e2c0",
+  "observed_case_core_seconds": 0.168467,
+  "reason": "",
+  "reserved_core_seconds": 20,
+  "status": "success",
+  "version": 1,
+  "versions": {
+    "python": "Python 3.10.12"
+  }
+}

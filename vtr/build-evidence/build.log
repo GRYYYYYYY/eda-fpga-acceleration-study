@@ -1,0 +1,351 @@
+[  1%] [BISON][SdcParser] Building parser with bison 3.8.2
+[  1%] [FLEX][SdcLexer] Building scanner with flex 2.6.4
+[  3%] [FLEX][BlifLexer] Building scanner with flex 2.6.4
+[  3%] [BISON][BlifParser] Building parser with bison 3.8.2
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libblifparse/src/blif_parser.y:37.1/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libsdcparse/src/sdc_parser.y-34:37: .1warning:-34 : deprecated directive: ‘%define parser_class_name {Parser}’, use ‘%define api.parser.class {Parser}’warning: [ -Wdeprecateddeprecated directive: ‘%define parser_class_name {Parser}’, use ‘%define api.parser.class {Parser}’] [
+-Wdeprecated]
+   37 | %d   37 | e%fdienfei npea rpsaerrs_ecrl_acslsa_snsa_mnea m{eP a{rPsaerrs}e
+r      | }^
+~      | ~^~~~~~~~~~~~~~~~~~~~~[  3%] Building CXX object libs/EXTERNAL/libpugixml/CMakeFiles/libpugixml.dir/src/pugixml.cpp.o
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~      | ~%define api.parser.class {Parser}
+
+      | %define api.parser.class {Parser}
+[  4%] Building CXX object libs/liblog/CMakeFiles/liblog.dir/src/log.cpp.o
+[  4%] Building CXX object libs/EXTERNAL/libargparse/CMakeFiles/libargparse.dir/src/argparse.cpp.o
+[  4%] Building CXX object libs/EXTERNAL/libargparse/CMakeFiles/libargparse.dir/src/argparse_formatter.cpp.o
+[  4%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/TimingConstraints.cpp.o
+[  4%] Building CXX object libs/EXTERNAL/libargparse/CMakeFiles/libargparse.dir/src/argparse_util.cpp.o
+[  6%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/TimingGraph.cpp.o
+[  6%] Built target version
+[  6%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/TimingReporter.cpp.o
+[  6%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/base/loop_detect.cpp.o
+[  6%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/base/sta_util.cpp.o
+[  6%] Linking CXX static library liblog.a
+[  6%] Built target liblog
+[  6%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/base/validate_timing_graph_constraints.cpp.o
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libblifparse/src/blif_parser.y: warning: fix-its can be applied.  Rerun with option '--update'. [-Wother]
+[  6%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/src/blif_common.cpp.o
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/EXTERNAL/libsdcparse/src/sdc_parser.y: warning: fix-its can be applied.  Rerun with option '--update'. [-Wother]
+[  6%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/src/sdc_common.cpp.o
+[  6%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/src/blif_error.cpp.o
+[  6%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/src/blif_lexer.cpp.o
+[  8%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/src/blif_pretty_print.cpp.o
+[  8%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/src/blifparse.cpp.o
+[  8%] Generating vtr_version.cpp
+[  8%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/blif_lexer.gen.cpp.o
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+-- VTR Version: 9.0.0-dev+unkown
+[  8%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/specrand.cpp.o
+[  8%] Building CXX object libs/EXTERNAL/libblifparse/CMakeFiles/libblifparse.dir/blif_parser.gen.cpp.o
+[  8%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/src/sdc_error.cpp.o
+[  8%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/src/sdc_lexer.cpp.o
+[  9%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/src/sdcparse.cpp.o
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/specrand.cpp: In member function ‘long unsigned int SpecRandomNumberGenerator::spec_genrand_int32_()’:
+/tmp/phase9-native-vpr.WG8xVScv/src/libs/libvtrutil/src/specrand.cpp:122:28: warning: ‘kk’ may be used uninitialized [-Wmaybe-uninitialized]
+  122 |         for (size_t kk; kk < N - 1; kk++) {
+      |                         ~~~^~~~~~~
+[ 11%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vpr_error.cpp.o
+[ 11%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_assert.cpp.o
+[ 11%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_color_map.cpp.o
+[ 11%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_digest.cpp.o
+[ 13%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/echo_writer.cpp.o
+[ 13%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_expr_eval.cpp.o
+[ 14%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_list.cpp.o
+[ 14%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/sdc_lexer.gen.cpp.o
+[ 14%] Building CXX object libs/EXTERNAL/libsdcparse/CMakeFiles/libsdcparse.dir/sdc_parser.gen.cpp.o
+[ 14%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_log.cpp.o
+[ 14%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_math.cpp.o
+[ 14%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_memory.cpp.o
+[ 14%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/report/TimingPathCollector.cpp.o
+[ 14%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/report/graphviz_dot_writer.cpp.o
+[ 14%] Linking CXX static library libargparse.a
+[ 14%] Built target libargparse
+[ 14%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_path.cpp.o
+[ 16%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_random.cpp.o
+[ 16%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_rusage.cpp.o
+[ 16%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/report/timing_path_tracing.cpp.o
+[ 16%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/tags/TimingTags.cpp.o
+[ 16%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_time.cpp.o
+[ 16%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_token.cpp.o
+[ 16%] Linking CXX static library libblifparse.a
+[ 16%] Built target libblifparse
+[ 16%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/src/vtr_util.cpp.o
+[ 18%] Building CXX object libs/libvtrutil/CMakeFiles/libvtrutil.dir/vtr_version.cpp.o
+[ 18%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/timing_paths.cpp.o
+[ 19%] Building CXX object libs/EXTERNAL/libtatum/libtatum/CMakeFiles/libtatum.dir/tatum/util/tatum_assert.cpp.o
+[ 19%] Linking CXX static library libtatum.a
+[ 19%] Linking CXX static library libvtrutil.a
+[ 19%] Built target libtatum
+[ 19%] Built target libvtrutil
+[ 19%] Linking CXX static library libsdcparse.a
+[ 19%] Built target libsdcparse
+[ 21%] Linking CXX static library libpugixml.a
+[ 21%] Built target libpugixml
+[ 21%] Building CXX object libs/libpugiutil/CMakeFiles/libpugiutil.dir/src/pugixml_loc.cpp.o
+[ 21%] Building CXX object libs/libpugiutil/CMakeFiles/libpugiutil.dir/src/pugixml_util.cpp.o
+[ 21%] Linking CXX static library libpugiutil.a
+[ 21%] Built target libpugiutil
+[ 21%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/arch_check.cpp.o
+[ 21%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/arch_error.cpp.o
+[ 21%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/arch_util.cpp.o
+[ 21%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/device_grid.cpp.o
+[ 22%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/echo_arch.cpp.o
+[ 22%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/histogram.cpp.o
+[ 22%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/main.cpp.o
+[ 22%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/parse_switchblocks.cpp.o
+[ 22%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/physical_types.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/physical_types_util.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/read_fpga_interchange_arch.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/read_xml_arch_file.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/read_xml_arch_file_noc_tag.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/read_xml_util.cpp.o
+[ 24%] Building CXX object libs/libarchfpga/CMakeFiles/libarchfpga.dir/src/write_models_bb.cpp.o
+[ 26%] Linking CXX static library libarchfpga.a
+[ 26%] Built target libarchfpga
+[ 26%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/check_rr_graph.cpp.o
+[ 26%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/check_rr_graph_obj.cpp.o
+[ 26%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/get_parallel_segs.cpp.o
+[ 26%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_graph_builder.cpp.o
+[ 27%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_graph_obj.cpp.o
+[ 27%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_graph_storage.cpp.o
+[ 27%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_graph_utils.cpp.o
+[ 27%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_graph_view.cpp.o
+[ 27%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_metadata.cpp.o
+[ 29%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_node.cpp.o
+[ 29%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_rc_data.cpp.o
+[ 29%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/base/rr_spatial_lookup.cpp.o
+[ 29%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/io/rr_graph_reader.cpp.o
+[ 29%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/io/rr_graph_writer.cpp.o
+[ 31%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/utils/alloc_and_load_rr_indexed_data.cpp.o
+[ 31%] Building CXX object libs/librrgraph/CMakeFiles/librrgraph.dir/src/utils/describe_rr_node.cpp.o
+[ 31%] Linking CXX static library librrgraph.a
+[ 31%] Built target librrgraph
+[ 31%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analysis/timing_reports.cpp.o
+[ 31%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/analytical_placement_flow.cpp.o
+[ 31%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/analytical_solver.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/ap_netlist.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/full_legalizer.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/gen_ap_netlist_from_atoms.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/partial_legalizer.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/global_placer.cpp.o
+[ 32%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/CheckArch.cpp.o
+[ 34%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/analytical_place/partial_placement.cpp.o
+[ 34%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/CheckSetup.cpp.o
+[ 34%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/SetupGrid.cpp.o
+[ 34%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/SetupVPR.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/ShowSetup.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/atom_lookup.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/atom_netlist.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/atom_netlist_utils.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/blk_loc_registry.cpp.o
+[ 36%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/check_netlist.cpp.o
+[ 37%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/clock_modeling.cpp.o
+[ 37%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/clustered_netlist.cpp.o
+[ 37%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/clustered_netlist_utils.cpp.o
+[ 37%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/constant_nets.cpp.o
+[ 37%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/constraints_load.cpp.o
+[ 39%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/echo_files.cpp.o
+[ 39%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/globals.cpp.o
+[ 39%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/grid_block.cpp.o
+[ 39%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/load_flat_place.cpp.o
+[ 39%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/logic_vec.cpp.o
+[ 40%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/netlist_walker.cpp.o
+[ 40%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/netlist_writer.cpp.o
+[ 40%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/old_traceback.cpp.o
+[ 40%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/partition.cpp.o
+[ 40%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/partition_region.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/place_and_route.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_activity.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_blif.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_circuit.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_interchange_netlist.cpp.o
+[ 42%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_netlist.cpp.o
+[ 44%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_options.cpp.o
+[ 44%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_place.cpp.o
+[ 44%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/read_route.cpp.o
+[ 44%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/region.cpp.o
+[ 44%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/setup_clocks.cpp.o
+[ 45%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/setup_noc.cpp.o
+[ 45%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/stats.cpp.o
+[ 45%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/user_place_constraints.cpp.o
+[ 45%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/user_route_constraints.cpp.o
+[ 45%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_api.cpp.o
+[ 47%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_constraints.cpp.o
+[ 47%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_constraints_reader.cpp.o
+[ 47%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_constraints_writer.cpp.o
+[ 47%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_signal_handler.cpp.o
+[ 47%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_tatum_error.cpp.o
+[ 49%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/base/vpr_types.cpp.o
+[ 49%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/breakpoint.cpp.o
+[ 49%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/buttons.cpp.o
+[ 49%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw.cpp.o
+[ 49%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_basic.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_debug.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_floorplanning.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_global.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_mux.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_noc.cpp.o
+[ 50%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_rr.cpp.o
+[ 52%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_rr_edges.cpp.o
+[ 52%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_searchbar.cpp.o
+[ 52%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_toggle_functions.cpp.o
+[ 52%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_triangle.cpp.o
+[ 52%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/draw_types.cpp.o
+[ 54%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/gtkcomboboxhelper.cpp.o
+[ 54%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/hsl.cpp.o
+[ 54%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/intra_logic_block.cpp.o
+[ 54%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/manual_moves.cpp.o
+[ 54%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/save_graphics.cpp.o
+[ 55%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/search_bar.cpp.o
+[ 55%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/draw/ui_setup.cpp.o
+[ 55%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/bfs_routing.cpp.o
+[ 55%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/channel_dependency_graph.cpp.o
+[ 55%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/negative_first_routing.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/noc_link.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/noc_router.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/noc_routing_algorithm_creator.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/noc_storage.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/noc_traffic_flows.cpp.o
+[ 57%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/north_last_routing.cpp.o
+[ 59%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/odd_even_routing.cpp.o
+[ 59%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/read_xml_noc_traffic_flows_file.cpp.o
+[ 59%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/sat_routing.cpp.o
+[ 59%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/turn_model_routing.cpp.o
+[ 59%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/west_first_routing.cpp.o
+[ 60%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/noc/xy_routing.cpp.o
+[ 60%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/attraction_groups.cpp.o
+[ 60%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/cluster_feasibility_filter.cpp.o
+[ 60%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/cluster_legalizer.cpp.o
+[ 60%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/cluster_placement.cpp.o
+[ 62%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/cluster_router.cpp.o
+[ 62%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/cluster_util.cpp.o
+[ 62%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/constraints_report.cpp.o
+[ 62%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/greedy_clusterer.cpp.o
+[ 62%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/greedy_seed_selector.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/lb_type_rr_graph.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/noc_aware_cluster_util.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/output_clustering.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/pack.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/pack_report.cpp.o
+[ 63%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/pb_type_graph.cpp.o
+[ 65%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/pb_type_graph_annotations.cpp.o
+[ 65%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/post_routing_pb_pin_fixup.cpp.o
+[ 65%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/prepack.cpp.o
+[ 65%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/sync_netlists_to_routing_flat.cpp.o
+[ 65%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/pack/verify_clustering.cpp.o
+[ 67%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/RL_agent_util.cpp.o
+[ 67%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/analytic_placer.cpp.o
+[ 67%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/annealer.cpp.o
+[ 67%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/compressed_grid.cpp.o
+[ 67%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/cut_spreader.cpp.o
+[ 68%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/grid_tile_lookup.cpp.o
+[ 68%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/initial_noc_placement.cpp.o
+[ 68%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/initial_placement.cpp.o
+[ 68%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/centroid_move_generator.cpp.o
+[ 68%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/critical_uniform_move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/feasible_region_move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/manual_move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/median_move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/simpleRL_move_generator.cpp.o
+[ 70%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/static_move_generator.cpp.o
+[ 72%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/uniform_move_generator.cpp.o
+[ 72%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/weighted_centroid_move_generator.cpp.o
+[ 72%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_generators/weighted_median_move_generator.cpp.o
+[ 72%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_transactions.cpp.o
+[ 72%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/move_utils.cpp.o
+[ 73%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/net_cost_handler.cpp.o
+[ 73%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/noc_place_checkpoint.cpp.o
+[ 73%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/noc_place_utils.cpp.o
+[ 73%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place.cpp.o
+[ 73%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_checkpoint.cpp.o
+[ 75%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_constraints.cpp.o
+[ 75%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_delay_model.cpp.o
+[ 75%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_macro.cpp.o
+[ 75%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_timing_update.cpp.o
+[ 75%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/place_util.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/placement_log_printer.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/placer.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/placer_breakpoint.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/placer_state.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/timing_place.cpp.o
+[ 77%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/timing_place_lookup.cpp.o
+[ 78%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/place/verify_placement.cpp.o
+[ 78%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/PowerSpicedComponent.cpp.o
+[ 78%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power.cpp.o
+[ 78%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_callibrate.cpp.o
+[ 78%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_cmos_tech.cpp.o
+[ 80%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_components.cpp.o
+[ 80%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_lowlevel.cpp.o
+[ 80%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_sizing.cpp.o
+[ 80%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/power/power_util.cpp.o
+[ 80%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/annotate_routing.cpp.o
+[ 81%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/build_switchblocks.cpp.o
+[ 81%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/cb_metrics.cpp.o
+[ 81%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/channel_stats.cpp.o
+[ 81%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/check_route.cpp.o
+[ 81%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/clock_connection_builders.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/clock_network_builders.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/connection_based_routing.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/connection_router.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/edge_groups.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/heap_type.cpp.o
+[ 83%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/overuse_report.cpp.o
+[ 85%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/partition_tree.cpp.o
+[ 85%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route.cpp.o
+[ 85%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_budgets.cpp.o
+[ 85%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_common.cpp.o
+[ 85%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_debug.cpp.o
+[ 86%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_net.cpp.o
+[ 86%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_path_manager.cpp.o
+[ 86%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_profiling.cpp.o
+[ 86%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_tree.cpp.o
+[ 86%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_utilization.cpp.o
+[ 88%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/route_utils.cpp.o
+[ 88%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_delay_profiling.cpp.o
+[ 88%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead.cpp.o
+[ 88%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_compressed_map.cpp.o
+[ 88%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_cost_map.cpp.o
+[ 90%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_extended_map.cpp.o
+[ 90%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_map.cpp.o
+[ 90%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_map_utils.cpp.o
+[ 90%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/router_lookahead_sampling.cpp.o
+[ 90%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/routing_predictor.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph2.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph_area.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph_clock.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph_indexed_data.cpp.o
+[ 91%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph_sbox.cpp.o
+[ 93%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/rr_graph_timing_params.cpp.o
+[ 93%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/segment_stats.cpp.o
+[ 93%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/route/spatial_route_tree_lookup.cpp.o
+[ 93%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/convertutils.cpp.o
+[ 93%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/gateio.cpp.o
+[ 95%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/pathhelper.cpp.o
+[ 95%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/serverupdate.cpp.o
+[ 95%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/task.cpp.o
+[ 95%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/taskresolver.cpp.o
+[ 95%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/telegrambuffer.cpp.o
+[ 96%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/telegramheader.cpp.o
+[ 96%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/telegramoptions.cpp.o
+[ 96%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/telegramparser.cpp.o
+[ 96%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/server/zlibutils.cpp.o
+[ 96%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/PreClusterTimingGraphResolver.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/VprTimingGraphResolver.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/concrete_timing_info.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/net_delay.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/read_sdc.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/slack_evaluation.cpp.o
+[ 98%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/timing_fail_error.cpp.o
+[100%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/timing_graph_builder.cpp.o
+[100%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/timing/timing_util.cpp.o
+[100%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/util/hash.cpp.o
+[100%] Building CXX object vpr/CMakeFiles/libvpr.dir/src/util/vpr_utils.cpp.o
+[100%] Linking CXX static library libvpr.a
+[100%] Built target libvpr
+[100%] Building CXX object vpr/CMakeFiles/vpr.dir/src/main.cpp.o
+[100%] Linking CXX executable vpr
+[100%] Built target vpr

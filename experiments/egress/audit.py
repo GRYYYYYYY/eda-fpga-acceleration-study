@@ -179,13 +179,15 @@ def inspect_case(case, audit, files, arch):
     return record, flat, witnesses, updated
 
 
-def build(audit):
+def build(audit, vtr_source=None):
     q = json.loads((EVIDENCE/"qualification/provenance.json").read_text())
     files = {Path(p):d for p,d in q["input_sha256"].items()}
     for name, digest in q["qualification_sha256"].items():
         require(sha((EVIDENCE/"qualification"/name).read_bytes()) == digest, f"qualification/{name}")
     expected = json.loads(LOCK.read_text())["inputs"]["development"]
     require(len(files) == len(expected) and set(files.values()) == set(expected.values()), "development lock")
+    if vtr_source is not None:
+        files = {vtr_source / name: digest for name, digest in expected.items()}
     for path, digest in files.items():
         require(sha(path.read_bytes()) == digest, str(path))
     arch = slots_and_pins(next(p for p in files if p.suffix == ".xml"))
@@ -216,12 +218,13 @@ def build(audit):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true", help="rebuild and compare every audit artifact")
+    parser.add_argument("--vtr-source", type=Path, help="relocated upstream release tree; input hashes must match")
     args = parser.parse_args()
     target = HERE / "audit"
     if args.verify:
         with tempfile.TemporaryDirectory(dir=HERE) as temp:
             generated = Path(temp)
-            build(generated)
+            build(generated, args.vtr_source)
             require({p.name for p in target.iterdir()} == {p.name for p in generated.iterdir()},
                     "audit file inventory")
             for file in generated.iterdir():
@@ -229,7 +232,7 @@ def main():
         print("Verified all nine native evidence chains, endpoint audits and repeat comparisons.")
     else:
         target.mkdir()
-        build(target)
+        build(target, args.vtr_source)
 
 
 if __name__ == "__main__":

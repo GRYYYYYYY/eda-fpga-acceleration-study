@@ -1,0 +1,11 @@
+{
+  "benchmark": "whole-fle-states",
+  "elapsed_s": 0.168467,
+  "metrics": {
+    "runtime_s": 0.0763077661395073
+  },
+  "reason": "",
+  "returncode": 0,
+  "seed": 1,
+  "status": "success"
+}

@@ -1,0 +1,47 @@
+{
+  "artifacts_sha256": {
+    "evidence/case-0000/case.json": "ed18ff04076480a2b560f0029f71458dc83182b695c56697d498ed6b4c8184da",
+    "evidence/case-0000/console.log": "c3ba3ae8881083bec28e1092f5a17f2f5ad79e8eb620d40dd1532fe16eeeb3e2",
+    "evidence/case-0000/invocation.json": "88e388bc6fb2ec331008083dab09afea1529b1d93a6927ff1f692ee27d5b4077",
+    "evidence/case-0000/output/matching.csv": "9e1f23690605c542053356135538cd222ddbc97acf7a5cb0a8b2ad074621c70c",
+    "evidence/case-0000/output/metrics.json": "2af982088ca69258eb76d5cd03339c2e4307e6eb68cf554394c94c7a34bf6762",
+    "evidence/case-0000/request.json": "9d9abb51dd3ceeaaf5c5871206119abc136add52e5c870b64c7fcf85cd7b0f92",
+    "evidence/executables.json": "bc91b47c0488290c6c0cdada862ead434fc0fdee192c5e3102737cabfb4230fa",
+    "evidence/probe-0000/console.log": "f6b75e07f1488db28a89724a522725e3e01af3dc78f6fd365f17eb4059e41056",
+    "evidence/probe-0000/invocation.json": "398fe6a6d63c30549aefc1e979f19d6c038f28fbd63ded03a78ea41931039252",
+    "evidence/probe-0000/request.json": "b7053e0bea7b9b1a4633151ac2d54f440fb1dfda5a2d308b4dd10ef2174a7208",
+    "evidence/provenance.json": "e8d4d518d079f979a927a48d937b66fbd7df5d441da869095f5b02b6a10d1fb0",
+    "evidence/versions.json": "67aa0e0cb2b29e862a6bab92e172b2f55fe4adc71077acd01727e99928f669f0"
+  },
+  "cases": [
+    {
+      "benchmark": "whole-fle-states",
+      "elapsed_s": 0.167565,
+      "metrics": {
+        "runtime_s": 0.07682647928595543
+      },
+      "reason": "",
+      "returncode": 0,
+      "seed": 1,
+      "status": "success"
+    }
+  ],
+  "host": {
+    "affinity": [
+      0
+    ],
+    "kernel": "5.15.0-119-generic",
+    "machine": "x86_64",
+    "node": "fpgaacc2--72bfa719011c-t3bmq3vohp"
+  },
+  "id": "P9-I1-harness-replay-v2",
+  "input_sha256": "51ce82f7189a5046984d0acb380b706eb7d167e1c7394cee8dc3937de1712f9e",
+  "observed_case_core_seconds": 0.167565,
+  "reason": "",
+  "reserved_core_seconds": 20,
+  "status": "success",
+  "version": 1,
+  "versions": {
+    "python": "Python 3.10.12"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "candidates": [
+    {
+      "id": "A1-proposal",
+      "hypothesis_id": "A1",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "reformulated"
+    },
+    {
+      "id": "A2-proposal",
+      "hypothesis_id": "A2",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "A3-proposal",
+      "hypothesis_id": "A3",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "selected_next_question"
+    },
+    {
+      "id": "B1-proposal",
+      "hypothesis_id": "B1",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "conditional"
+    },
+    {
+      "id": "B2-proposal",
+      "hypothesis_id": "B2",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "C1-proposal",
+      "hypothesis_id": "C1",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "C2-proposal",
+      "hypothesis_id": "C2",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "rejected_as_standalone"
+    },
+    {
+      "id": "D1-proposal",
+      "hypothesis_id": "D1",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "D2-proposal",
+      "hypothesis_id": "D2",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "E1-proposal",
+      "hypothesis_id": "E1",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "parked"
+    },
+    {
+      "id": "E2-proposal",
+      "hypothesis_id": "E2",
+      "loop": "A",
+      "owner": "research-director",
+      "base_commit": null,
+      "candidate_commit": null,
+      "status": "rejected_on_selected_platform"
+    },
+    {
+      "id": "egress-reference",
+      "hypothesis_id": "A1",
+      "loop": "A",
+      "owner": "experiment-engineer",
+      "base_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+      "candidate_commit": "c44c60dbff2628a575a74964d6de989e43392c4a",
+      "editable_paths": []
+    }
+  ]
+}

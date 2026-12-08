@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "canonical": "../../../hypotheses/hypothesis_tree.json",
+  "nodes": [
+    {
+      "id": "A",
+      "parent_id": null,
+      "owner": "research-director",
+      "loop": "A",
+      "mechanism": "Which partition moves survive packing, heterogeneous site and directed egress constraints?",
+      "prediction": "At least one child has a reproducible discriminator under a qualified architecture model.",
+      "falsifier": "All proposed mechanisms fail their scoped tests; revise family scope before further runs.",
+      "metadata": {
+        "status": "open"
+      }
+    },
+    {
+      "id": "A1",
+      "parent_id": "A",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Filter moves only under proven necessary conditions, otherwise rank moves or request intra-cluster remapping.",
+      "prediction": "Two nets owned by one FLE may have to move together.",
+      "falsifier": "With source-only egress, count scalar-pass/group-fail placements and verify concrete instances against pin-level realization.",
+      "metadata": {
+        "hypothesis_id": "A1",
+        "parent_hypothesis": "A",
+        "research_question": "Does an egress constraint on intact output groups change legal die moves relative to a cut and scalar-pin budget?",
+        "literature_evidence": [
+          "https://vlsicad.ucsd.edu/Publications/Conferences/415/c415.pdf",
+          "https://arxiv.org/html/2604.01078v1",
+          "https://doi.org/10.1145/3734798",
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+          "https://janders.eecg.utoronto.ca/pdfs/p21-luu.pdf"
+        ],
+        "mathematical_formulation": "For each candidate die move update d_g, distinct crossing nets of group g. Match whole groups to compatible slots with supply s_j >= d_g, subject also to type capacity and legal cluster modes.",
+        "proposed_algorithm": "Filter moves only under proven necessary conditions, otherwise rank moves or request intra-cluster remapping.",
+        "expected_mechanism": "Two nets owned by one FLE may have to move together.",
+        "competing_explanation": "Router pin equivalence, repacking, or a switch-box crossing may remove all binding constraints.",
+        "falsification_test": "With source-only egress, count scalar-pass/group-fail placements and verify concrete instances against pin-level realization.",
+        "required_benchmark": "Tier 1 demand histograms; Tier 2 P9-EGRESS; future heterogeneous applications.",
+        "expected_implementation_cost": "days for diagnostics, weeks for pack-aware refinement",
+        "research_contribution_type": "algorithm adaptation",
+        "current_evidence": "66/66 independent agreement. C880 stock misses 0/13 on both seeds; alu4 7/104 and 5/104. All route. Exact pair relabeling also fails in local-only controls.",
+        "status": "reformulated",
+        "review_rationale": "Matching exposes stock scalar misses only on alu4. A completed route and legal local repacking can diverge. Replace the hard filter with a checked binding study.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "A2",
+      "parent_id": "A",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Coarsen only compatible molecules; update window prices after site matching.",
+      "prediction": "Localized scarcity can be invisible in die-level balance.",
+      "falsifier": "Compare with frozen clusters plus stock placement and resource-balanced partition at identical budgets. Drop if legal assignments or complete-route results do not change.",
+      "metadata": {
+        "hypothesis_id": "A2",
+        "parent_hypothesis": "A",
+        "research_question": "Does an alternating heterogeneous partition and legal-site pricing loop improve feasible assignments?",
+        "literature_evidence": [
+          "https://biblio.ugent.be/publication/01JKTQZQ058G05DP4Y96QGVJYC",
+          "https://arxiv.org/html/2604.01078v1",
+          "https://vlsicad.ucsd.edu/Publications/Conferences/415/c415.pdf",
+          "https://arxiv.org/abs/2308.03233"
+        ],
+        "mathematical_formulation": "min cut and timing over die labels with dual prices on typed sites in reachable windows; legalizer supplies a lower bound on relocation demand.",
+        "proposed_algorithm": "Coarsen only compatible molecules; update window prices after site matching.",
+        "expected_mechanism": "Localized scarcity can be invisible in die-level balance.",
+        "competing_explanation": "Standard floorplan-aware placement corrects the same moves.",
+        "falsification_test": "Compare with frozen clusters plus stock placement and resource-balanced partition at identical budgets. Drop if legal assignments or complete-route results do not change.",
+        "required_benchmark": "Two hard-block-heavy applications, planar and stacked arrangements.",
+        "expected_implementation_cost": "weeks plus matching integration",
+        "research_contribution_type": "placement algorithm",
+        "current_evidence": "Related methods already address heterogeneity and placement feedback.",
+        "status": "parked",
+        "review_rationale": "Local typed-site shortage beyond existing legalization has no witness here.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "A3",
+      "parent_id": "A",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Small exact local binding oracle plus separate solution/witness checker. Compare identity, intact FLE remap, intra-CLB regrouping and freed routed pin identities. Condition any upstream filter on compulsory egress.",
+      "prediction": "Typed local pin connectivity can survive scalar cut balance even after legal regrouping.",
+      "falsifier": "Use identical cluster/sinks, allow legal regrouping and compare full and sparse access, paired to matched zero-remote cases. Retire if all stock cases repair or no causal difference replicates.",
+      "metadata": {
+        "hypothesis_id": "A3",
+        "parent_hypothesis": "A",
+        "reformulates": "A1",
+        "research_question": "Can legal local regrouping remove the observed mismatch, or does sparse source access still change a feasible die assignment?",
+        "literature_evidence": [
+          "https://vlsicad.ucsd.edu/Publications/Conferences/415/c415.pdf",
+          "https://arxiv.org/html/2604.01078v1",
+          "https://doi.org/10.1145/3734798",
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+          "https://janders.eecg.utoronto.ca/pdfs/p21-luu.pdf"
+        ],
+        "mathematical_formulation": "For matched instance I and mask S, solve F(I,S) over legal atom-to-slot, mode, mux, control and pin bindings with required remote nets. Attribute an access failure only when F(I,sparse) is proven empty and F(I,full) contains an independently checked binding.",
+        "proposed_algorithm": "Small exact local binding oracle plus separate solution/witness checker. Compare identity, intact FLE remap, intra-CLB regrouping and freed routed pin identities. Condition any upstream filter on compulsory egress.",
+        "expected_mechanism": "Typed local pin connectivity can survive scalar cut balance even after legal regrouping.",
+        "competing_explanation": "Generic instance pin swaps or equivalent local repacking explain all apparent conflicts.",
+        "falsification_test": "Use identical cluster/sinks, allow legal regrouping and compare full and sparse access, paired to matched zero-remote cases. Retire if all stock cases repair or no causal difference replicates.",
+        "required_benchmark": "Existing C880 and alu4 witnesses for debugging, separate preregistered independent application cohort before algorithm investment.",
+        "expected_implementation_cost": "One bounded oracle and one independent checker; initial budget one to two engineer-weeks. No full placer implementation authorized by this decision.",
+        "research_contribution_type": "cross-domain formulation and algorithm qualification",
+        "current_evidence": "Selected for investigation only; no oracle or cross-design physical binding result yet.",
+        "status": "selected_next_question",
+        "review_record": "decisions/INDEPENDENT_EVALUATION.md",
+        "review_rationale": "Independent review admits this experiment with strengthened same-instance and control matching."
+      }
+    },
+    {
+      "id": "B",
+      "parent_id": null,
+      "owner": "research-director",
+      "loop": "A",
+      "mechanism": "How should equal-budget vertical access be distributed?",
+      "prediction": "At least one child has a reproducible discriminator under a qualified architecture model.",
+      "falsifier": "All proposed mechanisms fail their scoped tests; revise family scope before further runs.",
+      "metadata": {
+        "status": "open"
+      }
+    },
+    {
+      "id": "B1",
+      "parent_id": "B",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Compare grouped and spread access, use native mode constraints to delimit an architecture Pareto set.",
+      "prediction": "More reachable FLEs competes with more two-output-capable FLEs.",
+      "falsifier": "Predict a rank reversal for single- vs dual-heavy groups, then test legal binding and label-permutation controls under equal electrical load.",
+      "metadata": {
+        "hypothesis_id": "B1",
+        "parent_hypothesis": "B",
+        "research_question": "At equal vertical pin count, does distributing access across fracturable elements interact with the packed demand pattern?",
+        "literature_evidence": [
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+          "https://arxiv.org/abs/2505.05579",
+          "https://doi.org/10.1145/3734798",
+          "https://janders.eecg.utoronto.ca/pdfs/p21-luu.pdf"
+        ],
+        "mathematical_formulation": "Choose integer s_j in {0,1,2}, sum=12; minimize unmet demand across a preregistered set of grouped demand vectors, holding side totals and switch budget fixed.",
+        "proposed_algorithm": "Compare grouped and spread access, use native mode constraints to delimit an architecture Pareto set.",
+        "expected_mechanism": "More reachable FLEs competes with more two-output-capable FLEs.",
+        "competing_explanation": "Any observed difference reflects pin numbering, route ordering, area, or an overly permissive equivalence class.",
+        "falsification_test": "Predict a rank reversal for single- vs dual-heavy groups, then test legal binding and label-permutation controls under equal electrical load.",
+        "required_benchmark": "P9-EGRESS, then untouched fractured-mode application family.",
+        "expected_implementation_cost": "days for combinatorial test, weeks for architecture validation",
+        "research_contribution_type": "architecture\u2013CAD co-design",
+        "current_evidence": "At equal nominal capacity, 10 stock-only and 12 spread-only abstract patterns. On fixed alu4 vectors, spread misses 0/104 and 1/104. Spread never compiled.",
+        "status": "conditional",
+        "review_rationale": "Stock-only versus spread-only patterns exist; only stock has native routes. Gate architecture trials on verified bindings and electrical cost.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "B2",
+      "parent_id": "B",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Use marginal congestion effect and leave-one-workload-out ranking with symmetry controls.",
+      "prediction": "Localized demand may recur across workloads.",
+      "falsifier": "Hold out workloads and die topology; compare uniform and randomized matched-cost layouts.",
+      "metadata": {
+        "hypothesis_id": "B2",
+        "parent_hypothesis": "B",
+        "research_question": "Can moving link sites towards recurrent congestion beat fixed uniform placement on unseen circuits?",
+        "literature_evidence": [
+          "https://arxiv.org/abs/2505.05579",
+          "https://arxiv.org/html/2604.01078v1",
+          "https://doi.org/10.1145/3734798"
+        ],
+        "mathematical_formulation": "Choose k link sites with equal mux/track budgets; minimize tail demand over training designs.",
+        "proposed_algorithm": "Use marginal congestion effect and leave-one-workload-out ranking with symmetry controls.",
+        "expected_mechanism": "Localized demand may recur across workloads.",
+        "competing_explanation": "Improvements are placement-specific or equivalent to increasing Fc.",
+        "falsification_test": "Hold out workloads and die topology; compare uniform and randomized matched-cost layouts.",
+        "required_benchmark": "Architecture family with relocatable vertical switch boxes and representative application set.",
+        "expected_implementation_cost": "weeks for graph generator and paired runs",
+        "research_contribution_type": "architecture design method",
+        "current_evidence": "DSE and density sweeps already exist.",
+        "status": "parked",
+        "review_rationale": "Needs workload transfer, equal-cost random/uniform controls and reproducible nonuniform demand.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "C",
+      "parent_id": null,
+      "owner": "research-director",
+      "loop": "A",
+      "mechanism": "Which communication belongs on the hard NoC?",
+      "prediction": "At least one child has a reproducible discriminator under a qualified architecture model.",
+      "falsifier": "All proposed mechanisms fail their scoped tests; revise family scope before further runs.",
+      "metadata": {
+        "status": "open"
+      }
+    },
+    {
+      "id": "C1",
+      "parent_id": "C",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Optimize assignments, materialize equivalent endpoints and compile both modes.",
+      "prediction": "Some low-rate flows consume excessive endpoint cost; high-rate ones contend in fabric.",
+      "falsifier": "Compare all-fabric, all-eligible-NoC and bandwidth-greedy at common packet semantics and throughput.",
+      "metadata": {
+        "hypothesis_id": "C1",
+        "parent_hypothesis": "C",
+        "research_question": "Can protocol-compatible flows be assigned between NoC and fabric under bandwidth and logic limits?",
+        "literature_evidence": [
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/tree/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vpr/src/noc",
+          "https://doi.org/10.1145/3734798"
+        ],
+        "mathematical_formulation": "Binary mode m_f with conserved traffic, shared-link bandwidth and router attachment constraints; charge bridge area, buffering and serialization.",
+        "proposed_algorithm": "Optimize assignments, materialize equivalent endpoints and compile both modes.",
+        "expected_mechanism": "Some low-rate flows consume excessive endpoint cost; high-rate ones contend in fabric.",
+        "competing_explanation": "Any benefit disappears when interface logic and backpressure are counted.",
+        "falsification_test": "Compare all-fabric, all-eligible-NoC and bandwidth-greedy at common packet semantics and throughput.",
+        "required_benchmark": "Ready/valid traffic generators and two applications with equivalent hardware paths.",
+        "expected_implementation_cost": "months including functional validation",
+        "research_contribution_type": "systems co-compilation",
+        "current_evidence": "VPR offers fixed NoC traffic abstractions; interchangeable endpoint library is a dependency.",
+        "status": "parked",
+        "review_rationale": "A valid comparison needs functionally equivalent protocol bridges and traffic/backpressure validation.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "C2",
+      "parent_id": "C",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Alternate traffic-aware router location and fabric placement.",
+      "prediction": "Interface placement alone may explain gains.",
+      "falsifier": "Ablate added fabric-demand signal against stock NoC placement at equal moves and seeds.",
+      "metadata": {
+        "hypothesis_id": "C2",
+        "parent_hypothesis": "C",
+        "research_question": "Does placing hard endpoints using cut demand remove the need for mode selection?",
+        "literature_evidence": [
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/tree/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vpr/src/noc",
+          "https://doi.org/10.1145/3734798"
+        ],
+        "mathematical_formulation": "Keep m fixed; assign logical routers to sites to minimize over-capacity links and fabric endpoint wire demand.",
+        "proposed_algorithm": "Alternate traffic-aware router location and fabric placement.",
+        "expected_mechanism": "Interface placement alone may explain gains.",
+        "competing_explanation": "Native NoC-aware placement already does enough.",
+        "falsification_test": "Ablate added fabric-demand signal against stock NoC placement at equal moves and seeds.",
+        "required_benchmark": "Fixed-flow NoC VTR regression and explicit endpoint netlist.",
+        "expected_implementation_cost": "weeks",
+        "research_contribution_type": "system algorithm adaptation",
+        "current_evidence": "Closest baseline is stock NoC-aware placement.",
+        "status": "rejected_as_standalone",
+        "review_rationale": "VTR already maps fixed traffic endpoints. Keep as the C1 control.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "D",
+      "parent_id": null,
+      "owner": "research-director",
+      "loop": "A",
+      "mechanism": "When can a calibrated thermal model change a legal compilation decision?",
+      "prediction": "At least one child has a reproducible discriminator under a qualified architecture model.",
+      "falsifier": "All proposed mechanisms fail their scoped tests; revise family scope before further runs.",
+      "metadata": {
+        "status": "open"
+      }
+    },
+    {
+      "id": "D1",
+      "parent_id": "D",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Alternate calibrated thermal estimation and feasible swaps with error bounds.",
+      "prediction": "Cross-layer gradients may change timing-critical placement.",
+      "falsifier": "Vary independently measured model parameters; stop if selection reverses within uncertainty.",
+      "metadata": {
+        "hypothesis_id": "D1",
+        "parent_hypothesis": "D",
+        "research_question": "Do measured activity and vertical thermal impedance change robust die placement choices?",
+        "literature_evidence": [
+          "https://github.com/uvahotspot/HotSpot",
+          "https://doi.org/10.1145/3734798"
+        ],
+        "mathematical_formulation": "Solve K(T-Tamb)=P(activity,route,T) with a characterized temperature-delay lookup; enforce corner slack.",
+        "proposed_algorithm": "Alternate calibrated thermal estimation and feasible swaps with error bounds.",
+        "expected_mechanism": "Cross-layer gradients may change timing-critical placement.",
+        "competing_explanation": "Model uncertainty exceeds placement margins.",
+        "falsification_test": "Vary independently measured model parameters; stop if selection reverses within uncertainty.",
+        "required_benchmark": "Stack material and cooling parameters, calibrated activity and timing per primitive.",
+        "expected_implementation_cost": "months, depends on external calibration",
+        "research_contribution_type": "physical-design co-optimization",
+        "current_evidence": "Thermal boundary conditions for the modeled FPGA are missing.",
+        "status": "parked",
+        "review_rationale": "Stack parameters, independently measured activity and temperature-dependent delays unavailable.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "D2",
+      "parent_id": "D",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Evaluate the expensive model only when rankings overlap under the bound.",
+      "prediction": "Many decisions may have wide timing margins.",
+      "falsifier": "Measure missed rank reversals and complete decision cost on unseen thermal stack and activity traces.",
+      "metadata": {
+        "hypothesis_id": "D2",
+        "parent_hypothesis": "D",
+        "research_question": "Can bounding thermal influence avoid unnecessary physical analyses?",
+        "literature_evidence": [
+          "https://github.com/uvahotspot/HotSpot",
+          "https://doi.org/10.1145/3734798"
+        ],
+        "mathematical_formulation": "Bound delay variation on each candidate move over a calibrated compact-model parameter interval.",
+        "proposed_algorithm": "Evaluate the expensive model only when rankings overlap under the bound.",
+        "expected_mechanism": "Many decisions may have wide timing margins.",
+        "competing_explanation": "Bounds overlap everywhere or compute costs exceed exact solve.",
+        "falsification_test": "Measure missed rank reversals and complete decision cost on unseen thermal stack and activity traces.",
+        "required_benchmark": "Matched high-fidelity golden stack and designs with measured activity.",
+        "expected_implementation_cost": "months, dependent on reference model",
+        "research_contribution_type": "certified screening",
+        "current_evidence": "Prior local selective RC study found all-fallback regimes; thermal evidence is absent.",
+        "status": "parked",
+        "review_rationale": "Without a high-fidelity reference, a stopping bound can pass vacuously or always fall back.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "E",
+      "parent_id": null,
+      "owner": "research-director",
+      "loop": "A",
+      "mechanism": "Can limited dedicated cross-die clock resources be reserved before legalization?",
+      "prediction": "At least one child has a reproducible discriminator under a qualified architecture model.",
+      "falsifier": "All proposed mechanisms fail their scoped tests; revise family scope before further runs.",
+      "metadata": {
+        "status": "open"
+      }
+    },
+    {
+      "id": "E1",
+      "parent_id": "E",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Extract dedicated clock graph then use capacitated domain assignment before signal placement.",
+      "prediction": "A signal-routable assignment can exhaust clock entries.",
+      "falsifier": "Compare against legalizer-only with a real dedicated network and multiple clocks.",
+      "metadata": {
+        "hypothesis_id": "E1",
+        "parent_hypothesis": "E",
+        "research_question": "Can early clock region reservations prevent impossible die assignments?",
+        "literature_evidence": [
+          "https://doi.org/10.1145/3734798",
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml"
+        ],
+        "mathematical_formulation": "Binary clock-domain to spine/region assignment with entry reachability, per-region capacity and typed legal sites.",
+        "proposed_algorithm": "Extract dedicated clock graph then use capacitated domain assignment before signal placement.",
+        "expected_mechanism": "A signal-routable assignment can exhaust clock entries.",
+        "competing_explanation": "Ideal-clock benchmark masking or replication erases the bottleneck.",
+        "falsification_test": "Compare against legalizer-only with a real dedicated network and multiple clocks.",
+        "required_benchmark": "Multi-clock designs and characterized cross-die clock resources.",
+        "expected_implementation_cost": "weeks once clock network qualified",
+        "research_contribution_type": "algorithm adaptation",
+        "current_evidence": "Requires explicit clock network and clock legality oracle.",
+        "status": "parked",
+        "review_rationale": "Need actual cross-die clock entry and region capacities.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    },
+    {
+      "id": "E2",
+      "parent_id": "E",
+      "loop": "A",
+      "owner": "research-director",
+      "mechanism": "Enumerate clock entry alternatives with a fixed calibrated skew table.",
+      "prediction": "Local distribution can trade crossings for area.",
+      "falsifier": "Use source-specific clock rules, MC timing and functional clock checks; reject if legality unavailable.",
+      "metadata": {
+        "hypothesis_id": "E2",
+        "parent_hypothesis": "E",
+        "research_question": "Is clock replication sufficient under fixed entry and skew bounds?",
+        "literature_evidence": [
+          "https://doi.org/10.1145/3734798",
+          "https://github.com/verilog-to-routing/vtr-verilog-to-routing/blob/8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07/vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml"
+        ],
+        "mathematical_formulation": "Select replica sites minimizing number of reserved entry resources with skew limit and legal loads.",
+        "proposed_algorithm": "Enumerate clock entry alternatives with a fixed calibrated skew table.",
+        "expected_mechanism": "Local distribution can trade crossings for area.",
+        "competing_explanation": "Dedicated clock circuit forbids proposed replication or adds unmodeled jitter.",
+        "falsification_test": "Use source-specific clock rules, MC timing and functional clock checks; reject if legality unavailable.",
+        "required_benchmark": "Characterized multi-region device and paired workloads.",
+        "expected_implementation_cost": "months and device data",
+        "research_contribution_type": "architecture\u2013clock co-design",
+        "current_evidence": "No qualified programmable cross-die replica resource identified.",
+        "status": "rejected_on_selected_platform",
+        "review_rationale": "No qualified device primitive or phase/skew realization for this platform.",
+        "review_record": "hypotheses/INDEPENDENT_REVIEW.md"
+      }
+    }
+  ]
+}

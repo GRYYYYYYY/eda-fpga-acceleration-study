@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "result",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "status": {
+      "enum": [
+        "success",
+        "failed",
+        "interrupted"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "artifacts_sha256": {
+      "type": "object",
+      "minProperties": 0,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "versions": {
+      "type": "object",
+      "minProperties": 0,
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "host": {
+      "type": "object"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "benchmark": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "success",
+              "failed"
+            ]
+          },
+          "returncode": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "elapsed_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "metrics": {
+            "type": "object",
+            "minProperties": 0,
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "required": [
+          "benchmark",
+          "seed",
+          "status",
+          "returncode",
+          "reason",
+          "elapsed_s",
+          "metrics"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "reserved_core_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "observed_case_core_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "status",
+    "reason",
+    "input_sha256",
+    "artifacts_sha256",
+    "versions",
+    "host",
+    "cases",
+    "reserved_core_seconds",
+    "observed_case_core_seconds"
+  ],
+  "additionalProperties": false
+}
