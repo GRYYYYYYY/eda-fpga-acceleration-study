@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/misex3.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0"
+  ],
+  "seconds": 3.412914425134659,
+  "exit": 0,
+  "hashes": {
+    "console.log": "fcbba3364db83c3767efdadbe2b5bced6afdad075552d333ba824f257391b169",
+    "misex3.net": "b88d1cee830dc264be6d1677baf0a8a2ae7cf829fbedd616eb00383a2cbd6557",
+    "misex3.net.post_routing": "4cff3160ef6cd25a94bd39f46e264c67ef9ade89192f2b37e9f56f72403f7049",
+    "misex3.place": "97fa298d99edaf67937234e432a1cdd190b8d5ebfe6c2a54374871d3744add85",
+    "misex3.route": "95c98485a7b7320410574d8efbb7161b50582cf7bfa9ba7eb3e1161914a65637",
+    "packing_pin_util.rpt": "64940fa1ce1170ec22ee8d4cb4c881cdf6e3adad9b925f4953320641c68ce82d",
+    "pre_pack.report_timing.setup.rpt": "37d6758e01be01337ea17d42e01ed357939c37d3f2c29544a17947c6be3cfa59",
+    "report_timing.hold.rpt": "ac96c86f49d33db151c7f8e642952dd8b1fdc8e866069351540103850c647a1c",
+    "report_timing.setup.rpt": "b02c860cf3673b81adfa8c6d627a04fbabb6a08b12d61cf4411ea421351a0f11",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "a5eb46f0aed233f2c68abe520a0264882e9e27e503561dc64634dcf3dbf113ea"
+  }
+}

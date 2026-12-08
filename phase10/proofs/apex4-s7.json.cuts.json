@@ -1,0 +1,50 @@
+[
+  {
+    "case": "apex4-s7",
+    "cluster": "[142]",
+    "reachable_inaccessible_subsets": 646,
+    "atoms": [
+      "[126]",
+      "[142]",
+      "[183]",
+      "[5455]",
+      "[5548]",
+      "[5885]",
+      "[5948]",
+      "[5968]",
+      "[76]",
+      "n_n421",
+      "n_n71"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 646,
+      "inaccessible capacity": 67,
+      "inaccessible modes": 1335
+    },
+    "remote": [
+      "[126]",
+      "[142]",
+      "[5548]",
+      "[5948]",
+      "[5968]",
+      "[76]",
+      "n_n421"
+    ],
+    "subsets": 2048
+  }
+]

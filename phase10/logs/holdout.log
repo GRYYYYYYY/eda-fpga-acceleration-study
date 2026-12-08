@@ -1,0 +1,4 @@
+misex3-s1 0
+misex3-s7 0
+misex3-s7 Counter({('D', 'SAT'): 103, ('B-intact', 'SAT'): 101, ('C', 'SAT'): 101, ('A', 'UNSAT'): 53, ('A', 'SAT'): 50, ('B-intact', 'UNSAT'): 2, ('C', 'UNSAT'): 2})
+misex3-s1 Counter({('D', 'SAT'): 103, ('B-intact', 'SAT'): 101, ('C', 'SAT'): 101, ('A', 'UNSAT'): 74, ('A', 'SAT'): 29, ('B-intact', 'UNSAT'): 2, ('C', 'UNSAT'): 2})

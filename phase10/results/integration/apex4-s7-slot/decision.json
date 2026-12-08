@@ -1,0 +1,7 @@
+{
+  "case": "apex4-s7",
+  "variant": "slot",
+  "cluster": "[32]",
+  "decision": "restricted binding fails",
+  "seconds": 0.11142635345458984
+}

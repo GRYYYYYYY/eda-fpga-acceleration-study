@@ -1,0 +1,7 @@
+{
+  "case": "C880-dense-s1",
+  "variant": "lanes",
+  "cluster": "[902]",
+  "decision": "restricted binding fails",
+  "seconds": 0.02915060520172119
+}

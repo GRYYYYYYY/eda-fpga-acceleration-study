@@ -1,0 +1,44 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/results/integration/C880-dense-s1-slot/device.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/C880.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "1"
+  ],
+  "case": "C880-dense-s1",
+  "variant": "slot",
+  "exit": 0,
+  "route_success": true,
+  "solver_witnesses": 1,
+  "seconds": 0.5804360769689083,
+  "serialization_and_legalization_seconds": 0.09174729883670807,
+  "metrics": {
+    "cpd_ns": "3.07324",
+    "wirelength": "1099",
+    "overused": null,
+    "iterations": "11",
+    "changed_clb_outputs": 0,
+    "vertical_edges": 21
+  },
+  "hashes": {
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "C880.route": "fca8b47feca6798b9ae2fce19dee50fa2b3245bc69213602171c6b5ba0e75bc4",
+    "report_timing.setup.rpt": "69cc9a806c885de5f94c6915f010582a6e3f2b4e10a8d03af459a5bf78df4deb",
+    "packing_pin_util.rpt": "26571e15e3d13d16f5646dae8635fcb7e91b90513703342db0d2a0c4f8d0b3c5",
+    "report_timing.hold.rpt": "292d753678004aa0a6a75d9df3bd0c0f34c5bd5ed06c6cb74e4790e9810d0dd8",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "b36b3a99bf8b75917bf1b20175a0b7547a84ecba4f7ee235cd1951646b767a47",
+    "C880.net": "0a0300b121bee275b8648d36daeff5f6a9b419a2d892be31f468e151a9729aa0",
+    "device.xml": "0f43a6de48e9be220c37638a2389a9e324ab625b570367b5dc70ee5debce292f",
+    "C880.place": "ad782a5057a72f35f6636a474c6e6d0d2a290bf4bb7577b13411d95c6c2dcbf7",
+    "C880.net.post_routing": "9acb948296cbfce893963c1dfdef0515b7a334aaf8f06c1cf0fe177be4c8d832",
+    "console.log": "f4888f466458fe797cae7fa6d0a8cf2e23d917b0558b487800b17813b984c8e0"
+  }
+}

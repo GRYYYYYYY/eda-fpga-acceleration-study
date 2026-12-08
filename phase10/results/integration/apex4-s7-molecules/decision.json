@@ -1,0 +1,16 @@
+{
+  "case": "apex4-s7",
+  "variant": "molecules",
+  "cluster": "[254]",
+  "decision": "no heuristic witness",
+  "status": "UNSAT-unverified",
+  "measurements": {
+    "restarts": 20,
+    "conflicts": 4583,
+    "decisions": 7936,
+    "propagations": 393775,
+    "seconds": 0.0734403245151043,
+    "grounding_cuts": 0
+  },
+  "seconds": 3.6138598024845123
+}

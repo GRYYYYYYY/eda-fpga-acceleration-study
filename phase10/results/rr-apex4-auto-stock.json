@@ -1,0 +1,37 @@
+{
+  "sha256": "f56cd2b697f3e6eafe4afed6729a3ba309564eb4601bcbf373b7ab19b9a470f4",
+  "nodes": 31862,
+  "edges": 483250,
+  "interlayer": {
+    "OPIN->CHANY": 10320,
+    "OPIN->CHANX": 9352
+  },
+  "clb_sites": 98,
+  "clb_source_pins": {
+    "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19": 98
+  },
+  "clb_direct_cross": {
+    "0,1,2,3,4,5,10,11,12,13,14,15": 98
+  },
+  "clb_same_layer": {
+    "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19": 98
+  },
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+    "--device",
+    "auto",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--route_chan_width",
+    "300",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--write_rr_graph",
+    "rr.xml"
+  ],
+  "exit": 0
+}

@@ -1,0 +1,2 @@
+registered-stock {'y': [1], 'q': [1]} {'y': 14, 'q': 1} SAT
+registered-full {'y': [1], 'q': [1]} {'y': 14, 'q': 8} SAT

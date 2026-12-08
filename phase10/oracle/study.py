@@ -46,6 +46,8 @@ def one(case):
     rows,_,_,_,_=design(case)
     records=[]
     for cluster,(b,i) in rows.items():
+        if i.get('ff'):
+            raise ValueError('INCOMPLETE MODEL combinational batch; use realize.py for registered CLBs')
         w=original(b)
         w['init']=config_bits(i,w)
         verify(i,w,FULL)

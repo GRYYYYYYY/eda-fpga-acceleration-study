@@ -1,0 +1,16 @@
+{
+  "case": "alu4-dense-s7",
+  "variant": "molecules",
+  "cluster": "[266]",
+  "decision": "no heuristic witness",
+  "status": "TIMEOUT",
+  "measurements": {
+    "restarts": 259,
+    "conflicts": 48903,
+    "decisions": 169811,
+    "propagations": 9148631,
+    "seconds": 1.0013819374144077,
+    "grounding_cuts": 0
+  },
+  "seconds": 1.310592643916607
+}

@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0"
+  ],
+  "seconds": 3.3107915595173836,
+  "exit": 0,
+  "hashes": {
+    "apex4.net": "57a868556aedc336afdd415febc19adc2289360788689523e3f659834035fd11",
+    "apex4.net.post_routing": "4b399b643e896aa6acdf0e621dc48c3355cfe1904e596dfb49a5bb4bc17197db",
+    "apex4.place": "5912224edb2e0bf42943d8f7f880e9dc7c3b0249cab86cf33b0fefbd92136457",
+    "apex4.route": "12c0fe4aa2a98e52f4212f8598c932ecb9829e141832d7f6df7917495b4d34cc",
+    "console.log": "5479dda893f0b70ff67ba3efd6bcdf3b3c8fa115ecd04c61aa5957f7ea5264ef",
+    "packing_pin_util.rpt": "68e73e21720de2dd2edf37d646145e1f246ad6898b0c44efebcd5b2f1b5bdb17",
+    "pre_pack.report_timing.setup.rpt": "6ef6b206f1227c9eeb75975b41684389b76efd8095722f2b843ba4a49587c7b7",
+    "report_timing.hold.rpt": "50619ac6970418258bbc83f98c88fee89be249736fde495ecd2ad4e1aeffeb13",
+    "report_timing.setup.rpt": "d585d048944c4662881fdadbe0c66fd5a724b7102a9830355264bece8d9fcc61",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "941b13bb00e06d49e63ee7df3fda0b9d38af5b457a1fc1890cc42790a255b7d2"
+  }
+}

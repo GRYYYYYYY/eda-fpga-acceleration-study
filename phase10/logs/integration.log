@@ -1,0 +1,30 @@
+C880-dense-s1 stock True 0 {'cpd_ns': '2.93834', 'wirelength': '1069', 'overused': None, 'iterations': '39', 'changed_clb_outputs': 69, 'vertical_edges': 20}
+C880-dense-s1 stock-bound False 1 {'cpd_ns': None, 'wirelength': None, 'overused': None, 'iterations': None}
+C880-dense-s1 full True 0 {'cpd_ns': '2.60692', 'wirelength': '1070', 'overused': None, 'iterations': '18', 'changed_clb_outputs': 67, 'vertical_edges': 22}
+C880-dense-s1 full-bound True 0 {'cpd_ns': '3.07324', 'wirelength': '1061', 'overused': None, 'iterations': '12', 'changed_clb_outputs': 0, 'vertical_edges': 22}
+C880-dense-s1 pin-aware True 0 {'cpd_ns': '3.07324', 'wirelength': '1126', 'overused': None, 'iterations': '12', 'changed_clb_outputs': 0, 'vertical_edges': 22}
+C880-dense-s1 oracle True 0 {'cpd_ns': '3.07324', 'wirelength': '1126', 'overused': None, 'iterations': '12', 'changed_clb_outputs': 0, 'vertical_edges': 22}
+alu4-dense-s7 stock True 0 {'cpd_ns': '3.0866', 'wirelength': '8910', 'overused': None, 'iterations': '24', 'changed_clb_outputs': 501, 'vertical_edges': 301}
+alu4-dense-s7 stock-bound False 1 {'cpd_ns': None, 'wirelength': None, 'overused': None, 'iterations': None}
+alu4-dense-s7 full True 0 {'cpd_ns': '3.08935', 'wirelength': '8884', 'overused': None, 'iterations': '21', 'changed_clb_outputs': 495, 'vertical_edges': 306}
+alu4-dense-s7 full-bound True 0 {'cpd_ns': '3.4156', 'wirelength': '9400', 'overused': None, 'iterations': '16', 'changed_clb_outputs': 0, 'vertical_edges': 299}
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/source/integrate.py", line 191, in <module>
+    flow(case,variant)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/source/integrate.py", line 161, in flow
+    trees=read_trees((out/(circuit+'.route')).read_bytes())
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/experiments/binding/route_trees.py", line 48, in read_trees
+    require(m, f"{name}: unexpected route line {line}")
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/experiments/binding/packed_endpoints.py", line 15, in require
+    raise Invalid(message)
+packed_endpoints.Invalid: o_17_: unexpected route line Net 601 (o_0_): global net connecting:
+apex4-s1 stock True 0 {'cpd_ns': '3.15688', 'wirelength': '13344', 'overused': None, 'iterations': '46', 'changed_clb_outputs': 570, 'vertical_edges': 468}
+apex4-s1 stock-bound False 1 {'cpd_ns': None, 'wirelength': None, 'overused': None, 'iterations': None}
+apex4-s1 full True 0 {'cpd_ns': '3.15759', 'wirelength': '13482', 'overused': None, 'iterations': '38', 'changed_clb_outputs': 566, 'vertical_edges': 462}
+apex4-s1 full-bound True 0 {'cpd_ns': '3.59251', 'wirelength': '13017', 'overused': None, 'iterations': '16', 'changed_clb_outputs': 0, 'vertical_edges': 446}
+apex4-s1 pin-aware True 0 {'cpd_ns': '3.77496', 'wirelength': '14318', 'overused': None, 'iterations': '17', 'changed_clb_outputs': 0, 'vertical_edges': 455}
+apex4-s1 oracle True 0 {'cpd_ns': '3.77496', 'wirelength': '14318', 'overused': None, 'iterations': '17', 'changed_clb_outputs': 0, 'vertical_edges': 455}
+apex4-s7 stock True 0 {'cpd_ns': '3.23533', 'wirelength': '13680', 'overused': None, 'iterations': '37', 'changed_clb_outputs': 551, 'vertical_edges': 466}
+apex4-s7 stock-bound False 1 {'cpd_ns': None, 'wirelength': None, 'overused': None, 'iterations': None}
+apex4-s7 full True 0 {'cpd_ns': '3.16224', 'wirelength': '13434', 'overused': None, 'iterations': '32', 'changed_clb_outputs': 547, 'vertical_edges': 468}
+apex4-s7 full-bound True 0 {'cpd_ns': '3.68781', 'wirelength': '13371', 'overused': None, 'iterations': '17', 'changed_clb_outputs': 0, 'vertical_edges': 446}

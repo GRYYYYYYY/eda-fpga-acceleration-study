@@ -114,14 +114,23 @@ def verify(inst,w,mask):
     need(set(atoms)==set(inst['atoms']),'atom set changed')
     need(len({v[0] for v in atoms.values()})==len(atoms),'site collision')
     roots={path+':out[0]':n for n,(path,_) in atoms.items()}
+    regs=w.get('ff',{})
+    need(regs.keys()==inst.get('ff',{}).keys(),'FF set changed')
+    need(len({r[0] for r in regs.values()})==len(regs),'FF site collision')
+    drivers=set(atoms)|set(regs)
+    for n,(path,edge,init) in regs.items():
+        desc=inst['ff'][n]
+        need(path.endswith('/ff[0]') and path+':D[0]' in edges and path+':clk[0]' in edges,'invalid FF site')
+        need(edge==desc['edge']=='re' and init==desc['init'],'FF transition/init')
+        roots[path+':Q[0]']=n
     for dst,src in w['arcs'].items():
         need(tuple(src) in edges.get(dst,()),f'illegal edge {src} -> {dst}')
     for p,n in w['banks'].items():
-        need(re.fullmatch(r':I[1-4]\[[0-9]\]',p),'invalid bank pin')
-        if n in inst['atoms']:
+        need(re.fullmatch(r':I[1-4]\[[0-9]\]|:clk\[0\]',p),'invalid bank pin')
+        if n in drivers:
             need(n in w['opins'].values(),'unbound local reentry')
         else:
-            need(any(n in a['inputs'] for a in inst['atoms'].values()),'foreign input')
+            need(any(n in a['inputs'] for a in inst['atoms'].values()) or any(n in (r['d'],r['clock']) for r in inst.get('ff',{}).values()),'foreign input')
     def trace(p):
         seen=set()
         while p not in roots:
@@ -129,7 +138,7 @@ def verify(inst,w,mask):
             seen.add(p)
             if p in w['banks']:
                 n=w['banks'][p]
-                if n not in inst['atoms']:
+                if n not in drivers:
                     return n
                 p=next(pin for pin,val in w['opins'].items() if val==n)
             else:
@@ -158,11 +167,15 @@ def verify(inst,w,mask):
                 if re.fullmatch(pattern.replace('-','.'),bits):
                     val=int(row[-1])
             need((init>>word)&1==val,'truth table mismatch')
+    for n,(path,_,_) in regs.items():
+        desc=inst['ff'][n]
+        need(trace(path+':D[0]')==desc['d'] and trace(path+':clk[0]')==desc['clock'],'FF data/clock binding')
+    need(len(set(w['opins'].values()))==len(w['opins']),'multiple exits per logical net')
     need(set(w['opins'])=={p for p in w['arcs'] if p.startswith(':O[')},'OPIN inventory')
     need(set(inst['sinks'])<=set(w['opins'].values()),'missing external output')
     far=remote(inst)
     for p,n in w['opins'].items():
-        need(trace(p)==n and n in atoms,'unrealized output identity')
+        need(trace(p)==n and n in drivers,'unrealized output identity')
         need(n not in far or int(p[3:-1]) in mask,'inaccessible output')
     for p in w['arcs']:
         trace(p)

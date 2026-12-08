@@ -1,0 +1,7 @@
+{
+  "case": "alu4-dense-s7",
+  "variant": "lanes",
+  "cluster": "n_n2368",
+  "decision": "restricted binding fails",
+  "seconds": 0.09875237569212914
+}

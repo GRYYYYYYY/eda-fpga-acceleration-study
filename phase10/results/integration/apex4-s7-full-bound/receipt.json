@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/results/integration/apex4-s7-full-bound/device.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7"
+  ],
+  "case": "apex4-s7",
+  "variant": "full-bound",
+  "exit": 0,
+  "route_success": true,
+  "solver_witnesses": 0,
+  "seconds": 1.8367701917886734,
+  "metrics": {
+    "cpd_ns": "3.68781",
+    "wirelength": "13371",
+    "overused": null,
+    "iterations": "17",
+    "changed_clb_outputs": 0,
+    "vertical_edges": 446
+  },
+  "hashes": {
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_timing.setup.rpt": "dc8bf6fa4b3fbce4a321095beec99afc2e8bdcb8e75d04ab402ae341ec68d875",
+    "apex4.net.post_routing": "28b2e3c8292787361beba341b2f3aa4c50f06bc55c101b15716c6f1baa8b87f8",
+    "apex4.route": "4dcfbfb18f5f79ae670b8d607f9c9c3563b53d79c12bcb80611129fa76f08e8c",
+    "packing_pin_util.rpt": "68e73e21720de2dd2edf37d646145e1f246ad6898b0c44efebcd5b2f1b5bdb17",
+    "report_timing.hold.rpt": "c007bc917f478b905c432df6fc6fdf866756a15fa2d83c4018731bf0ec416370",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "8cda9ce5c0eb53f001ba4e36bddda80e06db42cc0ac02cba1e455305b5d848ae",
+    "device.xml": "e3a8b3681d50d3abef861d23a41e43c2dc0f5efb369f0e9f1246585fb0b08f64",
+    "apex4.place": "d3aa7672ad9d9f5b179d3282dc74d96573ce6018963a2e09e5ca77cd463f93fb",
+    "apex4.net": "1ca6a0f053d509cfe76919588d95afcc91f81018f03578579a7b798c845b941b",
+    "console.log": "aa27ee77cd737ba7e524900f71928087f99a76cff444a29a4f80a4d35c970666"
+  }
+}

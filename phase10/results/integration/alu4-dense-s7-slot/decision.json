@@ -1,0 +1,7 @@
+{
+  "case": "alu4-dense-s7",
+  "variant": "slot",
+  "cluster": "[544]",
+  "decision": "restricted binding fails",
+  "seconds": 0.18568920344114304
+}

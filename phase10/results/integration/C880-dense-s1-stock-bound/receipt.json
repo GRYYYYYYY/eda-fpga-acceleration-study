@@ -1,0 +1,36 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/results/integration/C880-dense-s1-stock-bound/device.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/C880.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "1"
+  ],
+  "case": "C880-dense-s1",
+  "variant": "stock-bound",
+  "exit": 1,
+  "route_success": false,
+  "solver_witnesses": 0,
+  "seconds": 0.7082726508378983,
+  "metrics": {
+    "cpd_ns": null,
+    "wirelength": null,
+    "overused": null,
+    "iterations": null
+  },
+  "hashes": {
+    "C880.route": "b119037d2bae9165eb87c80b61851e19212393d1446d9c778f5de76f7b53435a",
+    "packing_pin_util.rpt": "26571e15e3d13d16f5646dae8635fcb7e91b90513703342db0d2a0c4f8d0b3c5",
+    "vpr_stdout.log": "8823f4aaf221eed871387e17413f15b965adfc48de1ad150d393c585419302e3",
+    "C880.net": "e0855cded4a9a799d93fe094843940e79cb1b41c4b9be5871ee69f15bfc2943e",
+    "device.xml": "0f43a6de48e9be220c37638a2389a9e324ab625b570367b5dc70ee5debce292f",
+    "C880.place": "928b7e576eab2c93d37a799f8e6b06d3f2cfac5711ed882a4732582d0cf7a094",
+    "console.log": "1bddfaf562373f110fd3c76e8741a0a694ee91a7598ce3e7b9698d5660da68df"
+  }
+}

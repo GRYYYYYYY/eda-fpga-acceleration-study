@@ -1,0 +1,1262 @@
+[
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 31,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 12,
+        "nets": 73,
+        "split_pairs": 6
+      },
+      "local_only": {
+        "affected_nets": 26,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 9,
+        "nets": 69,
+        "split_pairs": 5
+      },
+      "mixed": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 0,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 1,
+        "split_pairs": 0
+      },
+      "remote": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 2,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 4,
+        "split_pairs": 0
+      },
+      "remote_only": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 3,
+        "split_pairs": 0
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 17,
+        "clbs_merge": 4,
+        "clbs_observed": 11,
+        "clbs_split": 3,
+        "clbs_two_or_more": 8,
+        "clbs_witness": 6,
+        "merge_pairs": 6,
+        "nets": 54,
+        "split_pairs": 3
+      }
+    },
+    "case": "C880-dense-s1",
+    "comparisons": {
+      "audit": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "e147744906ef403e4b331afad9473432668586968454bba035d4c691ea425c21",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      },
+      "original": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "b7dc522a64697062be68b23586f51d22db4ddcf11a2d3b58109907c0d5c39843",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      }
+    },
+    "detail_sha256": "75e17c7748c51afe0e1602a2b01028ff1753809d9e1b58b4589d4865bbaf0117",
+    "exit_code": 0,
+    "hashes": {
+      "C880.net": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9",
+      "C880.place": "ac35f9af056524c49dd9306642e370693a47ed28e8e31daf5f7b00d1ddc7962d",
+      "C880.route": "17ff7c983f57521c6c63d5403a939048f537a3d051c60568749f7f11c1dde359",
+      "console.log": "dbaea49a77b9754c8094a932fd059c454634c676ed571fdf172d9cf2f82c8897"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 13,
+      "crossing_clbs": 2,
+      "dual_demand_groups": 0,
+      "external_clb_nets": 73,
+      "internal_only": 41,
+      "internal_use_on_observed": 28,
+      "local_only": 69,
+      "mixed": 1,
+      "owned": 73,
+      "qualified_clbs": 13,
+      "remote_only": 3,
+      "scalar_fail": 0,
+      "single_demand_groups": 4,
+      "source_cluster_reentry": 0,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 0,
+      "stock_scalar_miss": 0,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 133,
+      "all_sink_pins": 330,
+      "both": 0,
+      "changed_opin": 69,
+      "clb_nets": 73,
+      "clb_output_sink_pins": 125,
+      "direct_only": 4,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 73,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 46,
+        "clbs_merge": 8,
+        "clbs_observed": 13,
+        "clbs_split": 5,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 9,
+        "merge_pairs": 20,
+        "nets": 73,
+        "split_pairs": 7
+      },
+      "local_only": {
+        "affected_nets": 39,
+        "clbs_merge": 7,
+        "clbs_observed": 13,
+        "clbs_split": 5,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 17,
+        "nets": 69,
+        "split_pairs": 5
+      },
+      "mixed": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 0,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 1,
+        "split_pairs": 0
+      },
+      "remote": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 2,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 4,
+        "split_pairs": 0
+      },
+      "remote_only": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 3,
+        "split_pairs": 0
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 32,
+        "clbs_merge": 6,
+        "clbs_observed": 11,
+        "clbs_split": 4,
+        "clbs_two_or_more": 8,
+        "clbs_witness": 7,
+        "merge_pairs": 14,
+        "nets": 54,
+        "split_pairs": 4
+      }
+    },
+    "case": "C880-dense-s7",
+    "comparisons": {
+      "audit": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "0a937964ce9b85aaa9b57ca8102a41e23569dc12cbf1e5432b0b4dc879909157",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      },
+      "original": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "d5bf214f41e223856774af5bc307cfa98b608307441d174d0ae2d7cbc4fdaa9e",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      }
+    },
+    "detail_sha256": "92cc15d1f1501d60bff90b060a77c662d5fb75b72af30de64c10e15092ab0ff3",
+    "exit_code": 0,
+    "hashes": {
+      "C880.net": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9",
+      "C880.place": "16aa1d5f2b12320595cdbd6fef4adb3c79fdac775b09392ae127bcd37ea83706",
+      "C880.route": "a4b283f0408573fcbf1cd33c8a2357476dc7b44fea12e2db64255619ed4a3384",
+      "console.log": "d6600e6155482b8bc6d11f52f51d1b99eb141305a3530afac3212583dee6b7e8"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 13,
+      "crossing_clbs": 2,
+      "dual_demand_groups": 0,
+      "external_clb_nets": 73,
+      "internal_only": 41,
+      "internal_use_on_observed": 28,
+      "local_only": 69,
+      "mixed": 1,
+      "owned": 73,
+      "qualified_clbs": 13,
+      "remote_only": 3,
+      "scalar_fail": 0,
+      "single_demand_groups": 4,
+      "source_cluster_reentry": 0,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 0,
+      "stock_scalar_miss": 0,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 133,
+      "all_sink_pins": 330,
+      "both": 0,
+      "changed_opin": 67,
+      "clb_nets": 73,
+      "clb_output_sink_pins": 125,
+      "direct_only": 4,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 73,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 31,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 12,
+        "nets": 73,
+        "split_pairs": 6
+      },
+      "local_only": {
+        "affected_nets": 26,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 9,
+        "nets": 69,
+        "split_pairs": 5
+      },
+      "mixed": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 0,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 1,
+        "split_pairs": 0
+      },
+      "remote": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 2,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 4,
+        "split_pairs": 0
+      },
+      "remote_only": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 3,
+        "split_pairs": 0
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 17,
+        "clbs_merge": 4,
+        "clbs_observed": 11,
+        "clbs_split": 3,
+        "clbs_two_or_more": 8,
+        "clbs_witness": 6,
+        "merge_pairs": 6,
+        "nets": 54,
+        "split_pairs": 3
+      }
+    },
+    "case": "C880-light-s1",
+    "comparisons": {
+      "audit": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "e147744906ef403e4b331afad9473432668586968454bba035d4c691ea425c21",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      },
+      "original": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "b7dc522a64697062be68b23586f51d22db4ddcf11a2d3b58109907c0d5c39843",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      }
+    },
+    "detail_sha256": "75e17c7748c51afe0e1602a2b01028ff1753809d9e1b58b4589d4865bbaf0117",
+    "exit_code": 0,
+    "hashes": {
+      "C880.net": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9",
+      "C880.place": "ac35f9af056524c49dd9306642e370693a47ed28e8e31daf5f7b00d1ddc7962d",
+      "C880.route": "17ff7c983f57521c6c63d5403a939048f537a3d051c60568749f7f11c1dde359",
+      "console.log": "1523db9fdb3087785e09405c59bd0e4a1c5fb3fe60fa6e8724817c643564e48b"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 13,
+      "crossing_clbs": 2,
+      "dual_demand_groups": 0,
+      "external_clb_nets": 73,
+      "internal_only": 41,
+      "internal_use_on_observed": 28,
+      "local_only": 69,
+      "mixed": 1,
+      "owned": 73,
+      "qualified_clbs": 13,
+      "remote_only": 3,
+      "scalar_fail": 0,
+      "single_demand_groups": 4,
+      "source_cluster_reentry": 0,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 0,
+      "stock_scalar_miss": 0,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 133,
+      "all_sink_pins": 330,
+      "both": 0,
+      "changed_opin": 69,
+      "clb_nets": 73,
+      "clb_output_sink_pins": 125,
+      "direct_only": 4,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 73,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 46,
+        "clbs_merge": 8,
+        "clbs_observed": 13,
+        "clbs_split": 5,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 9,
+        "merge_pairs": 20,
+        "nets": 73,
+        "split_pairs": 7
+      },
+      "local_only": {
+        "affected_nets": 39,
+        "clbs_merge": 7,
+        "clbs_observed": 13,
+        "clbs_split": 5,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 17,
+        "nets": 69,
+        "split_pairs": 5
+      },
+      "mixed": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 0,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 1,
+        "split_pairs": 0
+      },
+      "remote": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 2,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 4,
+        "split_pairs": 0
+      },
+      "remote_only": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 3,
+        "split_pairs": 0
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 32,
+        "clbs_merge": 6,
+        "clbs_observed": 11,
+        "clbs_split": 4,
+        "clbs_two_or_more": 8,
+        "clbs_witness": 7,
+        "merge_pairs": 14,
+        "nets": 54,
+        "split_pairs": 4
+      }
+    },
+    "case": "C880-light-s7",
+    "comparisons": {
+      "audit": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "0a937964ce9b85aaa9b57ca8102a41e23569dc12cbf1e5432b0b4dc879909157",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      },
+      "original": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "d5bf214f41e223856774af5bc307cfa98b608307441d174d0ae2d7cbc4fdaa9e",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      }
+    },
+    "detail_sha256": "92cc15d1f1501d60bff90b060a77c662d5fb75b72af30de64c10e15092ab0ff3",
+    "exit_code": 0,
+    "hashes": {
+      "C880.net": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9",
+      "C880.place": "16aa1d5f2b12320595cdbd6fef4adb3c79fdac775b09392ae127bcd37ea83706",
+      "C880.route": "a4b283f0408573fcbf1cd33c8a2357476dc7b44fea12e2db64255619ed4a3384",
+      "console.log": "123a29f5bd1078993437187803eada8cc88dc8e3d6dbd36b1928fc939d06db86"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 13,
+      "crossing_clbs": 2,
+      "dual_demand_groups": 0,
+      "external_clb_nets": 73,
+      "internal_only": 41,
+      "internal_use_on_observed": 28,
+      "local_only": 69,
+      "mixed": 1,
+      "owned": 73,
+      "qualified_clbs": 13,
+      "remote_only": 3,
+      "scalar_fail": 0,
+      "single_demand_groups": 4,
+      "source_cluster_reentry": 0,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 0,
+      "stock_scalar_miss": 0,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 133,
+      "all_sink_pins": 330,
+      "both": 0,
+      "changed_opin": 67,
+      "clb_nets": 73,
+      "clb_output_sink_pins": 125,
+      "direct_only": 4,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 73,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 281,
+        "clbs_merge": 65,
+        "clbs_observed": 104,
+        "clbs_split": 21,
+        "clbs_two_or_more": 98,
+        "clbs_witness": 68,
+        "merge_pairs": 127,
+        "nets": 522,
+        "split_pairs": 26
+      },
+      "local_only": {
+        "affected_nets": 102,
+        "clbs_merge": 33,
+        "clbs_observed": 92,
+        "clbs_split": 10,
+        "clbs_two_or_more": 75,
+        "clbs_witness": 38,
+        "merge_pairs": 44,
+        "nets": 308,
+        "split_pairs": 11
+      },
+      "mixed": {
+        "affected_nets": 2,
+        "clbs_merge": 0,
+        "clbs_observed": 14,
+        "clbs_split": 1,
+        "clbs_two_or_more": 4,
+        "clbs_witness": 1,
+        "merge_pairs": 0,
+        "nets": 19,
+        "split_pairs": 1
+      },
+      "remote": {
+        "affected_nets": 92,
+        "clbs_merge": 22,
+        "clbs_observed": 76,
+        "clbs_split": 3,
+        "clbs_two_or_more": 48,
+        "clbs_witness": 23,
+        "merge_pairs": 44,
+        "nets": 214,
+        "split_pairs": 3
+      },
+      "remote_only": {
+        "affected_nets": 88,
+        "clbs_merge": 21,
+        "clbs_observed": 72,
+        "clbs_split": 2,
+        "clbs_two_or_more": 39,
+        "clbs_witness": 21,
+        "merge_pairs": 43,
+        "nets": 195,
+        "split_pairs": 2
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 51,
+        "clbs_merge": 15,
+        "clbs_observed": 28,
+        "clbs_split": 3,
+        "clbs_two_or_more": 25,
+        "clbs_witness": 16,
+        "merge_pairs": 24,
+        "nets": 112,
+        "split_pairs": 3
+      }
+    },
+    "case": "alu4-dense-s1",
+    "comparisons": {
+      "audit": {
+        "crossing": 76,
+        "differences": [],
+        "gzip_sha256": "c9bd203f5d8de728366aa1a40a996e9177d243c1c410e55422b09b072885c407",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 7,
+        "valid": 104,
+        "vectors_compared": 104
+      },
+      "original": {
+        "crossing": 76,
+        "differences": [],
+        "gzip_sha256": "ade419caecd86fbb86f062f8593ba3ba1158b6f138d34e9f3c5c87a5748e159c",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 7,
+        "valid": 104,
+        "vectors_compared": 104
+      }
+    },
+    "detail_sha256": "13c7e036797936e538cb42e4de7c72e49750757e2b3298d30865cd4eb09430fa",
+    "exit_code": 0,
+    "hashes": {
+      "alu4.net": "cb36da0d6e7b9506fdf65fbde0c3148cb7b8e76eed53a9d8fadc7d3938c3cc30",
+      "alu4.place": "ed5bf51930f73d9fa1d15f7ac8ed7058583d7afeb15b9a0ed68625013d61e5f4",
+      "alu4.route": "9295a21f06c9258383e6f7cdd8647500da8423286c36ecef8ffec1fe1f12ec6f",
+      "console.log": "1856e08adb2f20ef963296dd6deb42ef25a2773995fa688739aa99c76ef7f42e"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 104,
+      "crossing_clbs": 76,
+      "dual_demand_groups": 4,
+      "external_clb_nets": 522,
+      "internal_only": 651,
+      "internal_use_on_observed": 71,
+      "local_only": 308,
+      "mixed": 19,
+      "owned": 522,
+      "qualified_clbs": 104,
+      "remote_only": 195,
+      "scalar_fail": 0,
+      "single_demand_groups": 206,
+      "source_cluster_reentry": 7,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 7,
+      "stock_scalar_miss": 7,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 536,
+      "all_sink_pins": 2397,
+      "both": 0,
+      "changed_opin": 499,
+      "clb_nets": 522,
+      "clb_output_sink_pins": 619,
+      "direct_only": 214,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 522,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 269,
+        "clbs_merge": 69,
+        "clbs_observed": 104,
+        "clbs_split": 20,
+        "clbs_two_or_more": 98,
+        "clbs_witness": 71,
+        "merge_pairs": 123,
+        "nets": 522,
+        "split_pairs": 24
+      },
+      "local_only": {
+        "affected_nets": 85,
+        "clbs_merge": 29,
+        "clbs_observed": 92,
+        "clbs_split": 6,
+        "clbs_two_or_more": 64,
+        "clbs_witness": 30,
+        "merge_pairs": 38,
+        "nets": 274,
+        "split_pairs": 7
+      },
+      "mixed": {
+        "affected_nets": 2,
+        "clbs_merge": 0,
+        "clbs_observed": 21,
+        "clbs_split": 1,
+        "clbs_two_or_more": 6,
+        "clbs_witness": 1,
+        "merge_pairs": 0,
+        "nets": 27,
+        "split_pairs": 1
+      },
+      "remote": {
+        "affected_nets": 102,
+        "clbs_merge": 30,
+        "clbs_observed": 81,
+        "clbs_split": 7,
+        "clbs_two_or_more": 54,
+        "clbs_witness": 33,
+        "merge_pairs": 47,
+        "nets": 248,
+        "split_pairs": 8
+      },
+      "remote_only": {
+        "affected_nets": 88,
+        "clbs_merge": 30,
+        "clbs_observed": 75,
+        "clbs_split": 2,
+        "clbs_two_or_more": 49,
+        "clbs_witness": 32,
+        "merge_pairs": 42,
+        "nets": 221,
+        "split_pairs": 2
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 37,
+        "clbs_merge": 11,
+        "clbs_observed": 23,
+        "clbs_split": 1,
+        "clbs_two_or_more": 20,
+        "clbs_witness": 11,
+        "merge_pairs": 18,
+        "nets": 89,
+        "split_pairs": 1
+      }
+    },
+    "case": "alu4-dense-s7",
+    "comparisons": {
+      "audit": {
+        "crossing": 81,
+        "differences": [],
+        "gzip_sha256": "1eeb1fed09e4ab6c55a5109ecd28b0b92d3042f707704aaed9569793309aa6ed",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 1,
+        "stock_misses": 5,
+        "valid": 104,
+        "vectors_compared": 104
+      },
+      "original": {
+        "crossing": 81,
+        "differences": [],
+        "gzip_sha256": "d10a4623809b1f574a725cf08e6323371c2a8b35866b50f638fa72f49f7eb07d",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 1,
+        "stock_misses": 5,
+        "valid": 104,
+        "vectors_compared": 104
+      }
+    },
+    "detail_sha256": "894c790a22175a14426cd7f9723f5b6b343566721def860897ff5ae7d561a6a8",
+    "exit_code": 0,
+    "hashes": {
+      "alu4.net": "cb36da0d6e7b9506fdf65fbde0c3148cb7b8e76eed53a9d8fadc7d3938c3cc30",
+      "alu4.place": "abf40ad5c601c1ebf8d5f41b8ec0d61299c3270dfeb2f9b87144d5d95e2d1404",
+      "alu4.route": "716f7de46adf4f422e9c70b10a1d330d98fd21990c464117b2a31e6c8f6b98d7",
+      "console.log": "0489b25e28a7823a5fd0dda1b1218060589ae3c90124b1015787253e43c8134f"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 104,
+      "crossing_clbs": 81,
+      "dual_demand_groups": 11,
+      "external_clb_nets": 522,
+      "internal_only": 651,
+      "internal_use_on_observed": 71,
+      "local_only": 274,
+      "mixed": 27,
+      "owned": 522,
+      "qualified_clbs": 104,
+      "remote_only": 221,
+      "scalar_fail": 0,
+      "single_demand_groups": 226,
+      "source_cluster_reentry": 7,
+      "spread_fail": 1,
+      "spread_scalar_miss": 1,
+      "stock_fail": 5,
+      "stock_scalar_miss": 5,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 536,
+      "all_sink_pins": 2397,
+      "both": 0,
+      "changed_opin": 501,
+      "clb_nets": 522,
+      "clb_output_sink_pins": 619,
+      "direct_only": 248,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 522,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 281,
+        "clbs_merge": 65,
+        "clbs_observed": 104,
+        "clbs_split": 21,
+        "clbs_two_or_more": 98,
+        "clbs_witness": 68,
+        "merge_pairs": 127,
+        "nets": 522,
+        "split_pairs": 26
+      },
+      "local_only": {
+        "affected_nets": 102,
+        "clbs_merge": 33,
+        "clbs_observed": 92,
+        "clbs_split": 10,
+        "clbs_two_or_more": 75,
+        "clbs_witness": 38,
+        "merge_pairs": 44,
+        "nets": 308,
+        "split_pairs": 11
+      },
+      "mixed": {
+        "affected_nets": 2,
+        "clbs_merge": 0,
+        "clbs_observed": 14,
+        "clbs_split": 1,
+        "clbs_two_or_more": 4,
+        "clbs_witness": 1,
+        "merge_pairs": 0,
+        "nets": 19,
+        "split_pairs": 1
+      },
+      "remote": {
+        "affected_nets": 92,
+        "clbs_merge": 22,
+        "clbs_observed": 76,
+        "clbs_split": 3,
+        "clbs_two_or_more": 48,
+        "clbs_witness": 23,
+        "merge_pairs": 44,
+        "nets": 214,
+        "split_pairs": 3
+      },
+      "remote_only": {
+        "affected_nets": 88,
+        "clbs_merge": 21,
+        "clbs_observed": 72,
+        "clbs_split": 2,
+        "clbs_two_or_more": 39,
+        "clbs_witness": 21,
+        "merge_pairs": 43,
+        "nets": 195,
+        "split_pairs": 2
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 51,
+        "clbs_merge": 15,
+        "clbs_observed": 28,
+        "clbs_split": 3,
+        "clbs_two_or_more": 25,
+        "clbs_witness": 16,
+        "merge_pairs": 24,
+        "nets": 112,
+        "split_pairs": 3
+      }
+    },
+    "case": "alu4-light-s1",
+    "comparisons": {
+      "audit": {
+        "crossing": 76,
+        "differences": [],
+        "gzip_sha256": "c9bd203f5d8de728366aa1a40a996e9177d243c1c410e55422b09b072885c407",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 7,
+        "valid": 104,
+        "vectors_compared": 104
+      },
+      "original": {
+        "crossing": 76,
+        "differences": [],
+        "gzip_sha256": "ade419caecd86fbb86f062f8593ba3ba1158b6f138d34e9f3c5c87a5748e159c",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 7,
+        "valid": 104,
+        "vectors_compared": 104
+      }
+    },
+    "detail_sha256": "13c7e036797936e538cb42e4de7c72e49750757e2b3298d30865cd4eb09430fa",
+    "exit_code": 0,
+    "hashes": {
+      "alu4.net": "cb36da0d6e7b9506fdf65fbde0c3148cb7b8e76eed53a9d8fadc7d3938c3cc30",
+      "alu4.place": "ed5bf51930f73d9fa1d15f7ac8ed7058583d7afeb15b9a0ed68625013d61e5f4",
+      "alu4.route": "9295a21f06c9258383e6f7cdd8647500da8423286c36ecef8ffec1fe1f12ec6f",
+      "console.log": "10c3aecb8e9d1bf75b7fa3e3eb238757fac42f9399eb41ea886f7cec080bbaf7"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 104,
+      "crossing_clbs": 76,
+      "dual_demand_groups": 4,
+      "external_clb_nets": 522,
+      "internal_only": 651,
+      "internal_use_on_observed": 71,
+      "local_only": 308,
+      "mixed": 19,
+      "owned": 522,
+      "qualified_clbs": 104,
+      "remote_only": 195,
+      "scalar_fail": 0,
+      "single_demand_groups": 206,
+      "source_cluster_reentry": 7,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 7,
+      "stock_scalar_miss": 7,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 536,
+      "all_sink_pins": 2397,
+      "both": 0,
+      "changed_opin": 499,
+      "clb_nets": 522,
+      "clb_output_sink_pins": 619,
+      "direct_only": 214,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 522,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 269,
+        "clbs_merge": 69,
+        "clbs_observed": 104,
+        "clbs_split": 20,
+        "clbs_two_or_more": 98,
+        "clbs_witness": 71,
+        "merge_pairs": 123,
+        "nets": 522,
+        "split_pairs": 24
+      },
+      "local_only": {
+        "affected_nets": 85,
+        "clbs_merge": 29,
+        "clbs_observed": 92,
+        "clbs_split": 6,
+        "clbs_two_or_more": 64,
+        "clbs_witness": 30,
+        "merge_pairs": 38,
+        "nets": 274,
+        "split_pairs": 7
+      },
+      "mixed": {
+        "affected_nets": 2,
+        "clbs_merge": 0,
+        "clbs_observed": 21,
+        "clbs_split": 1,
+        "clbs_two_or_more": 6,
+        "clbs_witness": 1,
+        "merge_pairs": 0,
+        "nets": 27,
+        "split_pairs": 1
+      },
+      "remote": {
+        "affected_nets": 102,
+        "clbs_merge": 30,
+        "clbs_observed": 81,
+        "clbs_split": 7,
+        "clbs_two_or_more": 54,
+        "clbs_witness": 33,
+        "merge_pairs": 47,
+        "nets": 248,
+        "split_pairs": 8
+      },
+      "remote_only": {
+        "affected_nets": 88,
+        "clbs_merge": 30,
+        "clbs_observed": 75,
+        "clbs_split": 2,
+        "clbs_two_or_more": 49,
+        "clbs_witness": 32,
+        "merge_pairs": 42,
+        "nets": 221,
+        "split_pairs": 2
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 37,
+        "clbs_merge": 11,
+        "clbs_observed": 23,
+        "clbs_split": 1,
+        "clbs_two_or_more": 20,
+        "clbs_witness": 11,
+        "merge_pairs": 18,
+        "nets": 89,
+        "split_pairs": 1
+      }
+    },
+    "case": "alu4-light-s7",
+    "comparisons": {
+      "audit": {
+        "crossing": 81,
+        "differences": [],
+        "gzip_sha256": "1eeb1fed09e4ab6c55a5109ecd28b0b92d3042f707704aaed9569793309aa6ed",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 1,
+        "stock_misses": 5,
+        "valid": 104,
+        "vectors_compared": 104
+      },
+      "original": {
+        "crossing": 81,
+        "differences": [],
+        "gzip_sha256": "d10a4623809b1f574a725cf08e6323371c2a8b35866b50f638fa72f49f7eb07d",
+        "nets_compared": 522,
+        "omitted_vectors": [],
+        "spread_misses": 1,
+        "stock_misses": 5,
+        "valid": 104,
+        "vectors_compared": 104
+      }
+    },
+    "detail_sha256": "894c790a22175a14426cd7f9723f5b6b343566721def860897ff5ae7d561a6a8",
+    "exit_code": 0,
+    "hashes": {
+      "alu4.net": "cb36da0d6e7b9506fdf65fbde0c3148cb7b8e76eed53a9d8fadc7d3938c3cc30",
+      "alu4.place": "abf40ad5c601c1ebf8d5f41b8ec0d61299c3270dfeb2f9b87144d5d95e2d1404",
+      "alu4.route": "716f7de46adf4f422e9c70b10a1d330d98fd21990c464117b2a31e6c8f6b98d7",
+      "console.log": "4fb108fbc27cb49aeab63a861e481a2e51dfb61f8a626a5531ceab0fbae27229"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 104,
+      "crossing_clbs": 81,
+      "dual_demand_groups": 11,
+      "external_clb_nets": 522,
+      "internal_only": 651,
+      "internal_use_on_observed": 71,
+      "local_only": 274,
+      "mixed": 27,
+      "owned": 522,
+      "qualified_clbs": 104,
+      "remote_only": 221,
+      "scalar_fail": 0,
+      "single_demand_groups": 226,
+      "source_cluster_reentry": 7,
+      "spread_fail": 1,
+      "spread_scalar_miss": 1,
+      "stock_fail": 5,
+      "stock_scalar_miss": 5,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 536,
+      "all_sink_pins": 2397,
+      "both": 0,
+      "changed_opin": 501,
+      "clb_nets": 522,
+      "clb_output_sink_pins": 619,
+      "direct_only": 248,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 522,
+      "status": "accepted",
+      "zero": 0
+    }
+  },
+  {
+    "binding": {
+      "all": {
+        "affected_nets": 31,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 12,
+        "nets": 73,
+        "split_pairs": 6
+      },
+      "local_only": {
+        "affected_nets": 26,
+        "clbs_merge": 6,
+        "clbs_observed": 13,
+        "clbs_split": 4,
+        "clbs_two_or_more": 10,
+        "clbs_witness": 8,
+        "merge_pairs": 9,
+        "nets": 69,
+        "split_pairs": 5
+      },
+      "mixed": {
+        "affected_nets": 0,
+        "clbs_merge": 0,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 0,
+        "clbs_witness": 0,
+        "merge_pairs": 0,
+        "nets": 1,
+        "split_pairs": 0
+      },
+      "remote": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 2,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 4,
+        "split_pairs": 0
+      },
+      "remote_only": {
+        "affected_nets": 2,
+        "clbs_merge": 1,
+        "clbs_observed": 1,
+        "clbs_split": 0,
+        "clbs_two_or_more": 1,
+        "clbs_witness": 1,
+        "merge_pairs": 1,
+        "nets": 3,
+        "split_pairs": 0
+      },
+      "zero_demand_no_cross": {
+        "affected_nets": 17,
+        "clbs_merge": 4,
+        "clbs_observed": 11,
+        "clbs_split": 3,
+        "clbs_two_or_more": 8,
+        "clbs_witness": 6,
+        "merge_pairs": 6,
+        "nets": 54,
+        "split_pairs": 3
+      }
+    },
+    "case": "C880-dense-s1-repeat",
+    "comparisons": {
+      "audit": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "e147744906ef403e4b331afad9473432668586968454bba035d4c691ea425c21",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      },
+      "original": {
+        "crossing": 2,
+        "differences": [],
+        "gzip_sha256": "b7dc522a64697062be68b23586f51d22db4ddcf11a2d3b58109907c0d5c39843",
+        "nets_compared": 73,
+        "omitted_vectors": [],
+        "spread_misses": 0,
+        "stock_misses": 0,
+        "valid": 13,
+        "vectors_compared": 13
+      }
+    },
+    "detail_sha256": "75e17c7748c51afe0e1602a2b01028ff1753809d9e1b58b4589d4865bbaf0117",
+    "exit_code": 0,
+    "hashes": {
+      "C880.net": "2f564cafb120691657a10263dc462e2cd9b9cb84dfd8c4c7a4cbae94e05f25e9",
+      "C880.place": "ac35f9af056524c49dd9306642e370693a47ed28e8e31daf5f7b00d1ddc7962d",
+      "C880.route": "17ff7c983f57521c6c63d5403a939048f537a3d051c60568749f7f11c1dde359",
+      "console.log": "b0a137ba56a11c1d04e4e845c5ae473d9ae1ec751b1e72031787c95137b58c82"
+    },
+    "native_status": "native_success",
+    "primary": {
+      "clbs": 13,
+      "crossing_clbs": 2,
+      "dual_demand_groups": 0,
+      "external_clb_nets": 73,
+      "internal_only": 41,
+      "internal_use_on_observed": 28,
+      "local_only": 69,
+      "mixed": 1,
+      "owned": 73,
+      "qualified_clbs": 13,
+      "remote_only": 3,
+      "scalar_fail": 0,
+      "single_demand_groups": 4,
+      "source_cluster_reentry": 0,
+      "spread_fail": 0,
+      "spread_scalar_miss": 0,
+      "stock_fail": 0,
+      "stock_scalar_miss": 0,
+      "unresolved": []
+    },
+    "route": {
+      "all_nets": 133,
+      "all_sink_pins": 330,
+      "both": 0,
+      "changed_opin": 69,
+      "clb_nets": 73,
+      "clb_output_sink_pins": 125,
+      "direct_only": 4,
+      "later_only": 0,
+      "local_with_crossing": 0,
+      "multi": 0,
+      "single": 73,
+      "status": "accepted",
+      "zero": 0
+    }
+  }
+]

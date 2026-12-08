@@ -1,0 +1,41 @@
+case,variant,packing_read_ok,placement_ok,route_ok,seconds,repacked,peak_channel_utilization,cpd_ns,wirelength,overused,iterations,changed_clb_outputs,vertical_edges,decision,cluster
+C880-dense-s1,fast,True,True,True,0.6202026009559631,1,0.098,3.07324,1099,,11,0,21,,
+C880-dense-s1,full,True,True,True,0.5320312716066837,0,0.093,2.60692,1070,,18,67,22,,
+C880-dense-s1,full-bound,True,True,True,0.5224556066095829,0,0.092,3.07324,1061,,12,0,22,,
+C880-dense-s1,lanes,,,,,,,,,,,,,restricted binding fails,[902]
+C880-dense-s1,molecules,True,True,True,0.6642987467348576,1,0.1,3.07324,1133,,11,0,20,,
+C880-dense-s1,oracle,True,True,True,1.0080518200993538,1,0.11,3.07324,1126,,12,0,22,,
+C880-dense-s1,pin-aware,True,True,True,0.5218618102371693,1,0.11,3.07324,1126,,12,0,22,,
+C880-dense-s1,slot,True,True,True,0.5804360769689083,1,0.098,3.07324,1099,,11,0,21,,
+C880-dense-s1,stock,True,True,True,0.6143221817910671,0,0.088,2.93834,1069,,39,69,20,,
+C880-dense-s1,stock-bound,True,True,False,0.7082726508378983,0,,,,,,,,,
+alu4-dense-s7,fast,,,,,,,,,,,,,no heuristic witness,[544]
+alu4-dense-s7,full,True,True,True,1.9522760473191738,0,0.18,3.08935,8884,,21,495,306,,
+alu4-dense-s7,full-bound,True,True,True,1.633151613175869,0,0.19,3.4156,9400,,16,0,299,,
+alu4-dense-s7,lanes,,,,,,,,,,,,,restricted binding fails,n_n2368
+alu4-dense-s7,molecules,,,,,,,,,,,,,no heuristic witness,[266]
+alu4-dense-s7,oracle,,,,,,,,,,,,,reject fixed placement,[689]
+alu4-dense-s7,pin-aware,,,,,,,,,,,,,reject fixed placement,[689]
+alu4-dense-s7,slot,,,,,,,,,,,,,restricted binding fails,[544]
+alu4-dense-s7,stock,True,True,True,2.0111017748713493,0,0.18,3.0866,8910,,24,501,301,,
+alu4-dense-s7,stock-bound,True,True,False,13.836932312697172,0,,,,,,,,,
+apex4-s1,fast,,,,,,,,,,,,,no heuristic witness,[268]
+apex4-s1,full,True,True,True,2.377012476325035,0,0.28,3.15759,13482,,38,566,462,,
+apex4-s1,full-bound,True,True,True,1.9443806856870651,0,0.28,3.59251,13017,,16,0,446,,
+apex4-s1,lanes,,,,,,,,,,,,,restricted binding fails,o_11_
+apex4-s1,molecules,,,,,,,,,,,,,no heuristic witness,[268]
+apex4-s1,oracle,True,True,True,1.6734980754554272,77,0.32,3.77496,14318,,17,0,455,,
+apex4-s1,pin-aware,True,True,True,1.604164831340313,77,0.32,3.77496,14318,,17,0,455,,
+apex4-s1,slot,,,,,,,,,,,,,restricted binding fails,[32]
+apex4-s1,stock,True,True,True,2.017124265432358,0,0.3,3.15688,13344,,46,570,468,,
+apex4-s1,stock-bound,True,True,False,5.076492462307215,0,,,,,,,,,
+apex4-s7,fast,,,,,,,,,,,,,no heuristic witness,[254]
+apex4-s7,full,True,True,True,2.040716752409935,0,0.29,3.16224,13434,,32,547,468,,
+apex4-s7,full-bound,True,True,True,1.8367701917886734,0,0.29,3.68781,13371,,17,0,446,,
+apex4-s7,lanes,,,,,,,,,,,,,restricted binding fails,o_7_
+apex4-s7,molecules,,,,,,,,,,,,,no heuristic witness,[254]
+apex4-s7,oracle,,,,,,,,,,,,,reject fixed placement,[142]
+apex4-s7,pin-aware,,,,,,,,,,,,,reject fixed placement,[142]
+apex4-s7,slot,,,,,,,,,,,,,restricted binding fails,[32]
+apex4-s7,stock,True,True,True,2.974749729037285,0,0.3,3.23533,13680,,37,551,466,,
+apex4-s7,stock-bound,True,True,False,5.550087075680494,0,,,,,,,,,

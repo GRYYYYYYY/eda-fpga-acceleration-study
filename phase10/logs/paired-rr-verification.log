@@ -1,0 +1,32 @@
+{
+  "alu4-dense-s7": {
+    "clb_sites": 127,
+    "old_edges": 604859,
+    "added": 6096,
+    "vertical_edges": 296,
+    "cpd_ns": 3.31683,
+    "wirelength": 9208,
+    "peak_channel_use": 0.21,
+    "input_pins": 2389,
+    "input_disagreements": 0,
+    "output_pins": 522,
+    "output_disagreements": 0,
+    "clbs": 104,
+    "failures": []
+  },
+  "apex4-s7": {
+    "clb_sites": 98,
+    "old_edges": 483250,
+    "added": 4704,
+    "vertical_edges": 440,
+    "cpd_ns": 3.68781,
+    "wirelength": 13248,
+    "peak_channel_use": 0.29,
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 0,
+    "clbs": 91,
+    "failures": []
+  }
+}

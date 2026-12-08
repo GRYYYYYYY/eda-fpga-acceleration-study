@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/C6288.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--device",
+    "sector_1_1"
+  ],
+  "seconds": 0.013872664421796799,
+  "exit": 1,
+  "hashes": {
+    "console.log": "ed2dc752acbea0eaa2798cd7f389bcbda4f33ce4ca3f0bc447ef8a56fdc37cd7",
+    "vpr_stdout.log": "388b52abcd7db95c080f1e29a292885aca25a2efadcec461039fbc462e90da8e"
+  }
+}

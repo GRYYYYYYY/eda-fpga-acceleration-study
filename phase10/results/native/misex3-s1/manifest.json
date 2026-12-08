@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/misex3.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "1",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0"
+  ],
+  "seconds": 2.8642251193523407,
+  "exit": 0,
+  "hashes": {
+    "console.log": "e82beb122ded6965ad471a5419e4f84463f1f4ca9a74c84d11caa35ab71832c4",
+    "misex3.net": "b88d1cee830dc264be6d1677baf0a8a2ae7cf829fbedd616eb00383a2cbd6557",
+    "misex3.net.post_routing": "09648fcaadd9355922d0b5d0506a6721bf56095d61dcc96c4cf9772880c7c873",
+    "misex3.place": "8c09dc7ec606c273b0a9a822d708f983f2abfec4e1de5b80b3ac5604781acec6",
+    "misex3.route": "90303247ac8497fd9e6adee17446b937dd52347ecc3d9b1ac8daaf40cfe40cd1",
+    "packing_pin_util.rpt": "64940fa1ce1170ec22ee8d4cb4c881cdf6e3adad9b925f4953320641c68ce82d",
+    "pre_pack.report_timing.setup.rpt": "37d6758e01be01337ea17d42e01ed357939c37d3f2c29544a17947c6be3cfa59",
+    "report_timing.hold.rpt": "f6958175e258f87f75f1bd36260e7809da2bee4d9bdc03952df8be96e25cbbea",
+    "report_timing.setup.rpt": "37137b9a496215fc519303380f9c100e0a78e43d1c0bab3d650d843fdb6ce0b7",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "ba637d44b31c8930393b5d2df103fb00438379df133aea178c681649026e25c5"
+  }
+}

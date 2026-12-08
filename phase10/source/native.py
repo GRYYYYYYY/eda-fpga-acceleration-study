@@ -39,10 +39,10 @@ def make_controls():
         ET.ElementTree(doc).write(f/'constraints.xml')
 
 
-def run(binary,case,blif,seed,arch=ARCH,constraints=None,extra=()):
+def run(binary,case,blif,seed,arch=ARCH,constraints=None,extra=(),device='auto'):
     out=P/'results/native'/case
     out.mkdir(parents=True)
-    argv=[str(binary.resolve()),str(arch),str(blif),'--pack','--place','--route','--analysis','--device','auto',
+    argv=[str(binary.resolve()),str(arch),str(blif),'--pack','--place','--route','--analysis','--device',device,
           '--timing_analysis','on','--route_chan_width','300','--num_workers','1','--seed',str(seed),'--target_ext_pin_util','clb:1.0,1.0']
     if constraints:
         argv+=['--read_vpr_constraints',str(constraints),'--allow_unrelated_clustering','on']

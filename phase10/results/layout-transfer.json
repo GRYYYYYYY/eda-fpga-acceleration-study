@@ -1,0 +1,2410 @@
+[
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6288gat_2447_",
+    "condition": "C",
+    "xyz": [
+      21,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6288gat_2447_",
+    "condition": "D",
+    "xyz": [
+      21,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[34]",
+    "condition": "C",
+    "xyz": [
+      23,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[34]",
+    "condition": "D",
+    "xyz": [
+      23,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4289",
+    "condition": "C",
+    "xyz": [
+      22,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4289",
+    "condition": "D",
+    "xyz": [
+      22,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4278",
+    "condition": "C",
+    "xyz": [
+      20,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4278",
+    "condition": "D",
+    "xyz": [
+      20,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4301",
+    "condition": "C",
+    "xyz": [
+      22,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4301",
+    "condition": "D",
+    "xyz": [
+      22,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3412",
+    "condition": "C",
+    "xyz": [
+      21,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3412",
+    "condition": "D",
+    "xyz": [
+      21,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3434",
+    "condition": "C",
+    "xyz": [
+      23,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3434",
+    "condition": "D",
+    "xyz": [
+      23,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3193",
+    "condition": "C",
+    "xyz": [
+      21,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3193",
+    "condition": "D",
+    "xyz": [
+      21,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2726",
+    "condition": "C",
+    "xyz": [
+      23,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2726",
+    "condition": "D",
+    "xyz": [
+      23,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2780",
+    "condition": "C",
+    "xyz": [
+      22,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2780",
+    "condition": "D",
+    "xyz": [
+      22,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3407",
+    "condition": "C",
+    "xyz": [
+      21,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3407",
+    "condition": "D",
+    "xyz": [
+      21,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3476",
+    "condition": "C",
+    "xyz": [
+      20,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3476",
+    "condition": "D",
+    "xyz": [
+      20,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3642",
+    "condition": "C",
+    "xyz": [
+      20,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3642",
+    "condition": "D",
+    "xyz": [
+      20,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3774",
+    "condition": "C",
+    "xyz": [
+      21,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3774",
+    "condition": "D",
+    "xyz": [
+      21,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3890",
+    "condition": "C",
+    "xyz": [
+      20,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3890",
+    "condition": "D",
+    "xyz": [
+      20,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3858",
+    "condition": "C",
+    "xyz": [
+      20,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3858",
+    "condition": "D",
+    "xyz": [
+      20,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3878",
+    "condition": "C",
+    "xyz": [
+      20,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3878",
+    "condition": "D",
+    "xyz": [
+      20,
+      23,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4205",
+    "condition": "C",
+    "xyz": [
+      21,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4205",
+    "condition": "D",
+    "xyz": [
+      21,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4295",
+    "condition": "C",
+    "xyz": [
+      22,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4295",
+    "condition": "D",
+    "xyz": [
+      22,
+      24,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4276",
+    "condition": "C",
+    "xyz": [
+      20,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4276",
+    "condition": "D",
+    "xyz": [
+      20,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3223",
+    "condition": "C",
+    "xyz": [
+      21,
+      21,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3223",
+    "condition": "D",
+    "xyz": [
+      21,
+      21,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3638",
+    "condition": "C",
+    "xyz": [
+      23,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3638",
+    "condition": "D",
+    "xyz": [
+      23,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3847",
+    "condition": "C",
+    "xyz": [
+      21,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3847",
+    "condition": "D",
+    "xyz": [
+      21,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3192",
+    "condition": "C",
+    "xyz": [
+      21,
+      25,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3192",
+    "condition": "D",
+    "xyz": [
+      21,
+      25,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4281",
+    "condition": "C",
+    "xyz": [
+      19,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4281",
+    "condition": "D",
+    "xyz": [
+      19,
+      27,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4277",
+    "condition": "C",
+    "xyz": [
+      21,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4277",
+    "condition": "D",
+    "xyz": [
+      21,
+      22,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4273",
+    "condition": "C",
+    "xyz": [
+      21,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4273",
+    "condition": "D",
+    "xyz": [
+      21,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4280",
+    "condition": "C",
+    "xyz": [
+      19,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n4280",
+    "condition": "D",
+    "xyz": [
+      19,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2954",
+    "condition": "C",
+    "xyz": [
+      23,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2954",
+    "condition": "D",
+    "xyz": [
+      23,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6260gat_2433_",
+    "condition": "C",
+    "xyz": [
+      19,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6260gat_2433_",
+    "condition": "D",
+    "xyz": [
+      19,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3843",
+    "condition": "C",
+    "xyz": [
+      20,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3843",
+    "condition": "D",
+    "xyz": [
+      20,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6240gat_2423_",
+    "condition": "C",
+    "xyz": [
+      19,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6240gat_2423_",
+    "condition": "D",
+    "xyz": [
+      19,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2682",
+    "condition": "C",
+    "xyz": [
+      21,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2682",
+    "condition": "D",
+    "xyz": [
+      21,
+      24,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3922",
+    "condition": "C",
+    "xyz": [
+      19,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3922",
+    "condition": "D",
+    "xyz": [
+      19,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6220gat_2413_",
+    "condition": "C",
+    "xyz": [
+      19,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6220gat_2413_",
+    "condition": "D",
+    "xyz": [
+      19,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3078",
+    "condition": "C",
+    "xyz": [
+      20,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3078",
+    "condition": "D",
+    "xyz": [
+      20,
+      22,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2657",
+    "condition": "C",
+    "xyz": [
+      19,
+      26,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n2657",
+    "condition": "D",
+    "xyz": [
+      19,
+      26,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6150gat_2378_",
+    "condition": "C",
+    "xyz": [
+      22,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_6150gat_2378_",
+    "condition": "D",
+    "xyz": [
+      22,
+      26,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[35]",
+    "condition": "C",
+    "xyz": [
+      22,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[35]",
+    "condition": "D",
+    "xyz": [
+      22,
+      23,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3726",
+    "condition": "C",
+    "xyz": [
+      22,
+      25,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "n_n3726",
+    "condition": "D",
+    "xyz": [
+      22,
+      25,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_3895gat_1423_",
+    "condition": "C",
+    "xyz": [
+      22,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "_3895gat_1423_",
+    "condition": "D",
+    "xyz": [
+      22,
+      28,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[437]",
+    "condition": "C",
+    "xyz": [
+      21,
+      28,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[437]",
+    "condition": "D",
+    "xyz": [
+      21,
+      28,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[352]",
+    "condition": "C",
+    "xyz": [
+      20,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s1",
+    "cluster": "[352]",
+    "condition": "D",
+    "xyz": [
+      20,
+      25,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "638b5c968b4b3391849be0af0f5e1c19a17134f98e2037f2b68d3a79a1d65576",
+    "source": "C6288-s1",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6288gat_2447_",
+    "condition": "C",
+    "xyz": [
+      20,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6288gat_2447_",
+    "condition": "D",
+    "xyz": [
+      20,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[34]",
+    "condition": "C",
+    "xyz": [
+      17,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[34]",
+    "condition": "D",
+    "xyz": [
+      17,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4289",
+    "condition": "C",
+    "xyz": [
+      19,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4289",
+    "condition": "D",
+    "xyz": [
+      19,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4278",
+    "condition": "C",
+    "xyz": [
+      21,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4278",
+    "condition": "D",
+    "xyz": [
+      21,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4301",
+    "condition": "C",
+    "xyz": [
+      19,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4301",
+    "condition": "D",
+    "xyz": [
+      19,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3412",
+    "condition": "C",
+    "xyz": [
+      20,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3412",
+    "condition": "D",
+    "xyz": [
+      20,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3434",
+    "condition": "C",
+    "xyz": [
+      17,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3434",
+    "condition": "D",
+    "xyz": [
+      17,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3193",
+    "condition": "C",
+    "xyz": [
+      21,
+      18,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3193",
+    "condition": "D",
+    "xyz": [
+      21,
+      18,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2726",
+    "condition": "C",
+    "xyz": [
+      17,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2726",
+    "condition": "D",
+    "xyz": [
+      17,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2780",
+    "condition": "C",
+    "xyz": [
+      19,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2780",
+    "condition": "D",
+    "xyz": [
+      19,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3407",
+    "condition": "C",
+    "xyz": [
+      17,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3407",
+    "condition": "D",
+    "xyz": [
+      17,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3476",
+    "condition": "C",
+    "xyz": [
+      22,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3476",
+    "condition": "D",
+    "xyz": [
+      22,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3642",
+    "condition": "C",
+    "xyz": [
+      21,
+      14,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3642",
+    "condition": "D",
+    "xyz": [
+      21,
+      14,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3774",
+    "condition": "C",
+    "xyz": [
+      20,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3774",
+    "condition": "D",
+    "xyz": [
+      20,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3890",
+    "condition": "C",
+    "xyz": [
+      21,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3890",
+    "condition": "D",
+    "xyz": [
+      21,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3858",
+    "condition": "C",
+    "xyz": [
+      21,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3858",
+    "condition": "D",
+    "xyz": [
+      21,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3878",
+    "condition": "C",
+    "xyz": [
+      21,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3878",
+    "condition": "D",
+    "xyz": [
+      21,
+      15,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4205",
+    "condition": "C",
+    "xyz": [
+      20,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4205",
+    "condition": "D",
+    "xyz": [
+      20,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4295",
+    "condition": "C",
+    "xyz": [
+      19,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4295",
+    "condition": "D",
+    "xyz": [
+      19,
+      13,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4276",
+    "condition": "C",
+    "xyz": [
+      21,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4276",
+    "condition": "D",
+    "xyz": [
+      21,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3223",
+    "condition": "C",
+    "xyz": [
+      22,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3223",
+    "condition": "D",
+    "xyz": [
+      22,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3638",
+    "condition": "C",
+    "xyz": [
+      17,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3638",
+    "condition": "D",
+    "xyz": [
+      17,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3847",
+    "condition": "C",
+    "xyz": [
+      17,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3847",
+    "condition": "D",
+    "xyz": [
+      17,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3192",
+    "condition": "C",
+    "xyz": [
+      20,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3192",
+    "condition": "D",
+    "xyz": [
+      20,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4281",
+    "condition": "C",
+    "xyz": [
+      20,
+      18,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4281",
+    "condition": "D",
+    "xyz": [
+      20,
+      18,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4277",
+    "condition": "C",
+    "xyz": [
+      21,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4277",
+    "condition": "D",
+    "xyz": [
+      21,
+      16,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4273",
+    "condition": "C",
+    "xyz": [
+      20,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4273",
+    "condition": "D",
+    "xyz": [
+      20,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4280",
+    "condition": "C",
+    "xyz": [
+      20,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n4280",
+    "condition": "D",
+    "xyz": [
+      20,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2954",
+    "condition": "C",
+    "xyz": [
+      17,
+      14,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2954",
+    "condition": "D",
+    "xyz": [
+      17,
+      14,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6260gat_2433_",
+    "condition": "C",
+    "xyz": [
+      20,
+      17,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6260gat_2433_",
+    "condition": "D",
+    "xyz": [
+      20,
+      17,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3843",
+    "condition": "C",
+    "xyz": [
+      20,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3843",
+    "condition": "D",
+    "xyz": [
+      20,
+      16,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6240gat_2423_",
+    "condition": "C",
+    "xyz": [
+      21,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6240gat_2423_",
+    "condition": "D",
+    "xyz": [
+      21,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2682",
+    "condition": "C",
+    "xyz": [
+      20,
+      18,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2682",
+    "condition": "D",
+    "xyz": [
+      20,
+      18,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3922",
+    "condition": "C",
+    "xyz": [
+      19,
+      17,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "UNSAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3922",
+    "condition": "D",
+    "xyz": [
+      19,
+      17,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6220gat_2413_",
+    "condition": "C",
+    "xyz": [
+      21,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6220gat_2413_",
+    "condition": "D",
+    "xyz": [
+      21,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3078",
+    "condition": "C",
+    "xyz": [
+      21,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3078",
+    "condition": "D",
+    "xyz": [
+      21,
+      17,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2657",
+    "condition": "C",
+    "xyz": [
+      22,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n2657",
+    "condition": "D",
+    "xyz": [
+      22,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6150gat_2378_",
+    "condition": "C",
+    "xyz": [
+      20,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_6150gat_2378_",
+    "condition": "D",
+    "xyz": [
+      20,
+      12,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[35]",
+    "condition": "C",
+    "xyz": [
+      22,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[35]",
+    "condition": "D",
+    "xyz": [
+      22,
+      19,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3726",
+    "condition": "C",
+    "xyz": [
+      19,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "n_n3726",
+    "condition": "D",
+    "xyz": [
+      19,
+      14,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_3895gat_1423_",
+    "condition": "C",
+    "xyz": [
+      17,
+      10,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "_3895gat_1423_",
+    "condition": "D",
+    "xyz": [
+      17,
+      10,
+      0
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[437]",
+    "condition": "C",
+    "xyz": [
+      22,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[437]",
+    "condition": "D",
+    "xyz": [
+      22,
+      15,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[352]",
+    "condition": "C",
+    "xyz": [
+      19,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  },
+  {
+    "case": "C6288-transport-s7",
+    "cluster": "[352]",
+    "condition": "D",
+    "xyz": [
+      19,
+      20,
+      1
+    ],
+    "pack": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "place": "a3eb4aad12707544af3f2e900907076e60773ba54b48cdc846587119feb19f14",
+    "source": "C6288-s7",
+    "status": "SAT"
+  }
+]

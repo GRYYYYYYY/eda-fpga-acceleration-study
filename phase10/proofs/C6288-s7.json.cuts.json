@@ -1,0 +1,256 @@
+[
+  {
+    "case": "C6288-s7",
+    "cluster": "[34]",
+    "reachable_inaccessible_subsets": 3848,
+    "atoms": [
+      "[34]",
+      "[395]",
+      "[435]",
+      "[441]",
+      "n_n2477",
+      "n_n2521",
+      "n_n2536",
+      "n_n2541",
+      "n_n2728",
+      "n_n2756",
+      "n_n2801",
+      "n_n2802",
+      "n_n2823",
+      "n_n2825"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 3848,
+      "inaccessible capacity": 3473,
+      "inaccessible modes": 9063
+    },
+    "remote": [
+      "[34]",
+      "[435]",
+      "n_n2477",
+      "n_n2521",
+      "n_n2536",
+      "n_n2541",
+      "n_n2756",
+      "n_n2802",
+      "n_n2825"
+    ],
+    "subsets": 16384
+  },
+  {
+    "case": "C6288-s7",
+    "cluster": "n_n3434",
+    "reachable_inaccessible_subsets": 1674,
+    "atoms": [
+      "[289]",
+      "n_n2956",
+      "n_n2978",
+      "n_n2980",
+      "n_n3189",
+      "n_n3261",
+      "n_n3262",
+      "n_n3283",
+      "n_n3285",
+      "n_n3410",
+      "n_n3434",
+      "n_n3640",
+      "n_n3728"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 1674,
+      "inaccessible capacity": 1093,
+      "inaccessible modes": 5425
+    },
+    "remote": [
+      "n_n2956",
+      "n_n2978",
+      "n_n2980",
+      "n_n3189",
+      "n_n3261",
+      "n_n3285",
+      "n_n3434"
+    ],
+    "subsets": 8192
+  },
+  {
+    "case": "C6288-s7",
+    "cluster": "n_n2726",
+    "reachable_inaccessible_subsets": 3750,
+    "atoms": [
+      "[236]",
+      "[383]",
+      "[394]",
+      "n_n2534",
+      "n_n2726",
+      "n_n2800",
+      "n_n2821",
+      "n_n2976",
+      "n_n3187",
+      "n_n3259",
+      "n_n3279",
+      "n_n3281",
+      "n_n3408",
+      "n_n3432"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 3750,
+      "inaccessible capacity": 3473,
+      "inaccessible modes": 9161
+    },
+    "remote": [
+      "[236]",
+      "[394]",
+      "n_n2534",
+      "n_n2976",
+      "n_n3187",
+      "n_n3259",
+      "n_n3279",
+      "n_n3281",
+      "n_n3408"
+    ],
+    "subsets": 16384
+  },
+  {
+    "case": "C6288-s7",
+    "cluster": "n_n4281",
+    "reachable_inaccessible_subsets": 646,
+    "atoms": [
+      "n_n2849",
+      "n_n2973",
+      "n_n3102",
+      "n_n3179",
+      "n_n3332",
+      "n_n3355",
+      "n_n3356",
+      "n_n3459",
+      "n_n3484",
+      "n_n3611",
+      "n_n4281"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 646,
+      "inaccessible capacity": 67,
+      "inaccessible modes": 1335
+    },
+    "remote": [
+      "n_n2849",
+      "n_n2973",
+      "n_n3102",
+      "n_n3179",
+      "n_n3355",
+      "n_n3356",
+      "n_n3459",
+      "n_n3611"
+    ],
+    "subsets": 2048
+  },
+  {
+    "case": "C6288-s7",
+    "cluster": "n_n3922",
+    "reachable_inaccessible_subsets": 1278,
+    "atoms": [
+      "[287]",
+      "[345]",
+      "[374]",
+      "n_n3233",
+      "n_n3422",
+      "n_n3426",
+      "n_n3506",
+      "n_n3549",
+      "n_n3610",
+      "n_n3759",
+      "n_n3844",
+      "n_n3922"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 1278,
+      "inaccessible capacity": 299,
+      "inaccessible modes": 2519
+    },
+    "remote": [
+      "[374]",
+      "n_n3233",
+      "n_n3422",
+      "n_n3426",
+      "n_n3506",
+      "n_n3549",
+      "n_n3610"
+    ],
+    "subsets": 4096
+  }
+]

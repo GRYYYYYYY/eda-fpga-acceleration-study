@@ -1,0 +1,4 @@
+C6288-sector-s1 Counter({('D', 'SAT'): 43, ('B-intact', 'SAT'): 43, ('C', 'SAT'): 43, ('A', 'SAT'): 38, ('A', 'UNSAT'): 5})
+C6288-sector-s7 Counter({('D', 'SAT'): 43, ('B-intact', 'SAT'): 43, ('C', 'SAT'): 43, ('A', 'SAT'): 39, ('A', 'UNSAT'): 4})
+apex4-s7 Counter({('D', 'SAT'): 91, ('B-intact', 'SAT'): 90, ('C', 'SAT'): 90, ('A', 'UNSAT'): 75, ('A', 'SAT'): 16, ('B-intact', 'UNSAT'): 1, ('C', 'UNSAT'): 1})
+apex4-s1 Counter({('D', 'SAT'): 91, ('B-intact', 'SAT'): 91, ('C', 'SAT'): 91, ('A', 'UNSAT'): 77, ('A', 'SAT'): 14})

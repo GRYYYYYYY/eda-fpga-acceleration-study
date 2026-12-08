@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/C6288.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "sector_1_1",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0"
+  ],
+  "seconds": 17.130749844014645,
+  "exit": 0,
+  "hashes": {
+    "C6288.net": "c7fc29291ea2cc8d82694850a786208340d341e013d9c4a7088cf19cfcbba4a2",
+    "C6288.net.post_routing": "148e789b7f8df1bf0ae4921b4d71dc276e9c3d42b4dd1d9a97d278a7229450a3",
+    "C6288.place": "6c45ed48a289af9f2478469d371ba3e9744eb31064de9443f2399e9e9c49ba0f",
+    "C6288.route": "b7d6a1a051afbc8a801673367fd3d23ef7d6725b1c9469259c1261c382a2a66c",
+    "console.log": "724549b2d2d3dda336d074aee605fc6d5ee773cd7e7423af5e81b690c4eb0abf",
+    "packing_pin_util.rpt": "bb4f45a6edda2473d133774949b59630ede2999f490c3e709564cb3abb6faff4",
+    "pre_pack.report_timing.setup.rpt": "d6936284b551aef8c2cb29e892fca24e3c8b7054f07b8fad75e45552aa37df64",
+    "report_timing.hold.rpt": "97341208d4864b60ee5423b373f707befa17843fa5674cfefde00d922ca26369",
+    "report_timing.setup.rpt": "0dc5e4322ee6f6e526726e93f0220bb7657f68593b39bb7bc992ae054c4eb9a1",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "cefa03841a6d222f0b27f954f3eaf4a779f894b7e2c398b59ff6e3bee498025a"
+  }
+}

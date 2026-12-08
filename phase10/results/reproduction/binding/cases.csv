@@ -1,0 +1,10 @@
+case,route_status,clbs,qualified_clbs,crossing_clbs,single_demand_groups,dual_demand_groups,scalar_fail,stock_fail,spread_fail,stock_scalar_miss,spread_scalar_miss,external_clb_nets,owned,internal_use_on_observed,source_cluster_reentry,internal_only,local_only,mixed,remote_only,unresolved,all_nets,all_sink_pins,clb_output_sink_pins,clb_nets,changed_opin,zero,single,multi,direct_only,later_only,both,local_with_crossing,audit_nets,audit_vectors,audit_differences
+C880-dense-s1,accepted,13,13,2,4,0,0,0,0,0,0,73,73,28,0,41,69,1,3,0,133,330,125,73,69,0,73,0,4,0,0,0,73,13,0
+C880-dense-s7,accepted,13,13,2,4,0,0,0,0,0,0,73,73,28,0,41,69,1,3,0,133,330,125,73,67,0,73,0,4,0,0,0,73,13,0
+C880-light-s1,accepted,13,13,2,4,0,0,0,0,0,0,73,73,28,0,41,69,1,3,0,133,330,125,73,69,0,73,0,4,0,0,0,73,13,0
+C880-light-s7,accepted,13,13,2,4,0,0,0,0,0,0,73,73,28,0,41,69,1,3,0,133,330,125,73,67,0,73,0,4,0,0,0,73,13,0
+alu4-dense-s1,accepted,104,104,76,206,4,0,7,0,7,0,522,522,71,7,651,308,19,195,0,536,2397,619,522,499,0,522,0,214,0,0,0,522,104,0
+alu4-dense-s7,accepted,104,104,81,226,11,0,5,1,5,1,522,522,71,7,651,274,27,221,0,536,2397,619,522,501,0,522,0,248,0,0,0,522,104,0
+alu4-light-s1,accepted,104,104,76,206,4,0,7,0,7,0,522,522,71,7,651,308,19,195,0,536,2397,619,522,499,0,522,0,214,0,0,0,522,104,0
+alu4-light-s7,accepted,104,104,81,226,11,0,5,1,5,1,522,522,71,7,651,274,27,221,0,536,2397,619,522,501,0,522,0,248,0,0,0,522,104,0
+C880-dense-s1-repeat,accepted,13,13,2,4,0,0,0,0,0,0,73,73,28,0,41,69,1,3,0,133,330,125,73,69,0,73,0,4,0,0,0,73,13,0

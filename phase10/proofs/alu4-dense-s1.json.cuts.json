@@ -1,0 +1,294 @@
+[
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[111]",
+    "reachable_inaccessible_subsets": 1110,
+    "atoms": [
+      "[111]",
+      "[117]",
+      "[370]",
+      "[394]",
+      "[6631]",
+      "[6724]",
+      "[6727]",
+      "[6785]",
+      "[6787]",
+      "[6789]",
+      "[6791]",
+      "[7031]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 1110,
+      "inaccessible capacity": 299,
+      "inaccessible modes": 2687
+    },
+    "remote": [
+      "[111]",
+      "[117]",
+      "[370]",
+      "[394]",
+      "[6631]",
+      "[6791]",
+      "[7031]"
+    ],
+    "subsets": 4096
+  },
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[689]",
+    "reachable_inaccessible_subsets": 646,
+    "atoms": [
+      "[1026]",
+      "[201]",
+      "[206]",
+      "[210]",
+      "[261]",
+      "[689]",
+      "[7209]",
+      "[7210]",
+      "[7224]",
+      "[7225]",
+      "[7230]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 646,
+      "inaccessible capacity": 67,
+      "inaccessible modes": 1335
+    },
+    "remote": [
+      "[201]",
+      "[210]",
+      "[261]",
+      "[689]",
+      "[7209]",
+      "[7210]",
+      "[7230]"
+    ],
+    "subsets": 2048
+  },
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[1448]",
+    "reachable_inaccessible_subsets": 386,
+    "atoms": [
+      "[1140]",
+      "[1143]",
+      "[1144]",
+      "[1145]",
+      "[1150]",
+      "[1154]",
+      "[1160]",
+      "[1187]",
+      "[1448]",
+      "[1449]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 386,
+      "inaccessible capacity": 11,
+      "inaccessible modes": 627
+    },
+    "remote": [
+      "[1140]",
+      "[1143]",
+      "[1144]",
+      "[1145]",
+      "[1150]",
+      "[1448]",
+      "[1449]"
+    ],
+    "subsets": 1024
+  },
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[1469]",
+    "reachable_inaccessible_subsets": 386,
+    "atoms": [
+      "[1178]",
+      "[1345]",
+      "[1469]",
+      "[1470]",
+      "[1471]",
+      "[1859]",
+      "[470]",
+      "[595]",
+      "[601]",
+      "n_n861"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 386,
+      "inaccessible capacity": 11,
+      "inaccessible modes": 627
+    },
+    "remote": [
+      "[1178]",
+      "[1345]",
+      "[1469]",
+      "[1470]",
+      "[1471]",
+      "[470]",
+      "[595]",
+      "[601]"
+    ],
+    "subsets": 1024
+  },
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[1540]",
+    "reachable_inaccessible_subsets": 386,
+    "atoms": [
+      "[1540]",
+      "[1674]",
+      "[1678]",
+      "[6596]",
+      "[6597]",
+      "[6607]",
+      "[6609]",
+      "[6610]",
+      "[6612]",
+      "[6619]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 386,
+      "inaccessible capacity": 11,
+      "inaccessible modes": 627
+    },
+    "remote": [
+      "[1540]",
+      "[1674]",
+      "[6596]",
+      "[6597]",
+      "[6607]",
+      "[6609]",
+      "[6610]",
+      "[6612]",
+      "[6619]"
+    ],
+    "subsets": 1024
+  },
+  {
+    "case": "alu4-dense-s1",
+    "cluster": "[1541]",
+    "reachable_inaccessible_subsets": 1054,
+    "atoms": [
+      "[1063]",
+      "[1080]",
+      "[1541]",
+      "[1542]",
+      "[197]",
+      "[465]",
+      "[641]",
+      "[644]",
+      "[6558]",
+      "[754]",
+      "[764]",
+      "[988]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 1054,
+      "inaccessible capacity": 299,
+      "inaccessible modes": 2743
+    },
+    "remote": [
+      "[1063]",
+      "[1080]",
+      "[1541]",
+      "[1542]",
+      "[465]",
+      "[641]",
+      "[644]",
+      "[764]",
+      "[988]"
+    ],
+    "subsets": 4096
+  }
+]

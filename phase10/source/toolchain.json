@@ -1,0 +1,15 @@
+{
+  "phase9_git": "25a5da2c21f9351eabf6f0b3028c9716311360f9",
+  "vtr_git": "8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+  "vtr_archive_sha256": "b606c9014099b091e1857ad546f5ac3b06d39c3a59bb5088e3edde3390edc886",
+  "vpr_elf_sha256": "5be13477e9f5d5c4db0787d873dc8398d2ff8f2864e4068b4393ec3bccc006a6",
+  "python": "3.10.12",
+  "sat": "python-sat==1.9.dev26",
+  "backend": "Glucose4 g4",
+  "wheel_sha256": "7d4475f1e743364b5542dacf6f46d907f52acee04d2582a981a41fef87816b8e",
+  "wheel_url": "https://files.pythonhosted.org/packages/d3/3e/c682aba218e9a9312ed5062912c2e74eb5cde497103795d459273d2b2f32/python_sat-1.9.dev26-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "pysolvers_elf_sha256": "56e3f4c8bb8e9acb0b4412aad91a59e4aca1479f11a8c091eb05680801fdeb0f",
+  "drat_trim_git": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+  "drat_trim_c_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "primary_unsat_backend": "finite fracture-and-relay cut with independent enumeration"
+}

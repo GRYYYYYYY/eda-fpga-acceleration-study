@@ -1,0 +1,47 @@
+{
+  "unchanged_edges": 483250,
+  "added_crossing_edges": 4704,
+  "changed_original_edges": 0,
+  "stock": {
+    "argv": [
+      "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+      "device.xml",
+      "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+      "--route",
+      "--analysis",
+      "--seed",
+      "7",
+      "--num_workers",
+      "1",
+      "--route_chan_width",
+      "300",
+      "--read_rr_graph",
+      "rr.xml"
+    ],
+    "exit": 1,
+    "seconds": 4.974579505622387,
+    "graph_sha256": "6ab2ac5249dbb750c55fdda72e4356a72357c5416599fd60b509f1db3c4a35b7",
+    "routed": false
+  },
+  "full": {
+    "argv": [
+      "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+      "device.xml",
+      "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+      "--route",
+      "--analysis",
+      "--seed",
+      "7",
+      "--num_workers",
+      "1",
+      "--route_chan_width",
+      "300",
+      "--read_rr_graph",
+      "matched.xml"
+    ],
+    "exit": 0,
+    "seconds": 1.1909990794956684,
+    "graph_sha256": "08e7938746de87ee0b67daa3c41926703c57d9bc6036ccb038a6768522a8906c",
+    "routed": true
+  }
+}

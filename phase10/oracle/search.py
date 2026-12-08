@@ -17,7 +17,7 @@ SLOTS=range(10)
 
 
 class Model:
-    def __init__(self,inst,mask,original=None,grouped=False,relays=True):
+    def __init__(self,inst,mask,original=None,grouped=False,relays=True,explicit_pins=False):
         self.inst=inst
         self.mask=set(mask)
         self.pool=IDPool()
@@ -78,6 +78,18 @@ class Model:
                     if n in far and c not in mask:
                         add([-q])
                     add([-q,v('cell',c,n)])
+        if explicit_pins:
+            for n in inst['sinks']:
+                self.one([v('pin',p,n) for p in CELLS],True)
+                for p in CELLS:
+                    pin=v('pin',p,n)
+                    if p%2:
+                        add([-pin,v('exit',p,n),v('wide',p//2)])
+                        add([-pin,v('exit',p,n),v('exit',p-1,n)])
+                    else:
+                        add([-pin,v('exit',p,n)])
+                    if n in far and p not in mask:
+                        add([-pin])
         for b in range(1,5):
             self.cnf.extend(CardEnc.atmost([v('bank',b,n) for n in self.nets],10,vpool=self.pool).clauses)
         for i,j in product(SLOTS,range(6)):
@@ -109,6 +121,7 @@ class Model:
         signals={c:n for tag,*rest in yes if tag=='cell' for c,n in [rest]}
         inputs={(i,j):n for tag,*rest in yes if tag=='in' for i,j,n in [rest]}
         exits={n:c for tag,*rest in yes if tag=='exit' for c,n in [rest]}
+        binding={n:c for tag,*rest in yes if tag=='pin' for c,n in [rest]}
         banks={}
         for b in range(1,5):
             for bit,n in enumerate(n for n in self.nets if ('bank',b,n) in yes):
@@ -217,9 +230,10 @@ class Model:
             if cellpin(c,'local') in source.values():
                 link(origin,cellpin(c,'local'))
             if exits.get(n)==c:
-                link(origin,cellpin(c,'routing'))
-                pin=f':O[{c}]'
-                w['arcs'][pin]=[cellpin(c,'routing'),'clbouts'+str(1+c//2)]
+                out=binding.get(n,c)
+                link(origin,cellpin(out,'routing'))
+                pin=f':O[{out}]'
+                w['arcs'][pin]=[cellpin(out,'routing'),'clbouts'+str(1+c//2)]
                 w['opins'][pin]=n
         w['init']=config_bits(self.inst,w)
         return w,None

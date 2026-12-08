@@ -10,7 +10,7 @@ from functools import lru_cache
 
 P = Path(__file__).resolve().parents[1]
 ROOT = P.parent
-sys.path.insert(0, str(ROOT / "experiments/binding"))
+sys.path.append(str(ROOT / "experiments/binding"))
 from packed_endpoints import parse_pack, placement
 from route_trees import validate_routes
 ARCH = next((P/'benchmarks').glob('3d_limited*.xml'))
@@ -24,6 +24,7 @@ def digest(raw):
 
 def read_blif(path):
     luts = {}
+    registers = {}
     consumers = {}
     for raw in path.read_text().replace('\\\n',' ').splitlines():
         words = raw.partition('#')[0].split()
@@ -35,6 +36,13 @@ def read_blif(path):
             luts[key] = dict(inputs=words[1:-1],cover=[])
             for n in words[1:-1]:
                 consumers.setdefault(n,set()).add(key)
+        elif words[0] == '.latch':
+            if len(words) != 6 or words[3] != 're':
+                raise ValueError('INCOMPLETE MODEL unsupported latch control')
+            _, data, output, edge, clock, initial = words
+            registers[output] = dict(d=data, clock=clock, edge=edge, init=initial)
+            for signal in (data, clock):
+                consumers.setdefault(signal, set()).add(output)
         elif words[0] == '.outputs':
             for n in words[1:]:
                 consumers.setdefault(n,set()).add('out:'+n)
@@ -44,7 +52,7 @@ def read_blif(path):
             raise ValueError('INCOMPLETE MODEL '+words[0])
         else:
             luts[key]['cover'].append(words)
-    return luts,consumers
+    return luts,registers,consumers
 
 
 @lru_cache(None)
@@ -66,7 +74,11 @@ def design(case):
     assert root.get('architecture_id')=='SHA256:'+digest(arch.read_bytes())
     pack=parse_pack(net)
     loc=placement(place,pack)
-    luts,consumers=read_blif(blif)
+    luts,registers,consumers=read_blif(blif)
+    global_nets=set(re.findall(rb'^Net \d+ \(([^\n]+)\): global net connecting:',raw('route'),re.M)) if (folder/(circuit+'.route.gz')).exists() else set()
+    ideal={n.decode() for n in global_nets}
+    clocks={r['clock'] for r in registers.values()}
+    assert all(n in clocks or n in luts and not luts[n]['inputs'] for n in ideal),'unqualified global signal'
     owner={n:d[0].cluster for n,d in pack.owners.items()}
     rows={}
     for block in root.findall('block'):
@@ -74,20 +86,27 @@ def design(case):
             continue
         cname=block.get('name')
         atoms=sorted(n for n,c in owner.items() if c==cname)
-        assert all(len(pack.owners[n])==1 and pack.owners[n][0].primitive=='lut' for n in atoms)
+        for n in atoms:
+            assert len(pack.owners[n])==1
+            primitive=pack.owners[n][0].primitive
+            if not (primitive=='lut' and n in luts or primitive=='ff' and n in registers):
+                raise ValueError('INCOMPLETE MODEL unsupported packed primitive '+primitive)
         outs={}
         for n in atoms:
             sinks={owner.get(s,s) for s in consumers.get(n,())} - {cname}
             assert sinks == set(pack.sinks.get(n,()))-{cname}, (cname,n,sinks,pack.sinks.get(n))
             if sinks:
                 outs[n]=sorted({loc[s][2] for s in sinks})
-        rows[cname]=(block,dict(cluster=cname,xyz=loc[cname][:3],atoms={n:luts[n] for n in atoms},
-                  sinks=outs,pack=digest(net),place=digest(place),blif=digest(blif.read_bytes())))
+        rows[cname]=(block,dict(cluster=cname,xyz=loc[cname][:3],atoms={n:luts[n] for n in atoms if n in luts},
+                  sinks=outs,ideal=sorted(ideal.intersection(atoms)),pack=digest(net),place=digest(place),blif=digest(blif.read_bytes())))
+        regs={n:registers[n] for n in atoms if n in registers}
+        if regs:
+            rows[cname][1]['ff']=regs
     return rows,pack,loc,folder,raw
 
 
 def remote(inst):
-    return {n for n,ls in inst['sinks'].items() if any(z!=inst['xyz'][2] for z in ls)}
+    return {n for n,ls in inst['sinks'].items() if n not in inst.get('ideal',[]) and any(z!=inst['xyz'][2] for z in ls)}
 
 
 def decode_ref(text):
@@ -97,13 +116,16 @@ def decode_ref(text):
     return m[1],None if m[2] is None else int(m[2]),m[3],int(m[4])
 
 
-def original(block):
+def original(block,ff=None):
     """Canonical witness retaining every used pin predecessor and atom pin rotation."""
     w=dict(modes={},atoms={},arcs={},banks={},opins={})
     def visit(b,path,parent):
         mode=b.get('mode')
         if mode:
             w['modes'][path]=mode
+        if b.get('name')!='open' and path.endswith('/ff[0]'):
+            n=b.get('name')
+            w.setdefault('ff',{})[n]=[path,ff[n]['edge'],ff[n]['init']]
         if b.get('name')!='open' and path.endswith('/lut[0]'):
             r=b.find('inputs/port_rotation_map')
             bits=r.text.split() if r is not None else ['open']*len(b.find('inputs/port').text.split())
@@ -118,7 +140,7 @@ def original(block):
                         if path=='':
                             w['banks'][pin]=tok
                         else:
-                            assert sec=='outputs' and tok==b.get('name') and path.endswith('/lut[0]')
+                            assert sec=='outputs' and tok==b.get('name') and path.endswith(('/lut[0]','/ff[0]'))
                         continue
                     ref,sw=tok.split('->')
                     pb,idx,p,j=decode_ref(ref)
@@ -137,6 +159,8 @@ def original(block):
             while p in w['arcs']:
                 p=w['arcs'][p][0]
             n=next((k for k,(path,_) in w['atoms'].items() if p==path+':out[0]'),w['banks'].get(p))
+            if n is None:
+                n=next((k for k,(path,_,_) in w.get('ff',{}).items() if p==path+':Q[0]'),None)
             assert n is not None
             w['opins'][dst]=n
     return w

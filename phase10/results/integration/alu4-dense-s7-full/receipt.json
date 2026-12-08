@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/results/integration/alu4-dense-s7-full/device.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/alu4.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7"
+  ],
+  "case": "alu4-dense-s7",
+  "variant": "full",
+  "exit": 0,
+  "route_success": true,
+  "solver_witnesses": 0,
+  "seconds": 1.9522760473191738,
+  "metrics": {
+    "cpd_ns": "3.08935",
+    "wirelength": "8884",
+    "overused": null,
+    "iterations": "21",
+    "changed_clb_outputs": 495,
+    "vertical_edges": 306
+  },
+  "hashes": {
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "alu4.route": "762166bdeee34fdbdb33ff49788f86ef9590b01c446986b6de1bf9e9536df469",
+    "report_timing.setup.rpt": "23ed859d4f7e639f3a103fea1be512abb7f325f2a75f318bc5821f1955047fa7",
+    "packing_pin_util.rpt": "1d8443b00cee59e20757d6ba5932f5a477dbfce96b10de40f45b8967d05b144b",
+    "report_timing.hold.rpt": "014ee1dff2bbe83b3d7b03cc44efa94b49d6d86ceda257a75e5ac95d795807bd",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "4ef8ea19685289bb800d40d2582d14cb2b6ec59683df7ebad1f9c4056219ae6b",
+    "alu4.net": "df0133b4a6c5502a978fad950eb7fd88c74df139a0a33106222f36f106f6c881",
+    "alu4.place": "45e44ae334211c2bfde6fb5d83cc6d46b4502afcf28e614351ab6d27e1d71a01",
+    "device.xml": "f10342cf66556dd44337f0b11f691e21430c25ae84c697cdbc97b930797da19a",
+    "alu4.net.post_routing": "3d8c3abc6ec0b0546f1e24c0c39ca92e6b29281eeb2fff3a4df0915c50459825",
+    "console.log": "0712e954eb84c2e3dde6c79919769d46029cfe1aadd2aac2cc32f96964647880"
+  }
+}

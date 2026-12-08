@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/fixtures/registered/registered.blif",
+    "--pack",
+    "--place",
+    "--route",
+    "--analysis",
+    "--device",
+    "auto",
+    "--timing_analysis",
+    "on",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "1",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--read_vpr_constraints",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/fixtures/registered/constraints.xml",
+    "--allow_unrelated_clustering",
+    "on"
+  ],
+  "seconds": 0.5150172561407089,
+  "exit": 0,
+  "hashes": {
+    "console.log": "7f6cecc556265a20c5a508c777706c977bdc046496a06da400ae2dcd9d4548bf",
+    "packing_pin_util.rpt": "4509a4074b8a74764e0b67f34cb9a583da5bfba84f43f25dbe102d38805b86ff",
+    "pre_pack.report_timing.setup.rpt": "d8a2e6d721cd486a8892fbfed73a528e0c7661272dff31599e12ae5e653c32b0",
+    "registered.net": "dd9c4cd34755b511d471c30f7e8a6b030001f171857791bacdde73aca9bf476f",
+    "registered.net.post_routing": "910da7010e48a1f3ae918804b2151185a2915a4ca8eaf02774e634e728ac5cd7",
+    "registered.place": "08f149bce3e765c799a1b03d8c0444338cf711e9c7265bdc544d528b68ba56ac",
+    "registered.route": "cf5725a18da77f7d3fbfc661e18e01daa4c7ea3d82feada7b9f9f06f20c79eda",
+    "report_timing.hold.rpt": "10448056941dc244e1b2d09d39671e674382ba43117a9255ba46522c584f5af4",
+    "report_timing.setup.rpt": "eea5f2496d3d105e90adaed8940d084d529289bcf04b7408297cbcff890f1912",
+    "report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+    "report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+    "vpr_stdout.log": "4aa400b324cb87ff4a9e840eb5ab23c67bee41ccf2bfd8d2b8eb81dfeae3393e"
+  }
+}

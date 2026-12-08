@@ -1,0 +1,7 @@
+.model registered
+.inputs a b c d e f clk
+.outputs y q
+.names a b c d e f y
+111111 1
+.latch y q re clk 0
+.end

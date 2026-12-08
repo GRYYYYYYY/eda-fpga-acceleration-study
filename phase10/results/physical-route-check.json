@@ -1,0 +1,1014 @@
+{
+  "C880-dense-s1-fast": {
+    "input_pins": 304,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-full": {
+    "input_pins": 304,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 67,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-full-bound": {
+    "input_pins": 304,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-molecules": {
+    "input_pins": 309,
+    "input_disagreements": 0,
+    "output_pins": 74,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-oracle": {
+    "input_pins": 310,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-pin-aware": {
+    "input_pins": 310,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-slot": {
+    "input_pins": 304,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 0,
+    "clbs": 13,
+    "failures": []
+  },
+  "C880-dense-s1-stock": {
+    "input_pins": 304,
+    "input_disagreements": 0,
+    "output_pins": 73,
+    "output_disagreements": 69,
+    "clbs": 13,
+    "failures": [
+      [
+        "[902]",
+        "inaccessible output"
+      ]
+    ]
+  },
+  "C880-dense-s1-stock-bound": {},
+  "alu4-dense-s7-full": {
+    "input_pins": 2389,
+    "input_disagreements": 0,
+    "output_pins": 522,
+    "output_disagreements": 495,
+    "clbs": 104,
+    "failures": []
+  },
+  "alu4-dense-s7-full-bound": {
+    "input_pins": 2389,
+    "input_disagreements": 0,
+    "output_pins": 522,
+    "output_disagreements": 0,
+    "clbs": 104,
+    "failures": []
+  },
+  "alu4-dense-s7-stock": {
+    "input_pins": 2389,
+    "input_disagreements": 0,
+    "output_pins": 522,
+    "output_disagreements": 501,
+    "clbs": 104,
+    "failures": [
+      [
+        "n_n2368",
+        "inaccessible output"
+      ],
+      [
+        "[266]",
+        "inaccessible output"
+      ],
+      [
+        "[409]",
+        "inaccessible output"
+      ],
+      [
+        "[519]",
+        "inaccessible output"
+      ],
+      [
+        "[544]",
+        "inaccessible output"
+      ],
+      [
+        "n_n1264",
+        "inaccessible output"
+      ],
+      [
+        "[110]",
+        "inaccessible output"
+      ],
+      [
+        "[401]",
+        "inaccessible output"
+      ],
+      [
+        "[111]",
+        "inaccessible output"
+      ],
+      [
+        "[108]",
+        "inaccessible output"
+      ],
+      [
+        "[456]",
+        "inaccessible output"
+      ],
+      [
+        "[496]",
+        "inaccessible output"
+      ],
+      [
+        "[1606]",
+        "inaccessible output"
+      ],
+      [
+        "[1607]",
+        "inaccessible output"
+      ],
+      [
+        "[1625]",
+        "inaccessible output"
+      ],
+      [
+        "[6660]",
+        "inaccessible output"
+      ],
+      [
+        "n_n1119",
+        "inaccessible output"
+      ],
+      [
+        "n_n955",
+        "inaccessible output"
+      ],
+      [
+        "n_n957",
+        "inaccessible output"
+      ],
+      [
+        "[464]",
+        "inaccessible output"
+      ],
+      [
+        "[391]",
+        "inaccessible output"
+      ],
+      [
+        "[501]",
+        "inaccessible output"
+      ],
+      [
+        "[552]",
+        "inaccessible output"
+      ],
+      [
+        "[574]",
+        "inaccessible output"
+      ],
+      [
+        "[579]",
+        "inaccessible output"
+      ],
+      [
+        "[604]",
+        "inaccessible output"
+      ],
+      [
+        "[355]",
+        "inaccessible output"
+      ],
+      [
+        "[71]",
+        "inaccessible output"
+      ],
+      [
+        "[686]",
+        "inaccessible output"
+      ],
+      [
+        "[708]",
+        "inaccessible output"
+      ],
+      [
+        "n_n981",
+        "inaccessible output"
+      ],
+      [
+        "[735]",
+        "inaccessible output"
+      ],
+      [
+        "[732]",
+        "inaccessible output"
+      ],
+      [
+        "[737]",
+        "inaccessible output"
+      ],
+      [
+        "[390]",
+        "inaccessible output"
+      ],
+      [
+        "[424]",
+        "inaccessible output"
+      ],
+      [
+        "[469]",
+        "inaccessible output"
+      ],
+      [
+        "[503]",
+        "inaccessible output"
+      ],
+      [
+        "[569]",
+        "inaccessible output"
+      ],
+      [
+        "[610]",
+        "inaccessible output"
+      ],
+      [
+        "[689]",
+        "inaccessible output"
+      ],
+      [
+        "[743]",
+        "inaccessible output"
+      ],
+      [
+        "[132]",
+        "inaccessible output"
+      ],
+      [
+        "[175]",
+        "inaccessible output"
+      ],
+      [
+        "[221]",
+        "inaccessible output"
+      ],
+      [
+        "[929]",
+        "inaccessible output"
+      ],
+      [
+        "[952]",
+        "inaccessible output"
+      ],
+      [
+        "[1193]",
+        "inaccessible output"
+      ],
+      [
+        "[1224]",
+        "inaccessible output"
+      ],
+      [
+        "[1288]",
+        "inaccessible output"
+      ],
+      [
+        "[1396]",
+        "inaccessible output"
+      ],
+      [
+        "[1469]",
+        "inaccessible output"
+      ],
+      [
+        "[1540]",
+        "inaccessible output"
+      ],
+      [
+        "[1755]",
+        "inaccessible output"
+      ],
+      [
+        "[6655]",
+        "inaccessible output"
+      ],
+      [
+        "[6684]",
+        "inaccessible output"
+      ],
+      [
+        "[6769]",
+        "inaccessible output"
+      ],
+      [
+        "[618]",
+        "inaccessible output"
+      ],
+      [
+        "[627]",
+        "inaccessible output"
+      ],
+      [
+        "[752]",
+        "inaccessible output"
+      ]
+    ]
+  },
+  "alu4-dense-s7-stock-bound": {},
+  "apex4-s1-full": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 566,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s1-full-bound": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 0,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s1-oracle": {
+    "input_pins": 2801,
+    "input_disagreements": 0,
+    "output_pins": 707,
+    "output_disagreements": 0,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s1-pin-aware": {
+    "input_pins": 2801,
+    "input_disagreements": 0,
+    "output_pins": 707,
+    "output_disagreements": 0,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s1-stock": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 570,
+    "clbs": 91,
+    "failures": [
+      [
+        "o_11_",
+        "inaccessible output"
+      ],
+      [
+        "o_14_",
+        "inaccessible output"
+      ],
+      [
+        "o_7_",
+        "inaccessible output"
+      ],
+      [
+        "o_8_",
+        "inaccessible output"
+      ],
+      [
+        "[26]",
+        "inaccessible output"
+      ],
+      [
+        "[27]",
+        "inaccessible output"
+      ],
+      [
+        "[32]",
+        "inaccessible output"
+      ],
+      [
+        "[39]",
+        "inaccessible output"
+      ],
+      [
+        "[40]",
+        "inaccessible output"
+      ],
+      [
+        "[45]",
+        "inaccessible output"
+      ],
+      [
+        "[55]",
+        "inaccessible output"
+      ],
+      [
+        "[58]",
+        "inaccessible output"
+      ],
+      [
+        "[64]",
+        "inaccessible output"
+      ],
+      [
+        "[112]",
+        "inaccessible output"
+      ],
+      [
+        "[113]",
+        "inaccessible output"
+      ],
+      [
+        "[253]",
+        "inaccessible output"
+      ],
+      [
+        "n_n137",
+        "inaccessible output"
+      ],
+      [
+        "[19]",
+        "inaccessible output"
+      ],
+      [
+        "[29]",
+        "inaccessible output"
+      ],
+      [
+        "[37]",
+        "inaccessible output"
+      ],
+      [
+        "[105]",
+        "inaccessible output"
+      ],
+      [
+        "[232]",
+        "inaccessible output"
+      ],
+      [
+        "[254]",
+        "inaccessible output"
+      ],
+      [
+        "[21]",
+        "inaccessible output"
+      ],
+      [
+        "[34]",
+        "inaccessible output"
+      ],
+      [
+        "[222]",
+        "inaccessible output"
+      ],
+      [
+        "[35]",
+        "inaccessible output"
+      ],
+      [
+        "[46]",
+        "inaccessible output"
+      ],
+      [
+        "[49]",
+        "inaccessible output"
+      ],
+      [
+        "[93]",
+        "inaccessible output"
+      ],
+      [
+        "[117]",
+        "inaccessible output"
+      ],
+      [
+        "[36]",
+        "inaccessible output"
+      ],
+      [
+        "[89]",
+        "inaccessible output"
+      ],
+      [
+        "[123]",
+        "inaccessible output"
+      ],
+      [
+        "[41]",
+        "inaccessible output"
+      ],
+      [
+        "[185]",
+        "inaccessible output"
+      ],
+      [
+        "[43]",
+        "inaccessible output"
+      ],
+      [
+        "[136]",
+        "inaccessible output"
+      ],
+      [
+        "[42]",
+        "inaccessible output"
+      ],
+      [
+        "[83]",
+        "inaccessible output"
+      ],
+      [
+        "[215]",
+        "inaccessible output"
+      ],
+      [
+        "[291]",
+        "inaccessible output"
+      ],
+      [
+        "[142]",
+        "inaccessible output"
+      ],
+      [
+        "n_n241",
+        "inaccessible output"
+      ],
+      [
+        "[138]",
+        "inaccessible output"
+      ],
+      [
+        "[132]",
+        "inaccessible output"
+      ],
+      [
+        "[190]",
+        "inaccessible output"
+      ],
+      [
+        "[268]",
+        "inaccessible output"
+      ],
+      [
+        "[22]",
+        "inaccessible output"
+      ],
+      [
+        "[24]",
+        "inaccessible output"
+      ],
+      [
+        "[25]",
+        "inaccessible output"
+      ],
+      [
+        "[74]",
+        "inaccessible output"
+      ],
+      [
+        "[157]",
+        "inaccessible output"
+      ],
+      [
+        "[274]",
+        "inaccessible output"
+      ],
+      [
+        "[71]",
+        "inaccessible output"
+      ],
+      [
+        "[223]",
+        "inaccessible output"
+      ],
+      [
+        "[237]",
+        "inaccessible output"
+      ],
+      [
+        "[31]",
+        "inaccessible output"
+      ],
+      [
+        "[149]",
+        "inaccessible output"
+      ],
+      [
+        "[317]",
+        "inaccessible output"
+      ],
+      [
+        "[225]",
+        "inaccessible output"
+      ],
+      [
+        "[97]",
+        "inaccessible output"
+      ],
+      [
+        "[212]",
+        "inaccessible output"
+      ],
+      [
+        "[121]",
+        "inaccessible output"
+      ],
+      [
+        "[304]",
+        "inaccessible output"
+      ],
+      [
+        "[102]",
+        "inaccessible output"
+      ],
+      [
+        "[1045]",
+        "inaccessible output"
+      ],
+      [
+        "[4889]",
+        "inaccessible output"
+      ],
+      [
+        "[4933]",
+        "inaccessible output"
+      ],
+      [
+        "[4947]",
+        "inaccessible output"
+      ],
+      [
+        "[4960]",
+        "inaccessible output"
+      ],
+      [
+        "[4961]",
+        "inaccessible output"
+      ],
+      [
+        "[4968]",
+        "inaccessible output"
+      ],
+      [
+        "[5018]",
+        "inaccessible output"
+      ],
+      [
+        "[5175]",
+        "inaccessible output"
+      ],
+      [
+        "[5288]",
+        "inaccessible output"
+      ],
+      [
+        "[532]",
+        "inaccessible output"
+      ]
+    ]
+  },
+  "apex4-s1-stock-bound": {},
+  "apex4-s7-full": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 547,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s7-full-bound": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 0,
+    "clbs": 91,
+    "failures": []
+  },
+  "apex4-s7-stock": {
+    "input_pins": 2447,
+    "input_disagreements": 0,
+    "output_pins": 592,
+    "output_disagreements": 551,
+    "clbs": 91,
+    "failures": [
+      [
+        "o_7_",
+        "inaccessible output"
+      ],
+      [
+        "o_8_",
+        "inaccessible output"
+      ],
+      [
+        "o_4_",
+        "inaccessible output"
+      ],
+      [
+        "[32]",
+        "inaccessible output"
+      ],
+      [
+        "[39]",
+        "inaccessible output"
+      ],
+      [
+        "[40]",
+        "inaccessible output"
+      ],
+      [
+        "[45]",
+        "inaccessible output"
+      ],
+      [
+        "[55]",
+        "inaccessible output"
+      ],
+      [
+        "[58]",
+        "inaccessible output"
+      ],
+      [
+        "[64]",
+        "inaccessible output"
+      ],
+      [
+        "[112]",
+        "inaccessible output"
+      ],
+      [
+        "[113]",
+        "inaccessible output"
+      ],
+      [
+        "[253]",
+        "inaccessible output"
+      ],
+      [
+        "[19]",
+        "inaccessible output"
+      ],
+      [
+        "[29]",
+        "inaccessible output"
+      ],
+      [
+        "[37]",
+        "inaccessible output"
+      ],
+      [
+        "[105]",
+        "inaccessible output"
+      ],
+      [
+        "[232]",
+        "inaccessible output"
+      ],
+      [
+        "[254]",
+        "inaccessible output"
+      ],
+      [
+        "[21]",
+        "inaccessible output"
+      ],
+      [
+        "[34]",
+        "inaccessible output"
+      ],
+      [
+        "[222]",
+        "inaccessible output"
+      ],
+      [
+        "[35]",
+        "inaccessible output"
+      ],
+      [
+        "[46]",
+        "inaccessible output"
+      ],
+      [
+        "[49]",
+        "inaccessible output"
+      ],
+      [
+        "[93]",
+        "inaccessible output"
+      ],
+      [
+        "[117]",
+        "inaccessible output"
+      ],
+      [
+        "[36]",
+        "inaccessible output"
+      ],
+      [
+        "[89]",
+        "inaccessible output"
+      ],
+      [
+        "[123]",
+        "inaccessible output"
+      ],
+      [
+        "[41]",
+        "inaccessible output"
+      ],
+      [
+        "[185]",
+        "inaccessible output"
+      ],
+      [
+        "[43]",
+        "inaccessible output"
+      ],
+      [
+        "[136]",
+        "inaccessible output"
+      ],
+      [
+        "[42]",
+        "inaccessible output"
+      ],
+      [
+        "[83]",
+        "inaccessible output"
+      ],
+      [
+        "[215]",
+        "inaccessible output"
+      ],
+      [
+        "[291]",
+        "inaccessible output"
+      ],
+      [
+        "[142]",
+        "inaccessible output"
+      ],
+      [
+        "n_n241",
+        "inaccessible output"
+      ],
+      [
+        "[138]",
+        "inaccessible output"
+      ],
+      [
+        "[132]",
+        "inaccessible output"
+      ],
+      [
+        "[190]",
+        "inaccessible output"
+      ],
+      [
+        "[268]",
+        "inaccessible output"
+      ],
+      [
+        "[22]",
+        "inaccessible output"
+      ],
+      [
+        "[24]",
+        "inaccessible output"
+      ],
+      [
+        "[25]",
+        "inaccessible output"
+      ],
+      [
+        "[74]",
+        "inaccessible output"
+      ],
+      [
+        "[157]",
+        "inaccessible output"
+      ],
+      [
+        "[274]",
+        "inaccessible output"
+      ],
+      [
+        "[71]",
+        "inaccessible output"
+      ],
+      [
+        "[200]",
+        "inaccessible output"
+      ],
+      [
+        "[223]",
+        "inaccessible output"
+      ],
+      [
+        "[237]",
+        "inaccessible output"
+      ],
+      [
+        "[31]",
+        "inaccessible output"
+      ],
+      [
+        "[149]",
+        "inaccessible output"
+      ],
+      [
+        "[317]",
+        "inaccessible output"
+      ],
+      [
+        "[164]",
+        "inaccessible output"
+      ],
+      [
+        "[225]",
+        "inaccessible output"
+      ],
+      [
+        "[154]",
+        "inaccessible output"
+      ],
+      [
+        "[212]",
+        "inaccessible output"
+      ],
+      [
+        "[121]",
+        "inaccessible output"
+      ],
+      [
+        "[304]",
+        "inaccessible output"
+      ],
+      [
+        "[102]",
+        "inaccessible output"
+      ],
+      [
+        "[1045]",
+        "inaccessible output"
+      ],
+      [
+        "[4889]",
+        "inaccessible output"
+      ],
+      [
+        "[4947]",
+        "inaccessible output"
+      ],
+      [
+        "[4961]",
+        "inaccessible output"
+      ],
+      [
+        "[4968]",
+        "inaccessible output"
+      ],
+      [
+        "[5018]",
+        "inaccessible output"
+      ],
+      [
+        "[5175]",
+        "inaccessible output"
+      ],
+      [
+        "[5288]",
+        "inaccessible output"
+      ],
+      [
+        "[5467]",
+        "inaccessible output"
+      ],
+      [
+        "[140]",
+        "inaccessible output"
+      ],
+      [
+        "[5734]",
+        "inaccessible output"
+      ]
+    ]
+  },
+  "apex4-s7-stock-bound": {}
+}

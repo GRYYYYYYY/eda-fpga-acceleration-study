@@ -1,0 +1,28 @@
+{
+  "same_nodes": 39485,
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/fixtures/full-access.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/alu4.blif",
+    "--num_workers",
+    "1",
+    "--route_chan_width",
+    "300",
+    "--seed",
+    "7",
+    "--target_ext_pin_util",
+    "clb:1.0,1.0",
+    "--write_rr_graph",
+    "full.xml"
+  ],
+  "same_layer": {
+    "common": 566135,
+    "stock_only": 14744,
+    "full_only": 14744
+  },
+  "cross_layer": {
+    "common": 14576,
+    "stock_only": 9404,
+    "full_only": 15500
+  }
+}

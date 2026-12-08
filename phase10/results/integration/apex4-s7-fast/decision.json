@@ -1,0 +1,16 @@
+{
+  "case": "apex4-s7",
+  "variant": "fast",
+  "cluster": "[254]",
+  "decision": "no heuristic witness",
+  "status": "UNSAT-unverified",
+  "measurements": {
+    "restarts": 1,
+    "conflicts": 750,
+    "decisions": 1445,
+    "propagations": 102274,
+    "seconds": 0.021016273647546768,
+    "grounding_cuts": 0
+  },
+  "seconds": 0.8238492794334888
+}

@@ -1,0 +1,54 @@
+{
+  "case": "alu4-dense-s7",
+  "variant": "oracle",
+  "decision": "reject fixed placement",
+  "cluster": "[689]",
+  "condition": "C",
+  "status": "UNSAT",
+  "certificate": {
+    "atoms": [
+      "[1026]",
+      "[201]",
+      "[206]",
+      "[210]",
+      "[261]",
+      "[689]",
+      "[7209]",
+      "[7210]",
+      "[7224]",
+      "[7225]",
+      "[7230]"
+    ],
+    "kind": "fracture-and-relay-cut",
+    "mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rejections": {
+      "accessible modes including relays": 646,
+      "inaccessible capacity": 67,
+      "inaccessible modes": 1335
+    },
+    "remote": [
+      "[1026]",
+      "[201]",
+      "[210]",
+      "[261]",
+      "[689]",
+      "[7209]",
+      "[7210]",
+      "[7230]"
+    ],
+    "subsets": 2048
+  }
+}

@@ -1,0 +1,8 @@
+C880-dense-s1 Counter({('D', 'SAT'): 13, ('B-intact', 'SAT'): 13, ('C', 'SAT'): 13, ('A', 'SAT'): 12, ('A', 'UNSAT'): 1})
+C880-dense-s7 Counter({('D', 'SAT'): 13, ('B-intact', 'SAT'): 13, ('C', 'SAT'): 13, ('A', 'SAT'): 12, ('A', 'UNSAT'): 1})
+alu4-dense-s1 Counter({('D', 'SAT'): 104, ('B-intact', 'SAT'): 98, ('C', 'SAT'): 98, ('A', 'SAT'): 54, ('A', 'UNSAT'): 50, ('B-intact', 'UNSAT'): 6, ('C', 'UNSAT'): 6})
+alu4-dense-s7 Counter({('D', 'SAT'): 104, ('B-intact', 'SAT'): 100, ('C', 'SAT'): 100, ('A', 'UNSAT'): 60, ('A', 'SAT'): 44, ('B-intact', 'UNSAT'): 4, ('C', 'UNSAT'): 4})
+C6288-s1 Counter({('D', 'SAT'): 43, ('C', 'SAT'): 37, ('B-intact', 'SAT'): 36, ('A', 'UNSAT'): 26, ('A', 'SAT'): 17, ('B-intact', 'UNSAT'): 6, ('C', 'UNSAT'): 6, ('B-intact', 'TIMEOUT'): 1})
+C6288-s7 Counter({('D', 'SAT'): 43, ('C', 'SAT'): 38, ('B-intact', 'SAT'): 37, ('A', 'UNSAT'): 28, ('A', 'SAT'): 15, ('B-intact', 'UNSAT'): 5, ('C', 'UNSAT'): 5, ('B-intact', 'TIMEOUT'): 1})
+apex4-s1 Counter({('D', 'SAT'): 91, ('B-intact', 'SAT'): 91, ('C', 'SAT'): 91, ('A', 'UNSAT'): 77, ('A', 'SAT'): 14})
+apex4-s7 Counter({('D', 'SAT'): 91, ('B-intact', 'SAT'): 90, ('C', 'SAT'): 90, ('A', 'UNSAT'): 76, ('A', 'SAT'): 15, ('B-intact', 'UNSAT'): 1, ('C', 'UNSAT'): 1})

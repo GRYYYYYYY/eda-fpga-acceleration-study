@@ -1,0 +1,36 @@
+{
+  "argv": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/results/integration/apex4-s7-stock-bound/device.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase10-cluster-realizability/phase10/benchmarks/apex4.blif",
+    "--route",
+    "--analysis",
+    "--route_chan_width",
+    "300",
+    "--num_workers",
+    "1",
+    "--seed",
+    "7"
+  ],
+  "case": "apex4-s7",
+  "variant": "stock-bound",
+  "exit": 1,
+  "route_success": false,
+  "solver_witnesses": 0,
+  "seconds": 5.550087075680494,
+  "metrics": {
+    "cpd_ns": null,
+    "wirelength": null,
+    "overused": null,
+    "iterations": null
+  },
+  "hashes": {
+    "apex4.route": "277725274a1dbadee8405d27cdfc0c1adbb1a1fa892ac45c3530d179a3c52f49",
+    "packing_pin_util.rpt": "68e73e21720de2dd2edf37d646145e1f246ad6898b0c44efebcd5b2f1b5bdb17",
+    "vpr_stdout.log": "b79ac2e3e07eafba48b241a15dd4acfcfe59fac971d4bf2a826252628f8f0279",
+    "device.xml": "0f43a6de48e9be220c37638a2389a9e324ab625b570367b5dc70ee5debce292f",
+    "apex4.place": "9827c1da9b4b3ae6df5f91ad9f12871b1ef22583e8e26b1b5f8c9183e16c31bd",
+    "apex4.net": "e23bab49ea823400b8a02f30dcc789f9866c3996bbd610e481ce5a2b4fdd014e",
+    "console.log": "0b8bbfc4e5933dd5b51458d7c170be480dfdc83aae1039540ba065aebedb7a88"
+  }
+}

@@ -1,0 +1,9 @@
+mask rejected inaccessible output
+INIT rejected truth table mismatch
+interconnect rejected illegal edge ['/fle[9]:out_routing[0]', 'nonexistent'] -> :O[18]
+lost atom rejected atom set changed
+collision rejected site collision
+floating rejected floating :I1[1]
+rotation rejected invalid rotation
+OPIN identity rejected missing external output
+false UNSAT rejected counterexample to optimistic infeasibility cut

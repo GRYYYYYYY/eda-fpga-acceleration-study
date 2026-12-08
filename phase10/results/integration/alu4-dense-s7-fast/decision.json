@@ -1,0 +1,16 @@
+{
+  "case": "alu4-dense-s7",
+  "variant": "fast",
+  "cluster": "[544]",
+  "decision": "no heuristic witness",
+  "status": "UNSAT-unverified",
+  "measurements": {
+    "restarts": 2,
+    "conflicts": 1337,
+    "decisions": 2292,
+    "propagations": 182453,
+    "seconds": 0.03178809583187103,
+    "grounding_cuts": 0
+  },
+  "seconds": 0.36557167768478394
+}

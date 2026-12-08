@@ -1,0 +1,50 @@
+{
+  "zero-stock": {
+    "atoms": 2,
+    "remote": 0,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 380
+  },
+  "zero-full": {
+    "atoms": 2,
+    "remote": 0,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 380
+  },
+  "one-stock": {
+    "atoms": 2,
+    "remote": 1,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 228
+  },
+  "one-full": {
+    "atoms": 2,
+    "remote": 1,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 380
+  },
+  "pair-stock": {
+    "atoms": 2,
+    "remote": 2,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 132
+  },
+  "pair-full": {
+    "atoms": 2,
+    "remote": 2,
+    "projected_atom_mappings": 830,
+    "projected_output_bindings": 380
+  },
+  "multiple-stock": {
+    "atoms": 4,
+    "remote": 3,
+    "projected_atom_mappings": 487080,
+    "projected_output_bindings": 22440
+  },
+  "multiple-full": {
+    "atoms": 4,
+    "remote": 3,
+    "projected_atom_mappings": 487080,
+    "projected_output_bindings": 116280
+  }
+}
