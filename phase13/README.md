@@ -20,3 +20,9 @@ PYTHONPATH=/tmp/p10-deps/lib python3 -B phase13/source/replay.py /tmp/phase13-fr
 ```
 
 Raw failures, investigation logs, controlled mutations and the original benchmark inputs remain in Git. Shared historical XML, RR graphs, PB exports and native source patches are addressed by their original paths and hashes. A placed screen passing leaves full routing unresolved until VPR and the independent physical checks complete.
+
+For the supplementary staged-allocator setup benchmark, run the following with the same environment and decompressed RR cache as the replay. It launches five fresh Python workers. Timing and process high-water memory are measured anew.
+
+```sh
+P13_OUT=/tmp/phase13-fresh/phase13 P13_CACHE=/tmp/phase13-fresh/rr PYTHONPATH=/tmp/p10-deps/lib python3 -B phase13/source/setup_cost.py
+```
