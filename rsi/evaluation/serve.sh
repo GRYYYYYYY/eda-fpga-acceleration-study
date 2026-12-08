@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -eu
+ulimit -c 0
 server=$1
 model=$2
 test "$(sha256sum "$model" | cut -d' ' -f1)" = 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e
