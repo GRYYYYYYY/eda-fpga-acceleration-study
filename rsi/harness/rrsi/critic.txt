@@ -1,0 +1,1 @@
+Inspect this proposed change to a scientific research harness. Reject if it encodes a task, raises the budget, duplicates the director, changes the evaluator or combines unrelated mechanisms. Otherwise accept. Begin with ACCEPT or REJECT and explain the reason.

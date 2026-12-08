@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "min_keep_tier": 3,
+  "min_designs": 2,
+  "min_seeds": 3,
+  "max_design_regression_fraction": 0.02,
+  "objectives": {
+    "runtime_s": {
+      "direction": "min",
+      "min_fraction": 0.05
+    },
+    "wirelength": {
+      "direction": "min",
+      "min_fraction": 0.02
+    },
+    "critical_path_ns": {
+      "direction": "min",
+      "min_fraction": 0.02
+    },
+    "area": {
+      "direction": "min",
+      "min_fraction": 0.02
+    },
+    "power_w": {
+      "direction": "min",
+      "min_fraction": 0.03
+    },
+    "throughput": {
+      "direction": "max",
+      "min_fraction": 0.05
+    },
+    "peak_memory_mb": {
+      "direction": "min",
+      "min_fraction": 0.05
+    },
+    "decision_accuracy": {
+      "direction": "max",
+      "min_absolute": 0.02
+    },
+    "missed_failure_rate": {
+      "direction": "min",
+      "min_absolute": 0.02
+    },
+    "duplicate_proposal_rate": {
+      "direction": "min",
+      "min_absolute": 0.02
+    },
+    "evidence_support_rate": {
+      "direction": "max",
+      "min_absolute": 0.02
+    },
+    "model_tokens": {
+      "direction": "min",
+      "min_fraction": 0.05
+    }
+  },
+  "loop_paths": {
+    "A": [
+      "cad",
+      "algorithm",
+      "architecture",
+      "vpr",
+      "libs",
+      "vtr_flow/arch"
+    ],
+    "B": [
+      "research_harness",
+      "prompts",
+      "agents"
+    ]
+  }
+}

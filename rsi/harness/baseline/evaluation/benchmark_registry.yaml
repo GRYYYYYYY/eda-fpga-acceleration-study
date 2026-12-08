@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "benchmarks": [
+    {
+      "id": "whole-fle-states",
+      "family": "exact synthetic states",
+      "split": "development",
+      "files": {
+        "experiments/input_lock.json": "b28c41fd0a448e9f5c6061521c55c870e0ca7d3d53dbfcaa8d66cf8e20549977"
+      },
+      "asset_root": "phase9",
+      "scope": "lock file binds the stock tile used by the adapter"
+    },
+    {
+      "id": "alu4",
+      "family": "mapped LUT6",
+      "split": "development",
+      "files": {
+        "vtr_flow/benchmarks/blif/6/alu4.blif": "2185293592657ff0b965c5c3582bebf10d1c60dcc0e86bdf9664491febbef3c3",
+        "vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml": "ee7c87cef9b4047a6fafeac62e8c7d374d3e14f585a6b26b0cd02c5fc8230931"
+      },
+      "asset_root": "VTR 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+      "status": "development"
+    },
+    {
+      "id": "C880",
+      "family": "mapped LUT6",
+      "split": "development",
+      "files": {
+        "vtr_flow/benchmarks/blif/6/C880.blif": "2949e57cda978687c68219b8e70e7c45574fcec3a27b7b8d6d6a0c9379417f40",
+        "vtr_flow/arch/multi_die/koios_3d/3d_limited_OPIN_inter_die_k6FracN10LB_mem20k_complexDSP_customSB_7nm.xml": "ee7c87cef9b4047a6fafeac62e8c7d374d3e14f585a6b26b0cd02c5fc8230931"
+      },
+      "asset_root": "VTR 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+      "status": "development"
+    },
+    {
+      "id": "apex4",
+      "family": "mapped LUT6",
+      "split": "heldout",
+      "files": {
+        "vtr_flow/benchmarks/blif/6/apex4.blif": "c4b2b08a16afa56d8a7474a7d03d9e78e0f77496a56a0e015c8fc57b225c95bc",
+        "vtr_flow/arch/multi_die/stratixiv_3d/3d_SB_inter_die_stratixiv_arch.timing.xml": "5834b6b81ea36b761e1d6c2c5e397c8a610e22070b1bcbf2e18256e9c2f15846"
+      },
+      "asset_root": "VTR 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+      "status": "requires frozen frontend for architecture compatibility"
+    },
+    {
+      "id": "misex3",
+      "family": "mapped LUT6",
+      "split": "heldout",
+      "files": {
+        "vtr_flow/benchmarks/blif/6/misex3.blif": "3edcebb43a91fc545ab9c486297901faadd6c99d798222dbc6d2230ee31926d6",
+        "vtr_flow/arch/multi_die/stratixiv_3d/3d_SB_inter_die_stratixiv_arch.timing.xml": "5834b6b81ea36b761e1d6c2c5e397c8a610e22070b1bcbf2e18256e9c2f15846"
+      },
+      "asset_root": "VTR 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+      "status": "requires frozen frontend for architecture compatibility"
+    },
+    {
+      "id": "softmax",
+      "family": "Koios application",
+      "split": "heldout",
+      "files": {
+        "vtr_flow/benchmarks/verilog/koios/softmax.v": "734a2c19c29b400b6c9c074fa89313069bbf6926c7ec904731d84369b2ea9dc8",
+        "vtr_flow/arch/multi_die/stratixiv_3d/3d_SB_inter_die_stratixiv_arch.timing.xml": "5834b6b81ea36b761e1d6c2c5e397c8a610e22070b1bcbf2e18256e9c2f15846"
+      },
+      "asset_root": "VTR 8cb20aa5293b5ce5f6a05c88b37b38e1305d9b07",
+      "status": "requires frozen frontend for architecture compatibility"
+    }
+  ],
+  "planned_topologies": {
+    "lateral_row": "2.5D interposer, requires boundary graph",
+    "lateral_grid": "2x2 planar arrangement, requires hop/link model",
+    "heterogeneous_three_layer": "reserved separate stack with rotated masks; qualify wrap-around and timing before use"
+  },
+  "protocol": "../../../experiments/GENERALIZATION.md"
+}

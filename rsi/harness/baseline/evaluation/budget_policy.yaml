@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "tiers": {
+    "0": {
+      "purpose": "literature and source review, mathematical feasibility and static evaluator checks",
+      "max_cases": 4,
+      "max_timeout_s": 30,
+      "max_cores": 1,
+      "max_core_seconds": 120,
+      "review_required": false,
+      "split": "development"
+    },
+    "1": {
+      "purpose": "structural oracle or surrogate",
+      "max_cases": 16,
+      "max_timeout_s": 120,
+      "max_cores": 1,
+      "max_core_seconds": 1800,
+      "review_required": false,
+      "split": "development"
+    },
+    "2": {
+      "purpose": "development full-flow exposure",
+      "max_cases": 24,
+      "max_timeout_s": 300,
+      "max_cores": 4,
+      "max_core_seconds": 7200,
+      "review_required": true,
+      "split": "development"
+    },
+    "3": {
+      "purpose": "development replication and ablation",
+      "max_cases": 64,
+      "max_timeout_s": 1800,
+      "max_cores": 8,
+      "max_core_seconds": 115200,
+      "review_required": true,
+      "split": "development"
+    },
+    "4": {
+      "purpose": "frozen heldout transfer",
+      "max_cases": 128,
+      "max_timeout_s": 3600,
+      "max_cores": 16,
+      "max_core_seconds": 460800,
+      "review_required": true,
+      "split": "heldout"
+    }
+  }
+}

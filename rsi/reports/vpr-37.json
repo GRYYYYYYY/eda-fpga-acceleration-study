@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/bin/vpr",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/arch/timing/k6_N10_40nm.xml",
+    "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/.phase9-cache/native-v9.0.0/source/vtr_flow/benchmarks/blif/tseng.blif",
+    "--route_chan_width",
+    "100",
+    "--seed",
+    "37",
+    "--num_workers",
+    "1"
+  ],
+  "input_sha256": {
+    "vpr": "5be13477e9f5d5c4db0787d873dc8398d2ff8f2864e4068b4393ec3bccc006a6",
+    "k6_N10_40nm.xml": "5db51ec7ae1ca9eb9a6aac159b2b59db081121ebdc880deda954d3cdde5cb6c5",
+    "tseng.blif": "1943b838df8ad3a1aa45fd0b201d0a21764870e57034c5c4f924f23a7c91523c"
+  },
+  "exit": 0,
+  "seconds": 1.2913927622139454,
+  "success": true,
+  "wirelength": [
+    "5071"
+  ],
+  "cpd_ns": [
+    "7.75919"
+  ],
+  "artifacts": {
+    "tseng.net": "e2aac346cc06d429c020b2ecb4e8216a1bf740090070deca7e39ce9c04b01663",
+    "tseng.net.post_routing": "6c91266e9d4e064f65e2ebeff17db13b3c558f7567e1f755f7ce9f7202a32f7a",
+    "tseng.place": "7dd0a73208a96fc334617f484cbee1d56c9431dc8679172bb1dc6218dbc87d44",
+    "tseng.route": "6a46546011c73dac4debcee448823ca456edb7fbc76d7c599093e81edb2f0d93"
+  }
+}
