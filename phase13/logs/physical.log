@@ -1,12 +1,1 @@
-Traceback (most recent call last):
-  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 45, in <module>
-    if __name__=='__main__':main()
-  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 43, in main
-    for d,r in rows:out[d.name]=check(d,r,inv,n8 if graph.startswith('n8') else frac)
-  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/phase13/source/physical_check.py", line 28, in check
-    for n,tr in read_trees(raw).items():
-  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/experiments/binding/route_trees.py", line 56, in read_trees
-    require(ids == set(range(len(ids))), "missing routed net indices")
-  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase13-natural-global-feasibility/experiments/binding/packed_endpoints.py", line 15, in require
-    raise Invalid(message)
-packed_endpoints.Invalid: missing routed net indices
+Verified 120 native completions

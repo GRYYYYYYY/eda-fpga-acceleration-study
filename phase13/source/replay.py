@@ -21,7 +21,7 @@ def main(out,build):
     batch([('baseline',P/'source/study.py','baseline'),('diagnose',P/'source/diagnose.py'),('three',P/'global_model/multicut.py')])
     batch([('methods',P/'source/study.py','methods'),('fabric',P/'source/study.py','fabric')])
     batch([('feedback',P/'source/feedback.py'),('inventory',P/'global_model/discover.py','free','hash','comm','local','local-stock','diag-hybrid-sparse')])
-    run('physical',P/'source/physical_check.py')
+    batch([('physical',P/'source/physical_check.py'),('separator',P/'global_model/check_cut.py'),('tables',P/'source/tables.py')])
     def obj(path):return json.loads(gzip.decompress(path.read_bytes()) if path.suffix=='.gz' else path.read_bytes())
     checks=dict(source=git('rev-parse','HEAD'),native=0,physical_hashes=0,certificates=0,partition_checks=0)
     def pair(pattern):
@@ -33,7 +33,7 @@ def main(out,build):
             if name.endswith(('.net','.route','.place','.post_routing')):
                 assert b['files'].get(name)==h,(k,name);checks['physical_hashes']+=1
         checks['native']+=1
-    for pat in ('certificates/*.json*','results/physical.json','results/diag-*.json','results/feedback-*.json.gz','partitions/*.json'):
+    for pat in ('certificates/*.json*','results/physical.json','results/screens.json','results/diag-*.json','results/feedback-*.json.gz','partitions/*.json'):
         for k,a,b in pair(pat):
             for v in (a,b):
                 if isinstance(v,dict):v.pop('seconds',None)

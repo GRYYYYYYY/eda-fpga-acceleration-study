@@ -1,0 +1,20 @@
+VPR FPGA Placement and Routing.
+Version: 9.0.0-dev+unkown
+Revision: unkown
+Compiled: 2026-12-08T09:42:36
+Compiler: GNU 11.4.0 on Linux-5.15.0-119-generic x86_64
+Build Info: Release VTR_ASSERT_LEVEL=2
+
+University of Toronto
+verilogtorouting.org
+vtr-users@googlegroups.com
+This is free open source code under MIT license.
+
+
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+3.10.12 (main, Jul 15 2026, 23:40:17) [GCC 11.4.0] 1.9.dev26
+Architecture:                         x86_64
+CPU(s):                               128
+Model name:                           INTEL(R) XEON(R) GOLD 6530
+NUMA node0 CPU(s):                    0-31,64-95
+NUMA node1 CPU(s):                    32-63,96-127
