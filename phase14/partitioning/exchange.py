@@ -88,7 +88,7 @@ def assignment(c,s,g,method,budget):
         return dict(C=sum(cut(k,v) for k,v in enumerate(counts)),T=sum(w for (u,v),w in connections.items() if z[u]!=z[v]),**dict(zip('AFM',map(sum,zip(*pvals)))))
     seed_detail={}
     multi=method.startswith('ml-')
-    objective=method[3:] if multi else method
+    objective=method[3:] if multi else method.removeprefix('iso-')
     if multi:
         from coarsen import initialize
         def score_seed():
@@ -106,7 +106,8 @@ def assignment(c,s,g,method,budget):
             changed=0
             for cls in classes:
                 for u in cls:
-                    opts=[v for v in cls if z[v]!=z[u]];rng.shuffle(opts);winner=None;best=(0,)*len(key)
+                    opts=[v for v in cls if z[v]!=z[u] and (not method.startswith('iso-') or len(atoms[v])==len(atoms[u]))]
+                    rng.shuffle(opts);winner=None;best=(0,)*len(key)
                     for v in opts[:budget]:
                         trials+=1;diff=Counter();step=1-2*z[u]
                         for k in inc[u]:diff[k]+=step

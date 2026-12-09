@@ -23,6 +23,10 @@ def main():
         (OUT/'results'/(name+'.md')).write_text(table(head,rows))
     write('policy-summary',['Policy','All /22','Holdout /10','Reference + assignment + VPR, s¹','CPD, ns²','Wirelength²','RSS, MiB¹'],[[m,total(rs),total(rs[-10:]),quart(r.get('pipeline_s',r.get('wall')) for r in rs),q(rs,'cpd'),q(rs,'wl'),quart(r['rss']/1024 for r in rs if 'rss'in r)] for m,rs in panels.items()])
     write('by-design',['Design','Cohort',*arms],[[c,'holdout' if c in HOLD else 'dev' if c in DEV else 'historical',*[total(rs[2*i:2*i+2]) for rs in panels.values()]] for i,c in enumerate(cs)])
+    iso={m:panel(n10,'iso-'+m+'-24',cs) for m in ('comm','owner','tc','combined')}
+    for j in range(len(cs)*2):
+        assert len({tuple(rs[j].get('reference_atom_load',[])) for rs in iso.values()})==1
+    write('atom-balance',['Matched-LUT policy','All /22','Holdout /10','Predicted cut nets','Predicted owner excess'],[[m,total(rs),total(rs[-10:]),quart(r['proxy']['C'] for r in rs if 'proxy'in r),quart(r['proxy']['A'] for r in rs if 'proxy'in r)] for m,rs in iso.items()])
     columns=['graph','arm','c','seed','pack','place','route','reason','cpd','wl','vertical_transitions','remote_clb_outputs','wire_remote','clbs0','clbs1','atoms0','atoms1','pads0','pads1','partition_s','wall','pipeline_s','rss','candidate_exchanges','accepted_exchanges']
     with (OUT/'results/design-seed.csv').open('w') as f:
         w=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore');w.writeheader();w.writerows(data)

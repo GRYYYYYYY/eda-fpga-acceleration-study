@@ -1,0 +1,12 @@
+circuit,cohort,blif_functions,inputs,outputs,maximum_net_fanout,reference_clbs,median_luts_per_clb,maximum_luts_per_clb
+C499,new development,64,41,32,20,6,11.0,11
+alu2,new development,142,10,6,66,12,13.0,15
+C6288,historical,541,32,32,47,41,13,19
+apex4,historical,970,9,19,491,88,11.0,14
+misex3,historical,1158,14,14,359,100,12.0,15
+C3540,historical,336,50,22,133,31,11,13
+C5315,new holdout,423,178,123,47,34,11.5,15
+C7552,new holdout,560,207,107,273,40,12.0,18
+i10,new holdout,740,257,224,97,62,12.0,17
+ex5p,new holdout,740,8,63,380,68,11.0,14
+spla,new holdout,3005,16,46,1045,,,

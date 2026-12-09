@@ -33,7 +33,9 @@ def main():
     verified=json.loads((OUT/'proofs/native.json').read_bytes());out=[];panel={}
     for p in sorted((OUT/'results/native').glob('*/*.json')):
         d=p.parent;r=json.loads(p.read_bytes())
-        if p.name=='upstream.json':out.append(r);continue
+        if p.name=='upstream.json':
+            ref=json.loads((folder(r['c'],r['seed'],'frac-sparse','reference')/'receipt.json').read_bytes())
+            r.update(reference_s=ref['wall'],pipeline_s=ref['wall'],rss=ref['rss']);out.append(r);continue
         if p.name!='receipt.json':continue
         c,s,g,a=(r[k] for k in ('c','seed','graph','arm'))
         item={k:r[k] for k in ('c','seed','graph','arm','exit','pack','place','route','wall','rss','cpd','wl')}
@@ -45,7 +47,7 @@ def main():
             if meta.exists():
                 part=json.loads(meta.read_bytes());item.update(proxy=part['after'],candidate_exchanges=part['candidates'],accepted_exchanges=len(part['moves']),partition_s=part['seconds'],reference_atom_load=part['atom_load'])
                 ref=json.loads((folder(c,s,'n8-sparse' if g.startswith('n8') else 'frac-sparse','reference')/'receipt.json').read_bytes())
-                item['pipeline_s']=r['wall']+part['seconds']+ref['wall']
+                item['reference_s']=ref['wall'];item['pipeline_s']=r['wall']+part['seconds']+ref['wall']
         if r['place'] and a!='reference':
             item.update(physical_metrics(d,r))
         if r['route']:
