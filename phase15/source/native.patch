@@ -1,0 +1,208 @@
+--- phase14/cluster_legalizer.cpp
++++ phase15/cluster_legalizer.cpp
+@@ -38,6 +38,7 @@
+ #include "vtr_vector.h"
+ #include "vtr_vector_map.h"
+ #include "hook.hpp"
++#include "reuse.hpp"
+ 
+ /**
+  * @brief Counts the total number of logic models that the architecture can
+@@ -1481,11 +1482,11 @@
+         int stride=std::max(1,std::stoi(p12::env("P12_PANEL_STRIDE","1")));
+         if(m.serial%stride==0){
+             m.trace.flush();
+-            for(auto policy:{"permute","forward","bounded-forward","exact-forward","hybrid-forward"}){
++            for(auto policy:{"permute","full","selective","reuse","hybrid"}){
+                 pid_t pid=fork();
+                 if(!pid){
+-                    m.policy=policy;setenv("P12_POLICY",policy,1);m.trace.close();
+-                    m.trace.open("panel-"+m.policy+".tsv",std::ios::app);
++                    m.policy=std::string(policy)=="permute"?"permute":"forward";setenv("P12_POLICY",m.policy.c_str(),1);setenv("P15_METHOD",policy,1);m.trace.close();
++                    m.trace.open("panel-"+std::string(policy)+".tsv",std::ios::app);
+                     try_pack_molecule(molecule,cluster,cluster_id,limit);
+                     m.trace.flush();_exit(0);
+                 }
+@@ -1497,11 +1498,14 @@
+     }
+     p12::native_route=p12::native_commit=p12::native_rollback=0;
+     auto start=p12::Clock::now();
++    p15::profile={};
+     p12::Observation obs(cluster,molecule);
+     obs.filters(m);
+     auto result=e_block_pack_status::BLK_FAILED_FEASIBLE;
++    auto native_start=p15::Clock::now();
+     if(obs.reason) record_molecule_failure(molecule,cluster.pb);
+     else result=try_pack_molecule_inner(molecule,cluster,cluster_id,limit);
++    p15::profile.inner=p15::ns(native_start);
+     bool accepted=result==e_block_pack_status::BLK_PASSED;
+     obs.tentative=p12::sites(obs.ids);
+     bool act=(m.direct || p14::fabric()==8) && accepted && obs.supported && obs.domain &&
+@@ -1511,6 +1515,11 @@
+         obs.jobs[j].site=p12::code(g_vpr_ctx.atom().lookup.atom_pb(obs.ids[j])->pb_graph_node);
+         VTR_ASSERT(obs.jobs[j].site>=0);
+         mismatch |= obs.jobs[j].remote && obs.jobs[j].site/3>=(p14::fabric()==8?4:6);
++    }
++    if(mismatch && p14::forwarding()){
++        bool ok=p15::repair(cluster.router_data,log_verbosity_);
++        if(ok){obs.repair=p15::profile.scope==1?"reuse":"selective";mismatch=false;}
++        else if(p15::method()=="selective"){obs.repair="defer";mismatch=false;}
+     }
+     if(mismatch){
+         auto t=p12::Clock::now();
+@@ -1564,7 +1573,9 @@
+         if(found){
+             // Stage a completely new native PB/router/placement object. The incumbent
+             // remains allocated until the shadow passes native detailed local routing.
++            auto alloc=p15::Clock::now();
+             p14::ModeCheckpoint modes(cluster.router_data);
++            p15::profile.check+=p15::ns(alloc);alloc=p15::Clock::now();
+             bool audit_state=p12::env("P14_AUDIT")=="1";
+             auto checkpoint=audit_state?p14::incumbent_state(cluster.router_data):std::string{};
+             LegalizationCluster scratch{};
+@@ -1581,7 +1592,10 @@
+                 old.push_back(lookup.atom_pb(a));lookup.set_atom_pb(a,nullptr);
+                 atom_cluster_[a]=LegalizationClusterId::INVALID();
+             }
+-            bool ok=true;
++            p15::profile.allocation=p15::ns(alloc);
++            const std::string fault=p15::env("P15_FAULT");
++            bool ok=fault!="permutation";
++            if(!fault.empty())++p15::profile.faults;
+             t=p12::Clock::now();
+             p12::shadow=true;
+             for(size_t j=0;ok && j<target.size();++j){
+@@ -1589,6 +1603,7 @@
+                 ok=try_pack_molecule_inner(cluster.molecules[j],scratch,cluster_id,limit)==e_block_pack_status::BLK_PASSED;
+             }
+             p12::shadow=false;p12::forced=-1;
++            if(fault=="assignment" || fault=="interrupt")ok=false;
+             if(ok){
+                 t_mode_selection_status status;
+                 do{
+@@ -1596,11 +1611,15 @@
+                     ok=try_intra_lb_route(scratch.router_data,log_verbosity_,&status);
+                 }while(status.is_mode_issue());
+             }
+-            obs.route=p12::ns(t);
++            obs.route=p12::ns(t);p15::profile.full=obs.route;
++            if(fault=="shared_mode")cluster.pb->pb_graph_node->illegal_modes.push_back(-7);
++            if(fault=="reservation")scratch.pb->pb_stats->lookahead_output_pins_used.clear();
++            if(fault=="atom_map")lookup.set_atom_pb(obs.ids.front(),nullptr);
++            if(!fault.empty())ok=false;
+             // Deterministic fault injection exercises rollback after a legal trial.
+             if(p12::env("P12_ROLLBACK_TEST")=="1") ok=false;
+             t=p12::Clock::now();
+-            modes.restore();
++            modes.restore();p15::profile.restore+=p15::ns(t);
+             if(ok){
+                 VTR_ASSERT(scratch.molecules==cluster.molecules);
+                 for(size_t j=0;j<target.size();++j){
+@@ -1624,12 +1643,18 @@
+                 for(size_t j=0;j<obs.ids.size();++j){
+                     lookup.set_atom_pb(obs.ids[j],old[j]);atom_cluster_[obs.ids[j]]=cluster_id;
+                 }
++                if(fault=="rollback"){
++                    lookup.set_atom_pb(obs.ids[0],nullptr);
++                    VTR_ASSERT(p12::sites(obs.ids)!=obs.tentative);
++                    lookup.set_atom_pb(obs.ids[0],old[0]);
++                }
+                 VTR_ASSERT(p12::sites(obs.ids)==obs.tentative);
+                 if(audit_state) VTR_ASSERT(checkpoint==p14::incumbent_state(cluster.router_data));
+                 obs.repair="rollback";obs.rollback=p12::ns(t);
+             } else obs.commit=p12::ns(t);
+         }
+     }
++    if(p15::env("P15_PANEL").empty())p15::publish(m.serial+1);
+     auto final=p12::sites(obs.ids);
+     m.trace<<++m.serial<<'\t'<<size_t(cluster_id)<<'\t'<<obs.before<<'\t'<<obs.proposed<<'\t'<<obs.domain<<'\t'<<obs.far<<'\t'
+            <<obs.reason<<'\t'<<(accepted?"accept":"reject")<<'\t'<<obs.tentative<<'\t'<<final<<'\t'<<obs.nodes<<'\t'
+--- phase14/cluster_router.cpp
++++ phase15/cluster_router.cpp
+@@ -28,7 +28,7 @@
+ 
+ #include "physical_types.h"
+ #include "globals.h"
+-#include "access.hpp"
++#include "reuse.hpp"
+ #include "atom_netlist.h"
+ #include "vpr_utils.h"
+ #include "pack_types.h"
+@@ -432,6 +432,13 @@
+ 
+     std::unordered_map<const t_pb_graph_node*, const t_mode*> mode_map;
+ 
++    if(p15::donor && !mode_status->expand_all_modes){
++        auto keep=p15::survivors(router_data,p15::donor);
++        for(size_t i=0;i<keep.size();++i)if(keep[i]){
++            lb_nets[i].rt_tree=new t_lb_trace(*keep[i]);
++            commit_remove_rt(lb_nets[i].rt_tree,router_data,RT_COMMIT,&mode_map,mode_status);
++        }
++    }
+     /*	Iteratively remove congestion until a successful route is found.
+      * Cap the total number of iterations tried so that if a solution does not exist, then the router won't run indefinitely */
+     router_data->pres_con_fac = router_data->params.pres_fac;
+--- phase14/net_cost_handler.cpp
++++ phase15/net_cost_handler.cpp
+@@ -1,3 +1,4 @@
++#include <fstream>
+ /**
+  * @file net_cost_handler.cpp
+  * @brief This file contains the implementation of functions used to update placement cost when a new move is proposed/committed.
+@@ -926,6 +927,12 @@
+ 
+     /* Check if I can update the bounding box incrementally. */
+ 
++    // The full per-layer model projects the driver onto every layer.
++    if (is_output_pin && !std::getenv("P15_ORIGINAL_BB")) {
++        get_layer_bb_from_scratch_(net_id, bb_edge_new, bb_coord_new, bb_pin_sink_count_new);
++        bb_update_status_[net_id] = NetUpdateState::GOT_FROM_SCRATCH;
++        return;
++    }
+     update_bb_pin_sink_count(pin_old_loc,
+                              pin_new_loc,
+                              curr_layer_pin_sink_count,
+@@ -1620,6 +1627,43 @@
+ 
+     /* Now update the bounding box costs (since the net bounding     *
+      * boxes are up-to-date). The cost is only updated once per net. */
++// Instrument every affected proposal before the placer decides to commit or reject.
++if (std::getenv("P15_BB_AUDIT")) {
++    static unsigned long seq=0;
++    static std::ofstream audit("bbox.tsv");
++    ++seq;
++    for (ClusterNetId id : ts_nets_to_update_) {
++        const double increment=get_net_bb_cost_functor_(id);
++        auto counts=ts_layer_sink_pin_count_[size_t(id)];
++        std::vector<int> old_counts;
++        for(int z=0;z<g_vpr_ctx.device().grid.get_num_layers();++z)old_counts.push_back(counts[z]);
++        t_bb cube;
++        std::vector<t_2D_bb> layers;
++        if(cube_bb_)cube=ts_bb_coord_new_[id];else layers=layer_ts_bb_coord_new_[id];
++        get_non_updatable_bb_functor_(id);
++        const double full=get_net_bb_cost_functor_(id);
++        audit.precision(17);
++        audit<<seq<<'\t'<<size_t(id)<<'\t'<<cube_bb_<<'\t'<<increment<<'\t'<<full;
++        if(std::abs(full-increment)>1e-10){
++            audit<<"\tmoves";
++            for(const auto& b:blocks_affected.moved_blocks)
++                audit<<' '<<size_t(b.block_num)<<':'<<b.old_loc.x<<','<<b.old_loc.y<<','<<b.old_loc.layer<<'>'<<b.new_loc.x<<','<<b.new_loc.y<<','<<b.new_loc.layer;
++            audit<<"\tpins";
++            for(auto pin:clb_nlist.net_pins(id)){
++                auto loc=placer_state_.blk_loc_registry().get_coordinate_of_pin(pin);
++                audit<<' '<<size_t(clb_nlist.pin_block(pin))<<':'<<loc.x<<','<<loc.y<<','<<loc.layer_num;
++            }
++            if(!cube_bb_)for(size_t z=0;z<layers.size();++z){
++                auto prev=placer_state_.move().layer_bb_coords[id][z],a=layers[z],b=layer_ts_bb_coord_new_[id][z];
++                audit<<"\tz"<<z<<' '<<prev.xmin<<','<<prev.xmax<<','<<prev.ymin<<','<<prev.ymax<<" -> "<<a.xmin<<','<<a.xmax<<','<<a.ymin<<','<<a.ymax<<" vs "<<b.xmin<<','<<b.xmax<<','<<b.ymin<<','<<b.ymax;
++            }
++        }
++        audit<<'\n';
++        if(cube_bb_)ts_bb_coord_new_[id]=cube;else layer_ts_bb_coord_new_[id]=layers;
++        for(size_t z=0;z<old_counts.size();++z)counts[z]=old_counts[z];
++    }
++}
++
+     set_bb_delta_cost_(bb_delta_c);
+ }
+ 
