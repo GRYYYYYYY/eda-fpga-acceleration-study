@@ -1,0 +1,11 @@
+{
+  "replayed_rows": 929,
+  "matched_files": [
+    "results/atom-balance.md",
+    "results/by-design.md",
+    "results/cohort.csv",
+    "results/n8.md",
+    "results/pareto.json"
+  ],
+  "matched_cold_contracts": 80
+}

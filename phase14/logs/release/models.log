@@ -1,0 +1,4 @@
+frac-sparse 6 False
+n8-sparse 4 False
+n8-remote 4 True
+n8-full 8 False
