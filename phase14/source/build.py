@@ -14,7 +14,7 @@ def main(out):
     s=edit(s,'if(type=="ble5")', '''if(p14::fabric()==8 && (type=="lut5" || type=="lut6")) lane=type=="lut6"?2:p->placement_index;
         if(p14::fabric()==8 && type=="ble6" && lane>=0) return 3*p->placement_index+lane;
         if(type=="ble5")''')
-    hook.write_text(s)
+    hook.write_text(s.replace('m.policy!="panel"','m.policy!="panel" && m.policy!="panel14"'))
     tr=inc/'transaction.inc';s=tr.read_text()
     s=edit(s,'if(m.policy=="panel"){','if(m.policy=="panel" || m.policy=="panel14"){')
     s=edit(s,'for(auto policy:{"scalar","owner","permute","bounded","hybrid"}){','for(auto policy:{"permute","forward","bounded-forward","exact-forward","hybrid-forward"}){')

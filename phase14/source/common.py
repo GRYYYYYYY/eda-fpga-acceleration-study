@@ -8,7 +8,7 @@ OUT=Path(os.environ.get('P14_OUT',P)).resolve()
 BUILD=Path(os.environ.get('P14_BUILD','/tmp/phase9-native-vpr.WG8xVScv'))
 CACHE=Path(os.environ.get('P14_RR','/tmp/p13-native-rr'))
 PATCH=Path(os.environ.get('P14_PERM','/tmp/p12-vpr-final/vpr'))
-FORWARD=Path(os.environ.get('P14_FORWARD','/tmp/p14-build/vpr'))
+FORWARD=Path(os.environ.get('P14_FORWARD','/tmp/p14-verified/vpr'))
 sys.path.insert(0,str(ROOT/'phase13/source'))
 import driver
 from driver import read,dump,sha,physical,positions,read_blif

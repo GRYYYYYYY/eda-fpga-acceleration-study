@@ -6,7 +6,7 @@ def trial(job):
         con=OUT/'partitioning/assignments'/f'{c}-{s}-{g}-margin-{json.loads((OUT/"experiments/selected.json").read_bytes())["margin"]}.xml'
     else:con=ROOT/'phase12/experiments'/f'{c}-{s}.xml'
     if m=='panel14':extras['P12_PANEL_STRIDE']='23'
-    if m=='fault':extras['P12_ROLLBACK_TEST']='1'
+    if m=='fault':extras.update(P12_ROLLBACK_TEST='1',P14_AUDIT='1')
     policy='hybrid-forward' if m=='fault' else m
     return run(c,s,g,'online-'+m,con,policy,env=extras)['route']
 if __name__=='__main__':

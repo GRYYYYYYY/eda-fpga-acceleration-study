@@ -74,7 +74,7 @@
          } else {
              VTR_LOGV(log_verbosity_ > 3, "\t\tPASSED pack molecule\n");
          }
-@@ -1460,7 +1473,166 @@
+@@ -1460,7 +1473,171 @@
      reset_tried_but_unused_cluster_placements(cluster.placement_stats);
  
      return block_pack_status;
@@ -170,6 +170,9 @@
 +        if(found){
 +            // Stage a completely new native PB/router/placement object. The incumbent
 +            // remains allocated until the shadow passes native detailed local routing.
++            p14::ModeCheckpoint modes(cluster.router_data);
++            bool audit_state=p12::env("P14_AUDIT")=="1";
++            auto checkpoint=audit_state?p14::incumbent_state(cluster.router_data):std::string{};
 +            LegalizationCluster scratch{};
 +            scratch.type=cluster.type;scratch.noc_grp_id=NocGroupId::INVALID();
 +            scratch.pb=new t_pb;
@@ -203,6 +206,7 @@
 +            // Deterministic fault injection exercises rollback after a legal trial.
 +            if(p12::env("P12_ROLLBACK_TEST")=="1") ok=false;
 +            t=p12::Clock::now();
++            modes.restore();
 +            if(ok){
 +                VTR_ASSERT(scratch.molecules==cluster.molecules);
 +                for(size_t j=0;j<target.size();++j){
@@ -227,6 +231,7 @@
 +                    lookup.set_atom_pb(obs.ids[j],old[j]);atom_cluster_[obs.ids[j]]=cluster_id;
 +                }
 +                VTR_ASSERT(p12::sites(obs.ids)==obs.tentative);
++                if(audit_state) VTR_ASSERT(checkpoint==p14::incumbent_state(cluster.router_data));
 +                obs.repair="rollback";obs.rollback=p12::ns(t);
 +            } else obs.commit=p12::ns(t);
 +        }
