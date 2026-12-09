@@ -78,9 +78,22 @@ def assignment(c,s,g,method,budget):
     def metrics():
         pvals=[pressure(u,m) for u,m in enumerate(masks)]
         return dict(C=sum(cut(k,v) for k,v in enumerate(counts)),T=sum(w for (u,v),w in connections.items() if z[u]!=z[v]),**dict(zip('AFM',map(sum,zip(*pvals)))))
+    seed_detail={}
+    multi=method.startswith('ml-')
+    objective=method[3:] if multi else method
+    if multi:
+        from coarsen import initialize
+        def score_seed():
+            counts[:]=[sum(z[v] for v in vs) for _,vs in edges];masks[:]=[0]*len(names)
+            for k,(u,_) in enumerate(edges):
+                if cut(k,counts[k]):masks[u]|=bits[k]
+            values=metrics()
+            return tuple(values[k] for k in KEYS[objective])
+        seed_detail=initialize(classes,edges,connections,z,score_seed)
+        score_seed()
     before=metrics();moves=[];trials=0
     if method!='balanced':
-        key=KEYS[method]
+        key=KEYS[objective]
         for sweep in range(4):
             changed=0
             for cls in classes:
@@ -116,5 +129,5 @@ def assignment(c,s,g,method,budget):
                 for a in groups[n]:ET.SubElement(b,'add_atom',name_pattern=a)
         ET.SubElement(b,'add_region',x_low='0',x_high='11',y_low='0',y_high='11',layer_low=str(layer),layer_high=str(layer))
     p.parent.mkdir(exist_ok=True,parents=True);p.write_bytes(ET.tostring(rows))
-    dump(p.with_suffix('.json'),dict(before=before,after=final,groups=groups,layers=dict(zip(names,z)),atom_load=[sum(len(groups[n]) for n in ws if z[idx[n]]==layer) for layer in (0,1)],paths=len(timing_paths),critical_pairs=len(connections),candidates=trials,moves=moves,seconds=time.perf_counter()-start))
+    dump(p.with_suffix('.json'),dict(seed_detail=seed_detail,before=before,after=final,groups=groups,layers=dict(zip(names,z)),atom_load=[sum(len(groups[n]) for n in ws if z[idx[n]]==layer) for layer in (0,1)],paths=len(timing_paths),critical_pairs=len(connections),candidates=trials,moves=moves,seconds=time.perf_counter()-start))
     return p
