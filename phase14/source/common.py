@@ -29,7 +29,7 @@ def run(c,s,g,a,contract=None,policy='permute',extra=(),env=None,packonly=False,
     with tempfile.TemporaryDirectory() as t:
         wd=Path(t)
         for name,data in (packed or {}).items():(wd/name).write_bytes(data)
-        ctx=dict(os.environ,P12_POLICY=policy,P12_BUDGET='128',P12_ROLLBACK_TEST='0',**(env or {}))
+        ctx=dict(os.environ,P12_POLICY=policy,P12_BUDGET='128',P12_ROLLBACK_TEST='0');ctx.update(env or {})
         start=time.monotonic()
         with (wd/'console.log').open('wb') as log:
             proc=subprocess.Popen(['timeout','120',*args],cwd=wd,env=ctx,stdout=log,stderr=subprocess.STDOUT)

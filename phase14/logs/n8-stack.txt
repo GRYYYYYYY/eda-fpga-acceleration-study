@@ -1,0 +1,10 @@
+vtr::assert::handle_assert(char const*, char const*, unsigned int, char const*, char const*)
+??:?
+NetCostHandler::alloc_and_load_for_fast_vertical_cost_update_()
+??:?
+NetCostHandler::NetCostHandler(t_placer_opts const&, PlacerState&, bool)
+??:?
+Placer::Placer(Netlist<vtr::StrongId<general_blk_id_tag, int, -1>, vtr::StrongId<general_port_id_tag, int, -1>, vtr::StrongId<general_pin_id_tag, int, -1>, vtr::StrongId<general_net_id_tag, int, -1> > const&, t_placer_opts const&, t_analysis_opts const&, t_noc_opts const&, IntraLbPbPinLookup const&, ClusteredPinAtomPinsLookup const&, std::vector<t_direct_inf, std::allocator<t_direct_inf> > const&, std::shared_ptr<PlaceDelayModel>, bool, bool, bool)
+??:?
+try_place(Netlist<vtr::StrongId<general_blk_id_tag, int, -1>, vtr::StrongId<general_port_id_tag, int, -1>, vtr::StrongId<general_pin_id_tag, int, -1>, vtr::StrongId<general_net_id_tag, int, -1> > const&, t_placer_opts const&, t_router_opts const&, t_analysis_opts const&, t_noc_opts const&, t_chan_width_dist, t_det_routing_arch*, std::vector<t_segment_inf, std::allocator<t_segment_inf> >&, std::vector<t_direct_inf, std::allocator<t_direct_inf> > const&, bool)
+??:?

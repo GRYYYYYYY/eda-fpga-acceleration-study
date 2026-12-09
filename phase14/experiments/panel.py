@@ -12,7 +12,7 @@ def work(job):
         # Reference packing failed before any group contract existed.
         dump(folder(c,s,g,a)/'upstream.json',dict(c=c,seed=s,graph=g,arm=a,route=False,reason='reference_packing_failed'))
         return False
-    return run(c,s,g,a,con,policy='remote' if g=='n8-remote' else 'permute')['route']
+    return run(c,s,g,a,con,policy='remote' if g.startswith('n8') else 'permute')['route']
 def batch(jobs):
     with ProcessPoolExecutor(int(os.environ.get('P14_WORKERS',12))) as pool:
         for job,ok in zip(jobs,pool.map(work,jobs)):print(*job,ok,flush=True)

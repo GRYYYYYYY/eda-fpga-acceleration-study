@@ -53,6 +53,11 @@ def assignment(c,s,g,method,budget):
     for (u,v),w in connections.items():adj[u][v]=w;adj[v][u]=w
     graph=json.loads((P/'architectures'/f'{g}.json').read_bytes())
     visible=graph['owners'];alternate=graph['alternative'];pairs=graph['paired_input_union']
+    guarded={}
+    if method=='guard':
+        from guarded import options,unmatched
+        pb=json.loads(read(ROOT/'phase12/architectures/n8-pb.json.gz'))
+        for n,w in ws.items():guarded[idx[n]]=options(pb,w,set(graph['mask']))
     @lru_cache(None)
     def compact(u,mask):
         if not mask:return 0
@@ -69,6 +74,9 @@ def assignment(c,s,g,method,budget):
         # Fixed resident-owner permutations preserve the grouping of all outputs.
         used={site[u][a] for j,a in enumerate(atoms[u]) if m>>j&1}
         disturbance=max(0,len(used)-visible)
+        if guarded:
+            demand=[a for j,a in enumerate(atoms[u]) if m>>j&1]
+            disturbance=unmatched(demand,guarded[u])
         return simple,deficit,disturbance
     counts=[sum(z[v] for v in vs) for _,vs in edges]
     def cut(k,count):return 0<count<len(edges[k][1])
@@ -93,7 +101,7 @@ def assignment(c,s,g,method,budget):
         score_seed()
     before=metrics();moves=[];trials=0
     if method!='balanced':
-        key=KEYS[objective]
+        key='MFTC' if method=='guard' else KEYS[objective]
         for sweep in range(4):
             changed=0
             for cls in classes:
