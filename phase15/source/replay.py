@@ -40,6 +40,7 @@ def generate(d,build,dep):
     batch(panel,lambda:py('fixed','phase15/experiments/fixed.py'),lambda:py('profile-panel','phase15/experiments/extra.py','profile'),
           lambda:py('faults','phase15/experiments/faults.py'),lambda:py('bbox-test','phase15/bbox/test.py',d/'bbox/vpr'))
     supplementary(d,build)
+    py('atomic','phase15/proofs/atomic.py',d/'parent',d/'audit',d/'atomic-bin',out/'proofs/atomic')
     py('bbox-check','phase15/bbox/check.py')
     py('independent','phase15/source/validate.py')
     assert not git('status','--porcelain')
@@ -105,6 +106,8 @@ def verify(d):
         assert a.read_bytes()==b.read_bytes(),a;contracts+=1
     for pat in ('partitioning/inputs/*/graph.hgr.part.2','partitioning/inputs/*/projection.json','experiments/tuning.json','proofs/*.json'):
         for a,b in pairs(pat):assert a.read_bytes()==b.read_bytes(),a
+    for name in ('atomic.patch','verified.json'):
+        assert (P/'proofs/atomic'/name).read_bytes()==(out/'proofs/atomic'/name).read_bytes()
     with (d/'analysis-replay.log').open('wb') as f:
         sp.run([sys.executable,'-B',P/'source/report.py'],env=dict(os.environ,P15_OUT=str(out),P15_RR=str(d/'rr')),cwd=ROOT,stdout=f,stderr=sp.STDOUT,check=True)
     import csv
@@ -120,7 +123,7 @@ def verify(d):
         expected=json.loads((P/'results/rr-validation.json').read_bytes())
         actual=json.loads(sp.check_output([sys.executable,'-B',P/'proofs/device.py']))
         assert expected==actual
-    result=dict(report_rows=len(gold),checkout=git('rev-parse','HEAD'),generation=data['source'],counterfactual=panels,timeout_streams=truncated,runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
+    result=dict(supplemental_atomic_runs=2,report_rows=len(gold),checkout=git('rev-parse','HEAD'),generation=data['source'],counterfactual=panels,timeout_streams=truncated,runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
     (d/'verified.json').write_text(json.dumps(result,indent=2)+'\n');print(result)
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['generate','supplement','verify']);parser.add_argument('output',type=Path);parser.add_argument('--build',type=Path,default='/tmp/phase9-native-vpr.WG8xVScv');parser.add_argument('--dependencies',type=Path)

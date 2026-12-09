@@ -1,0 +1,57 @@
+--- audit/cluster_legalizer.cpp
++++ atomic/cluster_legalizer.cpp
+@@ -1608,17 +1608,22 @@
+             p12::shadow=false;p12::forced=-1;
+             if(fault=="assignment" || fault=="interrupt")ok=false;
+             if(ok){
++                if(fault=="no_path")setenv("P15_DENY_OPINS","1",1);
+                 t_mode_selection_status status;
+                 do{
+                     reset_intra_lb_route(scratch.router_data);
+                     ok=try_intra_lb_route(scratch.router_data,log_verbosity_,&status);
+                 }while(status.is_mode_issue());
+             }
++            if(fault=="no_path" && getenv("P15_DENY_OPINS")){
++                unsetenv("P15_DENY_OPINS");if(ok)std::abort();
++                static std::ofstream events("no_path.tsv");events<<m.serial+1<<std::endl;
++            }
+             obs.route=p12::ns(t);p15::profile.full=obs.route;
+             if(fault=="shared_mode")cluster.pb->pb_graph_node->illegal_modes.push_back(-7);
+             if(fault=="reservation")scratch.pb->pb_stats->lookahead_output_pins_used.clear();
+             if(fault=="atom_map")lookup.set_atom_pb(obs.ids.front(),nullptr);
+-            if(!fault.empty())ok=false;
++            if(!fault.empty() && fault!="no_path" && fault!="swapped")ok=false;
+             // Deterministic fault injection exercises rollback after a legal trial.
+             if(p12::env("P12_ROLLBACK_TEST")=="1") ok=false;
+             t=p12::Clock::now();
+@@ -1639,6 +1644,17 @@
+                 std::swap(cluster.pb->pb_stats,scratch.pb->pb_stats);
+                 std::swap(cluster.pb->name,scratch.pb->name);
+                 std::swap(cluster,scratch);
++                if(fault=="swapped"){
++                    static std::ofstream events("swapped.tsv");events<<m.serial+1<<std::endl;
++                    std::swap(cluster,scratch);
++                    std::swap(cluster.pb->name,scratch.pb->name);
++                    std::swap(cluster.pb->pb_stats,scratch.pb->pb_stats);
++                    std::swap(a->lookahead_output_pins_used,b->lookahead_output_pins_used);
++                    std::swap(a->lookahead_input_pins_used,b->lookahead_input_pins_used);
++                    std::swap(a->output_pins_used,b->output_pins_used);
++                    std::swap(a->input_pins_used,b->input_pins_used);
++                    ok=false;
++                }
+             }
+             free_pb(scratch.pb);delete scratch.pb;
+             free_router_data(scratch.router_data);free_cluster_placement_stats(scratch.placement_stats);
+--- audit/cluster_router.cpp
++++ atomic/cluster_router.cpp
+@@ -385,7 +385,9 @@
+                  */
+                 router_data->explored_node_tb[exp_inode].explored_id = router_data->explore_id_index;
+                 router_data->explored_node_tb[exp_inode].prev_index = exp_node->prev_index;
+-                if (exp_inode != lb_net->terminals[itarget] && !(remote && p14::blocked(router_data,exp_inode))) {
++                auto* trial_pin=(*router_data->lb_type_graph)[exp_inode].pb_graph_pin;
++                bool denied=remote && trial_pin && trial_pin->parent_node->is_root() && trial_pin->port->type==OUT_PORT && getenv("P15_DENY_OPINS");
++                if (exp_inode != lb_net->terminals[itarget] && !denied && !(remote && p14::blocked(router_data,exp_inode))) {
+                     if (!try_other_modes) {
+                         expand_node(router_data, *exp_node, pq, lb_net->terminals.size() - 1);
+                     } else {
