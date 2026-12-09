@@ -5,7 +5,7 @@ import csv,statistics
 def main():
     path=OUT/'results/cohort.csv'
     with path.open('w') as dst:
-        wr=csv.writer(dst);wr.writerow(['circuit','cohort','blif_functions','inputs','outputs','maximum_net_fanout','reference_clbs','median_luts_per_clb','maximum_luts_per_clb'])
+        wr=csv.writer(dst,lineterminator='\n');wr.writerow(['circuit','cohort','blif_functions','inputs','outputs','maximum_net_fanout','reference_clbs','median_luts_per_clb','maximum_luts_per_clb'])
         for c in DEV+HIST+HOLD:
             lut,ff,uses=read_blif(bench(c));assert not ff
             raw=bench(c).read_text().replace('\\\n',' ')

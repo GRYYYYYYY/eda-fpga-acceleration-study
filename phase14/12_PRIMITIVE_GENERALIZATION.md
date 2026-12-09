@@ -1,0 +1,5 @@
+# Primitive and fabric boundary
+
+The qualified forwarding path starts at a `.names` producer and can spend a vacant LUT as a combinational wire. Both N10 and N8 use this primitive, with different feedback and output topology. The checked workloads contain neither sequential state nor DSP or RAM primitives. The N8 remote-sink configuration changes the inter-die crossing mechanism on the same local fabric. A third independently specified Phase 14 PB topology has no primary comparison here.
+
+A registered output would require preserving clock domain, initialization, reset, enable, data and the chosen registered output lane. A DSP or BRAM requires port-specific endpoint semantics, legal modes and location classes. The existing combinational witness checker explicitly tests its input domain. This phase therefore limits the algorithmic evidence to the two tested combinational local fabrics. The prior registered fixture supports its specific configuration only. [Qualified independent checks](source/join.py) · [Earlier registered fixture](../phase12/12_HARD_BLOCK_GENERALIZATION.md)

@@ -1,0 +1,5 @@
+# Technology cost boundary
+
+Within a matched partition comparison every physical RR edge, programmable switch, layer, channel width, XML timing parameter and capacity is identical. The observed differences are compiler outcomes on a fixed architecture. The N8 remote-IPIN control adds channel-to-IPIN connectivity. It does not qualify as an equal-cost hardware comparison.
+
+Published circuit modeling provides a possible calibration methodology covering active-die and interposer processes, die-crossing technologies, interposer wire length, and fan-in/fan-out effects. Transferring such estimates to these two frozen XMLs requires mapping each touched driver, mux fanin, buffer, wire length and vertical link onto a specified process and floorplan. This repository has no extracted RC, calibrated pin load, placed mux layouts or activity factors for those structures. A VPR timing model supplies a compilation delay assumption; deriving silicon area and dynamic power requires additional physical evidence. Technology DSE is deferred. [Poolad et al.](https://arxiv.org/abs/2606.06421) · [Earlier ownership comparison](../phase11/12_VERTICAL_PIN_ARCHITECTURE_DSE.md)

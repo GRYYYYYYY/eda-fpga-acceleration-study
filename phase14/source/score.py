@@ -29,7 +29,7 @@ def main():
     write('atom-balance',['Matched-LUT policy','All /22','Holdout /10','Predicted cut nets','Predicted owner excess'],[[m,total(rs),total(rs[-10:]),quart(r['proxy']['C'] for r in rs if 'proxy'in r),quart(r['proxy']['A'] for r in rs if 'proxy'in r)] for m,rs in iso.items()])
     columns=['graph','arm','c','seed','pack','place','route','reason','cpd','wl','vertical_transitions','remote_clb_outputs','wire_remote','clbs0','clbs1','atoms0','atoms1','pads0','pads1','partition_s','wall','pipeline_s','rss','candidate_exchanges','accepted_exchanges']
     with (OUT/'results/design-seed.csv').open('w') as f:
-        w=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore');w.writeheader();w.writerows(data)
+        w=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore',lineterminator='\n');w.writeheader();w.writerows(data)
     paired=[]
     for a,b in [('owner','comm'),('combined','tc'),('ml-combined','ml-tc'),('margin','tc'),('forward','tc'),('ml-combined + native forwarding','ml-tc + native forwarding'),('margin + native forwarding','tc + native forwarding')]:
         x=panels[a];y=panels[b];joint=[(u,v) for u,v in zip(x,y) if u['route'] and v['route']]

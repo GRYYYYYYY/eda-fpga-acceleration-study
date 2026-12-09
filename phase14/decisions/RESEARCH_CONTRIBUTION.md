@@ -1,0 +1,5 @@
+# Research contribution
+
+The phase isolates a compiler interaction. During die assignment two equivalent-size groups may impose different physical output obligations. An owner-aware partition helps a packer that can permute FLEs, even at identical inherited LUT loads. Giving both methods a native legal forwarding path changes the limiting step. A timing-driven partition then attains the same completion count as a partition explicitly penalizing local pressure.
+
+The implementation routes guaranteed remote signals through physically valid root pins of a qualified direct-source fabric, while preserving native PB mode selection, LUT truth tables and transactional rollback. Native post-fixup PB and RR witnesses establish a mechanism in addition to completion counts. On receiver-capable N8 the source-only bound must be disabled. These qualify the algorithm more precisely than a weighted partition cost alone. [Implementation](../07_NATIVE_PACKER_INTEGRATION.md) · [Matched physical intervention](../08_ONLINE_PACKING_RESULTS.md) · [Atom-balance control](../results/atom-balance.md)

@@ -1,0 +1,5 @@
+# Paper readiness
+
+A focused FPGA CAD paper can present the physical local-realizability constraint, native online forwarding and the conditional benefit of pressure-aware die contracts. The strongest comparisons are paired full compilations on identical graphs, independently checked wire witnesses and five newly frozen holdouts. The timing-aware multilevel comparator is an internally implemented baseline. Greater external validity would require a faithful port of an external partitioner, more fabrics, larger devices able to fit the largest workloads and heterogeneous timing constraints.
+
+The current evidence favors one packing paper with an assignment ablation. It does not support a separate general partitioning, global allocation or silicon-architecture paper. With forwarding available to both policies, the multilevel completion benefit vanished and paired CPD/WL outcomes included losses. Resource-count equivalence establishes a compiler control, not fabricated area or power. [Closest implementations](../14_RELATED_WORK_AND_NOVELTY.md) · [Recorded tradeoffs](../11_MULTI_OBJECTIVE_RESULTS.md)
