@@ -27,3 +27,4 @@ pdc 7 large reuse True
 pdc 7 large hybrid True
 ex1010 1 large stock False
 pdc 7 large stock False
+pdc 1 large stock False

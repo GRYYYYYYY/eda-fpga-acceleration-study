@@ -1,0 +1,36 @@
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/source/report.py", line 32, in one
+    stream=metrics.stream(proposal);item.update(proposals=stream['n'],accept=stream['accept'],search_nodes=stream['search_nodes'],**stream['ns'])
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase14/source/metrics.py", line 12, in stream
+    return dict(n=len(rows),accept=sum(r['status']=='accept' for r in rows),actions=Counter(r['repair'] for r in rows),search_nodes=sum(int(r['nodes']) for r in rows),fallback=Counter(r['exact'] for r in rows),ns={k:sum(int(r[k]) for r in rows) for k in rows[0] if k.endswith('_ns')} if rows else {})
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase14/source/metrics.py", line 12, in <genexpr>
+    return dict(n=len(rows),accept=sum(r['status']=='accept' for r in rows),actions=Counter(r['repair'] for r in rows),search_nodes=sum(int(r['nodes']) for r in rows),fallback=Counter(r['exact'] for r in rows),ns={k:sum(int(r[k]) for r in rows) for k in rows[0] if k.endswith('_ns')} if rows else {})
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/source/report.py", line 98, in <module>
+    if __name__=='__main__':main()
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/source/report.py", line 51, in main
+    with ProcessPoolExecutor(6) as p:rows=list(p.map(one,paths))
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 575, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'

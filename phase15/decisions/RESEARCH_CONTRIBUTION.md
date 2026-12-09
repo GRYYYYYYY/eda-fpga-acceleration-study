@@ -1,0 +1,7 @@
+# Research contribution
+
+A guaranteed remote sink can require a physical change inside the source cluster even when the logical cluster fits. A VPR packer that can choose legal wire-LUT paths during growth has access to implementations that a site permutation alone can miss. Across Phase 10–15, exact restricted witnesses and cuts explain this physical condition; native pack/place/route experiments and independent PB/RR checks demonstrate its compilation consequence.
+
+Phase 15 tests the intervention on frozen larger natural circuits, on external and internal partition assignments, and with equal downstream packers. Four new held-out circuits at two seeds completed 8/8 on capacity-legalized external contracts with forwarding, versus 0/8 for permutation. The tested reuse algorithms narrow the implementation recommendation: repeatedly rerouting at current sites can cost more than paying for an isolated shadow with a different assignment. A physical tree accepted by the checker and a faster complete compilation are separate findings.
+
+Output-owner pressure remains a conditional complement on direct N10 when packing has limited repair capability. The expanded panel supplies no independent completion gain after enabling forwarding for all fixed assignment methods. The alu2 patch is a separately reproducible placement-correctness contribution. [Decision](PHASE15_FINAL_DECISION.md) · [Independent comparison](../09_INDEPENDENT_PARTITIONER_COMPARISON.md)

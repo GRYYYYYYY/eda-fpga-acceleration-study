@@ -20,7 +20,8 @@ def one(p):
     item.update(metrics.stages(d,r))
     fix=re.findall(r'# Synchronize the packed netlist to routing optimization took ([\d.]+)',txt)
     item['postroute_fixup_s']=float(fix[-1]) if fix else None
-    if r['place']:item.update(metrics.physical_metrics(d,r))
+    item['place']=r['place'] and bool(native.positions(d,c)) and '--place' in r['argv']
+    if item['place']:item.update(metrics.physical_metrics(d,r))
     if r['arm'].startswith('compare-') and r['contract']:
         assignment=Path(r['argv'][r['argv'].index('--read_vpr_constraints')+1]).stem
         a=json.loads((OUT/'partitioning/assignments'/(assignment+'.json')).read_bytes())
@@ -28,12 +29,23 @@ def one(p):
     item['pipeline_s']=r['wall']+item.get('partition_s',0)+item.get('reference_s',0)
     proposal=d/'proposals.tsv.gz'
     if proposal.exists():
-        stream=metrics.stream(proposal);item.update(proposals=stream['n'],accept=stream['accept'],search_nodes=stream['search_nodes'],**stream['ns'])
-        for k,v in stream['actions'].items():item['action_'+k]=v
+        sums=collections.Counter()
+        with gzip.open(proposal,'rt') as f:
+            reader=csv.DictReader(f,delimiter='\t')
+            for row in reader:
+                if None in row.values() or not row['total_ns']:
+                    assert r['exit']!=0;sums['partial_proposal_rows']+=1;continue
+                sums['proposals']+=1;sums['accept']+=row['status']=='accept';sums['search_nodes']+=int(row['nodes'])
+                sums['action_'+row['repair']]+=1
+                for k,v in row.items():
+                    if k.endswith('_ns'):sums[k]+=int(v)
+        item.update(sums)
     tr=d/'transactions.tsv.gz'
     if tr.exists():
         sums=collections.Counter()
         for row in csv.DictReader(gzip.open(tr,'rt'),delimiter='\t'):
+            if None in row.values() or not row['faults']:
+                assert r['exit']!=0;sums['partial_transaction_rows']+=1;continue
             for k,v in row.items():
                 if k not in ('seq','scope'):sums[k]+=int(v)
             if int(row['nets']):sums['scope'+row['scope']]+=1

@@ -73,20 +73,39 @@ def verify(d):
                 if k=='fingerprints.tsv':fingerprints+=1
                 else:physical+=1
         runs+=1
-    for a,b in pairs('results/native/*/proposals.tsv.gz'):
-        with gzip.open(a,'rt') as x,gzip.open(b,'rt') as y:
-            cols=next(x).rstrip().split('\t');assert next(y).rstrip().split('\t')==cols
+    import itertools
+    truncated={};panels=0
+    for pattern,header in [('results/native/*/proposals.tsv.gz',True),('results/native/*/panel-*.tsv.gz',False)]:
+        for a,b in pairs(pattern):
+            status=json.loads((a.parent/'receipt.json').read_bytes())['exit']
+            with gzip.open(a.parent/'proposals.tsv.gz','rt') as base:cols=next(base).rstrip().split('\t')
             ids=[i for i,k in enumerate(cols) if not k.endswith('_ns')]
-            import itertools
-            for u,v in itertools.zip_longest(x,y):
-                assert u and v
-                l=u.split('\t');r=v.split('\t');assert all(l[i]==r[i] for i in ids),(a,l[:4],r[:4])
-                proposals+=1
+            with gzip.open(a,'rt') as x,gzip.open(b,'rt') as y:
+                if header:assert next(x)==next(y)
+                def valid_lines(stream):
+                    for line in stream:
+                        if not line.endswith('\n'):
+                            assert status==124;return
+                        fields=line.rstrip('\n').split('\t');assert len(fields)==len(cols);yield fields
+                extra=[0,0];matched=0
+                for u,v in itertools.zip_longest(valid_lines(x),valid_lines(y)):
+                    if u is None or v is None:
+                        assert status==124
+                        extra[int(u is None)]+=1
+                        continue
+                    assert all(u[i]==v[i] for i in ids),(a,matched)
+                    matched+=1
+                if status==124:
+                    # SIGTERM discards the final buffered text during routing.
+                    # The fully written native packing and placement hashes were checked above.
+                    truncated[a.parent.name]=dict(shared=matched,unpaired_complete_rows=extra)
+                if header:proposals+=matched
+                else:panels+=matched
     for a,b in pairs('partitioning/assignments/*.xml'):
         assert a.read_bytes()==b.read_bytes(),a;contracts+=1
     for pat in ('partitioning/inputs/*/graph.hgr.part.2','partitioning/inputs/*/projection.json','experiments/tuning.json','proofs/*.json'):
         for a,b in pairs(pat):assert a.read_bytes()==b.read_bytes(),a
-    result=dict(checkout=git('rev-parse','HEAD'),generation=data['source'],runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
+    result=dict(checkout=git('rev-parse','HEAD'),generation=data['source'],counterfactual=panels,timeout_streams=truncated,runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
     (d/'verified.json').write_text(json.dumps(result,indent=2)+'\n');print(result)
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['generate','supplement','verify']);parser.add_argument('output',type=Path);parser.add_argument('--build',type=Path,default='/tmp/phase9-native-vpr.WG8xVScv');parser.add_argument('--dependencies',type=Path)
