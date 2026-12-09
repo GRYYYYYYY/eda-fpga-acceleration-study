@@ -1,0 +1,19 @@
+--- phase15/cluster_legalizer.cpp
++++ last/cluster_legalizer.cpp
+@@ -1604,7 +1604,15 @@
+             }
+             p12::shadow=false;p12::forced=-1;
+             if(fault=="assignment" || fault=="interrupt")ok=false;
+-            if(ok){
++            bool complete=false;
++            if(ok && std::getenv("P15_LAST_ROUTE") && cluster_legalization_strategy_==ClusterLegalizationStrategy::FULL
++               && scratch.router_data->saved_lb_nets){
++                auto trees=p15::survivors(scratch.router_data,scratch.router_data->saved_lb_nets);
++                complete=!trees.empty() && trees.size()==scratch.router_data->saved_lb_nets->size()
++                    && std::all_of(trees.begin(),trees.end(),[](const t_lb_trace* root){return root!=nullptr;});
++                if(complete)p15::profile.scope=3;
++            }
++            if(ok && !complete){
+                 t_mode_selection_status status;
+                 do{
+                     reset_intra_lb_route(scratch.router_data);
