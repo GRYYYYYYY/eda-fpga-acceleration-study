@@ -39,3 +39,5 @@ For the independent predecessor replay run `phase14/source/replay.py` at its own
 
 
 Two additional fault-focused native executions are stored separately from the 479-row comparison dataset. Both completed and passed independent PB/RR validation. They force a native local no-path return and rollback after a published cluster swap, bringing the failed-transaction coverage to 276. The replay driver rebuilds and verifies both controls. [Supplemental receipts](proofs/atomic/verified.json)
+
+The clean release verification at `7756f64f` matched all 479 main outcomes, 88 atom contracts, 2,194 physical/catalog/diagnostic digests, 1,589,488 complete proposal records, 1,490 same-parent policy evaluations and 479 derived result rows. Ten primary fingerprint streams and the two additional native mutation controls replayed. For four timed-out instrumented runs, the disk stream ended inside a buffered record. Five complete rows total were present only on one side of these final buffered tails. Published packing/placement hashes and timeout status matched. [Machine-readable replay receipt](logs/release/verified.json) · [Build, execution and verifier logs](logs/release)

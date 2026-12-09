@@ -1,0 +1,1 @@
+{'move': 'moves 22:6,0,0>8,0,0', 'net': 46, 'old': [(3, 10, 0, 10), (4, 7, 0, 10)], 'new': [(3, 10, 0, 10), (4, 8, 0, 10)], 'stale': [(3, 10, 0, 10), (4, 7, 0, 10)], 'full': 0.49267932475680143, 'incremental': 0.48047332466715603, 'original_checks': 7243, 'original_mismatches': 181, 'fixed_checks': 6136, 'fixed_mismatches': 0}

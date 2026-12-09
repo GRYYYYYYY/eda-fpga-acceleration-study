@@ -1,0 +1,5 @@
+phase15/benchmarks/apex1.blif: OK
+phase15/benchmarks/apex3.blif: OK
+phase15/benchmarks/ex1010.blif: OK
+phase15/benchmarks/pdc.blif: OK
+phase15/architectures/n10-648.xml: OK
