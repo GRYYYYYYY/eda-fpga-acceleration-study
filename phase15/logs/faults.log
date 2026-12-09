@@ -1,0 +1,10 @@
+permutation 23 True
+route 23 True
+assignment 23 True
+commit 23 True
+shared_mode 23 True
+rollback 23 True
+atom_map 23 True
+interrupt 23 True
+reservation 23 True
+select_route 23 True

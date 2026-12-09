@@ -1,0 +1,22 @@
+[  6%] Building CXX object CMakeFiles/fpga-part.dir/Coarsener.cpp.o
+[ 13%] Building CXX object CMakeFiles/fpga-part.dir/Evaluator.cpp.o
+[ 26%] Building CXX object CMakeFiles/fpga-part.dir/Hypergraph.cpp.o
+[ 26%] Building CXX object CMakeFiles/fpga-part.dir/ILPRefine.cpp.o
+[ 33%] Building CXX object CMakeFiles/fpga-part.dir/GreedyRefine.cpp.o
+[ 46%] Building CXX object CMakeFiles/fpga-part.dir/KWayPMRefine.cpp.o
+[ 46%] Building CXX object CMakeFiles/fpga-part.dir/Multilevel.cpp.o
+[ 53%] Building CXX object CMakeFiles/fpga-part.dir/KWayFMRefine.cpp.o
+[ 60%] Building CXX object CMakeFiles/fpga-part.dir/Partitioner.cpp.o
+[ 66%] Building CXX object CMakeFiles/fpga-part.dir/PriorityQueue.cpp.o
+[ 73%] Building CXX object CMakeFiles/fpga-part.dir/Refiner.cpp.o
+[ 80%] Building CXX object CMakeFiles/fpga-part.dir/TritonPart.cpp.o
+[ 86%] Building CXX object CMakeFiles/fpga-part.dir/Utilities.cpp.o
+[ 93%] Building CXX object CMakeFiles/fpga-part.dir/main.cpp.o
+/tmp/p15-port/Partitioner.cpp: In member function ‘void par::Partitioner::ILPPart(const HGraphPtr&, par::Matrix<float>&, par::Matrix<float>&, std::vector<int>&) const’:
+/tmp/p15-port/Partitioner.cpp:188:57: error: expected ‘;’ before ‘std’
+  188 |              "Starting Optimal ILP-based Partitioning") std::map<int, int>
+      |                                                         ^~~
+gmake[2]: *** [CMakeFiles/fpga-part.dir/build.make:188: CMakeFiles/fpga-part.dir/Partitioner.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/fpga-part.dir/all] Error 2
+gmake: *** [Makefile:91: all] Error 2

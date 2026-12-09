@@ -1,0 +1,48 @@
+C499 1 frac-sparse owner 12 full True
+C499 1 frac-sparse ml-tc 12 full True
+C499 1 frac-sparse owner 24 full True
+C499 1 frac-sparse ml-tc 24 full True
+PARTITION FAILED ('C499', 1, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '5', 'groups'], 'seconds': 1.7156831733882427, 'exit': 0, 'loads': [[6, 0], [56, 17]], 'valid': False}
+PARTITION FAILED ('C499', 1, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '10', 'groups'], 'seconds': 1.7840538248419762, 'exit': 0, 'loads': [[6, 0], [56, 17]], 'valid': False}
+C499 1 frac-sparse ml-combined 24 full True
+C499 1 frac-sparse ml-combined 12 full True
+PARTITION FAILED ('C499', 7, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '5', 'groups'], 'seconds': 1.482649277895689, 'exit': 0, 'loads': [[6, 0], [60, 13]], 'valid': False}
+PARTITION FAILED ('C499', 7, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '10', 'groups'], 'seconds': 1.5692434720695019, 'exit': 0, 'loads': [[6, 0], [60, 13]], 'valid': False}
+C499 7 frac-sparse ml-tc 24 full True
+C499 7 frac-sparse ml-tc 12 full True
+C499 7 frac-sparse owner 24 full True
+C499 7 frac-sparse owner 12 full True
+C499 7 frac-sparse ml-combined 12 full True
+C499 7 frac-sparse ml-combined 24 full True
+alu2 1 frac-sparse ml-tc 12 full True
+alu2 1 frac-sparse owner 12 full True
+alu2 1 frac-sparse ml-tc 24 full True
+alu2 1 frac-sparse owner 24 full True
+alu2 1 frac-sparse ml-combined 12 full True
+alu2 1 frac-sparse ml-combined 24 full True
+PARTITION FAILED ('alu2', 1, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '5', 'groups'], 'seconds': 4.350270412862301, 'exit': 0, 'loads': [[12, 0], [8, 8]], 'valid': False}
+PARTITION FAILED ('alu2', 1, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '10', 'groups'], 'seconds': 4.163924243301153, 'exit': 0, 'loads': [[12, 0], [8, 8]], 'valid': False}
+alu2 7 frac-sparse ml-tc 24 full True
+alu2 7 frac-sparse ml-tc 12 full True
+alu2 7 frac-sparse owner 24 full True
+alu2 7 frac-sparse owner 12 full True
+alu2 7 frac-sparse ml-combined 24 full True
+alu2 7 frac-sparse ml-combined 12 full True
+PARTITION FAILED ('alu2', 7, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '5', 'groups'], 'seconds': 4.707226891070604, 'exit': 0, 'loads': [[12, 0], [2, 14]], 'valid': False}
+PARTITION FAILED ('alu2', 7, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '10', 'groups'], 'seconds': 4.8240285106003284, 'exit': 0, 'loads': [[12, 0], [2, 14]], 'valid': False}
+C6288 1 frac-sparse ml-tc 12 full True
+C6288 1 frac-sparse ml-tc 24 full True
+C6288 1 frac-sparse owner 12 full True
+C6288 1 frac-sparse owner 24 full True
+PARTITION FAILED ('C6288', 1, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '10', 'groups'], 'seconds': 4.8296324871480465, 'exit': 0, 'loads': [[32, 9], [18, 46]], 'valid': False}
+PARTITION FAILED ('C6288', 1, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '1', '5', 'groups'], 'seconds': 4.82514613121748, 'exit': 0, 'loads': [[32, 9], [18, 46]], 'valid': False}
+C6288 1 frac-sparse ml-combined 12 full True
+C6288 1 frac-sparse ml-combined 24 full True
+C6288 7 frac-sparse owner 24 full True
+C6288 7 frac-sparse ml-tc 12 full True
+C6288 7 frac-sparse owner 12 full True
+C6288 7 frac-sparse ml-tc 24 full True
+PARTITION FAILED ('C6288', 7, 'frac-sparse', 'external', 10, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '10', 'groups'], 'seconds': 5.734570380300283, 'exit': 0, 'loads': [[41, 0], [21, 43]], 'valid': False}
+PARTITION FAILED ('C6288', 7, 'frac-sparse', 'external', 5, True) {'argv': ['/tmp/p15-port/build/fpga-part', 'graph.hgr', 'paths', '7', '5', 'groups'], 'seconds': 5.725338354706764, 'exit': 0, 'loads': [[41, 0], [21, 43]], 'valid': False}
+C6288 7 frac-sparse ml-combined 24 full True
+C6288 7 frac-sparse ml-combined 12 full True

@@ -1,0 +1,7 @@
+# Implementation and search scope
+
+The native candidate first passes the existing molecule filter and native trial placement. Guarantees about remote sinks come from disjoint layer domains of a net's source and at least one sink. The direct N10 and partial-feedback N8 entries are identified by the tuple of architecture and RR graph digests. The larger N10 grid adds a separately validated digest pair with the same local pin mask. No new pin-count hard rejection was introduced.
+
+A mismatch between an obligated producer's current site and a visible owner triggers the policy selected for the trial. Complete incumbent validation can return immediately. Selective routing builds private LB state at the same sites, avoiding allocation of new PBs and rebuilding atom lookups. Progressive repair can widen to the original full shadow. Each route on a hidden source must still reach an eligible physical CLB output through the local graph. A successful wire LUT consumes the actual PB resource. The global router remains native.
+
+The supplementary control reuses a newly validated full shadow route after the final molecule has been inserted at the planned sites. It runs only when detailed native legalization has already produced a saved vector. All other cases follow the full final routing path. This tests a narrower opportunity suggested by the timing breakdown. [Implementation](source/build.py) · [Supplementary comparison](experiments/last.py) · [Paired trials](results/design-seed.csv)

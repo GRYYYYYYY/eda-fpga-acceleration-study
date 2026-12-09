@@ -1,0 +1,336 @@
+VPR FPGA Placement and Routing.
+Version: 9.0.0-dev+unkown
+Revision: unkown
+Compiled: 2026-12-08T09:42:36
+Compiler: GNU 11.4.0 on Linux-5.15.0-119-generic x86_64
+Build Info: Release VTR_ASSERT_LEVEL=2
+
+University of Toronto
+verilogtorouting.org
+vtr-users@googlegroups.com
+This is free open source code under MIT license.
+
+VPR was run with the following command-line:
+/tmp/phase9-native-vpr.WG8xVScv/build/vpr/vpr /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/architectures/n10-648.xml /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase14/benchmarks/C499.blif --device stack --route_chan_width 100 --num_workers 1 --write_rr_graph base.xml
+
+
+Architecture file: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/architectures/n10-648.xml
+Circuit name: C499
+
+# Loading Architecture Description
+# Loading Architecture Description took 0.01 seconds (max_rss 8.0 MiB, delta_rss +1.6 MiB)
+
+Timing analysis: ON
+Circuit netlist file: C499.net
+Circuit placement file: C499.place
+Circuit routing file: C499.route
+Circuit SDC file: C499.sdc
+Vpr floorplanning constraints file: not specified
+
+Packer: ENABLED
+Placer: ENABLED
+Analytical Placer: DISABLED
+Router: ENABLED
+Analysis: ENABLED
+
+VPR was run with the following options:
+
+NetlistOpts.absorb_buffer_luts            : true
+NetlistOpts.sweep_dangling_primary_ios    : true
+NetlistOpts.sweep_dangling_nets           : true
+NetlistOpts.sweep_dangling_blocks         : true
+NetlistOpts.sweep_constant_primary_outputs: false
+NetlistOpts.netlist_verbosity             : 1
+NetlistOpts.const_gen_inference           : COMB_SEQ
+
+PackerOpts.allow_unrelated_clustering: auto
+PackerOpts.alpha_clustering: 0.750000
+PackerOpts.beta_clustering: 0.900000
+PackerOpts.cluster_seed_type: BLEND2
+PackerOpts.connection_driven: true
+PackerOpts.global_clocks: true
+PackerOpts.inter_cluster_net_delay: 1.000000
+PackerOpts.timing_driven: true
+PackerOpts.target_external_pin_util: auto
+
+PlacerOpts.place_freq: PLACE_ONCE
+PlacerOpts.place_algorithm: CRITICALITY_TIMING_PLACE
+PlacerOpts.pad_loc_type: FREE
+PlacerOpts.constraints_file: No constraints file given
+PlacerOpts.place_chan_width: 100
+PlacerOpts.inner_loop_recompute_divider: 0
+PlacerOpts.recompute_crit_iter: 1
+PlacerOpts.timing_tradeoff: 0.500000
+PlacerOpts.td_place_exp_first: 1.000000
+PlacerOpts.td_place_exp_last: 8.000000
+PlacerOpts.delay_offset: 0.000000
+PlacerOpts.delay_ramp_delta_threshold: -1
+PlacerOpts.delay_ramp_slope: 0.000000
+PlacerOpts.tsu_rel_margin: 1.000000
+PlacerOpts.tsu_abs_margin: 0.000000
+PlacerOpts.post_place_timing_report_file: 
+PlacerOpts.allowed_tiles_for_delay_model: 
+PlacerOpts.delay_model_reducer: MIN
+PlacerOpts.delay_model_type: SIMPLE
+PlacerOpts.rlim_escape_fraction: 0.000000
+PlacerOpts.move_stats_file: 
+PlacerOpts.placement_saves_per_temperature: 0
+PlacerOpts.effort_scaling: CIRCUIT
+PlacerOpts.place_delta_delay_matrix_calculation_method: ASTAR_ROUTE
+PlaceOpts.seed: 1
+AnnealSched.type: AUTO_SCHED
+AnnealSched.inner_num: 0.500000
+
+RouterOpts.route_type: DETAILED
+RouterOpts.flat_routing: false
+RouterOpts.choke_points: on
+RouterOpts.router_algorithm: TIMING_DRIVEN
+RouterOpts.base_cost_type: DELAY_NORMALIZED_LENGTH
+RouterOpts.fixed_channel_width: 100
+RouterOpts.check_route: FULL
+RouterOpts.acc_fac: 1.000000
+RouterOpts.bb_factor: 3
+RouterOpts.bend_cost: 0.000000
+RouterOpts.first_iter_pres_fac: 0.000000
+RouterOpts.initial_pres_fac: 0.500000
+RouterOpts.pres_fac_mult: 1.300000
+RouterOpts.max_pres_fac: 1000.000000
+RouterOpts.max_router_iterations: 50
+RouterOpts.min_incremental_reroute_fanout: 16
+RouterOpts.do_check_rr_graph: true
+RouterOpts.verify_binary_search: false
+RouterOpts.min_channel_width_hint: 0
+RouterOpts.read_rr_edge_metadata: false
+RouterOpts.exit_after_first_routing_iteration: false
+RouterOpts.astar_fac: 1.200000
+RouterOpts.astar_offset: 0.000000
+RouterOpts.router_profiler_astar_fac: 1.200000
+RouterOpts.criticality_exp: 1.000000
+RouterOpts.max_criticality: 0.990000
+RouterOpts.init_wirelength_abort_threshold: 0.850000
+RouterOpts.incr_reroute_delay_ripup: AUTO
+RouterOpts.save_routing_per_iteration: false
+RouterOpts.congested_routing_iteration_threshold_frac: 1.000000
+RouterOpts.high_fanout_threshold: 64
+RouterOpts.router_debug_net: -2
+RouterOpts.router_debug_sink_rr: -2
+RouterOpts.router_debug_iteration: -2
+RouterOpts.max_convergence_count: 1
+RouterOpts.reconvergence_cpd_threshold: 0.990000
+RouterOpts.update_lower_bound_delays: true
+RouterOpts.first_iteration_timing_report_file: 
+RouterOpts.route_bb_update: DYNAMIC
+RouterOpts.lookahead_type: MAP
+RouterOpts.initial_timing: LOOKAHEAD
+RouterOpts.router_heap: FOUR_ARY_HEAP
+RouterOpts.routing_failure_predictor = SAFE
+RouterOpts.routing_budgets_algorithm = DISABLE
+
+AnalysisOpts.gen_post_synthesis_netlist: false
+AnalysisOpts.timing_report_npaths: 100
+AnalysisOpts.timing_report_skew: false
+AnalysisOpts.echo_dot_timing_graph_node: -1
+AnalysisOpts.timing_report_detail: NETLIST
+AnalysisOpts.post_synth_netlist_unconn_input_handling: UNCONNECTED
+AnalysisOpts.post_synth_netlist_unconn_output_handling: UNCONNECTED
+
+# Building complex block graph
+Warning 1: io[0].clock[0] unconnected pin in architecture.
+# Building complex block graph took 0.02 seconds (max_rss 9.3 MiB, delta_rss +1.3 MiB)
+Circuit file: /inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase14/benchmarks/C499.blif
+# Load circuit
+# Load circuit took 0.01 seconds (max_rss 10.4 MiB, delta_rss +1.1 MiB)
+# Clean circuit
+Absorbed 0 LUT buffers
+Inferred    0 additional primitive pins as constant generators since they have no combinationally connected inputs
+Inferred    0 additional primitive pins as constant generators due to constant inputs
+Swept input(s)      : 0
+Swept output(s)     : 0 (0 dangling, 0 constant)
+Swept net(s)        : 0
+Swept block(s)      : 0
+Constant Pins Marked: 0
+# Clean circuit took 0.00 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+# Compress circuit
+# Compress circuit took 0.00 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+# Verify circuit
+# Verify circuit took 0.00 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+Circuit Statistics:
+  Blocks: 137
+    .input :      41
+    .names :      64
+        4-LUT:      24
+        5-LUT:       8
+        6-LUT:      32
+    .output:      32
+  Nets  : 105
+    Avg Fanout:     3.4
+    Max Fanout:    20.0
+    Min Fanout:     1.0
+  Netlist Clocks: 0
+# Build Timing Graph
+  Timing Graph Nodes: 465
+  Timing Graph Edges: 688
+  Timing Graph Levels: 10
+# Build Timing Graph took 0.00 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+Netlist contains 0 clocks
+# Load Timing Constraints
+
+SDC file 'C499.sdc' not found
+Setting default timing constraints:
+   * constrain all primay inputs and primary outputs on a virtual external clock 'virtual_io_clock'
+   * optimize virtual clock to run as fast as possible
+Timing constraints created 1 clocks
+  Constrained Clock 'virtual_io_clock' (Virtual Clock)
+
+# Load Timing Constraints took 0.00 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+# Packing
+Begin packing '/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase14/benchmarks/C499.blif'.
+
+After removing unused inputs...
+	total blocks: 137, total nets: 105, total inputs: 41, total outputs: 32
+Begin prepacking.
+0 attraction groups were created during prepacking.
+Finish prepacking.
+Using inter-cluster delay: 1.33777e-09
+Packing with pin utilization targets: io:1,1 clb:0.8,0.6
+Packing with high fanout thresholds: io:128 clb:32
+Starting Clustering - Clustering Progress: 
+-------------------   --------------------------   ---------
+Molecules processed   Number of clusters created   FPGA size
+-------------------   --------------------------   ---------
+    11/137       8%                            1    20 x 20    
+    22/137      16%                            2    20 x 20    
+    33/137      24%                            3    20 x 20    
+    44/137      32%                            4    20 x 20    
+    54/137      39%                            5    20 x 20    
+    64/137      46%                            6    20 x 20    
+    69/137      50%                           11    20 x 20    
+    74/137      54%                           16    20 x 20    
+    79/137      57%                           21    20 x 20    
+    84/137      61%                           26    20 x 20    
+    89/137      64%                           31    20 x 20    
+    94/137      68%                           36    20 x 20    
+    99/137      72%                           41    20 x 20    
+   104/137      75%                           46    20 x 20    
+   109/137      79%                           51    20 x 20    
+   114/137      83%                           56    20 x 20    
+   119/137      86%                           61    20 x 20    
+   124/137      90%                           66    20 x 20    
+   129/137      94%                           71    20 x 20    
+   134/137      97%                           76    20 x 20    
+   137/137     100%                           79    20 x 20    
+
+Logic Element (fle) detailed count:
+  Total number of Logic Elements used : 60
+  LEs used for logic and registers    : 0
+  LEs used for logic only             : 60
+  LEs used for registers only         : 0
+
+Incr Slack updates 1 in 2.2104e-05 sec
+Full Max Req/Worst Slack updates 1 in 6.678e-06 sec
+Incr Max Req/Worst Slack updates 0 in 0 sec
+Incr Criticality updates 0 in 0 sec
+Full Criticality updates 1 in 3.0454e-05 sec
+FPGA sized to 20 x 20 (stack)
+Device Utilization: 0.02 (target 1.00)
+	Block Utilization: 0.06 Type: io
+	Block Utilization: 0.01 Type: clb
+
+Start the iterative improvement process
+the iterative improvement process is done
+Final Clustering Statistics: 
+----------   --------   ------------------------------------   --------------------------
+Block Type   # Blocks   Avg. # of input clocks and pins used   Avg. # of output pins used
+----------   --------   ------------------------------------   --------------------------
+     EMPTY          0                                      0                            0   
+        io         73                               0.438356                     0.561644   
+       clb          6                                23.3333                      8.33333   
+/tmp/phase9-native-vpr.WG8xVScv/src/vpr/src/place/net_cost_handler.cpp:242 alloc_and_load_for_fast_vertical_cost_update_: Assertion 'rr_graph.node_xlow(src_rr_node) == src_x && rr_graph.node_ylow(src_rr_node) == src_y' failed.
+Absorbed logical nets 14 out of 105 nets, 91 nets not absorbed.
+
+Netlist conversion complete.
+
+# Packing took 0.09 seconds (max_rss 10.4 MiB, delta_rss +0.0 MiB)
+# Load packing
+Begin loading packed FPGA netlist file.
+Netlist generated from file 'C499.net'.
+Detected 0 constant generators (to see names run with higher pack verbosity)
+Finished loading packed FPGA netlist file (took 0.043117 seconds).
+Warning 2: Treated 0 constant nets as global which will not be routed (to see net names increase packer verbosity).
+Warning 3: Netlist contains 0 global net to non-global architecture pin connections
+Completed clustering consistency check successfully.
+Cluster level netlist and block usage statistics
+Netlist num_nets: 91
+Netlist num_blocks: 79
+Netlist EMPTY blocks: 0.
+Netlist io blocks: 73.
+Netlist clb blocks: 6.
+Netlist inputs pins: 41
+Netlist output pins: 32
+
+Pb types usage...
+  io             : 73
+   inpad         : 41
+   outpad        : 32
+  clb            : 6
+   fle           : 60
+    lut5inter    : 28
+     ble5        : 32
+      lut5       : 32
+       lut       : 32
+    ble6         : 32
+     lut6        : 32
+      lut        : 32
+
+# Load packing took 0.10 seconds (max_rss 50.7 MiB, delta_rss +40.3 MiB)
+# Create Device
+## Build Device Grid
+FPGA sized to 20 x 20: 800 grid tiles (stack)
+
+Resource usage...
+	Netlist
+		73	blocks of type: io
+	Architecture
+		1152	blocks of type: io
+	Netlist
+		6	blocks of type: clb
+	Architecture
+		648	blocks of type: clb
+
+Device Utilization: 0.02 (target 1.00)
+	Physical Tile io:
+	Block Utilization: 0.06 Logical Block: io
+	Physical Tile clb:
+	Block Utilization: 0.01 Logical Block: clb
+
+## Build Device Grid took 0.00 seconds (max_rss 50.7 MiB, delta_rss +0.0 MiB)
+## Build routing resource graph
+## Build routing resource graph took 1.69 seconds (max_rss 68.1 MiB, delta_rss +17.3 MiB)
+  RR Graph Nodes: 100592
+  RR Graph Edges: 2437994
+# Create Device took 2.59 seconds (max_rss 68.1 MiB, delta_rss +17.3 MiB)
+
+# Computing router lookahead map
+## Computing wire lookahead
+## Computing wire lookahead took 0.33 seconds (max_rss 68.1 MiB, delta_rss +0.0 MiB)
+## Computing src/opin lookahead
+Warning 4: Found no more sample locations for SOURCE in io
+Warning 5: Found no more sample locations for OPIN in io
+Warning 6: Found no more sample locations for SOURCE in clb
+Warning 7: Found no more sample locations for OPIN in clb
+Warning 8: Found no more sample locations for SOURCE in io
+Warning 9: Found no more sample locations for OPIN in io
+Warning 10: Found no more sample locations for SOURCE in clb
+Warning 11: Found no more sample locations for OPIN in clb
+## Computing src/opin lookahead took 0.04 seconds (max_rss 68.1 MiB, delta_rss +0.0 MiB)
+# Computing router lookahead map took 0.37 seconds (max_rss 68.1 MiB, delta_rss +0.0 MiB)
+# Computing placement delta delay look-up
+RR graph channel widths unchanged, skipping RR graph rebuild
+Serial Connection Router is being destroyed. Time spent on path search: 0.000 seconds.
+# Computing placement delta delay look-up took 0.00 seconds (max_rss 68.1 MiB, delta_rss +0.0 MiB)
+
+Bounding box mode is Cube
+
+# Compressed grid construction
+# Compressed grid construction took 0.00 seconds (max_rss 68.1 MiB, delta_rss +0.0 MiB)
+# Placement

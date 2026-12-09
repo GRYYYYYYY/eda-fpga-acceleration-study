@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/architectures/make.py", line 20, in <module>
+    out=re.sub(rb'<edge\s[^>]+>(?:</edge>)?',filter_edge,raw)
+  File "/usr/lib/python3.10/re.py", line 209, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+  File "/inspire/hdd/project/siinovarch-fpga-chip/guoruiyuan-253208540291/EDA_FPGA_Acceleration/research/phase15-efficient-online-forwarding/phase15/architectures/make.py", line 11, in filter_edge
+    a,b=map(int,re.search(rb'src_node="(\d+)" sink_node="(\d+)"',m[0]).groups())
+AttributeError: 'NoneType' object has no attribute 'groups'
