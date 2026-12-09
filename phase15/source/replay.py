@@ -105,7 +105,22 @@ def verify(d):
         assert a.read_bytes()==b.read_bytes(),a;contracts+=1
     for pat in ('partitioning/inputs/*/graph.hgr.part.2','partitioning/inputs/*/projection.json','experiments/tuning.json','proofs/*.json'):
         for a,b in pairs(pat):assert a.read_bytes()==b.read_bytes(),a
-    result=dict(checkout=git('rev-parse','HEAD'),generation=data['source'],counterfactual=panels,timeout_streams=truncated,runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
+    with (d/'analysis-replay.log').open('wb') as f:
+        sp.run([sys.executable,'-B',P/'source/report.py'],env=dict(os.environ,P15_OUT=str(out),P15_RR=str(d/'rr')),cwd=ROOT,stdout=f,stderr=sp.STDOUT,check=True)
+    import csv
+    def measures(path):
+        with path.open() as f:
+            return {(r['c'],r['seed'],r['graph'],r['arm']):r for r in csv.DictReader(f)}
+    gold,rerun=[measures(p/'results/design-seed.csv') for p in (P,out)]
+    assert gold.keys()==rerun.keys()
+    for k,row in gold.items():
+        fields='pack place route exit cpd wl clbs0 clbs1 pads0 pads1 atoms0 atoms1 remote_clb_outputs wire_remote membership_hash cut_nets estimated_owner_excess crossings pin_checks'.split()
+        assert all(row[field]==rerun[k][field] for field in fields),k
+    if (P/'proofs/device.py').exists():
+        expected=json.loads((P/'results/rr-validation.json').read_bytes())
+        actual=json.loads(sp.check_output([sys.executable,'-B',P/'proofs/device.py']))
+        assert expected==actual
+    result=dict(report_rows=len(gold),checkout=git('rev-parse','HEAD'),generation=data['source'],counterfactual=panels,timeout_streams=truncated,runs=runs,physical_files=physical,proposals=proposals,fingerprint_streams=fingerprints,contracts=contracts)
     (d/'verified.json').write_text(json.dumps(result,indent=2)+'\n');print(result)
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['generate','supplement','verify']);parser.add_argument('output',type=Path);parser.add_argument('--build',type=Path,default='/tmp/phase9-native-vpr.WG8xVScv');parser.add_argument('--dependencies',type=Path)
